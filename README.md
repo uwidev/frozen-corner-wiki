@@ -40,6 +40,9 @@ every later push republishes.
 The build writes `.nojekyll` into the output so Pages serves the files verbatim instead of running
 them through Jekyll. There is no CI: the generated HTML is committed.
 
+Only `main` publishes. `dev` is where the next release's wiki text waits, so unreleased tuning never
+tells players about a server they cannot join yet.
+
 What is deliberately not published: this README, `build.py`, `wiki/` sources, and `screenshots/`.
 Only `docs/` is served, so the repo can stay a normal working repo.
 
@@ -85,6 +88,23 @@ silently turn a link back into text.
 Both the header title and the sidebar come from the markdown itself. `GROUP_ORDER` and `GROUP_LABELS`
 in `build.py` control how the folders appear in the sidebar.
 
+## Versioning
+
+`VERSION` holds the pack version the wiki documents, and the build prints it as a chip on every page.
+It is the production number, not the branch checked out: while the server prepares 1.1.1 on its `dev`
+branch, players are still on 1.1.0 and the wiki says 1.1.0.
+
+The build checks that against the server repo's `main` branch (it reads `main:tools/build_mrpack.py`)
+and warns on a mismatch. If the server repo is not next to this one, the check is skipped silently.
+
+```sh
+python3 build.py --out docs --clean
+#   pack: 1.1.0 (matches server main)
+```
+
+The wiki never bumps its own number. It follows a release cut, in the same change that publishes the
+release notes.
+
 ## Where the facts come from
 
 The content is derived from the server repository's own documentation, in this order of authority:
@@ -105,4 +125,5 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |
 | `docs/` | Published tree for GitHub Pages, committed |
+| `VERSION` | Pack version the wiki documents, checked against the server's `main` |
 | `screenshots/` | Images used by this README |

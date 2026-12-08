@@ -18,6 +18,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -30,6 +31,8 @@ ROOT = Path(__file__).resolve().parent
 WIKI = ROOT / "wiki"
 STATIC = ROOT / "static"
 OUT = ROOT / "site"
+VERSION_FILE = ROOT / "VERSION"
+WIKI_VERSION = ""
 
 SITE_TITLE = "Cirno's Frozen Corner"
 
@@ -344,6 +347,7 @@ PAGE_TMPL = """<!doctype html>
       <div class="page-meta">
         <span class="chip">{source}</span>
         <span class="chip">{words} words</span>
+        {version_chip}
         <a class="chip" href="{base}graph.html">neighbourhood</a>
       </div>
     </article>
@@ -361,6 +365,41 @@ MERMAID = """<script type="module">
 import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
 mermaid.initialize({startOnLoad:true,theme:document.documentElement.dataset.theme==='dark'?'dark':'default'});
 </script>"""
+
+
+def version_chip() -> str:
+    """The pack version the wiki documents, shown on every page so players can see drift."""
+    if not WIKI_VERSION:
+        return ""
+    return f'<span class="chip">pack {esc(WIKI_VERSION)}</span>'
+
+
+def read_wiki_version() -> str:
+    if not VERSION_FILE.exists():
+        return ""
+    return VERSION_FILE.read_text(encoding="utf-8").strip()
+
+
+def production_version() -> str:
+    """Best-effort read of the live version from the server repo's production branch.
+
+    The wiki documents what players are running, which is `main`, not whichever branch of the
+    server repo happens to be checked out. Silent when the repo is not next door.
+    """
+    mc = ROOT.parent / "minecraft"
+    if not (mc / ".git").exists():
+        return ""
+    try:
+        out = subprocess.run(
+            ["git", "-C", str(mc), "show", "main:tools/build_mrpack.py"],
+            capture_output=True,
+            text=True,
+            timeout=10,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return ""
+    m = re.search(r'^VERSION\s*=\s*"([^"]+)"', out.stdout, re.M)
+    return m.group(1) if m else ""
 
 
 def render_page(page: Page, pages: list[Page]) -> str:
@@ -403,6 +442,7 @@ def render_page(page: Page, pages: list[Page]) -> str:
         backlinks=bl,
         source=esc(page.rel),
         words=words,
+        version_chip=version_chip(),
         toc_rail=toc_rail,
         mermaid=MERMAID if page.needs_mermaid else "",
     )
@@ -427,6 +467,7 @@ def render_all_page(pages: list[Page]) -> str:
             backlinks="",
             source="generated",
             words=0,
+            version_chip=version_chip(),
             toc_rail="",
             mermaid="",
         )
@@ -452,6 +493,7 @@ def render_graph_page(pages: list[Page]) -> str:
         backlinks="",
         source="generated",
         words=0,
+        version_chip=version_chip(),
         toc_rail="",
         mermaid="",
     )
@@ -474,8 +516,9 @@ def main() -> int:
     )
     args = ap.parse_args()
 
-    global OUT
+    global OUT, WIKI_VERSION
     OUT = (ROOT / args.out).resolve()
+    WIKI_VERSION = read_wiki_version()
 
     if not WIKI.is_dir():
         print(f"error: {WIKI} does not exist", file=sys.stderr)
@@ -568,6 +611,17 @@ def main() -> int:
 
     broken = sum(p.body.count('class="wl-broken"') for p in pages)
     print(f"built {len(pages)} pages -> {OUT}")
+    if WIKI_VERSION:
+        live = production_version()
+        if live and live != WIKI_VERSION:
+            print(
+                f"  warning: VERSION says {WIKI_VERSION} but the server's main branch is at {live}",
+                file=sys.stderr,
+            )
+        else:
+            print(f"  pack: {WIKI_VERSION}" + (f" (matches server main)" if live else ""))
+    else:
+        print("  note: no VERSION file, pages carry no pack version", file=sys.stderr)
     print(f"  links: {sum(len(p.outbound) for p in pages)} resolved, {broken} broken")
     print(f"  start: python3 -m http.server 8099 -d {OUT}")
     return 0
