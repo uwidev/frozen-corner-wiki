@@ -22,7 +22,7 @@ If `docs/` ever goes dirty on `dev`, drop the changes: `git checkout -- docs`.
 ## The everyday loop
 
 ```sh
-cd ~/in/deepwiki
+cd ~/in/minecraft/deepwiki
 git switch dev
 
 # edit or add pages under wiki/
@@ -66,7 +66,7 @@ it directly.
 ### 2. Find what is uncovered
 
 ```sh
-cd ~/in/deepwiki
+cd ~/in/minecraft/deepwiki
 python3 tools/mod-coverage.py
 ```
 

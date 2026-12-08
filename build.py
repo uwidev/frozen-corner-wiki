@@ -415,13 +415,20 @@ def read_versions() -> dict[str, str]:
     return out
 
 
+def server_repo() -> Path:
+    """The game repo, whether this wiki is nested inside it or sitting next to it."""
+    if (ROOT.parent / "tools" / "build_mrpack.py").exists():
+        return ROOT.parent
+    return ROOT.parent / "minecraft"
+
+
 def production_version() -> dict[str, str]:
     """Best-effort read of the live version from the server repo's production branch.
 
     The wiki documents what players are running, which is `main`, not whichever branch of the
-    server repo happens to be checked out. Silent when the repo is not next door.
+    server repo happens to be checked out. Silent when the repo is not nearby.
     """
-    mc = ROOT.parent / "minecraft"
+    mc = server_repo()
     if not (mc / ".git").exists():
         return {}
     try:
