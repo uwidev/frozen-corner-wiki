@@ -31,8 +31,8 @@ ROOT = Path(__file__).resolve().parent
 WIKI = ROOT / "wiki"
 STATIC = ROOT / "static"
 OUT = ROOT / "site"
-VERSION_FILE = ROOT / "VERSION"
-WIKI_VERSION = ""
+VERSIONS_FILE = ROOT / "VERSIONS"
+VERS = {"minecraft": "", "neoforge": "", "pack": ""}
 
 SITE_TITLE = "Cirno's Frozen Corner"
 
@@ -326,7 +326,7 @@ PAGE_TMPL = """<!doctype html>
 <body data-base="{base}">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="{base}index.html">{site}</a><span class="tag">wiki</span></div>
+    <div class="brand"><a href="{base}index.html">{site}</a>{brand_tag}</div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -369,18 +369,35 @@ mermaid.initialize({startOnLoad:true,theme:document.documentElement.dataset.them
 
 def version_chip() -> str:
     """The pack version the wiki documents, shown on every page so players can see drift."""
-    if not WIKI_VERSION:
-        return ""
-    return f'<span class="chip">pack {esc(WIKI_VERSION)}</span>'
+    pack = VERS["pack"]
+    return f'<span class="chip">pack {esc(pack)}</span>' if pack else ""
 
 
-def read_wiki_version() -> str:
-    if not VERSION_FILE.exists():
-        return ""
-    return VERSION_FILE.read_text(encoding="utf-8").strip()
+def brand_tag() -> str:
+    """The pinned game version, in the sidebar next to the site name on every page."""
+    mc, nf = VERS["minecraft"], VERS["neoforge"]
+    if not mc:
+        return '<span class="tag">wiki</span>'
+    title = f"Minecraft {mc}" + (f", NeoForge {nf}" if nf else "")
+    return f'<span class="tag" title="{esc(title)}">{esc(mc)}</span>'
 
 
-def production_version() -> str:
+def read_versions() -> dict[str, str]:
+    """Parse the key = value VERSIONS file. Unknown keys are ignored."""
+    out = {"minecraft": "", "neoforge": "", "pack": ""}
+    if not VERSIONS_FILE.exists():
+        return out
+    for line in VERSIONS_FILE.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip()
+        if "=" not in line:
+            continue
+        k, v = (part.strip() for part in line.split("=", 1))
+        if k in out:
+            out[k] = v
+    return out
+
+
+def production_version() -> dict[str, str]:
     """Best-effort read of the live version from the server repo's production branch.
 
     The wiki documents what players are running, which is `main`, not whichever branch of the
@@ -388,7 +405,7 @@ def production_version() -> str:
     """
     mc = ROOT.parent / "minecraft"
     if not (mc / ".git").exists():
-        return ""
+        return {}
     try:
         out = subprocess.run(
             ["git", "-C", str(mc), "show", "main:tools/build_mrpack.py"],
@@ -397,9 +414,19 @@ def production_version() -> str:
             timeout=10,
         )
     except (OSError, subprocess.SubprocessError):
-        return ""
-    m = re.search(r'^VERSION\s*=\s*"([^"]+)"', out.stdout, re.M)
-    return m.group(1) if m else ""
+        return {}
+    src = out.stdout
+    found = {}
+    m = re.search(r'^VERSION\s*=\s*"([^"]+)"', src, re.M)
+    if m:
+        found["pack"] = m.group(1)
+    m = re.search(r'"minecraft"\s*:\s*"([^"]+)"', src)
+    if m:
+        found["minecraft"] = m.group(1)
+    m = re.search(r'"neoforge"\s*:\s*"([^"]+)"', src)
+    if m:
+        found["neoforge"] = m.group(1)
+    return found
 
 
 def render_page(page: Page, pages: list[Page]) -> str:
@@ -443,6 +470,7 @@ def render_page(page: Page, pages: list[Page]) -> str:
         source=esc(page.rel),
         words=words,
         version_chip=version_chip(),
+        brand_tag=brand_tag(),
         toc_rail=toc_rail,
         mermaid=MERMAID if page.needs_mermaid else "",
     )
@@ -468,6 +496,7 @@ def render_all_page(pages: list[Page]) -> str:
             source="generated",
             words=0,
             version_chip=version_chip(),
+            brand_tag=brand_tag(),
             toc_rail="",
             mermaid="",
         )
@@ -494,6 +523,7 @@ def render_graph_page(pages: list[Page]) -> str:
         source="generated",
         words=0,
         version_chip=version_chip(),
+        brand_tag=brand_tag(),
         toc_rail="",
         mermaid="",
     )
@@ -516,9 +546,9 @@ def main() -> int:
     )
     args = ap.parse_args()
 
-    global OUT, WIKI_VERSION
+    global OUT, VERS
     OUT = (ROOT / args.out).resolve()
-    WIKI_VERSION = read_wiki_version()
+    VERS = read_versions()
 
     if not WIKI.is_dir():
         print(f"error: {WIKI} does not exist", file=sys.stderr)
@@ -611,17 +641,24 @@ def main() -> int:
 
     broken = sum(p.body.count('class="wl-broken"') for p in pages)
     print(f"built {len(pages)} pages -> {OUT}")
-    if WIKI_VERSION:
+    if not VERS["minecraft"] and not VERS["pack"]:
+        print("  note: no VERSIONS file, pages carry no version", file=sys.stderr)
+    else:
         live = production_version()
-        if live and live != WIKI_VERSION:
+        drift = [
+            (k, VERS[k], live[k])
+            for k in ("minecraft", "neoforge", "pack")
+            if live.get(k) and VERS[k] and live[k] != VERS[k]
+        ]
+        for key, mine, theirs in drift:
             print(
-                f"  warning: VERSION says {WIKI_VERSION} but the server's main branch is at {live}",
+                f"  warning: {key} {mine} in VERSIONS, but the server's main branch is at {theirs}",
                 file=sys.stderr,
             )
-        else:
-            print(f"  pack: {WIKI_VERSION}" + (f" (matches server main)" if live else ""))
-    else:
-        print("  note: no VERSION file, pages carry no pack version", file=sys.stderr)
+        if not drift:
+            tail = " (matches server main)" if live else ""
+            print(f"  minecraft: {VERS['minecraft']}{tail}")
+            print(f"  pack: {VERS['pack']}{tail}")
     print(f"  links: {sum(len(p.outbound) for p in pages)} resolved, {broken} broken")
     print(f"  start: python3 -m http.server 8099 -d {OUT}")
     return 0

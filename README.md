@@ -92,15 +92,26 @@ in `build.py` control how the folders appear in the sidebar.
 
 ## Versioning
 
-`VERSION` holds the pack version the wiki documents, and the build prints it as a chip on every page.
-It is the production number, not the branch checked out: while the server prepares 1.1.1 on its `dev`
-branch, players are still on 1.1.0 and the wiki says 1.1.0.
+`VERSIONS` pins three values:
 
-The build checks that against the server repo's `main` branch (it reads `main:tools/build_mrpack.py`)
-and warns on a mismatch. If the server repo is not next to this one, the check is skipped silently.
+```
+minecraft = 1.21.1
+neoforge = 21.1.268
+pack = 1.1.0
+```
+
+The game version is the one a joining player must install, and it is pinned in the sidebar on every
+page as a badge next to the site name. The pack version appears in the footer chips. Both are
+production's numbers, not the branch checked out: while the server prepares 1.1.1 on its `dev` branch,
+players are still on 1.1.0 and the wiki says 1.1.0.
+
+The build checks all three against the server repo's `main` branch (it reads
+`main:tools/build_mrpack.py`, taking the `VERSION` constant and the dependency block) and warns once
+per field that disagrees. If the server repo is not next to this one, the check is skipped silently.
 
 ```sh
 python3 build.py --out docs --clean
+#   minecraft: 1.21.1 (matches server main)
 #   pack: 1.1.0 (matches server main)
 ```
 
@@ -127,5 +138,5 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |
 | `docs/` | Published tree for GitHub Pages, committed |
-| `VERSION` | Pack version the wiki documents, checked against the server's `main` |
+| `VERSIONS` | Pinned game and pack versions, checked against the server's `main` |
 | `screenshots/` | Images used by this README |
