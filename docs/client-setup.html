@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Client Setup · Cirno&#x27;s Frozen Corner</title>
+<meta name="description" content="Client Setup The client keeps itself in sync with the server from a pack channel. Set it up once, then launching the game is the whole update. What yo">
+<link rel="stylesheet" href="assets/wiki.css">
+<link rel="stylesheet" href="assets/pygments.css">
+</head>
+<body data-base="">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><a href="index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.1.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.1.2</span></div>
+    <div class="searchbox">
+      <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
+      <div class="results" id="results"></div>
+    </div>
+    <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+<a class="" href="index.html">Cirno&#x27;s Frozen Corner</a>
+<a class="current" href="client-setup.html">Client Setup</a>
+</div>
+<div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="playing/six-habits.html">Six Habits</a>
+<a class="" href="playing/recipes.html">Survival Recipes</a>
+<a class="" href="playing/first-day.html">Your First Day</a>
+</div>
+<div class="nav-group"><div class="gtitle">Guides</div>
+<a class="" href="guides/index.html">Guides</a>
+<a class="" href="guides/combat.html">Combat and Gear</a>
+<a class="" href="guides/expeditions.html">Expeditions</a>
+<a class="" href="guides/food.html">Farming and Cooking</a>
+<a class="" href="guides/fishing.html">Fishing</a>
+</div>
+<div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="systems/cold.html">Cold</a>
+<a class="" href="systems/combat.html">Combat</a>
+<a class="" href="systems/death.html">Death</a>
+<a class="" href="systems/food.html">Food</a>
+<a class="" href="systems/hazards.html">Hazards</a>
+<a class="" href="systems/heat.html">Heat and Warmth</a>
+<a class="" href="systems/inventory.html">Inventory</a>
+<a class="" href="systems/stamina.html">Stamina</a>
+<a class="" href="systems/map.html">The Map</a>
+<a class="" href="systems/world.html">The World</a>
+<a class="" href="systems/thirst.html">Thirst</a>
+<a class="" href="systems/travel.html">Travel</a>
+</div>
+<div class="nav-group"><div class="gtitle">Mods</div>
+<a class="" href="mods.html">Mods Reference</a>
+<a class="" href="mods/bountiful.html">Bountiful</a>
+<a class="" href="mods/comforts.html">Comforts</a>
+<a class="" href="mods/everlasting-winter.html">Everlasting Winter</a>
+<a class="" href="mods/festive-delight.html">Festive Delight</a>
+<a class="" href="mods/fumo.html">Fumo</a>
+<a class="" href="mods/immersive-melodies.html">Immersive Melodies</a>
+<a class="" href="mods/lootr.html">Lootr</a>
+<a class="" href="mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="mods/snowy-spirit.html">Snowy Spirit</a>
+<a class="" href="mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="mods/wilder-nature.html">Wilder Nature</a>
+<a class="" href="mods/winter-overhaul.html">Winter Overhaul</a>
+<a class="" href="mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
+</div>
+<div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="reference/commands.html">Commands</a>
+<a class="" href="reference/fair-play.html">Fair Play</a>
+<a class="" href="reference/settings.html">Server Settings</a>
+</div>
+<div class="nav-group"><div class="gtitle">Optional</div>
+<a class="" href="optional/looks.html">Looks and Comfort</a>
+<a class="" href="optional/voice.html">Voice Chat</a>
+</div></nav>
+    <div class="nav-footer">
+      <button onclick="toggleTheme()">Theme</button>
+      <a class="chip" href="graph.html">Graph</a>
+      <a class="chip" href="all.html">All pages</a>
+    </div>
+  </aside>
+  <main class="main">
+    <article class="content">
+      <div class="crumbs"><a href="index.html">home</a></div>
+      <h1>Client Setup</h1>
+      <p>The client keeps itself in sync with the server from a pack channel. Set it up once, then launching
+the game is the whole update.</p>
+<h2 id="what-you-need">What you need<a class="hlink" href="#what-you-need" title="Permanent link">#</a></h2>
+<ul>
+<li>Prism Launcher.</li>
+<li><strong>NeoForge 21.1.268</strong> for <strong>1.21.1</strong>. Prism installs the loader when you create the instance.</li>
+<li><a href="https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest">packwiz-installer-bootstrap.jar</a>.</li>
+</ul>
+<h2 id="set-it-up">Set it up<a class="hlink" href="#set-it-up" title="Permanent link">#</a></h2>
+<ol>
+<li>In Prism Launcher, add an instance, pick <strong>NeoForge</strong>, <strong>1.21.1</strong>, loader <strong>21.1.268</strong>.</li>
+<li>Put <code>packwiz-installer-bootstrap.jar</code> in the instance's <code>minecraft</code> folder.</li>
+<li>
+<p>Edit the instance, open <strong>Settings &gt; Custom Commands</strong>, tick <strong>Override Global Settings</strong>, and
+   paste this into <strong>Pre-launch command</strong>:</p>
+<div class="codehilite"><pre><span></span><code>"$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" -g -s client --pack-folder "$INST_MC_DIR" https://uwidev.github.io/packwiz-cirnos-frozen-corner/prod/pack.toml
+</code></pre></div>
+
+</li>
+<li>
+<p>Launch. The first launch downloads the pack and starts the game.</p>
+</li>
+</ol>
+<p>A finished install has 87 mods, three resource packs and two config files. The Mods screen and
+<strong>Options &gt; Resource Packs</strong> should both show them.</p>
+<h2 id="turn-the-resource-packs-on">Turn the resource packs on<a class="hlink" href="#turn-the-resource-packs-on" title="Permanent link">#</a></h2>
+<p>The three packs are installed but off, so your own choices are never overwritten. In
+<strong>Options &gt; Resource Packs</strong>, enable them in this order:</p>
+<ol>
+<li>ChristmasEmissiveShim</li>
+<li>ChristmasPack_26.3_v3.3</li>
+<li>Soft-Snowfall</li>
+</ol>
+<h2 id="updates">Updates<a class="hlink" href="#updates" title="Permanent link">#</a></h2>
+<p>The pre-launch command checks the pack before every launch and downloads only what changed. After a
+server update there is nothing to do except launch the game.</p>
+<p>If a launch fails during an update, try once more. The installer prints its reason in the launch
+output; the usual causes are a network drop or a full disk.</p>
+<p>To force a full re-check, delete <code>packwiz.json</code> from the instance's <code>minecraft</code> folder and launch.
+The pack is rechecked from scratch and your own configs and options are kept.</p>
+<h2 id="the-offline-alternative">The offline alternative<a class="hlink" href="#the-offline-alternative" title="Permanent link">#</a></h2>
+<p>The <code>.mrpack</code> is still published as a one-time install. It carries the same set and installs NeoForge
+for you, but it does not update itself, so you re-import it after each release. Use the pack channel
+unless that is impossible.</p>
+<h2 id="pack-rules">Pack rules<a class="hlink" href="#pack-rules" title="Permanent link">#</a></h2>
+<p>Do not add or remove mods. The pack is a matched set, and a missing mod looks like missing blocks or
+a failed connection rather than a clear error. Voice chat is the one optional mod; everything else is
+required.</p>
+<p><a href="playing/first-day.html">Your First Day</a> picks up from here.</p>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="playing/first-day.html">Your First Day</a></li></ul></div>
+      <div class="page-meta">
+        <span class="chip">client-setup.md</span>
+        <span class="chip">357 words</span>
+        <span class="chip">Minecraft 1.21.1</span>
+        <a class="chip" href="graph.html">neighbourhood</a>
+      </div>
+    </article>
+    <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#what-you-need">What you need</a></li>
+<li><a href="#set-it-up">Set it up</a></li>
+<li><a href="#turn-the-resource-packs-on">Turn the resource packs on</a></li>
+<li><a href="#updates">Updates</a></li>
+<li><a href="#the-offline-alternative">The offline alternative</a></li>
+<li><a href="#pack-rules">Pack rules</a></li>
+</ul>
+</div>
+</nav>
+  </main>
+</div>
+<button id="menu-btn" onclick="toggleMenu()" aria-label="Navigation">☰</button>
+<script src="assets/wiki.js"></script>
+
+</body>
+</html>
