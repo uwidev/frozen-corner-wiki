@@ -29,7 +29,7 @@ minutes. That is your window to find shelter, not to explore.
 
 ## What to do first
 
-1. **Put the campfire down inside a hole or a hut.** It is warmth within 12 blocks and it is the
+1. **Put the campfire down inside a hole or a hut.** It is warmth within 8 blocks and it is the
    reason you will survive the first night.
 2. **Sleep in the bed.** It sets your respawn, and sleeping through the night is the cheapest way to
    avoid the cold entirely.
@@ -49,7 +49,7 @@ Once you have shelter, heat, a farm and a waystone, the world opens up and the c
 main character.
 
 Two items unlock that: a **canteen** (you already have one) and a **stove or campfire arrangement**
-that stays inside your base's 12 block radius.
+that stays inside your base's 8 block radius.
 
 ## If you lose the book
 

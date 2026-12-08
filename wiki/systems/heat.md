@@ -1,7 +1,7 @@
 # Heat and Warmth
 
 Armour stops frost damage. Heat is what stops the frost slow and makes a place livable. Every heat
-source works the same way: it counts if it is within **12 blocks** of you.
+source works the same way: it counts if it is within **8 blocks** of you.
 
 ## What counts as heat
 
@@ -34,7 +34,7 @@ rather than after.
 
 ## Building a warm base
 
-A base in a freezing biome wants three things: walls, a heat source inside the 12 block radius, and
+A base in a freezing biome wants three things: walls, a heat source inside the 8 block radius, and
 a roof that survives snow piling on it.
 
 - Put the heat source near where you actually stand, not in a decorative corner. The radius is
@@ -61,5 +61,5 @@ The specific traps of moving through cold are in [[Cold on the Move]], and the d
 ## Read more upstream
 
 **Upstream:** heat and warmth are Tough As Nails' systems, documented in its
-[wiki](https://github.com/Glitchfiend/ToughAsNails/wiki). The 12 block radius, the soul fire exception
+[wiki](https://github.com/Glitchfiend/ToughAsNails/wiki). The 8 block radius, the soul fire exception
 and the wool steps are this server's arrangement.
