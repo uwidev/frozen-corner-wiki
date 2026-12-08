@@ -31,7 +31,8 @@ custom domain. `docs/` is the published tree; `site/` is a throwaway local build
 
 ```sh
 python3 build.py --out docs --clean
-git add docs && git commit -m "Publish wiki" && git push
+git add docs && git commit -m "Publish wiki"
+GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main
 ```
 
 Then set **Settings, Pages, Source: Deploy from a branch, branch `main`, folder `/docs`** once, and
