@@ -59,7 +59,7 @@ A lunch basket holds **six stacks of food** and is made for eating on the move.
 
 - Right-click to open or close it. While open, you eat from the food inside.
 - Left-click cycles which food is selected, but only while it is closed.
-- Shift-click places it down as a block.
+- Shift-right-click places it down as a block.
 
 ### Lunchbag and lunchboxes (Spice of Life Onion)
 
@@ -121,7 +121,7 @@ you want to move the chest itself.
 
 A maid has her own inventory, and you can expand it.
 
-- **Small Backpack** adds up to 12 slots, **Middle** up to 24, **Big** up to 36.
+- **Small Backpack** gives her up to 12 slots, **Middle** up to 24, **Big** up to 36.
 - Right-click the maid with the backpack to equip it; use **shears** to take it off.
 - The **Crafting Table Backpack** and **Furnace Backpack** hold up to 18 slots and turn her into a
   portable station. The **Ender Chest Backpack** connects her to your ender chest. The **Tank
