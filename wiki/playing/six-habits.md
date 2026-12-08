@@ -7,8 +7,8 @@ last page of the field guide, deliberately.
    Armour stops the damage, heat stops the slow, and you want both.
 2. **Do not drink from a lake by hand while travelling.** It costs a step of body heat for a minute.
    Carry a canteen.
-3. **Do not let hunger run low.** Natural regeneration is your sustained healing, and sprinting stops
-   at 6 hunger.
+3. **Do not let hunger run low.** Natural regeneration is your sustained healing, except while you
+   are freezing, and sprinting stops at 6 hunger.
 4. **Do not eat one food forever.** The diversity buffs decay if you stop varying, and they reset on
    death.
 5. **Do not walk into the wilds early.** Leather and stone do not belong in a dungeon.
@@ -22,6 +22,8 @@ last page of the field guide, deliberately.
 - A fire, stove, lantern, lamp or glowstone within **8 blocks** is warmth.
 - **Two wool pieces** add a step of warmth, a full wool set adds two.
 - A **full set of armour** stops the frost damage, whatever the material.
+- **Natural healing stops while you are freezing.** Food cannot out-heal the frost; warmth restores
+  it.
 - A **canteen** is cheaper than the walk home.
 
 ## The one-word version of each

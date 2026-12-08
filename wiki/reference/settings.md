@@ -22,7 +22,7 @@ How this server differs from a stock modded world, in one table.
 | Mob griefing | Off | Creepers do not take your builds, endermen do not take your walls |
 | Fire spread | Off | A campfire or a stray lava flow will not burn the forest |
 | Insomnia | Off | No phantoms |
-| Natural regeneration | On | Food is your healing |
+| Natural regeneration | On, except while freezing | Food is your healing, but not while the frost is on you |
 | Sleeping | 30 percent of players | With up to three online, one sleeper is enough |
 | Persistent animals | Off | Wild animals despawn when left far from players, so herds do not pile up. Bred, named, leashed, tamed or fed animals stay. |
 | Animal cap | 15 per area | Enough for food, not a farm of lag |

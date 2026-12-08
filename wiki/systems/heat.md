@@ -1,7 +1,8 @@
 # Heat and Warmth
 
-Armour stops frost damage. Heat is what stops the frost slow and makes a place livable. Every heat
-source works the same way: it counts if it is within **8 blocks** of you.
+Armour stops frost damage. Heat is what stops the frost slow and makes a place livable. Natural
+healing also stops while you are freezing, so warmth is what brings it back; food cannot out-heal
+the frost. Every heat source works the same way: it counts if it is within **8 blocks** of you.
 
 ## What counts as heat
 

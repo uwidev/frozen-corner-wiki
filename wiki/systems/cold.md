@@ -27,7 +27,8 @@ This is the part most players get wrong. There are two separate effects, and two
 
 **Frost slow** makes you sluggish. Heat and wool stop it.
 
-**Frost damage** is the health you lose. Armour stops it.
+**Frost damage** is the health you lose. Armour stops it. While you are freezing, natural healing
+stops too, so food will not out-heal the frost; warmth is what restores it.
 
 A full armour set stops the damage entirely, but it does not stop the slow. To also stop the slow you
 need warmth: a heat source nearby or wool clothing. See [[Heat and Warmth]].
@@ -66,8 +67,8 @@ the same. Wear four of anything before you go somewhere cold.
 - A damage tick with no attacker near you, in a freezing biome, is frostbite.
 - The temperature bar sits at the freezing end and the action bar warns you.
 
-Turn around, get warm, and eat something. Heat is in [[Heat and Warmth]], and the habits that keep
-this from happening are in [[Six Habits]].
+Turn around and get warm. Food will not out-heal the frost while you are freezing; heat is in
+[[Heat and Warmth]], and the habits that keep this from happening are in [[Six Habits]].
 
 ## Read more upstream
 
