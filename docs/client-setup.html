@@ -114,6 +114,26 @@ the game is the whole update.</p>
 <li>ChristmasPack_26.3_v3.3</li>
 <li>Soft-Snowfall</li>
 </ol>
+<h2 id="your-own-mods-and-resource-packs">Your own mods and resource packs<a class="hlink" href="#your-own-mods-and-resource-packs" title="Permanent link">#</a></h2>
+<p>The pack does not lock the instance. It installs and updates what it ships; what you add stays.</p>
+<p>Safe to add and keep:</p>
+<ul>
+<li>Your own resource packs, in <code>resourcepacks/</code>. Put them wherever you like in the list.</li>
+<li>Shader packs, in <code>shaderpacks/</code>. The pack never touches that folder.</li>
+<li>Client-side mods that change only what you see or hear.</li>
+<li>Your own options, configs and keybinds, unless the pack ships that same file.</li>
+</ul>
+<p>Two things will break:</p>
+<ul>
+<li>A mod that adds blocks, items, biomes or entities. The server does not have it, so the connection
+  fails. That is Minecraft, not the pack.</li>
+<li>A mod at a different version from the one the pack already ships. You end up with two copies or
+  the wrong one, and the pack replaces its own copy when it updates.</li>
+</ul>
+<p>The pack's mod set is the part that has to match the server. Your own visual and audio layer is not
+part of that match, and a pack update does not reset it.</p>
+<p>Server rules still apply to what you add. A client mod that sidesteps a server rule is still against
+the rules; <a href="reference/fair-play.html">Fair Play</a> has them.</p>
 <h2 id="updates">Updates<a class="hlink" href="#updates" title="Permanent link">#</a></h2>
 <p>The pre-launch command checks the pack before every launch and downloads only what changed. After a
 server update there is nothing to do except launch the game.</p>
@@ -126,14 +146,14 @@ The pack is rechecked from scratch and your own configs and options are kept.</p
 for you, but it does not update itself, so you re-import it after each release. Use the pack channel
 unless that is impossible.</p>
 <h2 id="pack-rules">Pack rules<a class="hlink" href="#pack-rules" title="Permanent link">#</a></h2>
-<p>Do not add or remove mods. The pack is a matched set, and a missing mod looks like missing blocks or
-a failed connection rather than a clear error. Voice chat is the one optional mod; everything else is
-required.</p>
+<p>Do not change the pack's mod set. A missing or extra server-side mod looks like missing blocks or a
+failed connection rather than a clear error. Your own visual and audio layer is the part you can
+change, as above. Voice chat is the one optional mod inside the set; everything else is required.</p>
 <p><a href="playing/first-day.html">Your First Day</a> picks up from here.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="playing/first-day.html">Your First Day</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">client-setup.md</span>
-        <span class="chip">357 words</span>
+        <span class="chip">574 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="graph.html">neighbourhood</a>
       </div>
@@ -143,6 +163,7 @@ required.</p>
 <li><a href="#what-you-need">What you need</a></li>
 <li><a href="#set-it-up">Set it up</a></li>
 <li><a href="#turn-the-resource-packs-on">Turn the resource packs on</a></li>
+<li><a href="#your-own-mods-and-resource-packs">Your own mods and resource packs</a></li>
 <li><a href="#updates">Updates</a></li>
 <li><a href="#the-offline-alternative">The offline alternative</a></li>
 <li><a href="#pack-rules">Pack rules</a></li>
