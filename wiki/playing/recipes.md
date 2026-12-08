@@ -41,9 +41,10 @@ See the diversity thresholds in [[Food]].
 
 - **Right-click a grown crop** to harvest and replant it in one click. The replant costs one seed of
   that crop, taken out of the harvest, so a field gives what breaking it and planting by hand gives.
-  Hold a hoe to sweep the crops around the one you clicked: iron covers 3x3, diamond and netherite a
-  wider circle, and wood, stone or gold the four neighbours. Farmer's Delight rice is the exception,
-  so break and replant that one by hand.
+  A hoe sweeps the crops around the one you clicked: iron the four neighbours, gold and diamond a
+  full 3x3, netherite a wider diamond, wood and stone just the one crop. Sugar cane and cactus break
+  their whole column. Farmer's Delight rice and tomatoes are not covered, so those are by hand.
+  Crouch to right-click a crop without harvesting it.
 - A farm's water block **wants a light beside it**, or it freezes over. A torch is enough.
 - Snow covers the surface but does not kill the crop, so a snowed-in field still produces.
 - A pitched roof and a shovelled path keep the farm usable without a daily dig-out.
