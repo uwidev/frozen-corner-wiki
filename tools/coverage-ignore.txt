@@ -1,0 +1,55 @@
+# Mods that need no wiki mention.
+#
+# One slug per line, as it appears in work/client_entries.json. A mod belongs
+# here when a player never has to look anything up about it: libraries and
+# loader plumbing, performance internals, and audio or visual tweaks that are
+# self-evident in game. Anything with a mechanic a player could get stuck on
+# does not belong here; triage it into mods.md or an article instead.
+#
+# After a mod batch, tools/mod-coverage.py lists every new mod that is neither
+# in an article, in mods.md, nor on this list. Add a line here or write the
+# page.
+
+# Libraries, APIs and loader plumbing
+architectury-api
+athena-ctm
+balm
+cloth-config
+creativecore
+geckolib
+glitchcore
+kotlin-for-forge
+lithostitched
+mezzconfig
+playeranimator
+resourceful-lib
+syrup-library
+yacl
+yungs-api
+zeta
+
+# Performance and server internals
+chunky
+clumps
+entityculling
+ferrite-core
+immediatelyfast
+modernfix
+sodium
+
+# Audio and visual tweaks, self-evident in game
+3dskinlayers
+ambientsounds
+first-person-model
+not-enough-animations
+pf-neoforge
+sound-physics-remastered
+windy
+
+# Tooltip-only additions
+inline
+inline-tooltips
+lets-do-foundation
+
+# Shader loader, no gameplay
+iris
