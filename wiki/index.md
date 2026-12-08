@@ -12,6 +12,7 @@ long one.
 
 | If you want to | Read |
 | --- | --- |
+| Set the client up | [[Client Setup]] |
 | Join and survive the first hour | [[Your First Day]] |
 | The six things that keep you alive | [[Six Habits]] |
 | Understand the cold before it kills you | [[Cold]] |
