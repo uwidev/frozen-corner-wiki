@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.1.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.1.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.1.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.1.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -160,6 +160,11 @@ the usual causes are a solid floor over the fire, a soul fire, or enough ice nea
 open air you can walk, and that is why "make the room bigger" can push you out of range while adding
 a doorway can bring you back in. It is also why a fire behind a one block wall is worth nothing while
 the same fire at the same distance in an open room is worth everything.</p>
+<p>The number is also a performance number, and that is why it is eight rather than twelve. The walk
+runs for every player every tick, and a bigger budget covers a volume instead of a line, so the cost
+grows fast: twelve was enough to pull a six player server to about nine ticks per second. Eight is
+the largest budget the server carries comfortably, and wide open halls are the expensive case. If a
+hall feels cold, a second fire is cheaper than asking for a bigger radius.</p>
 <h2 id="what-counts-as-heat">What counts as heat<a class="hlink" href="#what-counts-as-heat" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -242,7 +247,7 @@ and the wool steps are this server's arrangement.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/cold.html">Cold</a></li><li><a href="../mods/everlasting-winter.html">Everlasting Winter</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../guides/food.html">Farming and Cooking</a></li><li><a href="../guides/fishing.html">Fishing</a></li><li><a href="../systems/food.html">Food</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../playing/six-habits.html">Six Habits</a></li><li><a href="../playing/recipes.html">Survival Recipes</a></li><li><a href="../systems/thirst.html">Thirst</a></li><li><a href="../systems/travel.html">Travel</a></li><li><a href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/heat.md</span>
-        <span class="chip">1309 words</span>
+        <span class="chip">1398 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

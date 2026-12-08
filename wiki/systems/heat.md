@@ -56,6 +56,12 @@ open air you can walk, and that is why "make the room bigger" can push you out o
 a doorway can bring you back in. It is also why a fire behind a one block wall is worth nothing while
 the same fire at the same distance in an open room is worth everything.
 
+The number is also a performance number, and that is why it is eight rather than twelve. The walk
+runs for every player every tick, and a bigger budget covers a volume instead of a line, so the cost
+grows fast: twelve was enough to pull a six player server to about nine ticks per second. Eight is
+the largest budget the server carries comfortably, and wide open halls are the expensive case. If a
+hall feels cold, a second fire is cheaper than asking for a bigger radius.
+
 ## What counts as heat
 
 | Warm | Not warm |
