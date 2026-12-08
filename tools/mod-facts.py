@@ -34,7 +34,11 @@ def resolve_jar(arg: str, mods_dir: Path) -> Path:
         return p
     if not mods_dir.is_dir():
         sys.exit(f"mods folder not found: {mods_dir} (pass --mods-dir)")
-    hits = sorted(mods_dir.glob(f"*{arg}*.jar"))
+    target = re.sub(r"[^a-z0-9]", "", arg.lower())
+    hits = sorted(
+        j for j in mods_dir.glob("*.jar")
+        if target and target in re.sub(r"[^a-z0-9]", "", j.name.lower())
+    )
     if not hits:
         sys.exit(f"no jar matching {arg!r} in {mods_dir}")
     if len(hits) > 1:
