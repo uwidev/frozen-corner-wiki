@@ -71,6 +71,9 @@ You cannot carry a fire, but you can carry the makings of one.
 
 - **A campfire plus flint and steel** is 8 blocks of warmth anywhere. Place it, stand in it, and the
   slow stops. This is the single most useful item in the kit and it costs almost nothing.
+- **Heat has to reach you through open air.** A fire under a solid floor does nothing, and neither
+  does one on the other side of a wall, so when you dig in, put the fire in the space you are
+  standing in rather than under it. See [[Heat and Warmth]].
 - **Dig in.** Caves below y 50 are milder than the surface. A hole with a campfire in it is a
   legitimate shelter, and it is why the kit carries blocks.
 - **Wool is portable warmth.** Two pieces is one step, a full set is two. It stacks with a heat source.

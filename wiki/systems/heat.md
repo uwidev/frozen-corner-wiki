@@ -2,7 +2,47 @@
 
 Armour stops frost damage. Heat is what stops the frost slow and makes a place livable. Natural
 healing also stops while you are freezing, so warmth is what brings it back; food cannot out-heal
-the frost. Every heat source works the same way: it counts if it is within **8 blocks** of you.
+the frost.
+
+## How heat reaches you
+
+Heat does not radiate out of a block in every direction. When your temperature is worked out, the game
+walks the open space you are standing in, up to **8 blocks of travel**, and counts the hot blocks it
+touches against the cold blocks in that same space. It is a fill through open air, not a sphere and
+not a cube, and the wall it stops at is the thing it counts.
+
+Four consequences explain almost every cold room:
+
+- **Walls, floors and glass stop it.** The walk ends at the first solid block, so a fire in the next
+  room does nothing and a fire under the floor does nothing: the floor is the first block it meets.
+- **Distance is through the air, not straight line.** Eight blocks around a corner works if the air
+  connects. Two blocks through a wall does not.
+- **One source is enough.** The count only decides whether you get a step, never how big the step is.
+  Ten campfires are not warmer than one.
+- **Cold blocks subtract.** Soul fire, soul campfire, soul lantern, packed ice, blue ice and a powder
+  snow cauldron count as cold in the same space, so a soul campfire next to a normal one cancels it
+  and a packed ice cellar is colder than an empty one.
+
+## Where to put the fire
+
+| Placement | Warms the room? |
+| --- | --- |
+| Campfire or fire on the floor, open to the room | Yes |
+| Fire in a wall recess or hearth, open on one side | Yes |
+| Magma block as the floor tile you stand on | Yes |
+| Hanging lantern or sconce, exposed to the room | Yes |
+| Fire in a hole in the floor, open at the top | Yes |
+| Fire under a solid floor, or in a cellar under the room | No. The floor is the block it counts |
+| Fire in the next room, behind a wall or a window | No |
+| Soul campfire instead of a campfire | No, it is a cold block |
+
+Doors, trapdoors, water, leaves and thin blocks are open to heat, so a hearth in a doorway or a fire
+under a closed trapdoor still counts. Full blocks and glass are not. If a room is mysteriously cold,
+the usual causes are a solid floor over the fire, a soul fire, or enough ice nearby to outvote it.
+
+The 8 is a server setting, so treat it as the current radius rather than a law. What it measures is
+open air you can walk, and that is why "make the room bigger" can push you out of range while adding
+a doorway can bring you back in.
 
 ## What counts as heat
 
@@ -10,13 +50,24 @@ the frost. Every heat source works the same way: it counts if it is within **8 b
 | --- | --- |
 | Fire and campfire | Torches |
 | Stove, oven, furnace | Lanterns in your hand (they must be placed) |
-| Lantern, lamp, sconce, candelabra | Ice, packed ice, blue ice |
-| Glowstone, lava, magma block, lava cauldron | Soul fire and soul campfires |
+| Lantern, lamp, sconce, candelabra | Packed ice, blue ice, powder snow cauldron |
+| Glowstone, lava, magma block, lava cauldron | Soul fire, soul campfire, soul lantern |
 | Fairy lights and the content mods' warm lamps | Anything you are merely holding |
 
-The soul fire rule catches people out. A normal campfire is warm. A **soul** campfire is not, and
-neither is soul fire, even though both look like fire. If your base is cold and you cannot work out
-why, check whether the fire you built is a soul one.
+The soul rule catches people out. A normal campfire is warm. A **soul** campfire is not, and neither
+is soul fire or a soul lantern, even though all three look like fire and light. They are cold blocks:
+they do not merely fail to warm the room, they count against the fire that is trying to. If your base
+is cold and you cannot work out why, check what colour the flames are.
+
+Plain ice is in neither column. It is not a heat source, and unlike packed ice it does not actively
+chill either.
+
+## The heat is checked per player
+
+The 8 block walk starts at your own feet, and it starts one block up if you are standing inside a
+block, which is what happens in a deep snow drift. Two players in the same room normally agree, but
+a divider in the middle of it can leave one of them warm and the other not, and a player standing in
+a doorway is in both rooms at once.
 
 ## Wool
 
@@ -35,11 +86,11 @@ rather than after.
 
 ## Building a warm base
 
-A base in a freezing biome wants three things: walls, a heat source inside the 8 block radius, and
-a roof that survives snow piling on it.
+A base in a freezing biome wants three things: walls, a heat source in the open space you actually
+use, and a roof that survives snow piling on it.
 
-- Put the heat source near where you actually stand, not in a decorative corner. The radius is
-  measured from you.
+- Put the heat source where you stand, not in a decorative corner, and not under the floor. The walk
+  starts at you and open air is what carries it.
 - A stove or furnace does double duty. It is heat and it is a workstation.
 - Snow builds up in layers and covers roofs and doorways. A flat roof is a shovel job every session.
   A pitched roof sheds it.
