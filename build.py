@@ -425,22 +425,28 @@ def server_repo() -> Path:
 def production_version() -> dict[str, str]:
     """Best-effort read of the live version from the server repo's production branch.
 
-    The wiki documents what players are running, which is `main`, not whichever branch of the
-    server repo happens to be checked out. Silent when the repo is not nearby.
+    The wiki documents what players are running, which is the production branch, not whichever
+    branch of the server repo happens to be checked out. Silent when the repo is not nearby.
     """
     mc = server_repo()
     if not (mc / ".git").exists():
         return {}
-    try:
-        out = subprocess.run(
-            ["git", "-C", str(mc), "show", "main:tools/build_mrpack.py"],
-            capture_output=True,
-            text=True,
-            timeout=10,
-        )
-    except (OSError, subprocess.SubprocessError):
+    src = ""
+    for ref in ("prod", "main"):
+        try:
+            out = subprocess.run(
+                ["git", "-C", str(mc), "show", f"{ref}:tools/build_mrpack.py"],
+                capture_output=True,
+                text=True,
+                timeout=10,
+            )
+        except (OSError, subprocess.SubprocessError):
+            return {}
+        if out.returncode == 0:
+            src = out.stdout
+            break
+    if not src:
         return {}
-    src = out.stdout
     found = {}
     m = re.search(r'^VERSION\s*=\s*"([^"]+)"', src, re.M)
     if m:
@@ -677,11 +683,11 @@ def main() -> int:
         ]
         for key, mine, theirs in drift:
             print(
-                f"  warning: {key} {mine} in VERSIONS, but the server's main branch is at {theirs}",
+                f"  warning: {key} {mine} in VERSIONS, but the server's production branch is at {theirs}",
                 file=sys.stderr,
             )
         if not drift:
-            tail = " (matches server main)" if live else ""
+            tail = " (matches the server's production branch)" if live else ""
             print(f"  minecraft: {VERS['minecraft']}{tail}")
             print(f"  pack: {VERS['pack']}{tail}")
     print(f"  links: {sum(len(p.outbound) for p in pages)} resolved, {broken} broken")

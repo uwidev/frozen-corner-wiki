@@ -168,9 +168,9 @@ tools/publish.sh                             # or WIKI_STRICT_COVERAGE=1 tools/p
 
 The wiki follows the server, it does not lead it.
 
-1. The server release lands on `main` and is tagged `vX.Y.Z` first.
+1. The server release lands on `prod` and is tagged `vX.Y.Z` first.
 2. On wiki `dev`, set `pack` in `VERSIONS` to the new number. Update `minecraft` or `neoforge` too if
-   the release changed them. The values must equal the server's `main`, never the branch checked out
+   the release changed them. The values must equal the server's `prod`, never the branch checked out
    there.
 3. Run the mod-batch pass if the release added or removed mods.
 4. Publish, then tag the wiki `vX.Y.Z` as well, so the published site can be matched to the release.
@@ -178,7 +178,7 @@ The wiki follows the server, it does not lead it.
 Never bump a version because a page or a jar changed. The number moves when the user names it.
 
 The badge is the production server's version, not the branch checked out anywhere. While production
-runs a hotfix ahead of the server repo's `main`, `VERSIONS` is legitimately ahead too and the build
+runs a hotfix ahead of the server repo's `prod`, `VERSIONS` is legitimately ahead too and the build
 warns; acknowledge that at publish rather than dragging the number back.
 
 ## Gates, and what each one catches
@@ -186,7 +186,7 @@ warns; acknowledge that at publish rather than dragging the number back.
 | Gate | Catches |
 | --- | --- |
 | `build.py --clean` reports `0 broken` | A `[[Wikilink]]` to a page that does not exist, or one that was renamed |
-| `build.py` prints no `warning:` | `VERSIONS` disagreeing with the server's `main` (or acknowledged, see below) |
+| `build.py` prints no `warning:` | `VERSIONS` disagreeing with the server's `prod` (or acknowledged, see below) |
 | `tools/mod-coverage.py --strict` | A mod nobody has decided about |
 | `tools/check-links.py` | A dead external URL |
 | `git status` clean before publish | Forgetting to commit the page you just wrote |
@@ -199,9 +199,9 @@ warns; acknowledge that at publish rather than dragging the number back.
   `GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config'`.
 - **A new page 404s on the live site right after a push**: Pages takes a minute or two. Confirm the
   file is in `origin/prod` with `git ls-tree -r --name-only origin/prod | grep docs/mods/`, then wait.
-- **A version warning at publish**: `VERSIONS` says one thing, the server's `main` says another. Fix
+- **A version warning at publish**: `VERSIONS` says one thing, the server's `prod` says another. Fix
   `VERSIONS` when the wiki is stale. When production is deliberately ahead (a hotfix applied to the
-  panel while the server repo's `main` still sits on the previous line), the badge tracks production,
+  panel while the server repo's `prod` still sits on the previous line), the badge tracks production,
   the warning is expected, and `WIKI_ALLOW_VERSION_DRIFT=1 tools/publish.sh` acknowledges it. That
   flag is for a known, named gap, never for "the number looked wrong".
 - **A link returns 403 to the checker but works in a browser**: the checker already falls back to

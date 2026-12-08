@@ -122,14 +122,14 @@ page as a badge next to the site name. The pack version appears in the footer ch
 production's numbers, not the branch checked out: while a release is prepared on the server's `dev`
 branch, the wiki keeps showing the version players are actually running.
 
-The build checks all three against the server repo's `main` branch (it reads
-`main:tools/build_mrpack.py`, taking the `VERSION` constant and the dependency block) and warns once
+The build checks all three against the server repo's `prod` branch (it reads
+`prod:tools/build_mrpack.py`, taking the `VERSION` constant and the dependency block) and warns once
 per field that disagrees. If the server repo is not next to this one, the check is skipped silently.
 
 ```sh
 python3 build.py --out docs --clean
-#   minecraft: 1.21.1 (matches server main)
-#   pack: 1.1.1 (matches server main)
+#   minecraft: 1.21.1 (matches server prod)
+#   pack: 1.1.1 (matches server prod)
 ```
 
 The wiki never bumps its own number. It follows a release cut, in the same change that publishes the
@@ -162,5 +162,5 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |
 | `docs/` | Published tree for GitHub Pages, committed |
-| `VERSIONS` | Pinned game and pack versions, checked against the server's `main` |
+| `VERSIONS` | Pinned game and pack versions, checked against the server's `prod` |
 | `screenshots/` | Images used by this README |
