@@ -7,16 +7,27 @@ the frost.
 ## How heat reaches you
 
 Heat does not radiate out of a block in every direction. When your temperature is worked out, the game
-walks the open space you are standing in, up to **8 blocks of travel**, and counts the hot blocks it
-touches against the cold blocks in that same space. It is a fill through open air, not a sphere and
-not a cube, and the wall it stops at is the thing it counts.
+walks the open space you are standing in, one step per block, and counts the hot blocks it touches
+against the cold blocks in that same space, until it has spent **8 steps counted from your own
+block**. It is a fill through open air, not a sphere and not a cube, and the wall it stops at is the
+thing it counts.
 
-Four consequences explain almost every cold room:
+The eight are spent from you, not measured to the fire. There is no distance to the heat source in
+the calculation at all: the fire is simply the last block the walk reaches. That is the whole answer
+to the maze question, and it is why a fire at the end of a long spiral does nothing even when it is
+a few blocks away through the wall.
+
+Five consequences explain almost every cold room:
 
 - **Walls, floors and glass stop it.** The walk ends at the first solid block, so a fire in the next
   room does nothing and a fire under the floor does nothing: the floor is the first block it meets.
-- **Distance is through the air, not straight line.** Eight blocks around a corner works if the air
-  connects. Two blocks through a wall does not.
+- **The budget is walked, not measured.** Eight steps including the one you stand in, so seven
+  blocks of open travel is the practical limit to a fire. A fire ten steps down a crawl or up a
+  staircase is out of range however close it is straight through the rock.
+- **It fans out in six directions; a maze cannot extend it.** Every block reachable within the budget
+  is explored, so a dead end costs nothing and a spiral simply runs out before it arrives. Shortcuts
+  count, detours do not, and a diagonal costs two steps because each move is one block in one of six
+  directions.
 - **One source is enough.** The count only decides whether you get a step, never how big the step is.
   Ten campfires are not warmer than one.
 - **Cold blocks subtract.** Soul fire, soul campfire, soul lantern, packed ice, blue ice and a powder
@@ -40,9 +51,10 @@ Doors, trapdoors, water, leaves and thin blocks are open to heat, so a hearth in
 under a closed trapdoor still counts. Full blocks and glass are not. If a room is mysteriously cold,
 the usual causes are a solid floor over the fire, a soul fire, or enough ice nearby to outvote it.
 
-The 8 is a server setting, so treat it as the current radius rather than a law. What it measures is
+The 8 is a server setting, so treat it as the current budget rather than a law. What it measures is
 open air you can walk, and that is why "make the room bigger" can push you out of range while adding
-a doorway can bring you back in.
+a doorway can bring you back in. It is also why a fire behind a one block wall is worth nothing while
+the same fire at the same distance in an open room is worth everything.
 
 ## What counts as heat
 

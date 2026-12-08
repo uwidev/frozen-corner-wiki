@@ -85,15 +85,25 @@ healing also stops while you are freezing, so warmth is what brings it back; foo
 the frost.</p>
 <h2 id="how-heat-reaches-you">How heat reaches you<a class="hlink" href="#how-heat-reaches-you" title="Permanent link">#</a></h2>
 <p>Heat does not radiate out of a block in every direction. When your temperature is worked out, the game
-walks the open space you are standing in, up to <strong>8 blocks of travel</strong>, and counts the hot blocks it
-touches against the cold blocks in that same space. It is a fill through open air, not a sphere and
-not a cube, and the wall it stops at is the thing it counts.</p>
-<p>Four consequences explain almost every cold room:</p>
+walks the open space you are standing in, one step per block, and counts the hot blocks it touches
+against the cold blocks in that same space, until it has spent <strong>8 steps counted from your own
+block</strong>. It is a fill through open air, not a sphere and not a cube, and the wall it stops at is the
+thing it counts.</p>
+<p>The eight are spent from you, not measured to the fire. There is no distance to the heat source in
+the calculation at all: the fire is simply the last block the walk reaches. That is the whole answer
+to the maze question, and it is why a fire at the end of a long spiral does nothing even when it is
+a few blocks away through the wall.</p>
+<p>Five consequences explain almost every cold room:</p>
 <ul>
 <li><strong>Walls, floors and glass stop it.</strong> The walk ends at the first solid block, so a fire in the next
   room does nothing and a fire under the floor does nothing: the floor is the first block it meets.</li>
-<li><strong>Distance is through the air, not straight line.</strong> Eight blocks around a corner works if the air
-  connects. Two blocks through a wall does not.</li>
+<li><strong>The budget is walked, not measured.</strong> Eight steps including the one you stand in, so seven
+  blocks of open travel is the practical limit to a fire. A fire ten steps down a crawl or up a
+  staircase is out of range however close it is straight through the rock.</li>
+<li><strong>It fans out in six directions; a maze cannot extend it.</strong> Every block reachable within the budget
+  is explored, so a dead end costs nothing and a spiral simply runs out before it arrives. Shortcuts
+  count, detours do not, and a diagonal costs two steps because each move is one block in one of six
+  directions.</li>
 <li><strong>One source is enough.</strong> The count only decides whether you get a step, never how big the step is.
   Ten campfires are not warmer than one.</li>
 <li><strong>Cold blocks subtract.</strong> Soul fire, soul campfire, soul lantern, packed ice, blue ice and a powder
@@ -146,9 +156,10 @@ not a cube, and the wall it stops at is the thing it counts.</p>
 <p>Doors, trapdoors, water, leaves and thin blocks are open to heat, so a hearth in a doorway or a fire
 under a closed trapdoor still counts. Full blocks and glass are not. If a room is mysteriously cold,
 the usual causes are a solid floor over the fire, a soul fire, or enough ice nearby to outvote it.</p>
-<p>The 8 is a server setting, so treat it as the current radius rather than a law. What it measures is
+<p>The 8 is a server setting, so treat it as the current budget rather than a law. What it measures is
 open air you can walk, and that is why "make the room bigger" can push you out of range while adding
-a doorway can bring you back in.</p>
+a doorway can bring you back in. It is also why a fire behind a one block wall is worth nothing while
+the same fire at the same distance in an open room is worth everything.</p>
 <h2 id="what-counts-as-heat">What counts as heat<a class="hlink" href="#what-counts-as-heat" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -231,7 +242,7 @@ and the wool steps are this server's arrangement.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/cold.html">Cold</a></li><li><a href="../mods/everlasting-winter.html">Everlasting Winter</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../guides/food.html">Farming and Cooking</a></li><li><a href="../guides/fishing.html">Fishing</a></li><li><a href="../systems/food.html">Food</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../playing/six-habits.html">Six Habits</a></li><li><a href="../playing/recipes.html">Survival Recipes</a></li><li><a href="../systems/thirst.html">Thirst</a></li><li><a href="../systems/travel.html">Travel</a></li><li><a href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/heat.md</span>
-        <span class="chip">1120 words</span>
+        <span class="chip">1309 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
