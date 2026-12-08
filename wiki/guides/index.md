@@ -15,10 +15,18 @@ rest is the fun part.
 
 ## Everything else to try
 
-Those three have the most moving parts. Other directions worth an evening: build something with
-Quark, Supplementaries and Handcrafted ([[Looks and Comfort]]), tame a maid ([[Maids]]), or go find
-a dungeon ([[The World]]). The [[Mods Reference]] says which of these have good upstream docs and
-which the wiki covers itself.
+Those three have the most moving parts. Other directions worth an evening:
+
+- **Fight a boss.** Four of them, each in its own structure, each with a drop worth carrying. Start
+  with [[Mowzie's Mobs]].
+- **Cook the long way.** Tea, sushi, sake and a steamer tower. See [[Youkai's Feasts]].
+- **Build a sled and take it somewhere.** [[Snowy Spirit]].
+- **Tame a maid** and give her a job. See [[Touhou Little Maid]].
+- **Go and look at things.** The world is the content; see [[The World]].
+- **Make the base beautiful.** Quark, Supplementaries, Handcrafted, Macaw's Holidays and the rest of
+  the decor set. See [[Looks and Comfort]].
+
+The [[Mods Reference]] says which of these have good upstream docs and which the wiki covers itself.
 
 ## Upgrades that pay off in any direction
 

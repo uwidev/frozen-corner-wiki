@@ -39,8 +39,9 @@ rather than flavour.
 ## Cooking
 
 Farmer's Delight adds crops, cooking and proper meals, and its soups and hot dishes also count as
-body warmth. Youkai's Feasts adds themed dishes on top. Aquaculture Delight turns fish into meals,
-which pairs with the fishing rods from Aquaculture.
+body warmth. Youkai's Feasts is the deep kitchen: pots, a steamer, a sushi board, a kettle, a
+fermenter and about 140 dishes, many with their own effects. See [[Youkai's Feasts]]. Aquaculture
+Delight turns fish into meals, which pairs with the fishing rods from Aquaculture.
 
 The practical loop: farm a few crops, cook a few different meals, eat them in rotation, and keep the
 hot ones for travelling in the cold.

@@ -18,6 +18,7 @@ long one.
 | Know what death costs | [[Death]] |
 | Move around the world | [[Travel]] |
 | Get into a mod's systems | [[Guides]] |
+| Know which mods this wiki actually explains | [[Mods Reference]] |
 
 ## What is different here
 
@@ -38,10 +39,14 @@ The full comparison with a stock modded world is in [[Server Settings]].
 
 ## What there is to do
 
-Explore Terralith terrain, YUNG's dungeons and Dungeons Arise ruins, fight Mowzie's mobs, fish with
-Aquaculture, cook with Farmer's Delight, tame a maid, decorate with Quark, Supplementaries,
-Handcrafted, Beautify, Chipped and Comforts, take photographs with Exposure, or play music with
-Immersive Melodies. There is no economy and no grind meta, on purpose.
+Explore Terralith terrain, YUNG's dungeons and Dungeons Arise ruins, and fight the four bosses in
+[[Mowzie's Mobs]]. Fish, farm and then cook properly with [[Youkai's Feasts]] and Farmer's Delight.
+Tame a [[Touhou Little Maid]], build a sled ([[Snowy Spirit]]) and take it down a hill, or dress six
+snow golems in scarves ([[Winter Overhaul]]) and let them hold the pass. Put the loot in perspective
+with [[Lootr]], take the village jobs ([[Bountiful]]), and photograph or sing about all of it with
+Exposure and [[Immersive Melodies]].
+
+There is no economy and no grind meta, on purpose.
 
 ## This wiki and external wikis
 

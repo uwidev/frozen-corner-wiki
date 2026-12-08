@@ -1,0 +1,163 @@
+# Touhou Little Maid
+
+Tameable maids: companions who farm, fight, fish, carry your things, play board games and talk to you.
+This is the biggest single mod in the pack after Quark, and the one with the most moving parts.
+
+The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
+here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
+
+## Getting one
+
+- **Tame a maid with cake.** That is the whole ritual. She follows you after that.
+- On first join you are given the **Memorizable Gensokyo** book. It is a Patchouli book, and the Task
+  Book button in her GUI opens the same entry.
+- **Right-click her** to open the GUI. **Sneak and right-click** with an empty hand makes her sit.
+- **Right-click her with a saddle** to carry her in your arms. Right-click again with the saddle to put
+  her down.
+
+The saddle is also how the Affection addon's kiss keybind works: you can kiss her while carrying
+her.
+
+## Tasks
+
+Her work is a task, not a job title. Open the GUI, pick a task, and she does it within 12 blocks of her
+home point. There are 22:
+
+| Group | Tasks |
+| --- | --- |
+| Fighting | Attack, Bow, Crossbow, Danmaku, Trident, Gun |
+| Farming | Farm, Sugarcane, Melon, Cocoa, Honey, Grass, Snow, Breed, Shears, Milk |
+| Utility | Feed, Torch, Extinguishing, Fishing, Idle |
+| Playing | Games |
+
+- Each task has its own settings in the **Task Config** tab, and each task's tooltip says what it
+  needs. Bow, for example, wants a bow in her hand and arrows in your inventory.
+- **Feed** is not a farm task: she feeds **you** when you are hungry, which is quietly one of the
+  best things about her.
+- **Games** covers the board games, not one task per game.
+- **Danmaku** needs a Hakurei's Gohei in her hand. The Spell addon adds two more tasks below.
+- The **schedule** is separate: Day Shift, Night Shift or All Day, with Work, Idle and Rest activities.
+- A maid on **Idle** is the one who plays games, sits on furniture and uses the bookshelf, keyboard and
+  computer. That is how favorability goes up.
+
+## Favorability
+
+Favorability is the long-term progression, from level 0 to level 3 at **0, 64, 192 and 384** points.
+
+| Stat | Level 0 | Level 1 | Level 2 | Level 3 |
+| --- | --- | --- | --- | --- |
+| Health | 20 | 26 | 32 | 40 |
+| Attack damage | 1 | 1 | 1 | 1 |
+| Attack reach | +0 | +0 | +0 | +0 |
+| Sweep range | 1 | 1 | 1 | 1 |
+
+Those are the **Vanilla Companion** values, which this server runs. The stock mod is much stronger
+(health up to 80, attack up to 6); the addon exists to stop a maid from out-fighting the player. Her
+real power here is utility, not damage.
+
+Favorability rises from idle play, picnics, sleeping in her bed and board games, and falls when she
+dies. It gates **bauble slots** and, with Vanilla Companion, the broom.
+
+## Gear and storage
+
+- She has **four armour slots** and hand slots in her GUI. She renders whatever you give her.
+- **Baubles** go in her bauble slots: item magnets, projectile protection, undead charms and more.
+- **Backpacks** come in 12, 24 and 36 slots. Variants: a **Crafting Table** and a **Furnace** backpack
+  (18 slots plus a portable station), an **Ender Chest** backpack, and a **Tank** backpack holding
+  10,000 mB of fluid. Right-click her with the backpack to put it on, and use shears to take it off.
+- **Glass bottle on a maid** takes her stored experience. It is her experience, so ask first.
+
+## The altar and the shrine
+
+The altar is her crafting table, and it is a structure, not an item:
+
+1. Build the altar shape. Right-click the red wool four blocks up with a **gohei** to finish it.
+2. Six oak pillars hold the ingredients.
+3. Altar recipes cost **power points**, which come from the power point item found as loot: throw it
+   to collect the points.
+4. Recipes are visible in JEI. If the power runs out mid-craft it pauses, and a right-click resumes it.
+
+The altar is also how you **summon a maid** in the first place, and how you **resurrect** one.
+
+When a maid dies she drops a **Film**, which survives fire and lava, and leaves a **Tombstone** holding
+her inventory. Revive her at the altar with the film and the usual ingredients, or at a **Shrine**. The
+shrine is a rare block found in loot chests, and using it drops your own health to 1, so it refuses if
+you are already low. Tombstones are owner-only; sneak and right-click to force the contents into your
+inventory even when it is full.
+
+## The broom
+
+Marisa's Broom is an altar craft: three hay blocks, two wooden rods and an ender eye, at 0.2 power.
+Place it and ride it, and it flies, **but only with a maid aboard**. She steers, you sit behind her.
+
+With Vanilla Companion installed, flying has a cost:
+
+- She needs **favorability level 2 (192)** to control the broom at all.
+- Flight **burns one favorability point every ten seconds**.
+- **No ranged weapons while riding.** Melee only, or run.
+
+Flying hostile mobs can still reach you. The broom is travel, not immunity.
+
+## Her voice and her chat
+
+- She ships with a voice, set to `en_us`. If she is silent, the voice site in the maid config needs to
+  be **fish-audio**; the server's maid config lists the sites it supports.
+- If her dialogue comes out in the wrong language, the server is overriding the language, not your
+  client.
+- The language model behind her chat is configured **server side**. You do not choose the model and you
+  do not need an API key.
+- **TTS and chat cost tokens**, which are the server's, not yours. The self-talk addon has switches per
+  player and per maid for exactly this reason.
+
+## The addons
+
+Four addons are installed, and together they are what makes a maid feel alive.
+
+**Affection** adds the bond layer:
+
+- **Kiss her** with the keybind (carried or targeted). Each kiss gives 3 favorability, with a 30 second
+  cooldown between gains, and the kiss itself has a shorter cooldown as she levels.
+- **Bond abilities**, paid in **P Points** from the bond tab: **Lap Pillow** (8), **Emergency Heal**
+  (3), **Morning Kiss** (12), **Random Gift** (6). A fifth needs the YSM mod and does nothing here.
+- **Morning Kiss needs level 3.** The other three do not check level, only the points.
+- **Emergency Heal** catches a lethal hit when you are low, with daily charges per maid.
+- **Random Gift** prepares a gift on a timer and throws it to you when you are near.
+- `/tma` has the admin side: `rescue`, `bond prune`, `morning_kiss`. You will not need it.
+
+**Self-Talk** makes her mutter, greet you when you log in, and chat with other maids. It reuses the AI
+chat, so it needs a configured model and a persona. The Maid Settings screen has global and per-maid
+switches, and maid-to-maid chat is off by default.
+
+**Spell** adds **Spell Combat** and **Ranged Spell** tasks, which need a spell book on her. Unlike the
+original mod, **spell cards are not items here**: the library they come from is not installed, so what
+you get is the spell book, the whitelist and the baubles.
+
+**Vanilla Companion** is the balance patch: the stat table above, the broom cost, no ranged on the
+broom, and slower danmaku charging. If a guide written for the base mod promises a level 3 maid who
+soloes a boss, that is not this server.
+
+## Practical advice
+
+- **Tame her early.** A base with a maid in it is more pleasant than an empty one, and the mod's charm
+  is the point of a cozy server.
+- **Name her and dress her.** The model, sound and cosmetic system is deeper than it looks, and the
+  server allows model switching.
+- **Do not take her into a dungeon on day one.** She is not a tank on these settings, and a lost maid is
+  a sad afternoon.
+- **Give her a fishing task with an Aquaculture rod.** She only catches Aquaculture fish with one, and
+  the vanilla fish otherwise. See [[Fishing]].
+- **Photograph her.** Aya's Camera and Exposure both work on maids. See [[Looks and Comfort]].
+
+## Read more upstream
+
+**Upstream:** the [Touhou Little Maid docs](https://tlmwiki.cfpa.team/wiki/intro/) are an intro plus
+developer guides, largely in Chinese, and do not cover taming, tasks or favorability for a player. The
+in-game Memorizable Gensokyo is better than the website. The addon pages linked from
+[[Mods Reference]] cover their own configs.
+
+## Related
+
+- Her photos and cosmetics: [[Looks and Comfort]]
+- Her voice settings: [[Voice Chat]]
+- Backpacks and what else holds things: [[Inventory]]
+- The fumo shelf next to her: [[Fumo]]

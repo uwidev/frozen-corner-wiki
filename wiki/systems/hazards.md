@@ -1,6 +1,6 @@
 # Hazards
 
-The wilds have teeth. This page is about what is out there and what is normal but looks wrong.
+The wilds have teeth. This page is what is out there, and what is normal but looks wrong.
 
 ## What will kill you
 
@@ -30,40 +30,36 @@ Shovel as you go, and do not trust a flat white surface.
 
 Things that look like bugs and are not:
 
-- **The minimap is missing.** Server rule, not a bug. See [[The Map]].
-- **It says raining and snow falls.** The weather names are vanilla; the visual is winter.
-- **Soul campfires are cold.** They give no warmth, unlike normal campfires.
-- **You cannot punch tall grass for seeds.** Grass is buried. Villages are the seed source.
-- **Your arms look wrong when swinging.** First Person Model's dynamic mode is off deliberately to
-  stop it fighting Better Combat over arm rendering.
-- **Your offhand attacks on its own.** Dual wielding, from Better Combat.
-- **The stamina bar has no warning tier.** It goes from fine to empty with no in-between, by design.
-- **A maid talks to herself.** That is an addon, and it is intended.
-- **Waystones do not appear in the wild.** Not a generation failure. Only villages have them, plus
-  the ones players build.
-- **Animals in a pen vanish.** Wild animals despawn when left far from players; only animals you
-  claimed (bred, named, leashed, tamed, fed once) stay.
+| What you see | Why |
+| --- | --- |
+| The minimap is missing | Server rule, not a bug. See [[The Map]] |
+| It says raining and snow falls | The weather names are vanilla; the visual is winter. See [[Everlasting Winter]] |
+| Snow is a block and a half deep | The server sets a 12 layer ceiling. See [[Everlasting Winter]] |
+| Soul campfires are cold | Soul fire is not in the heat tag. See [[Heat and Warmth]] |
+| You cannot punch tall grass for seeds | Grass is buried. Villages are the seed source |
+| Your arms look wrong when swinging | First Person Model's dynamic mode is off deliberately |
+| Your offhand attacks on its own | Dual wielding, from Better Combat. See [[Combat]] |
+| The stamina bar has no warning tier | It goes from fine to empty with no in-between, by design |
+| A maid talks to herself | The self-talk addon, and it is intended. See [[Touhou Little Maid]] |
+| Waystones do not appear in the wild | Not a generation failure. See [[Travel]] |
+| Animals in a pen vanish | Wild animals despawn when left far from players. See [[The World]] |
+| A boss drop is already damaged | Mowzie's gear has durability on this server. See [[Mowzie's Mobs]] |
+| A bounty expired | Bounties have timers. See [[Bountiful]] |
+| Sleeping in a bag did not move your spawn | That is the point. See [[Comforts]] |
+| A chest is blue for you and gold for a friend | Per-player loot. See [[Lootr]] |
 
 ## Fair play
 
-Two rules that are the difference between a shared world and a mess:
-
-1. **Do not work around the minimap restriction.** It is a rule, not a challenge. Installing a
-   workaround client mod is a rule break.
-2. **Do not take what is not yours.** There are no land claims and no protection mod. The safety net
-   is an audit log, the backups staff keep, and the fact that everyone knows each other. Breaking
-   into someone's base is not a grey area.
-
-Grief is recorded. Moderators can inspect a block and see who touched it, and can roll changes back.
-Etiquette is the actual protection; the log is what happens when etiquette fails.
+Two rules that are the difference between a shared world and a mess: do not work around the minimap
+restriction, and do not take what is not yours. Both are explained properly in [[Fair Play]].
 
 ## Read more upstream
 
-**Upstream:** [Mowzie's Mobs](https://mc-wiki.net/mowzies-mobs/) is the only hazard with real
-documentation. The dungeons do not have any, and the cold rules are in [[Cold]].
+**Upstream:** [Mowzie's Mobs](https://mc-wiki.net/mowzies-mobs/) is the only hazard here with real
+documentation. The dungeons have none, and the cold rules are in [[Cold]].
 
 ## Related
 
 - [[Cold]] and [[Heat and Warmth]]
 - [[Combat]] for fighting the things out there
-- [[Fair Play]] is the same content as above, in more detail
+- [[Fair Play]] for the rules of a shared world

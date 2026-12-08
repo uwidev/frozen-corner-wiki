@@ -24,10 +24,10 @@ are worth chasing.
 | Netherite shield | The best stats in the line, and the tightest window | Smithing upgrade from diamond |
 | Axe | Heavy hits with sword enchantments, and a genuine main weapon | Craft |
 | Tirelessness potion | Faster stamina recovery and a shorter pause between swings | Brew a thick potion with cocoa beans |
-| Wrought Axe | Never breaks, sweeps a wide arc, and shift-right-click slams a shockwave | The Ferrous Wroughtnaut |
-| Naga Fang Dagger | A modded weapon with its own reach and speed, made for this combat model | Craft from a naga fang |
-| Umvuthana masks | Six wearable buffs: strength, haste, resistance, swiftness, jump boost and health | Mowzie's content |
-| Youkai's Feasts dishes | Some carry combat effects: attack damage, damage reduction, attack speed | Cook, then hover the dish |
+
+The modded weapons are their own tree: an axe with a shockwave, a dagger that backstabs, six masks that
+buff you while worn. They are boss drops, not recipes, and Mowzie's is the guide: [[Mowzie's Mobs]].
+Youkai's Feasts dishes carry combat effects too, and the effect list is in [[Youkai's Feasts]].
 
 ## A path that works
 

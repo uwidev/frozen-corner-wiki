@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lootr · Cirno&#x27;s Frozen Corner</title>
+<meta name="description" content="Lootr Structure loot is per player . Every chest, barrel, shulker and minecart with a loot table gives each player their own copy of its contents, so ">
+<link rel="stylesheet" href="../assets/wiki.css">
+<link rel="stylesheet" href="../assets/pygments.css">
+</head>
+<body data-base="../">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.1.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.1.1</span></div>
+    <div class="searchbox">
+      <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
+      <div class="results" id="results"></div>
+    </div>
+    <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+<a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
+</div>
+<div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="../playing/six-habits.html">Six Habits</a>
+<a class="" href="../playing/recipes.html">Survival Recipes</a>
+<a class="" href="../playing/first-day.html">Your First Day</a>
+</div>
+<div class="nav-group"><div class="gtitle">Guides</div>
+<a class="" href="../guides/index.html">Guides</a>
+<a class="" href="../guides/combat.html">Combat and Gear</a>
+<a class="" href="../guides/food.html">Farming and Cooking</a>
+<a class="" href="../guides/fishing.html">Fishing</a>
+</div>
+<div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="../systems/cold.html">Cold</a>
+<a class="" href="../systems/combat.html">Combat</a>
+<a class="" href="../systems/death.html">Death</a>
+<a class="" href="../systems/food.html">Food</a>
+<a class="" href="../systems/hazards.html">Hazards</a>
+<a class="" href="../systems/heat.html">Heat and Warmth</a>
+<a class="" href="../systems/inventory.html">Inventory</a>
+<a class="" href="../systems/stamina.html">Stamina</a>
+<a class="" href="../systems/map.html">The Map</a>
+<a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/thirst.html">Thirst</a>
+<a class="" href="../systems/travel.html">Travel</a>
+</div>
+<div class="nav-group"><div class="gtitle">Mods</div>
+<a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bountiful.html">Bountiful</a>
+<a class="" href="../mods/comforts.html">Comforts</a>
+<a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
+<a class="" href="../mods/festive-delight.html">Festive Delight</a>
+<a class="" href="../mods/fumo.html">Fumo</a>
+<a class="" href="../mods/immersive-melodies.html">Immersive Melodies</a>
+<a class="current" href="../mods/lootr.html">Lootr</a>
+<a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
+<a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
+<a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
+<a class="" href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
+</div>
+<div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="../reference/commands.html">Commands</a>
+<a class="" href="../reference/fair-play.html">Fair Play</a>
+<a class="" href="../reference/settings.html">Server Settings</a>
+</div>
+<div class="nav-group"><div class="gtitle">Optional</div>
+<a class="" href="../optional/looks.html">Looks and Comfort</a>
+<a class="" href="../optional/voice.html">Voice Chat</a>
+</div></nav>
+    <div class="nav-footer">
+      <button onclick="toggleTheme()">Theme</button>
+      <a class="chip" href="../graph.html">Graph</a>
+      <a class="chip" href="../all.html">All pages</a>
+    </div>
+  </aside>
+  <main class="main">
+    <article class="content">
+      <div class="crumbs">mods</div>
+      <h1>Lootr</h1>
+      <p>Structure loot is <strong>per player</strong>. Every chest, barrel, shulker and minecart with a loot table gives
+each player their own copy of its contents, so nobody races anyone to a dungeon and nobody opens a
+chest to find someone else's leftovers.</p>
+<h2 id="how-it-looks">How it looks<a class="hlink" href="#how-it-looks" title="Permanent link">#</a></h2>
+<p>Converted containers change appearance so you can tell them apart:</p>
+<ul>
+<li><strong>Gold</strong> means you have not opened this one yet.</li>
+<li><strong>Blue</strong> means you have already taken your share.</li>
+</ul>
+<p>The colour is per player, not per chest, so a chest can be gold for you and blue for a friend standing
+next to you.</p>
+<h2 id="what-it-changes-in-practice">What it changes in practice<a class="hlink" href="#what-it-changes-in-practice" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Two players open the same chest and see different items.</strong> Both are real, both are yours. This is
+  the mod working, not a desync.</li>
+<li><strong>Leaving items behind is safe.</strong> Your uncollected loot stays in your copy of the container and does
+  not clutter anyone else's.</li>
+<li><strong>You cannot steal a friend's share.</strong> Nor can they take yours. There is nothing to race for.</li>
+<li><strong>Breaking a container is not a way to duplicate loot.</strong> A converted container does not hand you the
+  shared pile; the mod warns you the first time you swing at one for a reason.</li>
+</ul>
+<p>It covers the containers that carry loot tables: chests, trapped chests, barrels, shulkers, decorated
+pots, suspicious sand and gravel, and the chest minecarts in mineshafts. Structure-placed item frames
+with loot in them are converted too. The woodland mansion's axe chest has no loot table, so it is never
+converted and is the one chest you can empty out from under someone.</p>
+<h2 id="what-it-is-not">What it is not<a class="hlink" href="#what-it-is-not" title="Permanent link">#</a></h2>
+<p>Lootr containers are <strong>not shared storage</strong>. Do not put something in one to give it to a friend: they
+will see their own copy of that container, not your item. For handing things over, use an ordinary
+chest, a barrel, or your hands.</p>
+<h2 id="server-settings-that-matter">Server settings that matter<a class="hlink" href="#server-settings-that-matter" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Loot is randomised per player</strong>, not seeded to be identical, so two players can get different
+  items from the same chest. That is the point.</li>
+<li><strong>Nothing decays.</strong> The server leaves the decay and refresh lists empty, so a container you opened
+  and left does not vanish or restock. Your share waits for you.</li>
+<li><strong>Mineshaft minecarts are converted</strong> and <strong>elytra item frames become loot frames</strong>, so a woodland
+  mansion elytra is still there for everyone.</li>
+</ul>
+<h2 id="why-it-is-on-this-server">Why it is on this server<a class="hlink" href="#why-it-is-on-this-server" title="Permanent link">#</a></h2>
+<p>It matches the rest of the design: the world is shared, the rewards are personal, and there is no
+reason to rush a structure before someone else does. It also means a group can clear a dungeon together
+without arguing over the chest at the end.</p>
+<h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
+<p><strong>Upstream:</strong> the <a href="https://modrinth.com/mod/lootr">Lootr page</a> is the real description; the project's
+wiki is an empty shell. The behaviour above comes from the mod and this server's config.</p>
+<h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
+<ul>
+<li>Where the loot is: <a href="../systems/world.html">The World</a></li>
+<li>What a dungeon costs you if you die in it: <a href="../systems/death.html">Death</a></li>
+<li>Group play without a race: <a href="../playing/six-habits.html">Six Habits</a></li>
+</ul>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/world.html">The World</a></li></ul></div>
+      <div class="page-meta">
+        <span class="chip">mods/lootr.md</span>
+        <span class="chip">510 words</span>
+        <span class="chip">Minecraft 1.21.1</span>
+        <a class="chip" href="../graph.html">neighbourhood</a>
+      </div>
+    </article>
+    <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#how-it-looks">How it looks</a></li>
+<li><a href="#what-it-changes-in-practice">What it changes in practice</a></li>
+<li><a href="#what-it-is-not">What it is not</a></li>
+<li><a href="#server-settings-that-matter">Server settings that matter</a></li>
+<li><a href="#why-it-is-on-this-server">Why it is on this server</a></li>
+<li><a href="#read-more-upstream">Read more upstream</a></li>
+<li><a href="#related">Related</a></li>
+</ul>
+</div>
+</nav>
+  </main>
+</div>
+<button id="menu-btn" onclick="toggleMenu()" aria-label="Navigation">☰</button>
+<script src="../assets/wiki.js"></script>
+
+</body>
+</html>

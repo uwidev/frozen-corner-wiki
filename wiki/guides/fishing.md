@@ -75,4 +75,4 @@ Aquaculture rod. Give her one and she stops catching vanilla cod.
 
 - Cooking the catch: [[Farming and Cooking]]
 - Fishing through winter: [[Survival Recipes]]
-- The water and the cold: [[Cold on the Move]]
+- The water and the cold: [[Cold]] and [[Heat and Warmth]]

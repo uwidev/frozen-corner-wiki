@@ -1,0 +1,91 @@
+# Everlasting Winter
+
+The mod that makes the snow permanent. Every other page in this wiki assumes it.
+
+## What it changes
+
+- **Snowfall never stops.** Day, night, storm, clear sky: the sky does not matter.
+- **Snow piles up in layers**, one at a time, until it reaches the configured ceiling.
+- It settles **on leaves** and still reaches the ground under the tree.
+- It **buries** grass, flowers, tall plants, paths, roofs, doorways and holes.
+- **Zombies and skeletons do not burn** in daylight while it is snowing.
+
+## How much snow, on this server
+
+| Setting | Value | What you see |
+| --- | --- | --- |
+| Constant snowfall | On | It never clears |
+| Snow ceiling | 12 layers | A block and a half on the highest piles |
+| Snow on leaves | 4 layers | Trees stay trees |
+| Crops and farmland | Kept | A snowed-in field keeps producing |
+| Dirt paths | Kept | Paths stay paths, under the snow |
+| Torches | Kept | Torches are not buried |
+| Powder snow | Off | No hidden deep-snow traps from the drifts |
+| Frosted leaves | On | Leaves take a pale winter tint |
+
+Eight layers make one block, so a 12-layer pile is a block and a half and will bury a fence post. Snow
+only settles where a vanilla snow layer could stay, so iron bars, glass panes, chains and fences stay
+clear.
+
+Snow does not kill crops here, and it does not eat your paths. It just hides them. Shovel what you
+want to use.
+
+## Snow and cold are different
+
+The snow is the **weather**. Your body temperature tier is a separate system, driven by the server's
+own biome tags. That is why a desert can be under snow and still count as a **mild** biome for body
+temperature. The flakes are everywhere; the cold is where the tags say it is.
+
+Two useful consequences:
+
+- **Snowfall costs no body heat.** Standing in the open in a snowstorm is not worse than standing in
+  the open on a quiet night. The tier is what hurts.
+- **Torches are kept but are still not heat.** They light a path and never warm you. See [[Heat and
+  Warmth]].
+
+## Living with it
+
+- **Shovel as you go.** Snow covers holes, drops, saplings and the mouth of the cave you were about to
+  use. A flat white surface is not a floor you can trust.
+- **Build a pitched roof.** A flat roof is a daily dig-out; a steep one sheds the load.
+- **Keep a shovelled path.** A covered doorway at night in a freezing biome is how people freeze to
+  death at home.
+- **Snow melts near light.** Snow Real Magic melts layers by light, so a lit path clears itself
+  somewhat. It will not keep up with a blizzard, but it helps.
+- **A snow block gives one snowball.** The server replaces the vanilla snow layer loot so a block
+  drops a single snowball instead of one per layer. Snowballs are cheap here, which makes them a real
+  weapon. See [[Snowy Spirit]] for what else snow is good for.
+
+## How it fits here
+
+- **Snow Real Magic** stacks snow layers and melts them by light, next to this mod's own piling. The two
+  agree most of the time. When drifts misbehave, test with Snow Real Magic disabled before blaming the
+  winter engine.
+- **Cold Coverage** scales freeze damage by armour pieces, so the snow depth never matters to your body
+  temperature. What matters is the biome tag and what you are wearing. See [[Cold]].
+- **Snowy Spirit's sleds** only make sense in a world where the snow does not melt. The sled, the
+  shovelled path and the 12 layer ceiling are one design.
+- **Snowballs are cheap** because every snow block drops one. That is also why the upgraded golems in
+  [[Winter Overhaul]] are worth building.
+
+## The weather commands
+
+`/weather` still runs and the mod overrides what falls, so `/weather clear` gives you a clear sky and
+snow anyway. When the game says it is raining, it means snow. When it says thundering, it means a
+heavier storm.
+
+`/everlastingwinter status` exists but is operator only. Players cannot change any of it, which is the
+point.
+
+## Read more upstream
+
+**Upstream:** the [Everlasting Winter page](https://modrinth.com/mod/everlasting-winter) lists every
+setting and command. There is no wiki. The values on this page are the server's, not the mod's
+defaults: the depth, the kept crops, the kept paths and the off powder snow are all choices.
+
+## Related
+
+- The tiers, the armour gradient and frostbite: [[Cold]]
+- What actually warms you: [[Heat and Warmth]]
+- Sleds, gingerbread and village decorations: [[Snowy Spirit]]
+- Scarves, skates and snow golems: [[Winter Overhaul]]

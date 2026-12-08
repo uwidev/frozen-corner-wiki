@@ -35,22 +35,18 @@ only one cooking block, build that one.
 
 ## What the buffs do
 
+Three groups, and they stack:
+
 | Buff | Source | What it gives you |
 | --- | --- | --- |
 | Nourishment | Farmer's Delight plates | Hunger stops draining, pausing only while it heals you |
 | Comfort | Farmer's Delight bowls | Natural regeneration even when you are too hungry for it |
 | Diversity thresholds | Spice of Life Onion | Small permanent buffs that add up |
-| Breathing | Youkai's Feasts | Better health regeneration |
-| Confident | Youkai's Feasts | Longer invulnerability after a hit |
-| Thick | Youkai's Feasts | Flat damage reduction |
-| Mellow | Youkai's Feasts | Attack speed, and healing in sunlight |
-| Earthy | Youkai's Feasts | Heals you when you are full |
-| Enjoyable | Youkai's Feasts | Food effects last longer |
-| Smoothing | Youkai's Feasts | Immunity to poison and wither |
-| Drunk | Youkai's Feasts drinks | More attack damage, stacking up to five layers |
+| Food effects | Youkai's Feasts dishes and drinks | Attack speed, damage reduction, resistances, regeneration and more |
 
-There are more effects than these. Hover a dish, or check JEI, and the tooltip tells you what it
-carries. Eating a buff before a fight or a long walk is a real habit here, not decoration.
+The Youkai's Feasts effects are a long list, and which dish carries which is worth learning: the full
+table is in [[Youkai's Feasts]]. Hover a dish, or check JEI, and the tooltip tells you what it carries.
+Eating a buff before a fight or a long walk is a real habit here, not decoration.
 
 ## A path that works
 

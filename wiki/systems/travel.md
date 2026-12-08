@@ -65,4 +65,4 @@ missing inventory button are this server's settings, not the mod's defaults.
 ## Related
 
 - The map situation: [[The Map]]
-- Travelling in the cold specifically: [[Cold on the Move]]
+- Travelling in the cold: [[Cold]] and [[Heat and Warmth]]

@@ -55,10 +55,11 @@ describe the same thing.
 
 | Folder | Covers |
 | --- | --- |
-| `/` | Home and the mods reference |
+| `/` | Home. `mods.md` is the mods reference and leads the Mods group |
 | `playing/` | First day, the six habits, survival recipes |
 | `guides/` | Starting points into combat, fishing, and farming and cooking |
-| `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, maids, the world, hazards, the map |
+| `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, the world, hazards, the map |
+| `mods/` | One article per user-facing mod that needs explaining: the winter mods, Youkai's Feasts, Mowzie's Mobs, Lootr, Bountiful, the Touhou mods, Wilder Nature, Comforts, Immersive Melodies |
 | `reference/` | Server settings, commands, fair play |
 | `optional/` | Voice chat, visual tweaks |
 
@@ -67,7 +68,7 @@ works; the guides suggest what to get into next, and stop early so the mods stil
 
 ## The rule about external wikis
 
-Most of the 95 mods have their own documentation. This wiki does not duplicate it.
+Most of the 87 mods have their own documentation. This wiki does not duplicate it.
 
 - If a mod has **good upstream docs**, the page links to them and only documents what this server
   changes. The Waystones page is the clearest example: free travel and per-player discovery are our
@@ -77,8 +78,10 @@ Most of the 95 mods have their own documentation. This wiki does not duplicate i
 - If the docs are **good but old**, the page links with a drift warning. The Tough As Nails wiki
   predates the 1.21 port, so its numbers lose to ours.
 
-`wiki/mods.md` is the honesty table for all of it, split by which case each mod falls into. All 19
-external links were HTTP-checked on 2026-12-07 and every one returned 200.
+`wiki/mods.md` is the index for all of it, split by which case each mod falls into, and it links
+each mod to either its article here or its upstream docs. The `wiki/mods/` folder holds the articles
+themselves: a mod gets one when its docs are thin, absent, out of date, or when the useful version is
+the one this server runs. Mods whose docs are good stay out of it entirely.
 
 ## Authoring
 
@@ -137,7 +140,7 @@ If the server changes, those files change first. Then rebuild this wiki.
 | Path | What it is |
 | --- | --- |
 | `build.py` | The generator |
-| `wiki/` | All content, 24 pages |
+| `wiki/` | All content, 39 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |

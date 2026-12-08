@@ -41,6 +41,28 @@ blizzard is unreadable on your screen, turn the fog down.
 - **The Locator Bar** style is server controlled and the selector is greyed out on purpose. See
   [[The Map]].
 
+## Cosmetics
+
+- **Cosmetic Armor Reworked** adds cosmetic slots on the inventory screen. Put the armour you want to
+  *look* like in the cosmetic slot and your real armour in the armour slot: the look comes from one,
+  the protection from the other. It changes no stats, so a cosmetic leather cap over a diamond helmet
+  is fine.
+- **Winter Overhaul scarves and hats** are cosmetic on you and functional on snow golems. See
+  [[Winter Overhaul]].
+- **Fumo plushies** are placeable decoration with a surprising number of interactions. See [[Fumo]].
+- **Macaw's Holidays** is the Christmas furniture mod: wreaths, garlands, lights, stockings and
+  presents in several wood and fabric styles. There are hundreds of blocks and no catalogue worth
+  reading, so use JEI.
+- **Beautify**, **Handcrafted** and **Chipped** cover the rest of the decor. Again, JEI.
+
+## Photographs and music
+
+- **Exposure** is the camera mod: a camera, film, a tripod and a lightroom, with photos you can develop
+  and hang. It is the reason a server like this has a photo wall. The [Exposure docs](https://moddedmc.wiki/en/project/exposure/latest/docs)
+  are genuinely good and worth reading properly.
+- **Immersive Melodies** puts playable instruments in the world, and a piano in the corner of a lodge
+  is a better use of a spare block than another chest. See [[Immersive Melodies]].
+
 ## Read more upstream
 
 **Upstream:** [Exposure's docs](https://moddedmc.wiki/en/project/exposure/latest/docs) if you want to
@@ -50,3 +72,5 @@ learn the camera properly. The visual defaults on this page are the pack's, not 
 
 - [[Voice Chat]]
 - [[The Map]]
+- [[Touhou Little Maid]] for the maids in the photographs
+- [[Snowy Spirit]] for the seasonal decorations

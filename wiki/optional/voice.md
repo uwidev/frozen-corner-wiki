@@ -34,4 +34,4 @@ what matters on this server.
 ## Related
 
 - The other optional tweaks: [[Looks and Comfort]]
-- Maid voice is a separate thing: [[Maids]]
+- Maid voice is a separate thing: [[Touhou Little Maid]]

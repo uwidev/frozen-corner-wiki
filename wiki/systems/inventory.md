@@ -119,17 +119,12 @@ you want to move the chest itself.
 
 ## For your maid
 
-A maid has her own inventory, and you can expand it.
+A maid has her own inventory, and you can expand it. Small, middle and big backpacks give her 12, 24
+and 36 slots; the Crafting Table and Furnace variants add a portable station, the Ender Chest variant
+links her to your ender chest, and the Tank holds fluid. Right-click her with a backpack to put it on
+and use shears to take it off.
 
-- **Small Backpack** gives her up to 12 slots, **Middle** up to 24, **Big** up to 36.
-- Right-click the maid with the backpack to equip it; use **shears** to take it off.
-- The **Crafting Table Backpack** and **Furnace Backpack** hold up to 18 slots and turn her into a
-  portable station. The **Ender Chest Backpack** connects her to your ender chest. The **Tank
-  Backpack** stores fluids.
-- The **Ender Pocket** from the maid spell addon links you to the backpacks of maids wearing one,
-  from a keybind. It is the closest thing here to a remote inventory.
-
-More on what maids can do: [[Maids]].
+The full list, and everything else she can do, is in [[Touhou Little Maid]].
 
 ## Trash slot
 
@@ -176,6 +171,6 @@ whole mod.
 ## Related
 
 - What death does to your stuff: [[Death]]
-- What you need in a bag for the cold: [[Cold on the Move]]
-- What a maid can carry and do: [[Maids]]
+- What you need in a bag for the cold: [[Heat and Warmth]]
+- What a maid can carry and do: [[Touhou Little Maid]]
 - The food containers in context: [[Food]]

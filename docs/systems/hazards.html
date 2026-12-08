@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hazards · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Hazards The wilds have teeth. This page is about what is out there and what is normal but looks wrong. What will kill you Hazard Where What to do --- ">
+<meta name="description" content="Hazards The wilds have teeth. This page is what is out there, and what is normal but looks wrong. What will kill you Hazard Where What to do --- --- -">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
@@ -18,7 +18,6 @@
     </div>
     <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
 <a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
-<a class="" href="../mods.html">Mods Reference</a>
 </div>
 <div class="nav-group"><div class="gtitle">Playing</div>
 <a class="" href="../playing/six-habits.html">Six Habits</a>
@@ -33,19 +32,33 @@
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/cold.html">Cold</a>
-<a class="" href="../systems/cold-travel.html">Cold on the Move</a>
 <a class="" href="../systems/combat.html">Combat</a>
 <a class="" href="../systems/death.html">Death</a>
 <a class="" href="../systems/food.html">Food</a>
 <a class="current" href="../systems/hazards.html">Hazards</a>
 <a class="" href="../systems/heat.html">Heat and Warmth</a>
 <a class="" href="../systems/inventory.html">Inventory</a>
-<a class="" href="../systems/maids.html">Maids</a>
 <a class="" href="../systems/stamina.html">Stamina</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
 <a class="" href="../systems/thirst.html">Thirst</a>
 <a class="" href="../systems/travel.html">Travel</a>
+</div>
+<div class="nav-group"><div class="gtitle">Mods</div>
+<a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bountiful.html">Bountiful</a>
+<a class="" href="../mods/comforts.html">Comforts</a>
+<a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
+<a class="" href="../mods/festive-delight.html">Festive Delight</a>
+<a class="" href="../mods/fumo.html">Fumo</a>
+<a class="" href="../mods/immersive-melodies.html">Immersive Melodies</a>
+<a class="" href="../mods/lootr.html">Lootr</a>
+<a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
+<a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
+<a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
+<a class="" href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
 </div>
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/commands.html">Commands</a>
@@ -66,7 +79,7 @@
     <article class="content">
       <div class="crumbs">systems</div>
       <h1>Hazards</h1>
-      <p>The wilds have teeth. This page is about what is out there and what is normal but looks wrong.</p>
+      <p>The wilds have teeth. This page is what is out there, and what is normal but looks wrong.</p>
 <h2 id="what-will-kill-you">What will kill you<a class="hlink" href="#what-will-kill-you" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -117,45 +130,92 @@ consequences:</p>
 <p>Shovel as you go, and do not trust a flat white surface.</p>
 <h2 id="odd-but-normal">Odd but normal<a class="hlink" href="#odd-but-normal" title="Permanent link">#</a></h2>
 <p>Things that look like bugs and are not:</p>
-<ul>
-<li><strong>The minimap is missing.</strong> Server rule, not a bug. See <a href="../systems/map.html">The Map</a>.</li>
-<li><strong>It says raining and snow falls.</strong> The weather names are vanilla; the visual is winter.</li>
-<li><strong>Soul campfires are cold.</strong> They give no warmth, unlike normal campfires.</li>
-<li><strong>You cannot punch tall grass for seeds.</strong> Grass is buried. Villages are the seed source.</li>
-<li><strong>Your arms look wrong when swinging.</strong> First Person Model's dynamic mode is off deliberately to
-  stop it fighting Better Combat over arm rendering.</li>
-<li><strong>Your offhand attacks on its own.</strong> Dual wielding, from Better Combat.</li>
-<li><strong>The stamina bar has no warning tier.</strong> It goes from fine to empty with no in-between, by design.</li>
-<li><strong>A maid talks to herself.</strong> That is an addon, and it is intended.</li>
-<li><strong>Waystones do not appear in the wild.</strong> Not a generation failure. Only villages have them, plus
-  the ones players build.</li>
-<li><strong>Animals in a pen vanish.</strong> Wild animals despawn when left far from players; only animals you
-  claimed (bred, named, leashed, tamed, fed once) stay.</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The minimap is missing</td>
+<td>Server rule, not a bug. See <a href="../systems/map.html">The Map</a></td>
+</tr>
+<tr>
+<td>It says raining and snow falls</td>
+<td>The weather names are vanilla; the visual is winter. See <a href="../mods/everlasting-winter.html">Everlasting Winter</a></td>
+</tr>
+<tr>
+<td>Snow is a block and a half deep</td>
+<td>The server sets a 12 layer ceiling. See <a href="../mods/everlasting-winter.html">Everlasting Winter</a></td>
+</tr>
+<tr>
+<td>Soul campfires are cold</td>
+<td>Soul fire is not in the heat tag. See <a href="../systems/heat.html">Heat and Warmth</a></td>
+</tr>
+<tr>
+<td>You cannot punch tall grass for seeds</td>
+<td>Grass is buried. Villages are the seed source</td>
+</tr>
+<tr>
+<td>Your arms look wrong when swinging</td>
+<td>First Person Model's dynamic mode is off deliberately</td>
+</tr>
+<tr>
+<td>Your offhand attacks on its own</td>
+<td>Dual wielding, from Better Combat. See <a href="../systems/combat.html">Combat</a></td>
+</tr>
+<tr>
+<td>The stamina bar has no warning tier</td>
+<td>It goes from fine to empty with no in-between, by design</td>
+</tr>
+<tr>
+<td>A maid talks to herself</td>
+<td>The self-talk addon, and it is intended. See <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></td>
+</tr>
+<tr>
+<td>Waystones do not appear in the wild</td>
+<td>Not a generation failure. See <a href="../systems/travel.html">Travel</a></td>
+</tr>
+<tr>
+<td>Animals in a pen vanish</td>
+<td>Wild animals despawn when left far from players. See <a href="../systems/world.html">The World</a></td>
+</tr>
+<tr>
+<td>A boss drop is already damaged</td>
+<td>Mowzie's gear has durability on this server. See <a href="../mods/mowzies-mobs.html">Mowzie's Mobs</a></td>
+</tr>
+<tr>
+<td>A bounty expired</td>
+<td>Bounties have timers. See <a href="../mods/bountiful.html">Bountiful</a></td>
+</tr>
+<tr>
+<td>Sleeping in a bag did not move your spawn</td>
+<td>That is the point. See <a href="../mods/comforts.html">Comforts</a></td>
+</tr>
+<tr>
+<td>A chest is blue for you and gold for a friend</td>
+<td>Per-player loot. See <a href="../mods/lootr.html">Lootr</a></td>
+</tr>
+</tbody>
+</table>
 <h2 id="fair-play">Fair play<a class="hlink" href="#fair-play" title="Permanent link">#</a></h2>
-<p>Two rules that are the difference between a shared world and a mess:</p>
-<ol>
-<li><strong>Do not work around the minimap restriction.</strong> It is a rule, not a challenge. Installing a
-   workaround client mod is a rule break.</li>
-<li><strong>Do not take what is not yours.</strong> There are no land claims and no protection mod. The safety net
-   is an audit log, the backups staff keep, and the fact that everyone knows each other. Breaking
-   into someone's base is not a grey area.</li>
-</ol>
-<p>Grief is recorded. Moderators can inspect a block and see who touched it, and can roll changes back.
-Etiquette is the actual protection; the log is what happens when etiquette fails.</p>
+<p>Two rules that are the difference between a shared world and a mess: do not work around the minimap
+restriction, and do not take what is not yours. Both are explained properly in <a href="../reference/fair-play.html">Fair Play</a>.</p>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
-<p><strong>Upstream:</strong> <a href="https://mc-wiki.net/mowzies-mobs/">Mowzie's Mobs</a> is the only hazard with real
-documentation. The dungeons do not have any, and the cold rules are in <a href="../systems/cold.html">Cold</a>.</p>
+<p><strong>Upstream:</strong> <a href="https://mc-wiki.net/mowzies-mobs/">Mowzie's Mobs</a> is the only hazard here with real
+documentation. The dungeons have none, and the cold rules are in <a href="../systems/cold.html">Cold</a>.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
 <ul>
 <li><a href="../systems/cold.html">Cold</a> and <a href="../systems/heat.html">Heat and Warmth</a></li>
 <li><a href="../systems/combat.html">Combat</a> for fighting the things out there</li>
-<li><a href="../reference/fair-play.html">Fair Play</a> is the same content as above, in more detail</li>
+<li><a href="../reference/fair-play.html">Fair Play</a> for the rules of a shared world</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/combat.html">Combat</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../systems/map.html">The Map</a></li><li><a href="../systems/world.html">The World</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/combat.html">Combat</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../mods/festive-delight.html">Festive Delight</a></li><li><a href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a></li><li><a href="../systems/map.html">The Map</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/winter-overhaul.html">Winter Overhaul</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/hazards.md</span>
-        <span class="chip">587 words</span>
+        <span class="chip">613 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

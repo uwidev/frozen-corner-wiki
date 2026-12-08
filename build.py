@@ -37,12 +37,13 @@ VERS = {"minecraft": "", "neoforge": "", "pack": ""}
 SITE_TITLE = "Cirno's Frozen Corner"
 
 # navigation grouping: folders are ordered and labelled deliberately
-GROUP_ORDER = ["", "playing", "guides", "systems", "reference", "optional"]
+GROUP_ORDER = ["", "playing", "guides", "systems", "mods", "reference", "optional"]
 GROUP_LABELS = {
     "": "Start here",
     "playing": "Playing",
     "guides": "Guides",
     "systems": "Systems",
+    "mods": "Mods",
     "reference": "Reference",
     "optional": "Optional",
 }
@@ -286,7 +287,8 @@ def esc(s: str) -> str:
 def nav_html(pages: list[Page], current: Page | None) -> str:
     groups: dict[str, list[Page]] = {}
     for p in pages:
-        top = p.key.split("/")[0] if "/" in p.key else ""
+        # mods.md is the index for the mods/ folder, so it leads that group
+        top = "mods" if p.key == "mods" else (p.key.split("/")[0] if "/" in p.key else "")
         groups.setdefault(top, []).append(p)
 
     def order(top: str) -> tuple[int, str]:
@@ -300,7 +302,7 @@ def nav_html(pages: list[Page], current: Page | None) -> str:
         items = sorted(
             groups[top],
             key=lambda p: (
-                not p.key.endswith("index"),
+                not (p.key.endswith("index") or p.key == "mods"),
                 p.key.count("/") > 1,
                 p.title.lower(),
             ),
