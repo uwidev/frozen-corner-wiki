@@ -40,8 +40,9 @@ every later push republishes.
 The build writes `.nojekyll` into the output so Pages serves the files verbatim instead of running
 them through Jekyll. There is no CI: the generated HTML is committed.
 
-Only `main` publishes. `dev` is where the next release's wiki text waits, so unreleased tuning never
-tells players about a server they cannot join yet.
+Only `main` publishes, to https://uwidev.github.io/frozen-corner-wiki/. `dev` is where the next
+release's wiki text waits, so unreleased tuning never tells players about a server they cannot join
+yet.
 
 What is deliberately not published: this README, `build.py`, `wiki/` sources, and `screenshots/`.
 Only `docs/` is served, so the repo can stay a normal working repo.
