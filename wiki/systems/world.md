@@ -38,8 +38,11 @@ Villages are inhabited, warm, and useful in a way vanilla villages are not:
 
 - Mowzie's Mobs adds new creatures and bosses, including a few that need real gear and a plan.
 - Wilder Nature adds passive animals to the world.
-- Animals are **not persistent**, and they repopulate up to a cap of 15. They can also spawn on
-  snow-covered ground here, which is unusual and means a snowy field is not empty.
+- Wild animals are **not persistent**. Left more than about 32 blocks from the nearest player they
+  despawn, and new ones spawn, so no area stays empty. An animal stays for good once it is yours:
+  bred, given a name tag, leashed, tamed, or fed once. The cap is 15, so a big pen will not fill up.
+- Animals can also spawn on snow-covered ground here, which is unusual and means a snowy field is
+  not empty.
 - The Nether is hot, so it is where you go to be warm.
 
 ## Weather

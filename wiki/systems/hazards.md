@@ -41,6 +41,8 @@ Things that look like bugs and are not:
 - **A maid talks to herself.** That is an addon, and it is intended.
 - **Waystones do not appear in the wild.** Not a generation failure. Only villages have them, plus
   the ones players build.
+- **Animals in a pen vanish.** Wild animals despawn when left far from players; only animals you
+  claimed (bred, named, leashed, tamed, fed once) stay.
 
 ## Fair play
 

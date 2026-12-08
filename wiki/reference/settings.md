@@ -24,7 +24,7 @@ How this server differs from a stock modded world, in one table.
 | Insomnia | Off | No phantoms |
 | Natural regeneration | On | Food is your healing |
 | Sleeping | 30 percent of players | With up to three online, one sleeper is enough |
-| Persistent animals | Off | Animals despawn, so herds do not pile up |
+| Persistent animals | Off | Wild animals despawn when left far from players, so herds do not pile up. Bred, named, leashed, tamed or fed animals stay. |
 | Animal cap | 15 per area | Enough for food, not a farm of lag |
 | World border | 12000 wide, centred 0 0 | 6000 blocks from spawn in every direction |
 | Difficulty | Normal | Starvation stops at half a heart |
