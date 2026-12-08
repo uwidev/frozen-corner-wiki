@@ -46,6 +46,26 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
 | Immersive Melodies | Eleven instruments, playable songs, mobs that join in | [[Immersive Melodies]] |
 
+## Explained inside a system page
+
+Some mods do not need an article of their own because the mechanic they add is one paragraph of a
+system this wiki already owns. The system page is the reference; the mod is the implementation.
+
+| Mod | Explained in |
+| --- | --- |
+| Better Combat, Shield Expansion | [[Combat]] for reach, arcs, parry windows and shields |
+| Stamina For Tweakers | [[Stamina]] for the costs and the recovery gate |
+| Spice of Life: Onion | [[Food]] and [[Farming and Cooking]] for diversity and thresholds |
+| Right Click Harvest | [[Farming and Cooking]] for the replant and the seed cost |
+| Locator Bar, Xaero's Minimap, Xaero's World Map | [[The Map]] for what is on, what is off and why |
+| Simple Fog Control, AppleSkin, Cosmetic Armor Reworked Forked, First-person Model, LambDynamicLights, Exposure: Polaroid | [[Looks and Comfort]] for client preferences |
+| Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
+| FallingTree | [[Hazards]] for whole trees dropping at the cut |
+| Hand Drinking Chill, Second Wind, Cold Coverage | [[Server Settings]], with the rest of the authored layer |
+
+If one of these grows into something a player has to learn, it graduates to an article in this
+folder and the row above is replaced by a link.
+
 ## Upstream docs are better
 
 Read these instead. Where this server has configured the mod, the system pages here win on the

@@ -29,11 +29,21 @@ Dependencies are `python-markdown` and `pygments`, both already present.
 The site is static and every link is relative, so it works at `user.github.io/<repo>/` without a
 custom domain. `docs/` is the published tree; `site/` is a throwaway local build.
 
+Writing happens on the local `dev` branch, which is never pushed. `main` is what players see, and
+`docs/` is rebuilt on `main` only:
+
 ```sh
-python3 build.py --out docs --clean
-git add docs && git commit -m "Publish wiki"
-GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main
+git switch dev
+# write and preview with python3 build.py --clean and ./serve.sh
+tools/publish.sh
 ```
+
+`tools/publish.sh` refuses to publish a broken wikilink or a version warning, merges `dev` into
+`main`, rebuilds `docs/`, commits it, pushes, and returns to `dev`. The manual equivalent is
+`python3 build.py --out docs --clean` on `main` followed by a commit and
+`GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main`.
+
+The whole loop, including how a batch of new mods gets covered, is in `WORKFLOW.md`.
 
 Then set **Settings, Pages, Source: Deploy from a branch, branch `main`, folder `/docs`** once, and
 every later push republishes.
@@ -140,6 +150,13 @@ If the server changes, those files change first. Then rebuild this wiki.
 | Path | What it is |
 | --- | --- |
 | `build.py` | The generator |
+| `WORKFLOW.md` | The loop: branches, mod batches, gates, version cuts |
+| `tools/mod-facts.py` | Dumps items, recipes and advancements out of a mod jar |
+| `tools/mod-coverage.py` | Reports which pack mods have an article, a mention, or neither |
+| `tools/coverage-ignore.txt` | Mods that need no wiki mention, with the reason |
+| `tools/check-links.py` | HTTP-checks every external link |
+| `tools/publish.sh` | Gated merge to `main`, docs rebuild, push |
+| `tools/templates/mod-article.md` | The article skeleton |
 | `wiki/` | All content, 40 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
