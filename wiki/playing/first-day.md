@@ -2,12 +2,28 @@
 
 ## Getting in
 
-1. Import the **Cirno's Frozen Corner** `.mrpack` into Prism Launcher. It installs NeoForge and every
-   required mod for you.
-2. Do not add or remove mods. The pack is a matched set, and a missing mod looks like missing blocks
+The client keeps itself in sync from a pack channel. Set it up once, then launching the game is the
+whole process.
+
+1. In Prism Launcher, add a **NeoForge** instance for **1.21.1** with loader **21.1.268**.
+2. Download [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)
+   and put it in the instance's `minecraft` folder.
+3. Edit the instance, open **Settings > Custom Commands**, tick **Override Global Settings**, and
+   paste this into **Pre-launch command**:
+
+        "$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" -g -s client --pack-folder "$INST_MC_DIR" https://uwidev.github.io/packwiz-cirnos-frozen-corner/prod/pack.toml
+
+4. Launch once. It downloads the pack and starts the game; every later launch fetches only what
+   changed.
+5. In **Options > Resource Packs**, turn on ChristmasEmissiveShim, ChristmasPack_26.3_v3.3 and
+   Soft-Snowfall, in that order. They are installed but off by default.
+6. Do not add or remove mods. The pack is a matched set, and a missing mod looks like missing blocks
    or a failed connection rather than a clear error.
-3. Voice chat is the one optional mod. Everything else is required.
-4. Connect to the address staff gave you.
+7. Voice chat is the one optional mod. Everything else is required.
+8. Connect to the address staff gave you.
+
+The older **Cirno's Frozen Corner** `.mrpack` import still works as a one-time offline install, but
+it does not update itself.
 
 If Prism ever fails to pick the loader, install NeoForge **21.1.268** for **1.21.1** by hand.
 
