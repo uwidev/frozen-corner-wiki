@@ -1,0 +1,108 @@
+# Cirno's Frozen Corner: player wiki
+
+A browsable website for players of the Minecraft server in `~/in/minecraft`. It covers the systems
+you actually interact with, and it links out to upstream mod documentation instead of repeating it.
+
+Built from plain markdown with `build.py`. No framework, no database, no daemon.
+
+![The home page](screenshots/home.png)
+
+## Read it
+
+```sh
+./serve.sh          # http://127.0.0.1:8099
+```
+
+Or open `site/index.html` directly. The site is static; any web server will do.
+
+## Rebuild after editing
+
+```sh
+python3 build.py --clean              # local preview -> site/ (gitignored)
+python3 build.py --out docs --clean   # publishable tree -> docs/ (committed)
+```
+
+Dependencies are `python-markdown` and `pygments`, both already present.
+
+## Publish to GitHub Pages
+
+The site is static and every link is relative, so it works at `user.github.io/<repo>/` without a
+custom domain. `docs/` is the published tree; `site/` is a throwaway local build.
+
+```sh
+python3 build.py --out docs --clean
+git add docs && git commit -m "Publish wiki" && git push
+```
+
+Then set **Settings, Pages, Source: Deploy from a branch, branch `main`, folder `/docs`** once, and
+every later push republishes.
+
+The build writes `.nojekyll` into the output so Pages serves the files verbatim instead of running
+them through Jekyll. There is no CI: the generated HTML is committed.
+
+What is deliberately not published: this README, `build.py`, `wiki/` sources, and `screenshots/`.
+Only `docs/` is served, so the repo can stay a normal working repo.
+
+## How the wiki is organised
+
+The structure mirrors the in-game **Cirno's Field Guide** so that the two never disagree about how to
+describe the same thing.
+
+| Folder | Covers |
+| --- | --- |
+| `/` | Home and the mods reference |
+| `playing/` | First day, the six habits, survival recipes |
+| `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, maids, the world, hazards, the map |
+| `reference/` | Server settings, commands, fair play |
+| `optional/` | Voice chat, visual tweaks |
+
+## The rule about external wikis
+
+Most of the 95 mods have their own documentation. This wiki does not duplicate it.
+
+- If a mod has **good upstream docs**, the page links to them and only documents what this server
+  changes. The Waystones page is the clearest example: free travel and per-player discovery are our
+  settings, not the mod's defaults.
+- If the docs are **thin, absent, or pre-1.21**, this wiki carries the explanation. Better Combat and
+  Shield Expansion are here because their wikis are effectively empty.
+- If the docs are **good but old**, the page links with a drift warning. The Tough As Nails wiki
+  predates the 1.21 port, so its numbers lose to ours.
+
+`wiki/mods.md` is the honesty table for all of it, split by which case each mod falls into. All 19
+external links were HTTP-checked on 2026-12-07 and every one returned 200.
+
+## Authoring
+
+Ordinary markdown, with two conveniences:
+
+- `[[Page Title]]` wikilinks resolve by path, filename or title, so moving a page does not break
+  inbound links. Unresolved links render red with a dashed underline and are counted by the build.
+- Fenced ` ```mermaid ` blocks render as diagrams.
+
+A wikilink wrapped across two lines is joined before resolution, so reflowing a paragraph does not
+silently turn a link back into text.
+
+Both the header title and the sidebar come from the markdown itself. `GROUP_ORDER` and `GROUP_LABELS`
+in `build.py` control how the folders appear in the sidebar.
+
+## Where the facts come from
+
+The content is derived from the server repository's own documentation, in this order of authority:
+
+1. `GUIDE.md` and the in-game Patchouli book, which are the player-facing voice
+2. `SERVER-DIFF.md` and `CUSTOMIZATIONS.md` for what is configured and why
+3. `PLAYER_MODS.md`, `FROSTGRAVE.md` and `STAMINA_TUNING.md` for the systems written for this server
+
+If the server changes, those files change first. Then rebuild this wiki.
+
+## Files
+
+| Path | What it is |
+| --- | --- |
+| `build.py` | The generator |
+| `wiki/` | All content, 24 pages |
+| `static/` | CSS and JS, as real files rather than embedded strings |
+| `tools/smoke-graph.mjs` | Graph layout regression test |
+| `site/` | Local preview build, gitignored |
+| `docs/` | Published tree for GitHub Pages, committed |
+| `screenshots/` | Images used by this README |

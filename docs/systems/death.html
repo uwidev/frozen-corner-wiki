@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Death · Cirno&#x27;s Frozen Corner</title>
+<meta name="description" content="Death Death here costs you a walk and a little progress, not your gear. This is the frostgrave system, written for this server. What you keep When you">
+<link rel="stylesheet" href="../assets/wiki.css">
+<link rel="stylesheet" href="../assets/pygments.css">
+</head>
+<body data-base="../">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag">wiki</span></div>
+    <div class="searchbox">
+      <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
+      <div class="results" id="results"></div>
+    </div>
+    <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+<a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
+<a class="" href="../mods.html">Mods Reference</a>
+</div>
+<div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="../playing/six-habits.html">Six Habits</a>
+<a class="" href="../playing/recipes.html">Survival Recipes</a>
+<a class="" href="../playing/first-day.html">Your First Day</a>
+</div>
+<div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="../systems/cold.html">Cold</a>
+<a class="" href="../systems/cold-travel.html">Cold on the Move</a>
+<a class="" href="../systems/combat.html">Combat</a>
+<a class="current" href="../systems/death.html">Death</a>
+<a class="" href="../systems/food.html">Food</a>
+<a class="" href="../systems/hazards.html">Hazards</a>
+<a class="" href="../systems/heat.html">Heat and Warmth</a>
+<a class="" href="../systems/inventory.html">Inventory</a>
+<a class="" href="../systems/maids.html">Maids</a>
+<a class="" href="../systems/stamina.html">Stamina</a>
+<a class="" href="../systems/map.html">The Map</a>
+<a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/thirst.html">Thirst</a>
+<a class="" href="../systems/travel.html">Travel</a>
+</div>
+<div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="../reference/commands.html">Commands</a>
+<a class="" href="../reference/fair-play.html">Fair Play</a>
+<a class="" href="../reference/settings.html">Server Settings</a>
+</div>
+<div class="nav-group"><div class="gtitle">Optional</div>
+<a class="" href="../optional/looks.html">Looks and Comfort</a>
+<a class="" href="../optional/voice.html">Voice Chat</a>
+</div></nav>
+    <div class="nav-footer">
+      <button onclick="toggleTheme()">Theme</button>
+      <a class="chip" href="../graph.html">Graph</a>
+      <a class="chip" href="../all.html">All pages</a>
+    </div>
+  </aside>
+  <main class="main">
+    <article class="content">
+      <div class="crumbs">systems</div>
+      <h1>Death</h1>
+      <p>Death here costs you a walk and a little progress, not your gear. This is the <code>frostgrave</code> system,
+written for this server.</p>
+<h2 id="what-you-keep">What you keep<a class="hlink" href="#what-you-keep" title="Permanent link">#</a></h2>
+<p>When you die, you keep:</p>
+<ul>
+<li>Your <strong>hotbar</strong></li>
+<li>Your <strong>worn armour</strong></li>
+<li>Your <strong>offhand</strong></li>
+<li>Your <strong>keepsakes</strong>: maid items, written books, maps, photographs, film and the field guide</li>
+</ul>
+<p>These stay on you. You do not have to find them.</p>
+<h2 id="what-goes-into-the-grave">What goes into the grave<a class="hlink" href="#what-goes-into-the-grave" title="Permanent link">#</a></h2>
+<p>The rest of your main inventory goes into a <strong>grave where you fell</strong>. Click it to get everything back.</p>
+<ul>
+<li>Only <strong>you</strong> can open your grave.</li>
+<li>The grave holds the items, so they are not lost, just inconvenient.</li>
+<li>If you die somewhere you cannot get back to, the items wait. They do not vanish on a timer.</li>
+</ul>
+<h2 id="what-death-actually-costs">What death actually costs<a class="hlink" href="#what-death-actually-costs" title="Permanent link">#</a></h2>
+<p>Two things, and both are permanent:</p>
+<table>
+<thead>
+<tr>
+<th>Cost</th>
+<th>Amount</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Experience</td>
+<td><strong>20 percent</strong> of banked points</td>
+<td>Applies to points in completed levels, not partial progress</td>
+</tr>
+<tr>
+<td>Gear durability</td>
+<td><strong>10 percent</strong> of remaining durability</td>
+<td>On worn armour, mainhand and offhand only</td>
+</tr>
+</tbody>
+</table>
+<p>A note on the experience: because it takes points from completed levels, the visible cost grows as
+you level. At level 10 it is about 2 levels, at level 30 about 3, at level 50 about 4. The death
+message tells you the exact number, for example "You lost 279 experience points (level 30 to 27)."</p>
+<p>A note on the durability: it takes a share of what the item <strong>has left</strong>, not of its maximum. A
+fresh diamond chestplate loses 52 of its 528 points. A half-worn one loses half that. A piece nearly
+broken loses one or two points. Under the default settings a death can never break a piece outright,
+because it always leaves a proportion behind. You will not see a chat message about this; the
+durability bars are the only sign.</p>
+<p>Items in the grave are never damaged, and items without durability are skipped entirely.</p>
+<h2 id="why-it-is-built-this-way">Why it is built this way<a class="hlink" href="#why-it-is-built-this-way" title="Permanent link">#</a></h2>
+<p>The aim is that death costs you the trip back and a slice of progress, so it stings without erasing
+an evening's work. Losing a full kit is what makes people stop exploring. Losing twenty minutes is
+what makes them careful.</p>
+<h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
+<p>There is nothing to link. This system was written for this server, so this page is the only
+documentation that exists for it.</p>
+<h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
+<ul>
+<li>Keeping warm so you die less: <a href="../systems/cold.html">Cold</a> and <a href="../playing/six-habits.html">Six Habits</a></li>
+<li>Where you respawn, and how to get back: <a href="../systems/travel.html">Travel</a></li>
+</ul>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../systems/combat.html">Combat</a></li><li><a href="../systems/food.html">Food</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../playing/first-day.html">Your First Day</a></li></ul></div>
+      <div class="page-meta">
+        <span class="chip">systems/death.md</span>
+        <span class="chip">442 words</span>
+        <a class="chip" href="../graph.html">neighbourhood</a>
+      </div>
+    </article>
+    <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#what-you-keep">What you keep</a></li>
+<li><a href="#what-goes-into-the-grave">What goes into the grave</a></li>
+<li><a href="#what-death-actually-costs">What death actually costs</a></li>
+<li><a href="#why-it-is-built-this-way">Why it is built this way</a></li>
+<li><a href="#read-more-upstream">Read more upstream</a></li>
+<li><a href="#related">Related</a></li>
+</ul>
+</div>
+</nav>
+  </main>
+</div>
+<button id="menu-btn" onclick="toggleMenu()" aria-label="Navigation">☰</button>
+<script src="../assets/wiki.js"></script>
+
+</body>
+</html>

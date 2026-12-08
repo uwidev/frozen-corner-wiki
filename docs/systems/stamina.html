@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stamina · Cirno&#x27;s Frozen Corner</title>
+<meta name="description" content="Stamina Stamina is a combat budget, not a movement tax. That is the single most important thing to know, because it is not how the mod behaves by defa">
+<link rel="stylesheet" href="../assets/wiki.css">
+<link rel="stylesheet" href="../assets/pygments.css">
+</head>
+<body data-base="../">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag">wiki</span></div>
+    <div class="searchbox">
+      <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
+      <div class="results" id="results"></div>
+    </div>
+    <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+<a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
+<a class="" href="../mods.html">Mods Reference</a>
+</div>
+<div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="../playing/six-habits.html">Six Habits</a>
+<a class="" href="../playing/recipes.html">Survival Recipes</a>
+<a class="" href="../playing/first-day.html">Your First Day</a>
+</div>
+<div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="../systems/cold.html">Cold</a>
+<a class="" href="../systems/cold-travel.html">Cold on the Move</a>
+<a class="" href="../systems/combat.html">Combat</a>
+<a class="" href="../systems/death.html">Death</a>
+<a class="" href="../systems/food.html">Food</a>
+<a class="" href="../systems/hazards.html">Hazards</a>
+<a class="" href="../systems/heat.html">Heat and Warmth</a>
+<a class="" href="../systems/inventory.html">Inventory</a>
+<a class="" href="../systems/maids.html">Maids</a>
+<a class="current" href="../systems/stamina.html">Stamina</a>
+<a class="" href="../systems/map.html">The Map</a>
+<a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/thirst.html">Thirst</a>
+<a class="" href="../systems/travel.html">Travel</a>
+</div>
+<div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="../reference/commands.html">Commands</a>
+<a class="" href="../reference/fair-play.html">Fair Play</a>
+<a class="" href="../reference/settings.html">Server Settings</a>
+</div>
+<div class="nav-group"><div class="gtitle">Optional</div>
+<a class="" href="../optional/looks.html">Looks and Comfort</a>
+<a class="" href="../optional/voice.html">Voice Chat</a>
+</div></nav>
+    <div class="nav-footer">
+      <button onclick="toggleTheme()">Theme</button>
+      <a class="chip" href="../graph.html">Graph</a>
+      <a class="chip" href="../all.html">All pages</a>
+    </div>
+  </aside>
+  <main class="main">
+    <article class="content">
+      <div class="crumbs">systems</div>
+      <h1>Stamina</h1>
+      <p>Stamina is a <strong>combat</strong> budget, not a movement tax. That is the single most important thing to know,
+because it is not how the mod behaves by default.</p>
+<h2 id="what-costs-stamina">What costs stamina<a class="hlink" href="#what-costs-stamina" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Swinging a weapon</td>
+<td>A chunk of the bar, hit or miss</td>
+</tr>
+<tr>
+<td>Using a shield</td>
+<td>A small amount</td>
+</tr>
+<tr>
+<td>Sprinting, jumping, swimming, climbing, mining</td>
+<td><strong>Free</strong></td>
+</tr>
+</tbody>
+</table>
+<p>You can run, jump, swim and mine all day. You cannot swing forever.</p>
+<h2 id="the-numbers-that-matter">The numbers that matter<a class="hlink" href="#the-numbers-that-matter" title="Permanent link">#</a></h2>
+<ul>
+<li>The bar is <strong>100 points</strong>.</li>
+<li>A weapon swing costs <strong>15</strong>, so a full bar is about <strong>seven swings</strong>.</li>
+<li>Recovery is paused for <strong>1.25 seconds</strong> after any spend. This is deliberate: it keeps a burst a
+  burst instead of letting the bar trickle back between swings.</li>
+<li>After that pause it refills at <strong>20 per second</strong> while moving, and <strong>40 per second</strong> standing still.</li>
+<li>Running the bar dry pins it for <strong>2 seconds</strong>, with slowed movement and attacks and no sprinting.</li>
+</ul>
+<h2 id="how-to-fight-with-it">How to fight with it<a class="hlink" href="#how-to-fight-with-it" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Burst, then reposition.</strong> Seven swings is a fight's worth. Do your damage, then spend the refill
+  time moving rather than mashing.</li>
+<li><strong>Stand still to refill twice as fast.</strong> If the fight is over, stop walking and the bar comes back
+  quickly. This is the counter-intuitive one.</li>
+<li><strong>Do not drain the bar on purpose.</strong> The 2 second exhausted state is longer than the pause, and it
+  costs you movement exactly when you need it.</li>
+<li><strong>Sprinting is limited by hunger, not stamina.</strong> Sprinting stops at 6 hunger or below, so a low
+  food bar stops your escape first.</li>
+</ul>
+<h2 id="tirelessness">Tirelessness<a class="hlink" href="#tirelessness" title="Permanent link">#</a></h2>
+<p>The <strong>Tirelessness</strong> potion does not make you immune to stamina costs here. That is a change from
+the mod's default.</p>
+<p>Instead it:</p>
+<ul>
+<li>Doubles recovery, to <strong>2.5 times</strong> the normal rate (50 per second moving, 100 standing).</li>
+<li>Shortens the pause after a swing from 1.25 seconds to <strong>0.75 seconds</strong>.</li>
+<li>Shows a small golden particle aura while it runs.</li>
+</ul>
+<p>It is a real buff, and it does not let you swing forever. Use it as a recovery accelerant, not a
+free-combat button.</p>
+<p>Note that the potion is transient: logging out, dying or the server stopping drops whatever is left
+of it.</p>
+<h2 id="where-this-comes-from">Where this comes from<a class="hlink" href="#where-this-comes-from" title="Permanent link">#</a></h2>
+<p>The bar and the costs are <strong>Stamina For Tweakers</strong>, with a small server-side companion mod that
+rewrites the Tirelessness potion. The tuning specifics are not player-facing; if a number here ever
+disagrees with what you feel in game, the page is wrong and staff can fix it.</p>
+<p>Combat itself, including why your reach feels different, is in <a href="../systems/combat.html">Combat</a>.</p>
+<h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
+<p><strong>Upstream:</strong> <a href="https://modrinth.com/mod/stamina-for-tweakers">Stamina For Tweakers</a> lists every
+feature and config key, but does not explain how the bar plays. The pool size, the swing cost, the gate
+and the Tirelessness rewrite are this server's.</p>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/combat.html">Combat</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../playing/six-habits.html">Six Habits</a></li></ul></div>
+      <div class="page-meta">
+        <span class="chip">systems/stamina.md</span>
+        <span class="chip">488 words</span>
+        <a class="chip" href="../graph.html">neighbourhood</a>
+      </div>
+    </article>
+    <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#what-costs-stamina">What costs stamina</a></li>
+<li><a href="#the-numbers-that-matter">The numbers that matter</a></li>
+<li><a href="#how-to-fight-with-it">How to fight with it</a></li>
+<li><a href="#tirelessness">Tirelessness</a></li>
+<li><a href="#where-this-comes-from">Where this comes from</a></li>
+<li><a href="#read-more-upstream">Read more upstream</a></li>
+</ul>
+</div>
+</nav>
+  </main>
+</div>
+<button id="menu-btn" onclick="toggleMenu()" aria-label="Navigation">☰</button>
+<script src="../assets/wiki.js"></script>
+
+</body>
+</html>
