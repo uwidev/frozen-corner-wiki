@@ -1,5 +1,5 @@
 #!/bin/sh
-# Publish the wiki: merge dev into main, rebuild docs/, push, return to dev.
+# Publish the wiki: merge dev into prod, rebuild docs/, push, return to dev.
 #
 # Usage:
 #   tools/publish.sh
@@ -45,16 +45,16 @@ if [ "${WIKI_STRICT_COVERAGE:-0}" = "1" ]; then
   python3 tools/mod-coverage.py --strict >/dev/null || die "untriaged mods; update mods.md or tools/coverage-ignore.txt"
 fi
 
-git merge-base --is-ancestor main dev || die "main has commits dev does not; merge main into dev first"
+git merge-base --is-ancestor prod dev || die "prod has commits dev does not; merge prod into dev first"
 
-printf '== merging dev into main\n'
-git switch main
+printf '== merging dev into prod\n'
+git switch prod
 git -c commit.gpgsign=false merge --no-ff dev -m "Publish wiki from dev"
 
 printf '== rebuilding docs/\n'
-build=$(python3 build.py --out docs --clean 2>&1) || die "docs build failed (now on main)"
+build=$(python3 build.py --out docs --clean 2>&1) || die "docs build failed (now on prod)"
 printf '%s\n' "$build" | sed 's/^/   /'
-printf '%s\n' "$build" | grep -q ', 0 broken' || die "the docs build reports broken wikilinks (now on main)"
+printf '%s\n' "$build" | grep -q ', 0 broken' || die "the docs build reports broken wikilinks (now on prod)"
 version_gate "$build"
 
 git add -A docs
@@ -64,11 +64,11 @@ else
   git -c commit.gpgsign=false commit -q -m "Rebuild published site"
 fi
 
-printf '== pushing main\n'
-GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main
+printf '== pushing prod\n'
+GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod
 
 printf '== returning to dev\n'
 git switch dev
-git merge --ff-only main >/dev/null
+git merge --ff-only prod >/dev/null
 printf '\npublished: https://uwidev.github.io/frozen-corner-wiki/\n'
 printf 'check the live page in a minute; Pages can lag or fail while the push succeeds\n'

@@ -29,8 +29,8 @@ Dependencies are `python-markdown` and `pygments`, both already present.
 The site is static and every link is relative, so it works at `user.github.io/<repo>/` without a
 custom domain. `docs/` is the published tree; `site/` is a throwaway local build.
 
-Writing happens on the local `dev` branch, which is never pushed. `main` is what players see, and
-`docs/` is rebuilt on `main` only:
+Writing happens on the local `dev` branch, which is never pushed. `prod` is what players see, and
+`docs/` is rebuilt on `prod` only:
 
 ```sh
 git switch dev
@@ -39,19 +39,19 @@ tools/publish.sh
 ```
 
 `tools/publish.sh` refuses to publish a broken wikilink or a version warning, merges `dev` into
-`main`, rebuilds `docs/`, commits it, pushes, and returns to `dev`. The manual equivalent is
-`python3 build.py --out docs --clean` on `main` followed by a commit and
-`GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main`.
+`prod`, rebuilds `docs/`, commits it, pushes, and returns to `dev`. The manual equivalent is
+`python3 build.py --out docs --clean` on `prod` followed by a commit and
+`GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod`.
 
 The whole loop, including how a batch of new mods gets covered, is in `WORKFLOW.md`.
 
-Then set **Settings, Pages, Source: Deploy from a branch, branch `main`, folder `/docs`** once, and
+Then set **Settings, Pages, Source: Deploy from a branch, branch `prod`, folder `/docs`** once, and
 every later push republishes.
 
 The build writes `.nojekyll` into the output so Pages serves the files verbatim instead of running
 them through Jekyll. There is no CI: the generated HTML is committed.
 
-Only `main` publishes, to https://uwidev.github.io/frozen-corner-wiki/. `dev` is where the next
+Only `prod` publishes, to https://uwidev.github.io/frozen-corner-wiki/. `dev` is where the next
 release's wiki text waits, so unreleased tuning never tells players about a server they cannot join
 yet.
 

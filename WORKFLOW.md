@@ -8,12 +8,12 @@ same loop is used for a normal content change and for a version cut.
 | Branch | What it is | Published |
 | --- | --- | --- |
 | `dev` | All writing and staging. Local only, never pushed. | no |
-| `main` | What players see. Pages serves `main` and `/docs`. | yes |
+| `prod` | What players see. Pages serves `prod` and `/docs`. | yes |
 
 `dev` is local on purpose: a half-written page, a wrong fact or a broken link never reaches the site
-because nothing on `dev` is published. `main` only ever receives a merge that already built clean.
+because nothing on `dev` is published. `prod` only ever receives a merge that already built clean.
 
-**`docs/` is generated on `main` only.** Never run `python3 build.py --out docs` while on `dev`;
+**`docs/` is generated on `prod` only.** Never run `python3 build.py --out docs` while on `dev`;
 that dirties the tree with HTML that will conflict at the next merge. Preview with `--clean`, which
 writes `site/` (gitignored).
 
@@ -39,18 +39,18 @@ tools/publish.sh
 ```
 
 `tools/publish.sh` refuses to publish when the tree is dirty, the build has a broken wikilink, or the
-build prints a version warning. On success it merges `dev` into `main`, rebuilds `docs/`, commits the
-site, pushes `main`, and returns you to `dev` with `main` merged back in.
+build prints a version warning. On success it merges `dev` into `prod`, rebuilds `docs/`, commits the
+site, pushes `prod`, and returns you to `dev` with `prod` merged back in.
 
 Manual equivalent, if the script is ever unavailable:
 
 ```sh
 python3 build.py --clean                       # gate: 0 broken, no warning
-git switch main && git merge --no-ff dev
+git switch prod && git merge --no-ff dev
 python3 build.py --out docs --clean
 git add -A docs && git -c commit.gpgsign=false commit -m "Rebuild published site"
-GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main
-git switch dev && git merge --ff-only main
+GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod
+git switch dev && git merge --ff-only prod
 ```
 
 ## After a mod batch or a version bump
@@ -198,7 +198,7 @@ warns; acknowledge that at publish rather than dragging the number back.
 - **`Bad owner or permissions` on push**: prefix network commands with
   `GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config'`.
 - **A new page 404s on the live site right after a push**: Pages takes a minute or two. Confirm the
-  file is in `origin/main` with `git ls-tree -r --name-only origin/main | grep docs/mods/`, then wait.
+  file is in `origin/prod` with `git ls-tree -r --name-only origin/prod | grep docs/mods/`, then wait.
 - **A version warning at publish**: `VERSIONS` says one thing, the server's `main` says another. Fix
   `VERSIONS` when the wiki is stale. When production is deliberately ahead (a hotfix applied to the
   panel while the server repo's `main` still sits on the previous line), the badge tracks production,
@@ -207,7 +207,7 @@ warns; acknowledge that at publish rather than dragging the number back.
 - **A link returns 403 to the checker but works in a browser**: the checker already falls back to
   curl. If a host blocks both, replace the link with one that serves.
 - **`docs/` conflicts at merge**: it should not happen, because `dev` never commits `docs/`. If it
-  does, take `main`'s version: `git checkout --ours docs && git add -A docs`.
+  does, take `prod`'s version: `git checkout --ours docs && git add -A docs`.
 
 ## Files
 
@@ -216,7 +216,7 @@ warns; acknowledge that at publish rather than dragging the number back.
 | `wiki/` | The markdown sources, one page per file |
 | `wiki/mods/` | Per-mod articles, filename equals the mod slug |
 | `build.py` | The generator: markdown to `site/` or `docs/`, plus the checks |
-| `docs/` | The published tree, generated on `main` only |
+| `docs/` | The published tree, generated on `prod` only |
 | `site/` | Local preview, gitignored |
 | `VERSIONS` | Pinned game, loader and pack versions |
 | `tools/mod-facts.py` | Jar fact dumper |
