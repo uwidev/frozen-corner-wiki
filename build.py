@@ -683,11 +683,11 @@ def main() -> int:
         ]
         for key, mine, theirs in drift:
             print(
-                f"  warning: {key} {mine} in VERSIONS, but the server's production branch is at {theirs}",
+                f"  warning: {key} {mine} in VERSIONS, but the server repo's prod branch is at {theirs}",
                 file=sys.stderr,
             )
         if not drift:
-            tail = " (matches the server's production branch)" if live else ""
+            tail = " (matches the server repo's prod branch)" if live else ""
             print(f"  minecraft: {VERS['minecraft']}{tail}")
             print(f"  pack: {VERS['pack']}{tail}")
     print(f"  links: {sum(len(p.outbound) for p in pages)} resolved, {broken} broken")

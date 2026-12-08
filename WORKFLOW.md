@@ -8,7 +8,8 @@ same loop is used for a normal content change and for a version cut.
 | Branch | What it is | Published |
 | --- | --- | --- |
 | `dev` | All writing and staging. Local only, never pushed. | no |
-| `prod` | What players see. Pages serves `prod` and `/docs`. | yes |
+| `prod` | The local branch that gets published. A publish makes it equal to `origin/prod`. | no |
+| `origin/prod` | What players see. Pages serves it and `/docs`. | yes |
 
 `dev` is local on purpose: a half-written page, a wrong fact or a broken link never reaches the site
 because nothing on `dev` is published. `prod` only ever receives a merge that already built clean.
@@ -39,8 +40,10 @@ tools/publish.sh
 ```
 
 `tools/publish.sh` refuses to publish when the tree is dirty, the build has a broken wikilink, or the
-build prints a version warning. On success it merges `dev` into `prod`, rebuilds `docs/`, commits the
-site, pushes `prod`, and returns you to `dev` with `prod` merged back in.
+build prints a version warning. On success it merges `dev` into the local `prod`, rebuilds `docs/`,
+commits the site, pushes local `prod` to `origin/prod`, and returns you to `dev` with `prod` merged
+back in. Local `prod` and `origin/prod` are separate refs: an unpushed commit is not on the site yet,
+and `cfc status` reports how far apart they are.
 
 Manual equivalent, if the script is ever unavailable:
 
