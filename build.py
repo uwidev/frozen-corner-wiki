@@ -368,18 +368,25 @@ mermaid.initialize({startOnLoad:true,theme:document.documentElement.dataset.them
 
 
 def version_chip() -> str:
-    """The pack version the wiki documents, shown on every page so players can see drift."""
-    pack = VERS["pack"]
-    return f'<span class="chip">pack {esc(pack)}</span>' if pack else ""
+    """The engine version, static across a release line, shown in the footer chips."""
+    mc = VERS["minecraft"]
+    return f'<span class="chip">Minecraft {esc(mc)}</span>' if mc else ""
 
 
 def brand_tag() -> str:
-    """The pinned game version, in the sidebar next to the site name on every page."""
-    mc, nf = VERS["minecraft"], VERS["neoforge"]
-    if not mc:
+    """The pinned server version, in the sidebar next to the site name on every page.
+
+    The game version rarely moves, so it is not the number a player needs at a glance. The
+    release the server is running is.
+    """
+    pack = VERS["pack"]
+    if not pack:
         return '<span class="tag">wiki</span>'
-    title = f"Minecraft {mc}" + (f", NeoForge {nf}" if nf else "")
-    return f'<span class="tag" title="{esc(title)}">{esc(mc)}</span>'
+    mc, nf = VERS["minecraft"], VERS["neoforge"]
+    title = f"Server version {pack}"
+    if mc:
+        title += f", Minecraft {mc}" + (f" / NeoForge {nf}" if nf else "")
+    return f'<span class="tag" title="{esc(title)}">{esc(pack)}</span>'
 
 
 def read_versions() -> dict[str, str]:

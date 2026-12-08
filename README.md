@@ -97,13 +97,13 @@ in `build.py` control how the folders appear in the sidebar.
 ```
 minecraft = 1.21.1
 neoforge = 21.1.268
-pack = 1.1.0
+pack = 1.1.1
 ```
 
 The game version is the one a joining player must install, and it is pinned in the sidebar on every
 page as a badge next to the site name. The pack version appears in the footer chips. Both are
-production's numbers, not the branch checked out: while the server prepares 1.1.1 on its `dev` branch,
-players are still on 1.1.0 and the wiki says 1.1.0.
+production's numbers, not the branch checked out: while a release is prepared on the server's `dev`
+branch, the wiki keeps showing the version players are actually running.
 
 The build checks all three against the server repo's `main` branch (it reads
 `main:tools/build_mrpack.py`, taking the `VERSION` constant and the dependency block) and warns once
@@ -112,7 +112,7 @@ per field that disagrees. If the server repo is not next to this one, the check 
 ```sh
 python3 build.py --out docs --clean
 #   minecraft: 1.21.1 (matches server main)
-#   pack: 1.1.0 (matches server main)
+#   pack: 1.1.1 (matches server main)
 ```
 
 The wiki never bumps its own number. It follows a release cut, in the same change that publishes the
