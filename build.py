@@ -37,10 +37,11 @@ VERS = {"minecraft": "", "neoforge": "", "pack": ""}
 SITE_TITLE = "Cirno's Frozen Corner"
 
 # navigation grouping: folders are ordered and labelled deliberately
-GROUP_ORDER = ["", "playing", "systems", "reference", "optional"]
+GROUP_ORDER = ["", "playing", "guides", "systems", "reference", "optional"]
 GROUP_LABELS = {
     "": "Start here",
     "playing": "Playing",
+    "guides": "Guides",
     "systems": "Systems",
     "reference": "Reference",
     "optional": "Optional",
@@ -295,7 +296,15 @@ def nav_html(pages: list[Page], current: Page | None) -> str:
 
     parts: list[str] = []
     for top in sorted(groups, key=order):
-        items = sorted(groups[top], key=lambda p: (p.key.count("/") > 1, p.title.lower()))
+        # an index page leads its group; nested pages follow flat ones
+        items = sorted(
+            groups[top],
+            key=lambda p: (
+                not p.key.endswith("index"),
+                p.key.count("/") > 1,
+                p.title.lower(),
+            ),
+        )
         label = GROUP_LABELS.get(top, top.replace("-", " ").title())
         parts.append(f'<div class="nav-group"><div class="gtitle">{esc(label)}</div>')
         for p in items:

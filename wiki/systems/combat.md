@@ -67,6 +67,7 @@ the explanation above is ours rather than a link.
 
 ## Related
 
+- Starting a gear path: [[Combat and Gear]]
 - [[Stamina]]
 - [[Death]] for what dying in a fight costs
 - [[Hazards]] for what is actually out there

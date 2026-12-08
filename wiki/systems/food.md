@@ -53,5 +53,6 @@ from the mod's own book and config.
 
 ## Related
 
+- Cooking as a direction: [[Farming and Cooking]]
 - Warmth value of hot food: [[Heat and Warmth]]
 - What a death costs you, including this: [[Death]]

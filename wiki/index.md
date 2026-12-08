@@ -17,6 +17,7 @@ long one.
 | Understand the cold before it kills you | [[Cold]] |
 | Know what death costs | [[Death]] |
 | Move around the world | [[Travel]] |
+| Get into a mod's systems | [[Guides]] |
 
 ## What is different here
 

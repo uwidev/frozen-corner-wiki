@@ -1,0 +1,48 @@
+# Guides
+
+The rest of this wiki explains how the world works. This section answers a different question:
+what is there to get into?
+
+Each guide takes one part of the pack, gives you the first few things to try and the items worth
+chasing, and then stops. None of them is a completion list. The mods here are deep, and finding the
+rest is the fun part.
+
+| Guide | What it is about | A good first move |
+| --- | --- | --- |
+| [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
+| [[Fishing]] | Aquaculture's rods, hooks, fish and the neptunium tree | Cut a hole in the ice |
+| [[Farming and Cooking]] | Food diversity, cooking stations and what the buffs do | Start a few crops from a village |
+
+## Everything else to try
+
+Those three have the most moving parts. Other directions worth an evening: build something with
+Quark, Supplementaries and Handcrafted ([[Looks and Comfort]]), tame a maid ([[Maids]]), or go find
+a dungeon ([[The World]]). The [[Mods Reference]] says which of these have good upstream docs and
+which the wiki covers itself.
+
+## Upgrades that pay off in any direction
+
+Not tied to one discipline, and cheap once you know about them.
+
+- **A full armour set, any material.** Four pieces stop the frost damage completely. The starter
+  leather set already does this, so early upgrades are about fighting, not surviving the cold.
+- **A canteen.** Thirst without the cold water penalty. You start with one.
+- **A waystone at home.** Free travel once the network exists, and the first person to activate a
+  stone owns it. See [[Travel]].
+- **A cooking pot.** Warm food, diversity and buffs from one block. See [[Farming and Cooking]].
+- **A place to put things.** A Quark backpack or a Supplementaries sack before your bag overflows.
+  See [[Inventory]].
+
+## How to explore any mod
+
+- **JEI.** `R` on an item shows its recipe, `U` shows what it is used for. This is the fastest answer
+  to most questions on this server.
+- **The advancements tab.** Mods put a lot of their systems in there. Reading a branch tells you
+  what the mod expects you to do next, without a guide telling you everything.
+- **Tooltips and Jade.** Hover an item, or look at a block or mob. Effects, stats and durability are
+  usually explained where you need them.
+- **The in-game books.** Cirno's Field Guide for the server, Memorizable Gensokyo for maids.
+- **Ask someone.** This is a friend server. Half the good routes were found by someone else first.
+
+> These guides are starting points, not the whole map. The system pages under **Systems** stay the
+> authority on mechanics; if a guide drifts out of date, the system page wins.

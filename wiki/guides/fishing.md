@@ -1,0 +1,78 @@
+# Fishing
+
+Fishing is easy to ignore and hard to stop once you start. Aquaculture replaces the plain rod with a
+small gear tree, puts different fish in different biomes, and hides a whole metal at the end of it.
+
+## First, the ice
+
+Exposed water freezes over in this world, so a fishing trip starts with a shovel or a pick and a hole
+in the ice. Fish the hole; the catch is normal. There is no need to wait for a season, because there
+is no other season.
+
+## The kit, roughly in order
+
+| Item | What it does |
+| --- | --- |
+| Iron fishing rod | Cheaper than you expect and the first real upgrade from the vanilla rod |
+| Hooks | Change how the rod behaves: durable, lucky, a longer reel window, an alert when a fish approaches, or a chance at two catches |
+| Tackle box | A block that keeps hooks, lines and bobbers together |
+| Worm farm | Keeps you in bait without digging for it |
+| Fillet knife | Turns a fish into fillets; the better the knife, the more fillets |
+| Fish mount | Puts a trophy catch on the wall, in the wood of your choice |
+
+## Fish worth meeting
+
+The catch depends on where you fish, so the interesting species are a reason to travel.
+
+| Fish | Where | Why it is notable |
+| --- | --- | --- |
+| Piranha | Jungles | Bites back while you are fishing |
+| Arapaima | Jungles | A big river fish, and a rare one |
+| Tuna | Oceans and beaches | Rare and large, the trophy catch |
+| Jellyfish | Oceans and beaches | The odd one out, and it can be crafted into slime |
+| Halibut | Ocean depths | The flatfish pair, Pacific and Atlantic |
+| Shrooma | Mushroom biomes | Exactly what it sounds like |
+| Box turtle | Swamps | The calm one of the set |
+| Catfish and gar | Inland water | The everyday river fish with teeth |
+
+## The neptunium tree
+
+Every so often the water gives you a **Neptune's Bounty**, a very rare fishing treasure that opens
+into neptunium ingots or a piece of neptunium gear. That is the long game, and it is worth knowing
+what you are aiming at:
+
+- **Neptunium fishing rod:** fish are more likely to bite.
+- **Neptunium armour:** helmet for underwater vision, chestplate for water breathing, leggings for
+  buoyancy, boots for swim speed. A full set turns water into a place you can work.
+- **Neptunium pickaxe and shovel:** no underwater mining penalty. The hoe keeps farmland moist.
+- **Neptunium sword and axe:** extra damage to enemies in water. The bow shoots arrows cleanly
+  through water.
+
+## A path that works
+
+1. **Craft an iron rod and an iron hook.** That is already better than the vanilla rod.
+2. **Cut a hole and fish a stack.** Fillet and cook it; it is steady food and a new diversity entry.
+3. **Build a worm farm and a tackle box.** Then try a few hook types and keep the one that suits how
+   you fish.
+4. **Fish a different biome.** A jungle trip for piranha and arapaima, an ocean trip for tuna, a
+   swamp for turtles.
+5. **Chase Neptune's Bounty.** When neptunium arrives, the water stops being an obstacle.
+6. **Cook the catch.** Aquaculture Delight turns fish into meals, which feeds back into
+   [[Farming and Cooking]].
+
+One more use: a maid on a fishing task only fishes with Aquaculture fish when her mainhand rod is an
+Aquaculture rod. Give her one and she stops catching vanilla cod.
+
+## Explore more
+
+- Fish mounts and messages in a bottle are the flavour layer. The message texts are worth reading.
+- Junk is not all junk: driftwood, tin cans and algae have uses, and boxes and lockboxes hold loot.
+- The Aquaculture wiki is good on rods and hooks but stops around 1.20, so 1.21.1 loot and fish can
+  differ. The [[Mods Reference]] marks it as drifted.
+- Aquaculture Delight has its own recipe tree. JEI is the index.
+
+## Related
+
+- Cooking the catch: [[Farming and Cooking]]
+- Fishing through winter: [[Survival Recipes]]
+- The water and the cold: [[Cold on the Move]]

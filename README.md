@@ -57,9 +57,13 @@ describe the same thing.
 | --- | --- |
 | `/` | Home and the mods reference |
 | `playing/` | First day, the six habits, survival recipes |
+| `guides/` | Starting points into combat, fishing, and farming and cooking |
 | `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, maids, the world, hazards, the map |
 | `reference/` | Server settings, commands, fair play |
 | `optional/` | Voice chat, visual tweaks |
+
+`guides/` is the one deliberate addition to the book's shape. The book explains how the world
+works; the guides suggest what to get into next, and stop early so the mods still have surprises.
 
 ## The rule about external wikis
 
