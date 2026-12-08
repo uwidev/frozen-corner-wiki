@@ -29,8 +29,8 @@ Dependencies are `python-markdown` and `pygments`, both already present.
 The site is static and every link is relative, so it works at `user.github.io/<repo>/` without a
 custom domain. `docs/` is the published tree; `site/` is a throwaway local build.
 
-Writing happens on the local `dev` branch, which is never pushed. `main` is what players see, and
-`docs/` is rebuilt on `main` only:
+Writing happens on the local `dev` branch, which is never pushed. `prod` is what players see, and
+`docs/` is rebuilt on `prod` only:
 
 ```sh
 git switch dev
@@ -39,19 +39,19 @@ tools/publish.sh
 ```
 
 `tools/publish.sh` refuses to publish a broken wikilink or a version warning, merges `dev` into
-`main`, rebuilds `docs/`, commits it, pushes, and returns to `dev`. The manual equivalent is
-`python3 build.py --out docs --clean` on `main` followed by a commit and
-`GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main`.
+`prod`, rebuilds `docs/`, commits it, pushes, and returns to `dev`. The manual equivalent is
+`python3 build.py --out docs --clean` on `prod` followed by a commit and
+`GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod`.
 
 The whole loop, including how a batch of new mods gets covered, is in `WORKFLOW.md`.
 
-Then set **Settings, Pages, Source: Deploy from a branch, branch `main`, folder `/docs`** once, and
+Then set **Settings, Pages, Source: Deploy from a branch, branch `prod`, folder `/docs`** once, and
 every later push republishes.
 
 The build writes `.nojekyll` into the output so Pages serves the files verbatim instead of running
 them through Jekyll. There is no CI: the generated HTML is committed.
 
-Only `main` publishes, to https://uwidev.github.io/frozen-corner-wiki/. `dev` is where the next
+Only `prod` publishes, to https://uwidev.github.io/frozen-corner-wiki/. `dev` is where the next
 release's wiki text waits, so unreleased tuning never tells players about a server they cannot join
 yet.
 
@@ -122,14 +122,14 @@ page as a badge next to the site name. The pack version appears in the footer ch
 production's numbers, not the branch checked out: while a release is prepared on the server's `dev`
 branch, the wiki keeps showing the version players are actually running.
 
-The build checks all three against the server repo's `main` branch (it reads
-`main:tools/build_mrpack.py`, taking the `VERSION` constant and the dependency block) and warns once
+The build checks all three against the server repo's `prod` branch (it reads
+`prod:tools/build_mrpack.py`, taking the `VERSION` constant and the dependency block) and warns once
 per field that disagrees. If the server repo is not next to this one, the check is skipped silently.
 
 ```sh
 python3 build.py --out docs --clean
-#   minecraft: 1.21.1 (matches server main)
-#   pack: 1.1.1 (matches server main)
+#   minecraft: 1.21.1 (matches server prod)
+#   pack: 1.1.1 (matches server prod)
 ```
 
 The wiki never bumps its own number. It follows a release cut, in the same change that publishes the
@@ -155,12 +155,12 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/mod-coverage.py` | Reports which pack mods have an article, a mention, or neither |
 | `tools/coverage-ignore.txt` | Mods that need no wiki mention, with the reason |
 | `tools/check-links.py` | HTTP-checks every external link |
-| `tools/publish.sh` | Gated merge to `main`, docs rebuild, push |
+| `tools/publish.sh` | Gated merge to `prod`, docs rebuild, push |
 | `tools/templates/mod-article.md` | The article skeleton |
 | `wiki/` | All content, 40 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |
 | `docs/` | Published tree for GitHub Pages, committed |
-| `VERSIONS` | Pinned game and pack versions, checked against the server's `main` |
+| `VERSIONS` | Pinned game and pack versions, checked against the server's `prod` |
 | `screenshots/` | Images used by this README |

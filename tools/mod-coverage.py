@@ -29,8 +29,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WIKI = ROOT / "wiki"
-DEFAULT_ENTRIES = ROOT.parent / "minecraft" / "work" / "client_entries.json"
-FALLBACK_LIST = ROOT.parent / "minecraft" / "client" / "MODLIST.txt"
+
+
+def server_repo() -> Path:
+    """The game repo, whether this wiki is nested inside it or sitting next to it."""
+    if (ROOT.parent / "tools" / "build_mrpack.py").exists():
+        return ROOT.parent
+    return ROOT.parent / "minecraft"
+
+
+MC = server_repo()
+DEFAULT_ENTRIES = MC / "work" / "client_entries.json"
+FALLBACK_LIST = MC / "client" / "MODLIST.txt"
 DEFAULT_IGNORE = ROOT / "tools" / "coverage-ignore.txt"
 
 # Pack titles that do not match their article's H1. Add a line when a mod is

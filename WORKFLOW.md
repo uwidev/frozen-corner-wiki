@@ -8,12 +8,13 @@ same loop is used for a normal content change and for a version cut.
 | Branch | What it is | Published |
 | --- | --- | --- |
 | `dev` | All writing and staging. Local only, never pushed. | no |
-| `main` | What players see. Pages serves `main` and `/docs`. | yes |
+| `prod` | The local branch that gets published. A publish makes it equal to `origin/prod`. | no |
+| `origin/prod` | What players see. Pages serves it and `/docs`. | yes |
 
 `dev` is local on purpose: a half-written page, a wrong fact or a broken link never reaches the site
-because nothing on `dev` is published. `main` only ever receives a merge that already built clean.
+because nothing on `dev` is published. `prod` only ever receives a merge that already built clean.
 
-**`docs/` is generated on `main` only.** Never run `python3 build.py --out docs` while on `dev`;
+**`docs/` is generated on `prod` only.** Never run `python3 build.py --out docs` while on `dev`;
 that dirties the tree with HTML that will conflict at the next merge. Preview with `--clean`, which
 writes `site/` (gitignored).
 
@@ -22,7 +23,7 @@ If `docs/` ever goes dirty on `dev`, drop the changes: `git checkout -- docs`.
 ## The everyday loop
 
 ```sh
-cd ~/in/deepwiki
+cd ~/in/minecraft/deepwiki
 git switch dev
 
 # edit or add pages under wiki/
@@ -39,18 +40,20 @@ tools/publish.sh
 ```
 
 `tools/publish.sh` refuses to publish when the tree is dirty, the build has a broken wikilink, or the
-build prints a version warning. On success it merges `dev` into `main`, rebuilds `docs/`, commits the
-site, pushes `main`, and returns you to `dev` with `main` merged back in.
+build prints a version warning. On success it merges `dev` into the local `prod`, rebuilds `docs/`,
+commits the site, pushes local `prod` to `origin/prod`, and returns you to `dev` with `prod` merged
+back in. Local `prod` and `origin/prod` are separate refs: an unpushed commit is not on the site yet,
+and `cfc status` reports how far apart they are.
 
 Manual equivalent, if the script is ever unavailable:
 
 ```sh
 python3 build.py --clean                       # gate: 0 broken, no warning
-git switch main && git merge --no-ff dev
+git switch prod && git merge --no-ff dev
 python3 build.py --out docs --clean
 git add -A docs && git -c commit.gpgsign=false commit -m "Rebuild published site"
-GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin main
-git switch dev && git merge --ff-only main
+GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod
+git switch dev && git merge --ff-only prod
 ```
 
 ## After a mod batch or a version bump
@@ -66,7 +69,7 @@ it directly.
 ### 2. Find what is uncovered
 
 ```sh
-cd ~/in/deepwiki
+cd ~/in/minecraft/deepwiki
 python3 tools/mod-coverage.py
 ```
 
@@ -168,9 +171,9 @@ tools/publish.sh                             # or WIKI_STRICT_COVERAGE=1 tools/p
 
 The wiki follows the server, it does not lead it.
 
-1. The server release lands on `main` and is tagged `vX.Y.Z` first.
+1. The server release lands on `prod` and is tagged `vX.Y.Z` first.
 2. On wiki `dev`, set `pack` in `VERSIONS` to the new number. Update `minecraft` or `neoforge` too if
-   the release changed them. The values must equal the server's `main`, never the branch checked out
+   the release changed them. The values must equal the server's `prod`, never the branch checked out
    there.
 3. Run the mod-batch pass if the release added or removed mods.
 4. Publish, then tag the wiki `vX.Y.Z` as well, so the published site can be matched to the release.
@@ -178,7 +181,7 @@ The wiki follows the server, it does not lead it.
 Never bump a version because a page or a jar changed. The number moves when the user names it.
 
 The badge is the production server's version, not the branch checked out anywhere. While production
-runs a hotfix ahead of the server repo's `main`, `VERSIONS` is legitimately ahead too and the build
+runs a hotfix ahead of the server repo's `prod`, `VERSIONS` is legitimately ahead too and the build
 warns; acknowledge that at publish rather than dragging the number back.
 
 ## Gates, and what each one catches
@@ -186,7 +189,7 @@ warns; acknowledge that at publish rather than dragging the number back.
 | Gate | Catches |
 | --- | --- |
 | `build.py --clean` reports `0 broken` | A `[[Wikilink]]` to a page that does not exist, or one that was renamed |
-| `build.py` prints no `warning:` | `VERSIONS` disagreeing with the server's `main` (or acknowledged, see below) |
+| `build.py` prints no `warning:` | `VERSIONS` disagreeing with the server's `prod` (or acknowledged, see below) |
 | `tools/mod-coverage.py --strict` | A mod nobody has decided about |
 | `tools/check-links.py` | A dead external URL |
 | `git status` clean before publish | Forgetting to commit the page you just wrote |
@@ -198,16 +201,16 @@ warns; acknowledge that at publish rather than dragging the number back.
 - **`Bad owner or permissions` on push**: prefix network commands with
   `GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config'`.
 - **A new page 404s on the live site right after a push**: Pages takes a minute or two. Confirm the
-  file is in `origin/main` with `git ls-tree -r --name-only origin/main | grep docs/mods/`, then wait.
-- **A version warning at publish**: `VERSIONS` says one thing, the server's `main` says another. Fix
+  file is in `origin/prod` with `git ls-tree -r --name-only origin/prod | grep docs/mods/`, then wait.
+- **A version warning at publish**: `VERSIONS` says one thing, the server's `prod` says another. Fix
   `VERSIONS` when the wiki is stale. When production is deliberately ahead (a hotfix applied to the
-  panel while the server repo's `main` still sits on the previous line), the badge tracks production,
+  panel while the server repo's `prod` still sits on the previous line), the badge tracks production,
   the warning is expected, and `WIKI_ALLOW_VERSION_DRIFT=1 tools/publish.sh` acknowledges it. That
   flag is for a known, named gap, never for "the number looked wrong".
 - **A link returns 403 to the checker but works in a browser**: the checker already falls back to
   curl. If a host blocks both, replace the link with one that serves.
 - **`docs/` conflicts at merge**: it should not happen, because `dev` never commits `docs/`. If it
-  does, take `main`'s version: `git checkout --ours docs && git add -A docs`.
+  does, take `prod`'s version: `git checkout --ours docs && git add -A docs`.
 
 ## Files
 
@@ -216,7 +219,7 @@ warns; acknowledge that at publish rather than dragging the number back.
 | `wiki/` | The markdown sources, one page per file |
 | `wiki/mods/` | Per-mod articles, filename equals the mod slug |
 | `build.py` | The generator: markdown to `site/` or `docs/`, plus the checks |
-| `docs/` | The published tree, generated on `main` only |
+| `docs/` | The published tree, generated on `prod` only |
 | `site/` | Local preview, gitignored |
 | `VERSIONS` | Pinned game, loader and pack versions |
 | `tools/mod-facts.py` | Jar fact dumper |
