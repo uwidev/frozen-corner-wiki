@@ -66,3 +66,4 @@ missing inventory button are this server's settings, not the mod's defaults.
 
 - The map situation: [[The Map]]
 - Travelling in the cold: [[Cold]] and [[Heat and Warmth]]
+- Packing and planning an actual trip: [[Expeditions]]

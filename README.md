@@ -57,7 +57,7 @@ describe the same thing.
 | --- | --- |
 | `/` | Home. `mods.md` is the mods reference and leads the Mods group |
 | `playing/` | First day, the six habits, survival recipes |
-| `guides/` | Starting points into combat, fishing, and farming and cooking |
+| `guides/` | Starting points into combat, fishing, farming and cooking, and expeditions |
 | `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, the world, hazards, the map |
 | `mods/` | One article per user-facing mod that needs explaining: the winter mods, Youkai's Feasts, Mowzie's Mobs, Lootr, Bountiful, the Touhou mods, Wilder Nature, Comforts, Immersive Melodies |
 | `reference/` | Server settings, commands, fair play |
@@ -140,7 +140,7 @@ If the server changes, those files change first. Then rebuild this wiki.
 | Path | What it is |
 | --- | --- |
 | `build.py` | The generator |
-| `wiki/` | All content, 39 pages |
+| `wiki/` | All content, 40 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |

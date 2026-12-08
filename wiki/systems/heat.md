@@ -47,45 +47,15 @@ a roof that survives snow piling on it.
 
 ## Travelling warm
 
-Heat does not travel with you. Carrying a fire is not practical, so a trip is planned around the cold
-rather than walked through it.
+Heat does not travel with you. What travels is wool, hot food eaten before you leave, and a campfire
+you can place. The trip checklist, the kit by trip length and the bail rules are in [[Expeditions]].
 
-| Before you leave | Why |
-| --- | --- |
-| Four armour pieces | Stops frost damage completely, whatever the material |
-| A wool set, or two pieces | Two pieces add a step of warmth, a full set two |
-| A full canteen | Hand drinking costs heat; a canteen does not |
-| Hot food eaten, not carried | Warmth from hot dishes carries with you |
-| A bed or a sleeping bag, for a long trip | Sleeping skips the dangerous hours |
-| A waystone route planned | The walk home is the expensive part |
-
-On the way:
+Three rules of thumb:
 
 - **Eat hot food before you go**, not when you get cold. The warmth is carried, and the window
   matters.
-- **Watch the tier change at dusk.** A chilly biome becomes freezing at night. If you are still
-  walking when the sun sets, you are suddenly in the tier that hurts.
-- **Caves below y 50 are milder.** If you are caught out, dig in and wait rather than pushing on.
-- **Villages are warm, inhabited, and some have a waystone.** They are the shelters of this world.
-- **Do not swim far in a freezing biome.** Water is cold, wet armour is worse, and the slow makes the
-  swim longer.
-- **A frozen lake is not a road.** Walking on ice at night in a freezing biome is how people die a few
-  hundred blocks from home.
-
-Two traps catch people on the road:
-
-1. **Hand drinking while travelling.** Crouching at a lake to drink drops a step of body heat for a
-   minute. In a chilly biome it is a shrug; at night in a freezing one it can be the last mistake of
-   the trip. Carry a canteen and fill it at every water source you pass. See [[Thirst]].
-2. **Running the cold timer while lost.** 45 seconds of freezing starts frostbite. If you do not know
-   where you are going, stop, make heat, and reorient. Walking on hope is how the timer runs out.
-
-Getting back:
-
-- A waystone is the only fast way home, and it only works if you have touched it before. See
-  [[Travel]].
-- `/home` and `/back` do not exist for players.
-- A death leaves a grave, so the items are not lost, but the walk is still yours to make.
+- **Caves below y 50 are milder.** Digging in is a legitimate shelter.
+- **Villages are warm, inhabited, and some have a waystone.** They are the refuges of this world.
 
 ## Read more upstream
 

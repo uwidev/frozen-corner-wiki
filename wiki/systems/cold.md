@@ -37,6 +37,10 @@ need warmth: a heat source nearby or wool clothing. See [[Heat and Warmth]].
 Freezing is the only tier that hurts. You get **45 seconds** in it before frostbite starts draining
 health, which is enough time to run for shelter, light a fire or dig into a cave.
 
+While you are freezing, **natural regeneration is suppressed**, so the damage accumulates rather than
+being healed between hits. Food does not outheal frostbite. Getting warm restores regeneration, which
+is why the answer is heat or armour rather than eating more.
+
 New players and respawns get **3 minutes of climate clemency**, during which none of this applies.
 Use it to get a base started.
 

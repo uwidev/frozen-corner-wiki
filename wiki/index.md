@@ -16,6 +16,7 @@ long one.
 | The six things that keep you alive | [[Six Habits]] |
 | Understand the cold before it kills you | [[Cold]] |
 | Know what death costs | [[Death]] |
+| Plan a trip that comes back | [[Expeditions]] |
 | Move around the world | [[Travel]] |
 | Get into a mod's systems | [[Guides]] |
 | Know which mods this wiki actually explains | [[Mods Reference]] |

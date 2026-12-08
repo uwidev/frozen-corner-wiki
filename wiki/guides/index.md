@@ -12,11 +12,13 @@ rest is the fun part.
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
 | [[Fishing]] | Aquaculture's rods, hooks, fish and the neptunium tree | Cut a hole in the ice |
 | [[Farming and Cooking]] | Food diversity, cooking stations and what the buffs do | Start a few crops from a village |
+| [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
 
 ## Everything else to try
 
 Those three have the most moving parts. Other directions worth an evening:
 
+- **Plan a long trip properly.** Kit, route and the bail rule that gets you home: [[Expeditions]].
 - **Fight a boss.** Four of them, each in its own structure, each with a drop worth carrying. Start
   with [[Mowzie's Mobs]].
 - **Cook the long way.** Tea, sushi, sake and a steamer tower. See [[Youkai's Feasts]].
