@@ -5,8 +5,8 @@
 Set the client up once by following [[Client Setup]]. After that, launching the game keeps the pack
 in sync.
 
-1. Do not add or remove mods. The pack is a matched set, and a missing mod looks like missing blocks
-   or a failed connection rather than a clear error.
+1. Do not change the pack's mod set. Your own client-side mods, resource packs and shaders are fine;
+   [[Client Setup]] explains where the line is.
 2. Voice chat is the one optional mod. Everything else is required.
 3. Connect to the address staff gave you.
 
