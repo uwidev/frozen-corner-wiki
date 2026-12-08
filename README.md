@@ -155,7 +155,7 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/mod-coverage.py` | Reports which pack mods have an article, a mention, or neither |
 | `tools/coverage-ignore.txt` | Mods that need no wiki mention, with the reason |
 | `tools/check-links.py` | HTTP-checks every external link |
-| `tools/publish.sh` | Gated merge to `main`, docs rebuild, push |
+| `tools/publish.sh` | Gated merge to `prod`, docs rebuild, push |
 | `tools/templates/mod-article.md` | The article skeleton |
 | `wiki/` | All content, 40 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
