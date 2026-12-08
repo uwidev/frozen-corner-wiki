@@ -1,8 +1,8 @@
 # Mods Reference
 
-Where the documentation for this server's 95 mods actually lives, and which pages here are authoritative instead.
+Where the documentation for this server's 97 mods actually lives, and which pages here are authoritative instead.
 
-This server runs about 95 mods. Almost all of them are someone else's work with someone else's
+This server runs about 97 mods. Almost all of them are someone else's work with someone else's
 documentation, and there is no reason to rewrite good documentation.
 
 **The rule this wiki follows:** if a mod has proper upstream docs, this wiki links to them and only
@@ -59,6 +59,7 @@ player-facing explanation lives here.
 | Immersive Melodies | Wiki covers config and custom songs only, not instruments | [[Looks and Comfort]] |
 | Terralith | Official wiki exists but sits behind a bot check; the reliable link is the [Modrinth page](https://modrinth.com/mod/terralith) | [[The World]] |
 | Nature's Compass | Thin, but enough: right-click for the biome list, shift-right-click resets | [[Travel]] |
+| Right Click Harvest | Modrinth blurb only, no wiki; the rule is ours | [[Survival Recipes]] |
 
 ## No documentation worth linking
 
