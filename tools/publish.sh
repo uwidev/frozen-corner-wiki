@@ -49,7 +49,7 @@ git merge-base --is-ancestor main dev || die "main has commits dev does not; mer
 
 printf '== merging dev into main\n'
 git switch main
-git merge --no-ff dev -m "Publish wiki from dev"
+git -c commit.gpgsign=false merge --no-ff dev -m "Publish wiki from dev"
 
 printf '== rebuilding docs/\n'
 build=$(python3 build.py --out docs --clean 2>&1) || die "docs build failed (now on main)"
