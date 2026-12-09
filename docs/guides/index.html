@@ -16,35 +16,38 @@
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
     </div>
-    <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+    <div class="nav-scroll">
+      <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
 <a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
 <a class="" href="../client-setup.html">Client Setup</a>
 </div>
 <div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="../playing/first-day.html">Your First Day</a>
 <a class="" href="../playing/six-habits.html">Six Habits</a>
 <a class="" href="../playing/recipes.html">Survival Recipes</a>
-<a class="" href="../playing/first-day.html">Your First Day</a>
 </div>
 <div class="nav-group"><div class="gtitle">Guides</div>
 <a class="current" href="../guides/index.html">Guides</a>
+<a class="" href="../guides/farming.html">Farming</a>
+<a class="" href="../guides/cooking.html">Cooking</a>
+<a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/food.html">Farming and Cooking</a>
-<a class="" href="../guides/fishing.html">Fishing</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="../systems/index.html">Survival Mechanics</a>
 <a class="" href="../systems/cold.html">Cold</a>
+<a class="" href="../systems/heat.html">Heat and Warmth</a>
+<a class="" href="../systems/thirst.html">Thirst</a>
+<a class="" href="../systems/food.html">Food</a>
+<a class="" href="../systems/stamina.html">Stamina</a>
 <a class="" href="../systems/combat.html">Combat</a>
 <a class="" href="../systems/death.html">Death</a>
-<a class="" href="../systems/food.html">Food</a>
 <a class="" href="../systems/hazards.html">Hazards</a>
-<a class="" href="../systems/heat.html">Heat and Warmth</a>
 <a class="" href="../systems/inventory.html">Inventory</a>
-<a class="" href="../systems/stamina.html">Stamina</a>
+<a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
-<a class="" href="../systems/thirst.html">Thirst</a>
-<a class="" href="../systems/travel.html">Travel</a>
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
@@ -64,19 +67,24 @@
 <a class="" href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
 </div>
 <div class="nav-group"><div class="gtitle">Reference</div>
-<a class="" href="../reference/changelog.html">Changelog</a>
+<a class="" href="../reference/settings.html">Server Settings</a>
+<a class="" href="../reference/custom-layer.html">The Custom Layer</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
-<a class="" href="../reference/settings.html">Server Settings</a>
+<a class="" href="../reference/changelog.html">Changelog</a>
 </div>
 <div class="nav-group"><div class="gtitle">Optional</div>
 <a class="" href="../optional/looks.html">Looks and Comfort</a>
 <a class="" href="../optional/voice.html">Voice Chat</a>
 </div></nav>
-    <div class="nav-footer">
-      <button onclick="toggleTheme()">Theme</button>
-      <a class="chip" href="../graph.html">Graph</a>
-      <a class="chip" href="../all.html">All pages</a>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="pinned"><div class="gtitle">Pinned</div><a class="" href="../reference/changelog.html">Changelog</a></div>
+      <div class="nav-footer">
+        <button onclick="toggleTheme()">Theme</button>
+        <a class="chip" href="../graph.html">Graph</a>
+        <a class="chip" href="../all.html">All pages</a>
+      </div>
     </div>
   </aside>
   <main class="main">
@@ -98,19 +106,24 @@ rest is the fun part.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="../guides/combat.html">Combat and Gear</a></td>
-<td>Stamina, shields, axes and the boss gear worth hunting</td>
-<td>Craft a shield and practise the parry</td>
+<td><a href="../guides/farming.html">Farming</a></td>
+<td>Seeds, crops, Rich Soil and the animals worth keeping</td>
+<td>Take a village plot and replant it at home</td>
+</tr>
+<tr>
+<td><a href="../guides/cooking.html">Cooking</a></td>
+<td>The stations, a few dishes to start with, a few to work up to</td>
+<td>Light a campfire and fry an egg</td>
 </tr>
 <tr>
 <td><a href="../guides/fishing.html">Fishing</a></td>
-<td>Aquaculture's rods, hooks, fish and the neptunium tree</td>
+<td>Aquaculture's rods, hooks, fish, and the neptunium tree</td>
 <td>Cut a hole in the ice</td>
 </tr>
 <tr>
-<td><a href="../guides/food.html">Farming and Cooking</a></td>
-<td>Food diversity, cooking stations and what the buffs do</td>
-<td>Start a few crops from a village</td>
+<td><a href="../guides/combat.html">Combat and Gear</a></td>
+<td>Stamina, shields, axes and the boss gear worth hunting</td>
+<td>Craft a shield and practise the parry</td>
 </tr>
 <tr>
 <td><a href="../guides/expeditions.html">Expeditions</a></td>
@@ -119,8 +132,10 @@ rest is the fun part.</p>
 </tr>
 </tbody>
 </table>
+<p>The two food guides split the old Farming and Cooking page in half. Farming is about the field and
+the pen; Cooking is about the kitchen and the buffs. They link to each other where the halves meet.</p>
 <h2 id="everything-else-to-try">Everything else to try<a class="hlink" href="#everything-else-to-try" title="Permanent link">#</a></h2>
-<p>Those three have the most moving parts. Other directions worth an evening:</p>
+<p>Those five have the most moving parts. Other directions worth an evening:</p>
 <ul>
 <li><strong>Plan a long trip properly.</strong> Kit, route and the bail rule that gets you home: <a href="../guides/expeditions.html">Expeditions</a>.</li>
 <li><strong>Fight a boss.</strong> Four of them, each in its own structure, each with a drop worth carrying. Start
@@ -141,7 +156,7 @@ rest is the fun part.</p>
 <li><strong>A canteen.</strong> Thirst without the cold water penalty. You start with one.</li>
 <li><strong>A waystone at home.</strong> Free travel once the network exists, and the first person to activate a
   stone owns it. See <a href="../systems/travel.html">Travel</a>.</li>
-<li><strong>A cooking pot.</strong> Warm food, diversity and buffs from one block. See <a href="../guides/food.html">Farming and Cooking</a>.</li>
+<li><strong>A cooking pot.</strong> Warm food, diversity and buffs from one block. See <a href="../guides/cooking.html">Cooking</a>.</li>
 <li><strong>A place to put things.</strong> A Quark backpack or a Supplementaries sack before your bag overflows.
   See <a href="../systems/inventory.html">Inventory</a>.</li>
 </ul>
@@ -157,13 +172,14 @@ rest is the fun part.</p>
 <li><strong>Ask someone.</strong> This is a friend server. Half the good routes were found by someone else first.</li>
 </ul>
 <blockquote>
-<p>These guides are starting points, not the whole map. The system pages under <strong>Systems</strong> stay the
-authority on mechanics; if a guide drifts out of date, the system page wins.</p>
+<p>These guides are starting points, not the whole map. The system pages under
+<a href="../systems/index.html">Survival Mechanics</a> stay the authority on mechanics; if a guide drifts out of date, the system
+page wins.</p>
 </blockquote>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods.html">Mods Reference</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">guides/index.md</span>
-        <span class="chip">598 words</span>
+        <span class="chip">662 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

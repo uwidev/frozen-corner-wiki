@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Custom Layer · Cirno&#x27;s Frozen Corner</title>
+<meta name="description" content="The Custom Layer Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a small layer written on top: nine da">
+<link rel="stylesheet" href="../assets/wiki.css">
+<link rel="stylesheet" href="../assets/pygments.css">
+</head>
+<body data-base="../">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.3.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.3.0</span></div>
+    <div class="searchbox">
+      <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
+      <div class="results" id="results"></div>
+    </div>
+    <div class="nav-scroll">
+      <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+<a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
+<a class="" href="../client-setup.html">Client Setup</a>
+</div>
+<div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="../playing/first-day.html">Your First Day</a>
+<a class="" href="../playing/six-habits.html">Six Habits</a>
+<a class="" href="../playing/recipes.html">Survival Recipes</a>
+</div>
+<div class="nav-group"><div class="gtitle">Guides</div>
+<a class="" href="../guides/index.html">Guides</a>
+<a class="" href="../guides/farming.html">Farming</a>
+<a class="" href="../guides/cooking.html">Cooking</a>
+<a class="" href="../guides/fishing.html">Fishing</a>
+<a class="" href="../guides/combat.html">Combat and Gear</a>
+<a class="" href="../guides/expeditions.html">Expeditions</a>
+</div>
+<div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="../systems/index.html">Survival Mechanics</a>
+<a class="" href="../systems/cold.html">Cold</a>
+<a class="" href="../systems/heat.html">Heat and Warmth</a>
+<a class="" href="../systems/thirst.html">Thirst</a>
+<a class="" href="../systems/food.html">Food</a>
+<a class="" href="../systems/stamina.html">Stamina</a>
+<a class="" href="../systems/combat.html">Combat</a>
+<a class="" href="../systems/death.html">Death</a>
+<a class="" href="../systems/hazards.html">Hazards</a>
+<a class="" href="../systems/inventory.html">Inventory</a>
+<a class="" href="../systems/travel.html">Travel</a>
+<a class="" href="../systems/map.html">The Map</a>
+<a class="" href="../systems/world.html">The World</a>
+</div>
+<div class="nav-group"><div class="gtitle">Mods</div>
+<a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bountiful.html">Bountiful</a>
+<a class="" href="../mods/comforts.html">Comforts</a>
+<a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
+<a class="" href="../mods/festive-delight.html">Festive Delight</a>
+<a class="" href="../mods/fumo.html">Fumo</a>
+<a class="" href="../mods/immersive-melodies.html">Immersive Melodies</a>
+<a class="" href="../mods/lootr.html">Lootr</a>
+<a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
+<a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
+<a class="" href="../mods/wildex.html">Wildex Bestiary</a>
+<a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
+<a class="" href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
+</div>
+<div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="../reference/settings.html">Server Settings</a>
+<a class="current" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/commands.html">Commands</a>
+<a class="" href="../reference/fair-play.html">Fair Play</a>
+<a class="" href="../reference/changelog.html">Changelog</a>
+</div>
+<div class="nav-group"><div class="gtitle">Optional</div>
+<a class="" href="../optional/looks.html">Looks and Comfort</a>
+<a class="" href="../optional/voice.html">Voice Chat</a>
+</div></nav>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="pinned"><div class="gtitle">Pinned</div><a class="" href="../reference/changelog.html">Changelog</a></div>
+      <div class="nav-footer">
+        <button onclick="toggleTheme()">Theme</button>
+        <a class="chip" href="../graph.html">Graph</a>
+        <a class="chip" href="../all.html">All pages</a>
+      </div>
+    </div>
+  </aside>
+  <main class="main">
+    <article class="content">
+      <div class="crumbs">reference</div>
+      <h1>The Custom Layer</h1>
+      <p>Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a
+small layer written on top: nine datapacks, four server-side mods, and a set of config choices.</p>
+<p>A datapack is not a mod. It is server-side game data, so there is nothing to install on your client,
+and it changes what a mod or vanilla does underneath. When a mod's own documentation disagrees with
+this server, the datapack or the config is usually the reason. This page is the inventory, so you can
+tell which behaviour is the mod's and which is ours. The mechanical detail lives on the system pages
+and <a href="../reference/settings.html">Server Settings</a>.</p>
+<h2 id="the-datapacks">The datapacks<a class="hlink" href="#the-datapacks" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Datapack</th>
+<th>What it changes</th>
+<th>Why it exists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cozy_rules</code></td>
+<td>The gamerules, the world border and the toughness tags: biome tiers, heating and cooling blocks, hot food, and an empty <code>freeze_immune_wearables</code></td>
+<td>The stock rules would drop your inventory, let creepers grief and give leather one-piece freeze immunity</td>
+</tr>
+<tr>
+<td><code>winter_climate</code></td>
+<td>153 biome definitions set to a temperature of -1.0</td>
+<td>The winter mod's own biome modifier does not land in this pack, so this is what actually makes the world cold</td>
+</tr>
+<tr>
+<td><code>xaero_fairplay</code></td>
+<td>Applies Xaero's harmful effects to every player without a staff tag, every tick</td>
+<td>A minimap mod is on by default; this turns the HUD and cave map off for players and leaves them for staff</td>
+</tr>
+<tr>
+<td><code>frostgrave</code></td>
+<td>Death handling: keeps your hotbar and worn gear, graves the rest</td>
+<td>Vanilla drops everything, and an ordinary grave mod would too</td>
+</tr>
+<tr>
+<td><code>starter_kit</code></td>
+<td>Hands out the first-join kit through an advancement</td>
+<td>Vanilla starts you with nothing</td>
+</tr>
+<tr>
+<td><code>frozen_guide</code></td>
+<td><code>/trigger guide</code>, with a duplicate check and a one hour cooldown</td>
+<td>The field guide is a server invention, so re-issuing it is too</td>
+</tr>
+<tr>
+<td><code>quiet_stamina</code></td>
+<td>Empties the supported-items tag for Traveling and Untiring</td>
+<td>Stamina for Tweakers offers two enchantments that only discount free actions, so they were removed</td>
+</tr>
+<tr>
+<td><code>snow_drops</code></td>
+<td>A broken snow layer drops one snowball in total</td>
+<td>Vanilla drops one per layer, which is dozens from a shovel pass</td>
+</tr>
+<tr>
+<td><code>better_combat_compat</code></td>
+<td>Weapon attributes for modded weapons, chiefly the Naga Fang Dagger</td>
+<td>Third-party, not authored here, but repacked to the 1.21.1 format</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-four-server-side-mods">The four server-side mods<a class="hlink" href="#the-four-server-side-mods" title="Permanent link">#</a></h2>
+<p>Four jars are written for this world. They are server-only: nothing in the client pack depends on
+them, and no other server has them.</p>
+<table>
+<thead>
+<tr>
+<th>Mod</th>
+<th>What it does</th>
+<th>Why it exists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hand Drinking Chill</strong></td>
+<td>Drinking from a water source with an empty hand costs one body-temperature step for 60 seconds, with one action bar line</td>
+<td>Without it, a canteen has no reason to exist in a cold world</td>
+</tr>
+<tr>
+<td><strong>Second Wind</strong></td>
+<td>Replaces the Tirelessness effect with a temporary stamina recovery boost, plus a short gate that stops a burst refilling itself</td>
+<td>The stock effect broke the stamina budget</td>
+</tr>
+<tr>
+<td><strong>Cold Coverage</strong></td>
+<td>Scales freeze damage by how many armour slots are filled, and stops natural regeneration while you are freezing</td>
+<td>The stock freeze immunity is one piece of leather, which is not a gradient</td>
+</tr>
+<tr>
+<td><strong>Heat Cache</strong></td>
+<td>Reuses the heat scan result for 20 ticks per player</td>
+<td>The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS</td>
+</tr>
+</tbody>
+</table>
+<p>The full numbers for each are in the system page that owns the mechanic: <a href="../systems/thirst.html">Thirst</a> for hand
+drinking, <a href="../systems/stamina.html">Stamina</a> for Second Wind, <a href="../systems/cold.html">Cold</a> for Cold Coverage, and <a href="../systems/heat.html">Heat and Warmth</a> for Heat
+Cache. Each also has a config file in <code>server/config/</code>, so a value can move without a new mod.</p>
+<h2 id="config-changes-that-are-not-the-mod-default">Config changes that are not the mod default<a class="hlink" href="#config-changes-that-are-not-the-mod-default" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Here</th>
+<th>Stock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tough As Nails</td>
+<td>45 seconds before frostbite or heat damage, and snowfall costs no warmth</td>
+<td>Much longer damage delay, and snow costs a step</td>
+</tr>
+<tr>
+<td>Snow depth</td>
+<td>12 layers</td>
+<td>The mod's thinner default</td>
+</tr>
+<tr>
+<td>Powder snow</td>
+<td>Off</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Crops and farmland</td>
+<td>Kept under snow</td>
+<td>The mod's default breaks them</td>
+</tr>
+<tr>
+<td>Quark Simple Harvest</td>
+<td>Off</td>
+<td>On, and it would replant for free next to Right Click Harvest</td>
+</tr>
+<tr>
+<td>Waystones</td>
+<td>Costs off, inventory button off, no wild waystones, player-only stones, pets stay home</td>
+<td>Paid travel and wild stones are the defaults</td>
+</tr>
+<tr>
+<td>More Mob Griefing Options</td>
+<td>Four mobs re-allowed under the gamerule</td>
+<td>The mod enables nothing until you list mobs</td>
+</tr>
+<tr>
+<td>Locator Bar</td>
+<td>Reworked style, Y offset 0</td>
+<td>The mod's default style and offset</td>
+</tr>
+<tr>
+<td>Simple Fog Control</td>
+<td>Terrain fog 45 to 95 percent of view distance, rain 37 to 85</td>
+<td>Thinner stock fog</td>
+</tr>
+<tr>
+<td>ImmediatelyFast</td>
+<td>HUD batching off</td>
+<td>Batching is on, and it drew the coordinate text over Jade's tooltip</td>
+</tr>
+<tr>
+<td>Saros Essentials</td>
+<td>Every teleport command is staff-only</td>
+<td>Players usually get some of them back</td>
+</tr>
+<tr>
+<td>sdlink</td>
+<td>Access Control on, one account per Discord user</td>
+<td>Off until configured</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-is-still-stock">What is still stock<a class="hlink" href="#what-is-still-stock" title="Permanent link">#</a></h2>
+<p>The content is the mods' own: Terralith biomes, YUNG and Dungeons Arise structures, Mowzie's bosses,
+Farmer's Delight and Youkai's Feasts food, Touhou Little Maid behavior, Aquaculture fish, Wilder
+Nature animals, Quark and Supplementaries features. The Touhou Little Maid model packs in
+<code>tlm_custom_pack/</code> are third-party too, not ours.</p>
+<p>If a behaviour is not in the tables above and not on a system page, assume it is the mod's default
+and check the mod's own docs, or hover the thing in game.</p>
+<h2 id="read-more">Read more<a class="hlink" href="#read-more" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Why each change happened:</strong> <a href="../reference/changelog.html">Changelog</a></li>
+<li><strong>The player-facing summary of the whole layer:</strong> <a href="../reference/settings.html">Server Settings</a></li>
+<li><strong>The system a change belongs to:</strong> <a href="../systems/cold.html">Cold</a>, <a href="../systems/heat.html">Heat and Warmth</a>, <a href="../systems/food.html">Food</a>, <a href="../systems/stamina.html">Stamina</a>, <a href="../systems/death.html">Death</a> and <a href="../systems/thirst.html">Thirst</a></li>
+<li><strong>Which mods the wiki documents itself:</strong> <a href="../mods.html">Mods Reference</a></li>
+</ul>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
+      <div class="page-meta">
+        <span class="chip">reference/custom-layer.md</span>
+        <span class="chip">1028 words</span>
+        <span class="chip">Minecraft 1.21.1</span>
+        <a class="chip" href="../graph.html">neighbourhood</a>
+      </div>
+    </article>
+    <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#the-datapacks">The datapacks</a></li>
+<li><a href="#the-four-server-side-mods">The four server-side mods</a></li>
+<li><a href="#config-changes-that-are-not-the-mod-default">Config changes that are not the mod default</a></li>
+<li><a href="#what-is-still-stock">What is still stock</a></li>
+<li><a href="#read-more">Read more</a></li>
+</ul>
+</div>
+</nav>
+  </main>
+</div>
+<button id="menu-btn" onclick="toggleMenu()" aria-label="Navigation">☰</button>
+<script src="../assets/wiki.js"></script>
+
+</body>
+</html>
