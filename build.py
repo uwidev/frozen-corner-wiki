@@ -635,8 +635,17 @@ def main() -> int:
     if assets.exists():
         shutil.rmtree(assets)
     shutil.copytree(STATIC, assets)
+    # Two colour sets, one file. The site picks a theme with html[data-theme="dark"],
+    # and the prefixed dark selectors outrank the light ones without needing !important.
+    light = HtmlFormatter(style="friendly").get_style_defs(".codehilite")
+    dark = HtmlFormatter(style="native").get_style_defs('html[data-theme="dark"] .codehilite')
     (assets / "pygments.css").write_text(
-        HtmlFormatter(style="friendly").get_style_defs(".codehilite"), encoding="utf-8"
+        light
+        + "\n"
+        + dark
+        + '\nhtml[data-theme="dark"] .codehilite{background:var(--code-bg)}\n'
+        + 'html[data-theme="dark"] .codehilite .err{color:#ff7b72;border-color:#ff7b72}\n',
+        encoding="utf-8",
     )
 
     # search index
