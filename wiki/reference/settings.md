@@ -1,6 +1,8 @@
 # Server Settings
 
-How this server differs from a stock modded world, in one table.
+How this server differs from a stock modded world, in one table. Most of the rows below are
+implemented by our own datapacks and four small server mods rather than by a mod's config, so
+[[The Custom Layer]] is the inventory behind this page.
 
 | Layer | Stock modded world | This server |
 | --- | --- | --- |
@@ -61,5 +63,6 @@ not assemble your own mod list.
 
 ## Related
 
+- [[The Custom Layer]] for the datapacks and server mods behind these settings
 - [[Commands]] for what you personally can run
 - [[Fair Play]] for the social rules behind the missing protection mod

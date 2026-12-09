@@ -48,6 +48,42 @@ GROUP_LABELS = {
     "optional": "Optional",
 }
 
+# Pages offered in the sidebar's pinned pane, by key. The label is the page title,
+# so a pin never drifts from the page it points at.
+PINNED_PAGES = [
+    "reference/changelog",
+]
+
+# Curated sidebar order inside a group, by page key (path without .md).
+# Unlisted pages follow, sorted by title, so a new page never disappears.
+NAV_ORDER = {
+    "playing/first-day": 1,
+    "playing/six-habits": 2,
+    "playing/recipes": 3,
+    "guides/farming": 1,
+    "guides/cooking": 2,
+    "guides/fishing": 3,
+    "guides/combat": 4,
+    "guides/expeditions": 5,
+    "systems/cold": 1,
+    "systems/heat": 2,
+    "systems/thirst": 3,
+    "systems/food": 4,
+    "systems/stamina": 5,
+    "systems/combat": 6,
+    "systems/death": 7,
+    "systems/hazards": 8,
+    "systems/inventory": 9,
+    "systems/travel": 10,
+    "systems/map": 11,
+    "systems/world": 12,
+    "reference/settings": 1,
+    "reference/custom-layer": 2,
+    "reference/commands": 3,
+    "reference/fair-play": 4,
+    "reference/changelog": 5,
+}
+
 MD_EXTENSIONS = [
     "extra",
     "sane_lists",
@@ -304,6 +340,7 @@ def nav_html(pages: list[Page], current: Page | None) -> str:
             key=lambda p: (
                 not (p.key.endswith("index") or p.key == "mods"),
                 p.key.count("/") > 1,
+                NAV_ORDER.get(p.key, 10_000),
                 p.title.lower(),
             ),
         )
@@ -342,11 +379,16 @@ PAGE_TMPL = """<!doctype html>
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
     </div>
-    <nav class="nav">{nav}</nav>
-    <div class="nav-footer">
-      <button onclick="toggleTheme()">Theme</button>
-      <a class="chip" href="{base}graph.html">Graph</a>
-      <a class="chip" href="{base}all.html">All pages</a>
+    <div class="nav-scroll">
+      <nav class="nav">{nav}</nav>
+    </div>
+    <div class="sidebar-bottom">
+      {pins}
+      <div class="nav-footer">
+        <button onclick="toggleTheme()">Theme</button>
+        <a class="chip" href="{base}graph.html">Graph</a>
+        <a class="chip" href="{base}all.html">All pages</a>
+      </div>
     </div>
   </aside>
   <main class="main">
@@ -398,6 +440,23 @@ def brand_tag() -> str:
     if mc:
         title += f", Minecraft {mc}" + (f" / NeoForge {nf}" if nf else "")
     return f'<span class="tag" title="{esc(title)}">{esc(pack)}</span>'
+
+
+def pinned_html(pages: list[Page], current: Page | None) -> str:
+    """The persistent pane at the bottom of the sidebar."""
+    by_key = {p.key: p for p in pages}
+    links: list[str] = []
+    for key in PINNED_PAGES:
+        pin = by_key.get(key)
+        if pin is None:
+            continue
+        cls = "current" if current is not None and pin.key == current.key else ""
+        links.append(
+            f'<a class="{cls}" href="{current_rel(current)}{pin.url}">{esc(pin.title)}</a>'
+        )
+    if not links:
+        return ""
+    return '<div class="pinned"><div class="gtitle">Pinned</div>' + "".join(links) + "</div>"
 
 
 def read_versions() -> dict[str, str]:
@@ -495,6 +554,7 @@ def render_page(page: Page, pages: list[Page]) -> str:
         desc=esc(page.description or plain_text(page.raw)[:150]),
         base=base,
         nav=nav_html(pages, page),
+        pins=pinned_html(pages, page),
         crumbs=crumb,
         body=page.body,
         backlinks=bl,
@@ -521,6 +581,7 @@ def render_all_page(pages: list[Page]) -> str:
             desc="Index of every page",
             base="",
             nav=nav_html(pages, None),
+            pins=pinned_html(pages, None),
             crumbs="",
             body=body,
             backlinks="",
@@ -548,6 +609,7 @@ def render_graph_page(pages: list[Page]) -> str:
         desc="Link graph of the whole wiki",
         base="",
         nav=nav_html(pages, None),
+        pins=pinned_html(pages, None),
         crumbs="",
         body=body,
         backlinks="",

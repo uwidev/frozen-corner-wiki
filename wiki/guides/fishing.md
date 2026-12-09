@@ -58,7 +58,7 @@ what you are aiming at:
    swamp for turtles.
 5. **Chase Neptune's Bounty.** When neptunium arrives, the water stops being an obstacle.
 6. **Cook the catch.** Aquaculture Delight turns fish into meals, which feeds back into
-   [[Farming and Cooking]].
+   [[Cooking]].
 
 One more use: a maid on a fishing task only fishes with Aquaculture fish when her mainhand rod is an
 Aquaculture rod. Give her one and she stops catching vanilla cod.
@@ -73,6 +73,6 @@ Aquaculture rod. Give her one and she stops catching vanilla cod.
 
 ## Related
 
-- Cooking the catch: [[Farming and Cooking]]
+- Cooking the catch: [[Cooking]]
 - Fishing through winter: [[Survival Recipes]]
 - The water and the cold: [[Cold]] and [[Heat and Warmth]]

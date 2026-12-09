@@ -105,7 +105,9 @@ A wikilink wrapped across two lines is joined before resolution, so reflowing a 
 silently turn a link back into text.
 
 Both the header title and the sidebar come from the markdown itself. `GROUP_ORDER` and `GROUP_LABELS`
-in `build.py` control how the folders appear in the sidebar.
+in `build.py` control how the folders appear in the sidebar, and `NAV_ORDER` controls the order
+inside a group. `PINNED_PAGES` fills the pane at the bottom of the sidebar, which stays visible
+while the nav scrolls; today it holds just the Changelog.
 
 ## Versioning
 
@@ -157,7 +159,7 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/check-links.py` | HTTP-checks every external link |
 | `tools/publish.sh` | Gated merge to `prod`, docs rebuild, push |
 | `tools/templates/mod-article.md` | The article skeleton |
-| `wiki/` | All content, 40 pages |
+| `wiki/` | All content, 46 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |

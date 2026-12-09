@@ -9,14 +9,18 @@ rest is the fun part.
 
 | Guide | What it is about | A good first move |
 | --- | --- | --- |
+| [[Farming]] | Seeds, crops, Rich Soil and the animals worth keeping | Take a village plot and replant it at home |
+| [[Cooking]] | The stations, a few dishes to start with, a few to work up to | Light a campfire and fry an egg |
+| [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
-| [[Fishing]] | Aquaculture's rods, hooks, fish and the neptunium tree | Cut a hole in the ice |
-| [[Farming and Cooking]] | Food diversity, cooking stations and what the buffs do | Start a few crops from a village |
 | [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
+
+The two food guides split the old Farming and Cooking page in half. Farming is about the field and
+the pen; Cooking is about the kitchen and the buffs. They link to each other where the halves meet.
 
 ## Everything else to try
 
-Those three have the most moving parts. Other directions worth an evening:
+Those five have the most moving parts. Other directions worth an evening:
 
 - **Plan a long trip properly.** Kit, route and the bail rule that gets you home: [[Expeditions]].
 - **Fight a boss.** Four of them, each in its own structure, each with a drop worth carrying. Start
@@ -39,7 +43,7 @@ Not tied to one discipline, and cheap once you know about them.
 - **A canteen.** Thirst without the cold water penalty. You start with one.
 - **A waystone at home.** Free travel once the network exists, and the first person to activate a
   stone owns it. See [[Travel]].
-- **A cooking pot.** Warm food, diversity and buffs from one block. See [[Farming and Cooking]].
+- **A cooking pot.** Warm food, diversity and buffs from one block. See [[Cooking]].
 - **A place to put things.** A Quark backpack or a Supplementaries sack before your bag overflows.
   See [[Inventory]].
 
@@ -54,5 +58,6 @@ Not tied to one discipline, and cheap once you know about them.
 - **The in-game books.** Cirno's Field Guide for the server, Memorizable Gensokyo for maids.
 - **Ask someone.** This is a friend server. Half the good routes were found by someone else first.
 
-> These guides are starting points, not the whole map. The system pages under **Systems** stay the
-> authority on mechanics; if a guide drifts out of date, the system page wins.
+> These guides are starting points, not the whole map. The system pages under
+> [[Survival Mechanics]] stay the authority on mechanics; if a guide drifts out of date, the system
+> page wins.

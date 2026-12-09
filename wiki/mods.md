@@ -4,6 +4,9 @@ The pack runs 90 mods. Most are someone else's work with someone else's document
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version.
 
+The datapacks and the four server-side mods written for this world are a separate layer, and
+[[The Custom Layer]] is the page for those.
+
 The wiki follows one rule: if a mod has proper upstream docs, link to them and only document what this
 server changes. If the docs are thin, absent, out of date, or the mod has no player-facing explanation
 at all, write it here.
@@ -61,13 +64,13 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | --- | --- |
 | Better Combat, Shield Expansion | [[Combat]] for reach, arcs, parry windows and shields |
 | Stamina For Tweakers | [[Stamina]] for the costs and the recovery gate |
-| Spice of Life: Onion | [[Food]] and [[Farming and Cooking]] for diversity and thresholds |
-| Right Click Harvest | [[Farming and Cooking]] for the replant and the seed cost |
+| Spice of Life: Onion | [[Food]] and [[Cooking]] for diversity and thresholds |
+| Right Click Harvest | [[Farming]] for the replant and the seed cost |
 | Locator Bar, Xaero's Minimap, Xaero's World Map | [[The Map]] for what is on, what is off and why |
 | Simple Fog Control, AppleSkin, Cosmetic Armor Reworked Forked, First-person Model, LambDynamicLights, Exposure: Polaroid | [[Looks and Comfort]] for client preferences |
 | Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
 | FallingTree | [[Hazards]] for whole trees dropping at the cut |
-| Hand Drinking Chill, Second Wind, Cold Coverage | [[Server Settings]], with the rest of the authored layer |
+| Hand Drinking Chill, Second Wind, Cold Coverage, Heat Cache | [[The Custom Layer]], plus the system page each one tunes |
 | More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
 
 If one of these grows into something a player has to learn, it graduates to an article in this
@@ -124,10 +127,15 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 ## Written for this server
 
-Three small server-only mods are ours, not Modrinth content, and they have no upstream page to link:
-Hand Drinking Chill, Second Wind and Cold Coverage. They exist to make cold water cost heat, to fix the
-Tirelessness effect, and to scale freeze damage by armour pieces. The settings they read are in
-[[Server Settings]].
+Four small server-only mods are ours, not Modrinth content, and they have no upstream page to link:
+Hand Drinking Chill, Second Wind, Cold Coverage and Heat Cache. They exist to make cold water cost
+heat, to fix the Tirelessness effect, to scale freeze damage by armour pieces, and to keep the heat
+scan from eating the tick budget. The settings they read are in [[Server Settings]], and
+[[The Custom Layer]] lists them next to the datapacks.
+
+The nine datapacks are the other half of that layer, and they are not mods: no client install, no
+upstream page, just server data that changes what a mod would otherwise do. [[The Custom Layer]] is
+the full inventory.
 
 ## The in-game books
 
