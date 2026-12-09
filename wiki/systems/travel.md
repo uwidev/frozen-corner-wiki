@@ -53,8 +53,8 @@ you at the nearest one. It finds the biome, not the route.
 
 ## Boundaries
 
-The world border is **12000 blocks wide**, centred on 0 0, so 6000 blocks in each direction from
-spawn. Everything worth finding is inside it.
+The world is **12000 blocks wide**, centred on 0 0, and everything worth finding is inside it. The
+shape of it is in [[The World]].
 
 ## Read more upstream
 

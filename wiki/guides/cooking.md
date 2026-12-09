@@ -64,15 +64,11 @@ ingredient you have to grow, catch, cut or ferment, or a second station.
 
 ## How to discover more
 
-- **JEI is the index.** `R` on an item shows its recipe, `U` shows what it becomes. The Cooking Pot
-  also has its own recipe book, which lists everything it can cook.
-- **Follow the advancement tabs.** Farmer's Delight's food branch starts at a cooked meal and works
-  up, and Youkai's Feasts has a whole Gensokyo branch (Tea Master, Sushi Master, Bamboo Tower, Passed
-  Out). Reading a branch tells you what the mod expects next without spoiling the recipe.
-- **Hover the dish.** Tooltips show the effects, so you can plan a meal around a fight or a trip
-  without opening a wiki.
-- **Watch the Food Book.** It names the buffs you are missing and the next threshold, which turns
-  "eat something new" into a visible goal.
+- **JEI is the index.** `R` shows a recipe, `U` shows what it becomes, and the Cooking Pot's own
+  recipe book lists everything it can cook. The rest of the lookup path is in [[Finding Things Out]].
+- **Follow the advancement branches.** Farmer's Delight's food branch starts at a cooked meal, and
+  Youkai's Feasts has a whole Gensokyo branch (Tea Master, Sushi Master, Bamboo Tower, Passed Out). A
+  branch names the next dish without spoiling the recipe.
 - **Plant something new.** Every crop you grow shows up in JEI immediately, and one new crop usually
   unlocks three or four dishes.
 - **Eat for the trip.** A dish with a movement, damage or regeneration effect is worth more before a

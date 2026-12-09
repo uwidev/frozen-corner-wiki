@@ -47,9 +47,8 @@ Two useful consequences:
 
 - **Shovel as you go.** Snow covers holes, drops, saplings and the mouth of the cave you were about to
   use. A flat white surface is not a floor you can trust.
-- **Build a pitched roof.** A flat roof is a daily dig-out; a steep one sheds the load.
-- **Keep a shovelled path.** A covered doorway at night in a freezing biome is how people freeze to
-  death at home.
+- **Build for the snow.** Roof pitch, doorways and paths are base design, covered in
+  [[A Warm Base]].
 - **Snow melts near light.** Snow Real Magic melts layers by light, so a lit path clears itself
   somewhat. It will not keep up with a blizzard, but it helps.
 - **A snow block gives one snowball.** The server replaces the vanilla snow layer loot so a block
