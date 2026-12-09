@@ -105,7 +105,9 @@ A wikilink wrapped across two lines is joined before resolution, so reflowing a 
 silently turn a link back into text.
 
 Both the header title and the sidebar come from the markdown itself. `GROUP_ORDER` and `GROUP_LABELS`
-in `build.py` control how the folders appear in the sidebar.
+in `build.py` control how the folders appear in the sidebar, and `NAV_ORDER` controls the order
+inside a group. `PINNED_PAGES` fills the pane at the bottom of the sidebar, which stays visible
+while the nav scrolls: Changelog, Commands, Server Settings and The Custom Layer.
 
 ## Versioning
 

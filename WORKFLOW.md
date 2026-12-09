@@ -178,6 +178,10 @@ than `###`.
 - If the page belongs at a particular spot in the sidebar, add its key (the path without `.md`) to
   `NAV_ORDER` in `build.py`. Unlisted pages fall in after the ordered ones, by title, so nothing
   goes missing.
+- If players should reach it from any page, add its key to `PINNED_PAGES` in `build.py`. The pinned
+  pane sits at the bottom of the sidebar and does not scroll with the nav; it currently holds
+  Changelog, Commands, Server Settings and The Custom Layer. Keep it short: every pin takes room from
+  the nav on a short screen.
 - If the mod changes a first move, update the guide that recommends it.
 
 ### 7. Update the counts
