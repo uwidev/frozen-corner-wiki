@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.1.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.1.2</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.3.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.3.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -59,10 +59,12 @@
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
 <a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
+<a class="" href="../mods/wildex.html">Wildex Bestiary</a>
 <a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
 <a class="" href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
 </div>
 <div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="../reference/changelog.html">Changelog</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
 <a class="current" href="../reference/settings.html">Server Settings</a>
@@ -99,7 +101,7 @@
 <tr>
 <td>Rules</td>
 <td>vanilla defaults</td>
-<td>keep inventory, no mob griefing, no fire spread, no insomnia, 12000 wide border</td>
+<td>keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border</td>
 </tr>
 <tr>
 <td>Death</td>
@@ -155,8 +157,8 @@
 </tr>
 <tr>
 <td>Mob griefing</td>
-<td>Off</td>
-<td>Creepers do not take your builds, endermen do not take your walls</td>
+<td>Off, with four exceptions</td>
+<td>Creepers do not take your builds, endermen do not take your walls. Villagers, sheep, allays and piglins keep their own work</td>
 </tr>
 <tr>
 <td>Fire spread</td>
@@ -210,6 +212,18 @@
 </tr>
 </tbody>
 </table>
+<h3 id="the-four-exceptions">The four exceptions<a class="hlink" href="#the-four-exceptions" title="Permanent link">#</a></h3>
+<p><code>mobGriefing</code> is still off, so creepers, endermen, ghasts, withers, silverfish, ravagers, rabbits,
+foxes and snow golems cannot change blocks. Four mobs are exempt, because their block and item work
+is their job rather than damage:</p>
+<ul>
+<li><strong>Villagers</strong> farm again. A farmer harvests and replants a crop it can reach, any villager picks up
+  dropped food, and that pickup is what breeding needs.</li>
+<li><strong>Sheep</strong> eat grass, which is how a sheared sheep regrows wool.</li>
+<li><strong>Allays</strong> collect items, and collecting is also how they duplicate.</li>
+<li><strong>Piglins</strong> pick up gold, which is how bartering starts.</li>
+</ul>
+<p>Nothing else moved: a creeper still hurts, it just does not demolish anything.</p>
 <h2 id="what-is-deliberately-absent">What is deliberately absent<a class="hlink" href="#what-is-deliberately-absent" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>No land claims.</strong> There is no protection mod on NeoForge for this purpose. The safety net is
@@ -227,17 +241,20 @@ not assemble your own mod list.</p>
 <li><a href="../reference/commands.html">Commands</a> for what you personally can run</li>
 <li><a href="../reference/fair-play.html">Fair Play</a> for the social rules behind the missing protection mod</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../mods.html">Mods Reference</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/wildex.html">Wildex Bestiary</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/settings.md</span>
-        <span class="chip">533 words</span>
+        <span class="chip">661 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
     </article>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
-<li><a href="#the-gamerules-in-plain-terms">The gamerules, in plain terms</a></li>
+<li><a href="#the-gamerules-in-plain-terms">The gamerules, in plain terms</a><ul>
+<li><a href="#the-four-exceptions">The four exceptions</a></li>
+</ul>
+</li>
 <li><a href="#what-is-deliberately-absent">What is deliberately absent</a></li>
 <li><a href="#about-the-version">About the version</a></li>
 <li><a href="#related">Related</a></li>
