@@ -19,23 +19,11 @@ The winter changes three things about food, and each one has a workaround.
 
 ## The Cooking Pot
 
-The first real milestone is the **Cooking Pot**: five iron ingots, two bricks, a water bucket and a
-wooden shovel. Warm dishes are cooked in it, or in a Youkai's Feasts pot or kettle.
+The first real milestone is the **Cooking Pot**. Warm dishes are cooked in it, or in a Youkai's Feasts
+pot or kettle.
 
-Warm food matters for two reasons: it feeds you, and it carries body warmth while you travel.
-
-## Cheap warm dishes
-
-| Dish | Made from |
-| --- | --- |
-| Apple Cider | Two apples and sugar |
-| Bone Broth | Bones and a mushroom or glow berries |
-| Vegetable Soup | Cabbage, carrot, potato and beetroot |
-| Chicken Soup | Chicken, a carrot, cabbage and another vegetable |
-| Fish Stew | Raw fish, tomato sauce and an onion |
-
-All of these are cheap, and all of them are a food type you have not eaten yet, which is the point.
-See the diversity thresholds in [[Food]].
+Warm food matters for two reasons: it feeds you, and it carries body warmth while you travel. The
+station, the recipe and the starter dishes are in [[Cooking]].
 
 ## Farming under snow
 
@@ -43,16 +31,12 @@ See the diversity thresholds in [[Food]].
   harvest. The full behaviour is in [[Farming]].
 - A farm's water block **wants a light beside it**, or it freezes over. A torch is enough.
 - Snow covers the surface but does not kill the crop, so a snowed-in field still produces.
-- A pitched roof and a shovelled path keep the farm usable without a daily dig-out.
-- **Villagers work the fields too.** A farmer harvests and replants a crop it can reach, so a village
-  farm keeps producing without you. Any villager picks up dropped food, which is what breeding
-  needs. See [[The World]].
+- **Villagers work the fields too**, so a village farm keeps producing without you. See [[The World]].
 
 ## Getting exact recipes
 
-Every recipe in the pack is in **JEI**. Hover an item and press `U` to see what it makes, `R` to see
-how to make it. For the grids, JEI is faster and more accurate than a wiki page, because it reads the
-recipes out of the pack itself.
+Every recipe is in **JEI**: `U` on an item shows what it makes, `R` shows how to make it, and it
+reads the pack itself. The rest of the lookup path is in [[Finding Things Out]].
 
 ## Related
 

@@ -24,7 +24,8 @@ consequences:
 - The sapling, the dropped log, the path you made: all buried. Falling trees drop their whole trunk
   and canopy at the cut point, which helps, but the pile is under snow.
 
-Shovel as you go, and do not trust a flat white surface.
+Shovel as you go, and do not trust a flat white surface. How to build with it is in
+[[A Warm Base]].
 
 ## Odd but normal
 

@@ -53,20 +53,14 @@ Villages are inhabited, warm, and useful in a way vanilla villages are not:
   A farm built from bred stock is safe; a pen of animals caught with a lead is not.
 - **Animals can spawn on snow-covered ground here.** A snowy field is not empty, which is why the
   despawn rule is the one that surprises people.
-- **The useful mobs work.** A farmer harvests and replants a crop it can reach, any villager picks
-  up dropped food (that is what breeding needs), a sheared sheep that eats grass regrows its wool,
-  allays collect items and piglins pick up gold for bartering. Creepers and endermen are still
-  blocked from changing blocks. See [[Server Settings]].
+- **The useful mobs work.** Villagers farm, sheep regrow wool, allays collect and piglins barter;
+  creepers and endermen stay blocked. The rule and its four exceptions are in [[Server Settings]].
 - The Nether is hot, so it is where you go to be warm.
 
 ## Weather and snow
 
-It is always snowing. When the game says it is raining, it means snow; when it says thundering, it
-means a heavier storm. `/weather` runs, but the winter mod overrides what you actually see.
-
-Snow builds up in layers, covers paths, roofs and drops, and melts near light. The depth, the kept
-crops and the buried world are all in [[Everlasting Winter]]. Shovel your paths; a flat roof is a daily
-dig-out.
+It is always snowing. The depth, the kept crops and the buried world are in [[Everlasting Winter]],
+and how to build against it is in [[A Warm Base]].
 
 ## Read more upstream
 

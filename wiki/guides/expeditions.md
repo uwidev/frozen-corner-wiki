@@ -11,7 +11,7 @@ If you take one thing from this page, take this: **a sleeping bag changes what a
 - It sleeps you through the night **without moving your spawn point**. Your bed at home stays your
   respawn, so a bad night does not strand you at the far end of the map.
 - It **stacks to 64**, so a trip kit does not cost you a dozen slots.
-- **Auto-use is on**: right-click in the air and you place it and sleep in one action.
+- **One right-click places it and sleeps.** Auto-use is on, so a night costs one action.
 - It has no break chance here, no insomnia rule and no Well-Rested restriction, so a nap costs nothing.
 
 A day trip becomes an overnight, an overnight becomes two, and you stop racing the sunset. The details
@@ -69,27 +69,18 @@ chilly biome comfortable. Armour alone stops the damage but not the slow; wool i
 
 You cannot carry a fire, but you can carry the makings of one.
 
-- **A campfire plus flint and steel** is 8 blocks of warmth anywhere. Place it, stand in it, and the
-  slow stops. This is the single most useful item in the kit and it costs almost nothing.
-- **Heat has to reach you through open air.** A fire under a solid floor does nothing, and neither
-  does one on the other side of a wall, so when you dig in, put the fire in the space you are
-  standing in rather than under it. See [[Heat and Warmth]].
-- **Dig in.** Caves below y 50 are milder than the surface. A hole with a campfire in it is a
-  legitimate shelter, and it is why the kit carries blocks.
-- **Wool is portable warmth.** Two pieces is one step, a full set is two. It stacks with a heat source.
-- **A lantern is light, not heat.** Neither is a torch. A **soul** campfire is not heat either, even
-  though it looks like one. See [[Heat and Warmth]].
-- **Hot food is warmth you can carry.** Eat the hot dish before you leave rather than when you are
-  cold: soups, teas and the Youkai's Feasts dishes are body warmth, and it lasts. See [[Youkai's
-  Feasts]].
+- **A campfire plus flint and steel** is 8 blocks of warmth anywhere, for almost nothing. Place it in
+  the space you stand in, because heat only travels through open air. See [[Heat and Warmth]].
+- **Wool is portable warmth**, and hot food eaten before you leave is warmth on a timer. The
+  shelter version of both is in [[A Warm Base]].
+- **Digging in works.** Caves below y 50 are milder than the surface, which is why the kit carries
+  blocks.
 
 ## Water
 
-- **Fill the canteen at every water source you pass.** Drinking by hand costs a step of body heat for
-  a minute, which is survivable in a chilly biome and a real mistake at night in a freezing one. See
-  [[Thirst]].
-- **Ponds freeze over in a freezing biome**, especially at night. Fill the canteen before you climb,
-  not when you are thirsty at the top.
+- **Fill the canteen at every water source you pass.** Drinking by hand costs body heat, which is a
+  real mistake at night. See [[Thirst]].
+- **Ponds freeze over**, especially at night. Fill up before you climb, not at the top.
 
 ## On the move
 
@@ -118,8 +109,8 @@ You cannot carry a fire, but you can carry the makings of one.
 | Back at the world spawn | A respawn gives you 3 minutes of climate clemency. Use it to get indoors |
 
 Dying is cheaper than it sounds, which is exactly why it is easy to do twice: you keep your hotbar,
-your worn armour and your offhand, and the rest waits in a grave only you can open. What it costs is
-experience and durability, and a second death on the walk back costs the same again. See [[Death]].
+worn armour and offhand, and the rest waits in a grave only you can open. The bill is experience,
+durability and the walk back. See [[Death]].
 
 ## The bail rule
 

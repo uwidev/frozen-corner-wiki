@@ -25,11 +25,8 @@ If a teleport command worked for you, a mistake was made. Travel is waystones, d
 
 ## In-game books
 
-- **Cirno's Field Guide** is the short version of this wiki. You get one on first join and can get
-  another with `/trigger guide`.
-- **Memorizable Gensokyo** is the maid mod's own book, given on first join.
-- Almost every mod also has its own in-game documentation through **Patchouli**, **Jade** and **JEI**.
-  JEI alone answers most recipe questions faster than a browser can.
+`/trigger guide` gets you another **Cirno's Field Guide**, once an hour. The books themselves, and
+the rest of the lookup path, are in [[Finding Things Out]].
 
 ## Chat and voice
 

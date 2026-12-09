@@ -11,6 +11,7 @@ rest is the fun part.
 | --- | --- | --- |
 | [[Farming]] | Seeds, crops, Rich Soil and the animals worth keeping | Take a village plot and replant it at home |
 | [[Cooking]] | The stations, a few dishes to start with, a few to work up to | Light a campfire and fry an egg |
+| [[A Warm Base]] | Heat placement, roofs, paths and the rooms that matter | Put a campfire in the room you use |
 | [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
 | [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
@@ -20,7 +21,7 @@ the pen; Cooking is about the kitchen and the buffs. They link to each other whe
 
 ## Everything else to try
 
-Those five have the most moving parts. Other directions worth an evening:
+Those six have the most moving parts. Other directions worth an evening:
 
 - **Plan a long trip properly.** Kit, route and the bail rule that gets you home: [[Expeditions]].
 - **Fight a boss.** Four of them, each in its own structure, each with a drop worth carrying. Start
@@ -49,14 +50,10 @@ Not tied to one discipline, and cheap once you know about them.
 
 ## How to explore any mod
 
-- **JEI.** `R` on an item shows its recipe, `U` shows what it is used for. This is the fastest answer
-  to most questions on this server.
-- **The advancements tab.** Mods put a lot of their systems in there. Reading a branch tells you
-  what the mod expects you to do next, without a guide telling you everything.
-- **Tooltips and Jade.** Hover an item, or look at a block or mob. Effects, stats and durability are
-  usually explained where you need them.
-- **The in-game books.** Cirno's Field Guide for the server, Memorizable Gensokyo for maids.
-- **Ask someone.** This is a friend server. Half the good routes were found by someone else first.
+Every mod here is legible in game: JEI answers recipes, the advancement tabs show progression,
+tooltips and Jade explain what you are looking at, and most content mods ship a Patchouli book.
+[[Finding Things Out]] is the page for that. This wiki is for what the game cannot tell you, which
+is mostly this server's settings, its custom layer and its etiquette.
 
 > These guides are starting points, not the whole map. The system pages under
 > [[Survival Mechanics]] stay the authority on mechanics; if a guide drifts out of date, the system

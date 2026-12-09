@@ -4,6 +4,9 @@ Armour stops frost damage. Heat is what stops the frost slow and makes a place l
 healing also stops while you are freezing, so warmth is what brings it back; food cannot out-heal
 the frost.
 
+This page is the mechanic. What to build around it, and how to keep a base usable through the snow,
+is in [[A Warm Base]].
+
 ## How heat reaches you
 
 Heat does not radiate out of a block in every direction. When your temperature is worked out, the game
@@ -102,33 +105,20 @@ Soups, teas and hot dishes from Farmer's Delight and Youkai's Feasts count as bo
 eaten. They carry the warmth with you, which makes them the right thing to eat before a long walk
 rather than after.
 
-## Building a warm base
+## What travels, and what does not
 
-A base in a freezing biome wants three things: walls, a heat source in the open space you actually
-use, and a roof that survives snow piling on it.
-
-- Put the heat source where you stand, not in a decorative corner, and not under the floor. The walk
-  starts at you and open air is what carries it.
-- A stove or furnace does double duty. It is heat and it is a workstation.
-- Snow builds up in layers and covers roofs and doorways. A flat roof is a shovel job every session.
-  A pitched roof sheds it.
-- Keep a shovelled path. Snow buries terrain, holes and drops, and a covered doorway at night in a
-  freezing biome is how people freeze to death at home.
-
-## Travelling warm
-
-Heat does not travel with you. What travels is wool, hot food eaten before you leave, and a campfire
-you can place. The trip checklist, the kit by trip length and the bail rules are in [[Expeditions]].
-
-Three rules of thumb:
-
-- **Eat hot food before you go**, not when you get cold. The warmth is carried, and the window
-  matters.
-- **Caves below y 50 are milder.** Digging in is a legitimate shelter.
-- **Villages are warm, inhabited, and some have a waystone.** They are the refuges of this world.
+Heat does not travel with you. Wool does, and so does a hot dish eaten before you leave, and so does
+a campfire you can place. That is the whole portable half of the system; the kit list is in
+[[Expeditions]].
 
 ## Read more upstream
 
 **Upstream:** heat and warmth are Tough As Nails' systems, documented in its
 [wiki](https://github.com/Glitchfiend/ToughAsNails/wiki). The 8 block radius, the soul fire exception
 and the wool steps are this server's arrangement.
+
+## Related
+
+- Building around the mechanic: [[A Warm Base]]
+- The tiers and frostbite: [[Cold]]
+- Wool and hot food in context: [[Food]]
