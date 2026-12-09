@@ -3,30 +3,63 @@
 The client keeps itself in sync with the server from a pack channel. Set it up once, then launching
 the game is the whole update.
 
+There are two ways in. Pick the one that matches your situation: a fresh instance, or the instance
+you already play on. Both end at the same place.
+
 ## What you need
 
 - Prism Launcher.
 - **NeoForge 21.1.268** for **1.21.1**. Prism installs the loader when you create the instance.
 - [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest).
 
-## Set it up
+## Put the installer in the instance
 
-1. In Prism Launcher, add an instance, pick **NeoForge**, **1.21.1**, loader **21.1.268**.
-2. Put `packwiz-installer-bootstrap.jar` in the instance's `minecraft` folder.
-3. Edit the instance, open **Settings > Custom Commands**, tick **Override Global Settings**, and
+Both paths do these two things to whichever instance they use.
+
+1. Put `packwiz-installer-bootstrap.jar` in the instance's `minecraft` folder.
+2. Edit the instance, open **Settings > Custom Commands**, tick **Override Global Settings**, and
    paste this into **Pre-launch command**:
 
         "$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" -g -s client --pack-folder "$INST_MC_DIR" https://uwidev.github.io/packwiz-cirnos-frozen-corner/prod/pack.toml
 
-4. Launch. The first launch downloads the pack and starts the game.
+The command is one line. It runs before every launch, checks the pack and downloads only what
+changed.
 
-A finished install has 87 mods, three resource packs and two config files. The Mods screen and
-**Options > Resource Packs** should both show them.
+## First-time install
+
+Start here if you have never played on the server, or if you want a clean instance.
+
+1. In Prism Launcher, add an instance, pick **NeoForge**, **1.21.1**, loader **21.1.268**.
+2. Do the two steps above on that instance.
+3. Launch. The first launch downloads the pack and starts the game.
+
+## Existing install (pre-Packwiz)
+
+Start here if you already have an instance from the 1.0 or 1.1 mrpack. Keep it. Do not import the
+mrpack again: your worlds, keybinds, options and resource pack choices stay where they are.
+
+1. Do the two steps above on that instance.
+2. Look at the instance's `mods` folder before the first launch.
+   - On the 1.1.0, 1.1.1 or 1.1.2 pack the mod list is already right, so go to the next step.
+   - On 1.0.2, or if you are not sure what is in there, delete the `mods` folder. The installer
+     fills it with the exact set.
+3. Launch.
+
+The installer only manages the files the pack ships. It does not remove a jar it has never seen, so
+a leftover mod from an older pack stays, and a client with an extra server-side mod fails the
+connection without a clear error. Deleting `mods` is safe: the installer rebuilds it, and nothing
+else in the instance is touched.
+
+## What a finished client looks like
+
+87 mods, three resource packs and two config files, whether the instance was new or an old one you
+kept. The Mods screen and **Options > Resource Packs** should both show them.
 
 ## Turn the resource packs on
 
-The three packs are installed but off, so your own choices are never overwritten. In
-**Options > Resource Packs**, enable them in this order:
+The pack installs the three resource packs but never ships your `options.txt`, so your own choices
+stay. On a fresh install they start off; on an existing install whatever you had enabled stays
+enabled. In **Options > Resource Packs**, enable the missing ones in this order:
 
 1. ChristmasEmissiveShim
 2. ChristmasPack_26.3_v3.3
