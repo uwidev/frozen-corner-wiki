@@ -2,12 +2,12 @@
 # Publish the wiki: merge dev into prod, rebuild docs/, push, return to dev.
 #
 # Usage:
-#   tools/publish.sh
+#   tools/publish.sh [--allow-drift]
 #
 # Run it from the dev branch with a clean tree. It refuses to publish when the
 # build has a broken wikilink, and stops on a version warning unless
-# WIKI_ALLOW_VERSION_DRIFT=1 acknowledges that production is deliberately ahead
-# of the server repo's prod line.
+# --allow-drift (or WIKI_ALLOW_VERSION_DRIFT=1) acknowledges that the published
+# pin is deliberately ahead of the server repo's prod line.
 #
 # Set WIKI_STRICT_COVERAGE=1 to also refuse when tools/mod-coverage.py reports
 # a mod that is neither in an article, in mods.md, nor on the ignore list.
@@ -17,16 +17,48 @@ cd "$(dirname "$0")/.." || exit 1
 
 die() { printf '\npublish: %s\n' "$*" >&2; exit 1; }
 
+usage() {
+  cat <<'EOF'
+usage: tools/publish.sh [--allow-drift]
+
+Merge dev into prod, rebuild docs/, push, and return to dev.
+  --allow-drift   publish even when VERSIONS disagrees with the server repo's
+                  prod branch; expected when the pin is one step ahead before a cut
+EOF
+}
+
+ALLOW_DRIFT=${WIKI_ALLOW_VERSION_DRIFT:-0}
+DRIFT_LABEL=WIKI_ALLOW_VERSION_DRIFT=1
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --allow-drift)
+      ALLOW_DRIFT=1
+      DRIFT_LABEL=--allow-drift
+      ;;
+    -h|--help)
+      usage
+      exit 0
+      ;;
+    *)
+      printf 'publish: unknown option %s\n' "$1" >&2
+      usage >&2
+      exit 2
+      ;;
+  esac
+  shift
+done
+
 # A version warning means VERSIONS and the server repo's prod disagree. That is
-# usually drift to fix. It is expected while production runs a hotfix ahead of
-# the server's prod line, which is what WIKI_ALLOW_VERSION_DRIFT=1 acknowledges.
+# usually drift to fix. It is expected while the published pin is one step ahead
+# of the server's prod line, which is what --allow-drift acknowledges.
 version_gate() {
   if printf '%s\n' "$1" | grep -q 'warning:'; then
     printf '%s\n' "$1" | grep 'warning:' | sed 's/^/   /'
-    if [ "${WIKI_ALLOW_VERSION_DRIFT:-0}" != "1" ]; then
-      die "version warning; fix VERSIONS, or set WIKI_ALLOW_VERSION_DRIFT=1 when production is deliberately ahead of the server's prod"
+    if [ "$ALLOW_DRIFT" != "1" ]; then
+      die "version warning; fix VERSIONS, or pass --allow-drift when the pin is deliberately ahead of the server's prod"
     fi
-    printf '   acknowledged with WIKI_ALLOW_VERSION_DRIFT=1\n'
+    printf '   acknowledged with %s\n' "$DRIFT_LABEL"
   fi
 }
 
