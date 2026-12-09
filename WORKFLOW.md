@@ -203,10 +203,11 @@ warns; acknowledge that at publish rather than dragging the number back.
 - **A new page 404s on the live site right after a push**: Pages takes a minute or two. Confirm the
   file is in `origin/prod` with `git ls-tree -r --name-only origin/prod | grep docs/mods/`, then wait.
 - **A version warning at publish**: `VERSIONS` says one thing, the server's `prod` says another. Fix
-  `VERSIONS` when the wiki is stale. When production is deliberately ahead (a hotfix applied to the
-  panel while the server repo's `prod` still sits on the previous line), the badge tracks production,
-  the warning is expected, and `WIKI_ALLOW_VERSION_DRIFT=1 tools/publish.sh` acknowledges it. That
-  flag is for a known, named gap, never for "the number looked wrong".
+  `VERSIONS` when the wiki is stale. When the pin is deliberately ahead (the pre-cut pin, or a
+  hotfix applied to the panel while the server repo's `prod` still sits on the previous line), the
+  badge tracks production, the warning is expected, and `tools/publish.sh --allow-drift`
+  acknowledges it (`WIKI_ALLOW_VERSION_DRIFT=1` still works for scripts). That flag is for a known,
+  named gap, never for "the number looked wrong".
 - **A link returns 403 to the checker but works in a browser**: the checker already falls back to
   curl. If a host blocks both, replace the link with one that serves.
 - **`docs/` conflicts at merge**: it should not happen, because `dev` never commits `docs/`. If it
