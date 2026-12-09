@@ -1,6 +1,6 @@
 # Mods Reference
 
-The pack runs 87 mods. Most are someone else's work with someone else's documentation, and there is no
+The pack runs 90 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version.
 
@@ -36,6 +36,12 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Lootr | Per-player loot in every structure container | [[Lootr]] |
 | Bountiful | Village bounty boards, decrees and reputation | [[Bountiful]] |
 
+### Creatures and discovery
+
+| Mod | What it is | Read |
+| --- | --- | --- |
+| Wildex Bestiary | A discovery book that fills in as you meet creatures | [[Wildex Bestiary]] |
+
 ### Base life
 
 | Mod | What it is | Read |
@@ -62,6 +68,7 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
 | FallingTree | [[Hazards]] for whole trees dropping at the cut |
 | Hand Drinking Chill, Second Wind, Cold Coverage | [[Server Settings]], with the rest of the authored layer |
+| More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
 
 If one of these grows into something a player has to learn, it graduates to an article in this
 folder and the row above is replaced by a link.
@@ -127,6 +134,7 @@ Tirelessness effect, and to scale freeze damage by armour pieces. The settings t
 For several mods the best documentation is already installed:
 
 - **Cirno's Field Guide** is the short version of this wiki.
+- **Wildex Bestiary** is your own discovery book; entries appear once you meet the mob.
 - **Memorizable Gensokyo** is the maid mod's own guide, and the best maid reference anywhere.
 - Almost every content mod ships a Patchouli book. If you find one in a chest or get one on join, it
   is usually better than anything online.

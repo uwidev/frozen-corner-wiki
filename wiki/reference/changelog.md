@@ -1,0 +1,78 @@
+# Changelog
+
+What each release changed, newest first. The long technical record lives in the server repository's
+`CHANGELOG.md`; this page is the player's version of it.
+
+The version number tells you how big a release is. The third digit is a fix, the second is a batch
+of content, the first is a change big enough to reset habits. A version a player runs is also the
+number on the client pack and on the sidebar, so the three always agree.
+
+## 1.3.0 (2026-12-09)
+
+The bestiary release. Two new mods are required on both sides, so a 1.1.x client cannot join a
+1.3.0 server: update the pack before you connect.
+
+- **The bestiary** ([[Wildex Bestiary]]) is in. Every player gets the book on first join, and it
+  fills in as you kill, study through a spyglass or photograph a mob, modded ones included. Progress
+  is per player, and hidden entries show as silhouettes. The field guide gains a Bestiary chapter.
+- **Exact hearts.** PartialHearts is client only: your health bar shows the real fraction of a
+  heart instead of rounding, and its config menu can draw the damage into the heart texture.
+- **The useful mobs work again.** Mob griefing is still off for creepers, endermen and the rest, but
+  villagers farm and pick up food, sheared sheep regrow wool on grass, allays collect, and piglins
+  pick up gold and barter.
+- **Under the hood.** The heat scan is cached per player, so warmth behaves as before at less cost.
+  The Chipped soul lanterns and the two soul sconces now count as cooling, like a soul campfire.
+- **Carried over from 1.1.2.** Heat Cache and the soul-fire cooling tags were tagged in 1.1.2 but
+  only reached the live server with this deploy.
+
+There is no 1.2.0. The number skipped on purpose.
+
+## 1.1.2 (2026-12-08)
+
+A fix release for the cold.
+
+- Natural regeneration is suppressed while you are freezing, so the fractional freeze damage
+  actually lands instead of being healed faster than it arrives. Heat or wool stops it, and
+  Regeneration effects still heal unless that is turned off.
+- Heat Cache caches the heat scan per player. The 8 block radius and the warmth values are
+  unchanged; only the cost dropped.
+- Soul fire counts as cold again, including the soul lantern variants and sconces.
+- Right-click harvesting costs one seed of the crop again, taken from the harvest.
+
+## 1.1.1 (2026-12-07)
+
+A retune of the same systems, on the same day as 1.1.0.
+
+- The heat radius went from 5 blocks to 12, then settled at 8.
+- Freeze damage is a gradient across your armour slots instead of a pass for one leather piece: a
+  full set of four takes no freeze damage, three take a tenth, two a quarter, one a half, and none
+  takes everything. Any material counts.
+- The frostbite timer is 45 seconds of the damaging tier, with 3 minutes of grace after a join or
+  respawn.
+
+## 1.1.0 (2026-12-07)
+
+The first big batch.
+
+- Stamina became a combat budget. Sprinting, jumping, swimming, climbing and mining are free, a
+  weapon swing costs, and the bar recovers between bursts.
+- Death costs 20 percent of your experience and 10 percent of the durability left on the gear you
+  had equipped. The grave still returns everything else.
+- Frostbite starts after 45 seconds instead of 5 minutes, and modded lamps, sconces, stoves and
+  fires warm a room.
+- One chop fells a tree, breaking a snow layer gives one snowball, and a Nature's Compass can point
+  at a biome.
+- Client additions: cosmetic armour slots, a trash slot, Winter Overhaul, wind-blown snow, thicker
+  fog and softer snowfall, and a fix for the spruce saplings and ferns that rendered as missing
+  models.
+
+## 1.0.2 (2026-12-06)
+
+The first client pack and the first production world, seed 5716399187330562546. Everything before
+this page was a local test world.
+
+## Reading the rest of the wiki
+
+Pages describe the current version. When a page and this changelog disagree, the page wins for how
+things work now and this page wins for when it changed. The full difference from a stock modded
+world is on [[Server Settings]].

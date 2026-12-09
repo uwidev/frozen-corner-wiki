@@ -35,15 +35,20 @@ python3 tools/check-links.py   # only needed when a page gained an external link
 
 git add -A
 git -c commit.gpgsign=false commit -m "Explain the thing"
-
-tools/publish.sh
 ```
 
-`tools/publish.sh` refuses to publish when the tree is dirty, the build has a broken wikilink, or the
-build prints a version warning. On success it merges `dev` into the local `prod`, rebuilds `docs/`,
-commits the site, pushes local `prod` to `origin/prod`, and returns you to `dev` with `prod` merged
-back in. Local `prod` and `origin/prod` are separate refs: an unpushed commit is not on the site yet,
-and `cfc status` reports how far apart they are.
+That is the whole everyday loop: writing lands on `dev` and stays unpublished. Publishing is a
+release act, because `dev` may already describe the next batch. It happens after the cut and after
+the deploy (see "A version cut"), so the site goes live with the server it describes.
+
+A session ends with the text committed on `dev`, not with a publish. The site is allowed to lag the
+repo between releases; it is not allowed to describe features players cannot see.
+
+`tools/publish.sh` refuses a dirty tree, a broken wikilink or a version warning. On success it
+merges `dev` into the local `prod`, rebuilds `docs/`, commits the site, pushes local `prod` to
+`origin/prod`, creates the wiki tag `vX.Y.Z` when the game repo has that tag, pushes the tag, and
+returns you to `dev` with `prod` merged back in. Local `prod` and `origin/prod` are separate refs:
+an unpushed commit is not on the site yet, and `cfc status` reports how far apart they are.
 
 Manual equivalent, if the script is ever unavailable:
 
@@ -53,8 +58,28 @@ git switch prod && git merge --no-ff dev
 python3 build.py --out docs --clean
 git add -A docs && git -c commit.gpgsign=false commit -m "Rebuild published site"
 GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod
+git tag -a vX.Y.Z -m "Wiki for game version X.Y.Z"    # only when the game repo has it
+GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin vX.Y.Z
 git switch dev && git merge --ff-only prod
 ```
+
+## Corrections after a release
+
+Once `dev` carries the next batch, a normal publish would ship text about unreleased features. A
+fix or an addition for the version players are on goes on `prod` instead:
+
+```sh
+git switch prod
+# edit the page
+cfc wiki hotfix -m "docs: the heat radius is 8, not 12"
+```
+
+That builds the site, commits `wiki/` and `docs/` on `prod`, pushes, merges `prod` back into `dev`,
+and returns you to `dev`. It never moves the tag and never changes `VERSIONS`; the release stays
+pinned and the next publish carries the fix. Only `wiki/` and `static/` may change; tooling edits
+are refused and are committed separately. `--dry-run` builds and lists the files without writing.
+
+This mirrors a live server fix: production is corrected, then the repo catches up.
 
 ## After a mod batch or a version bump
 
@@ -171,18 +196,24 @@ tools/publish.sh                             # or WIKI_STRICT_COVERAGE=1 tools/p
 
 The wiki follows the server, it does not lead it.
 
-1. The server release lands on `prod` and is tagged `vX.Y.Z` first.
-2. On wiki `dev`, set `pack` in `VERSIONS` to the new number. Update `minecraft` or `neoforge` too if
-   the release changed them. The values must equal the server's `prod`, never the branch checked out
-   there.
+1. The server release is cut first: `prod` moves and `vX.Y.Z` is tagged in the game repo.
+2. On wiki `dev`, set `pack` in `VERSIONS` to the new number, with `cfc bump X.Y.Z` or by hand.
+   Update `minecraft` or `neoforge` too if the release changed them. The values must equal the
+   server's `prod`, never the branch checked out there.
 3. Run the mod-batch pass if the release added or removed mods.
-4. Publish, then tag the wiki `vX.Y.Z` as well, so the published site can be matched to the release.
+4. The server is deployed. Then publish: `cfc wiki publish` merges `dev` into `prod`, rebuilds
+   `docs/`, pushes, and creates and pushes the tag `vX.Y.Z` on the published commit. The tag names
+   the text players can read for that release.
+
+Publishing after the cut means the pin and the server's `prod` already agree, so no drift flag is
+needed. Publishing after the deploy means the site never advertises a version the server is not
+running.
 
 Never bump a version because a page or a jar changed. The number moves when the user names it.
 
 The badge is the production server's version, not the branch checked out anywhere. While production
-runs a hotfix ahead of the server repo's `prod`, `VERSIONS` is legitimately ahead too and the build
-warns; acknowledge that at publish rather than dragging the number back.
+runs a fix ahead of the server repo's `prod`, `VERSIONS` is legitimately ahead too and the build
+warns; acknowledge that at publish (`--allow-drift`) rather than dragging the number back.
 
 ## Gates, and what each one catches
 
@@ -203,10 +234,10 @@ warns; acknowledge that at publish rather than dragging the number back.
 - **A new page 404s on the live site right after a push**: Pages takes a minute or two. Confirm the
   file is in `origin/prod` with `git ls-tree -r --name-only origin/prod | grep docs/mods/`, then wait.
 - **A version warning at publish**: `VERSIONS` says one thing, the server's `prod` says another. Fix
-  `VERSIONS` when the wiki is stale. When production is deliberately ahead (a hotfix applied to the
-  panel while the server repo's `prod` still sits on the previous line), the badge tracks production,
-  the warning is expected, and `WIKI_ALLOW_VERSION_DRIFT=1 tools/publish.sh` acknowledges it. That
-  flag is for a known, named gap, never for "the number looked wrong".
+  `VERSIONS` when the wiki is stale. The expected case is production running a fix ahead of the
+  server repo's `prod`: the badge tracks production, the warning is real, and
+  `tools/publish.sh --allow-drift` acknowledges it (`WIKI_ALLOW_VERSION_DRIFT=1` still works for
+  scripts). That flag is for a known, named gap, never for "the number looked wrong".
 - **A link returns 403 to the checker but works in a browser**: the checker already falls back to
   curl. If a host blocks both, replace the link with one that serves.
 - **`docs/` conflicts at merge**: it should not happen, because `dev` never commits `docs/`. If it
@@ -226,5 +257,5 @@ warns; acknowledge that at publish rather than dragging the number back.
 | `tools/mod-coverage.py` | Pack versus wiki coverage report |
 | `tools/coverage-ignore.txt` | Mods that need no mention, with the reason |
 | `tools/check-links.py` | External link check |
-| `tools/publish.sh` | The gated publish |
+| `tools/publish.sh` | The gated publish and tag; `cfc wiki hotfix` is the post-release path |
 | `tools/templates/mod-article.md` | Article skeleton |

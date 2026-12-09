@@ -48,6 +48,9 @@ See the diversity thresholds in [[Food]].
 - A farm's water block **wants a light beside it**, or it freezes over. A torch is enough.
 - Snow covers the surface but does not kill the crop, so a snowed-in field still produces.
 - A pitched roof and a shovelled path keep the farm usable without a daily dig-out.
+- **Villagers work the fields too.** A farmer harvests and replants a crop it can reach, so a village
+  farm keeps producing without you. Any villager picks up dropped food, which is what breeding
+  needs. See [[The World]].
 
 ## Getting exact recipes
 

@@ -53,6 +53,10 @@ Villages are inhabited, warm, and useful in a way vanilla villages are not:
   A farm built from bred stock is safe; a pen of animals caught with a lead is not.
 - **Animals can spawn on snow-covered ground here.** A snowy field is not empty, which is why the
   despawn rule is the one that surprises people.
+- **The useful mobs work.** A farmer harvests and replants a crop it can reach, any villager picks
+  up dropped food (that is what breeding needs), a sheared sheep that eats grass regrows its wool,
+  allays collect items and piglins pick up gold for bartering. Creepers and endermen are still
+  blocked from changing blocks. See [[Server Settings]].
 - The Nether is hot, so it is where you go to be warm.
 
 ## Weather and snow
