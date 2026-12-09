@@ -5,7 +5,7 @@ How this server differs from a stock modded world, in one table.
 | Layer | Stock modded world | This server |
 | --- | --- | --- |
 | Climate | the winter mod's own defaults | permanent winter, generated biome temperatures, 12 layer snow depth |
-| Rules | vanilla defaults | keep inventory, no mob griefing, no fire spread, no insomnia, 12000 wide border |
+| Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border |
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
 | Travel | open teleport commands | waystones only, teleport commands are staff only |
 | Maps | full minimap and cave map | minimap and cave view disabled, direction from the Locator Bar |
@@ -19,7 +19,7 @@ How this server differs from a stock modded world, in one table.
 | Setting | Value | What it means for you |
 | --- | --- | --- |
 | Keep inventory | On | You do not drop everything on death |
-| Mob griefing | Off | Creepers do not take your builds, endermen do not take your walls |
+| Mob griefing | Off, with four exceptions | Creepers do not take your builds, endermen do not take your walls. Villagers, sheep, allays and piglins keep their own work |
 | Fire spread | Off | A campfire or a stray lava flow will not burn the forest |
 | Insomnia | Off | No phantoms |
 | Natural regeneration | On, except while freezing | Food is your healing, but not while the frost is on you |
@@ -30,6 +30,20 @@ How this server differs from a stock modded world, in one table.
 | Difficulty | Normal | Starvation stops at half a heart |
 | PvP | On | Behave accordingly |
 | View distance | 8 chunks | Modest, for smoothness |
+
+### The four exceptions
+
+`mobGriefing` is still off, so creepers, endermen, ghasts, withers, silverfish, ravagers, rabbits,
+foxes and snow golems cannot change blocks. Four mobs are exempt, because their block and item work
+is their job rather than damage:
+
+- **Villagers** farm again. A farmer harvests and replants a crop it can reach, any villager picks up
+  dropped food, and that pickup is what breeding needs.
+- **Sheep** eat grass, which is how a sheared sheep regrows wool.
+- **Allays** collect items, and collecting is also how they duplicate.
+- **Piglins** pick up gold, which is how bartering starts.
+
+Nothing else moved: a creeper still hurts, it just does not demolish anything.
 
 ## What is deliberately absent
 

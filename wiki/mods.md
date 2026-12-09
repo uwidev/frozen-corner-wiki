@@ -1,6 +1,6 @@
 # Mods Reference
 
-The pack runs 87 mods. Most are someone else's work with someone else's documentation, and there is no
+The pack runs 88 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version.
 
@@ -62,6 +62,7 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
 | FallingTree | [[Hazards]] for whole trees dropping at the cut |
 | Hand Drinking Chill, Second Wind, Cold Coverage | [[Server Settings]], with the rest of the authored layer |
+| More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
 
 If one of these grows into something a player has to learn, it graduates to an article in this
 folder and the row above is replaced by a link.
