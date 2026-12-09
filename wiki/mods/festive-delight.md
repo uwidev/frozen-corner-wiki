@@ -31,7 +31,7 @@ snowy slopes. A minute of Hot Heart lets you walk a powder field instead of sink
 the way to a peak or a Frostmaw.
 
 Everything else is food and building. The food is good, varied and cheap, which means it earns its
-place in the [[Farming and Cooking]] rotation and counts toward food diversity.
+place in the [[Cooking]] rotation and counts toward food diversity.
 
 ## How it fits
 
@@ -49,6 +49,6 @@ describes the Christmas food and the cinnamon bush; the recipes above are read f
 
 ## Related
 
-- The cooking system it plugs into: [[Farming and Cooking]] and [[Food]]
+- The cooking system it plugs into: [[Cooking]] and [[Food]]
 - Gingerbread buildings and sleds: [[Snowy Spirit]]
 - Why powder snow is worth a potion: [[Hazards]]

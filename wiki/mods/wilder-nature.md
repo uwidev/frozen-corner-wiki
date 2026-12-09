@@ -75,4 +75,4 @@ covers the animals and the contracts. The taming list above is condensed from it
 
 - The other board: [[Bountiful]]
 - Which animals stay and which despawn: [[The World]]
-- Cooking the hunt: [[Farming and Cooking]]
+- Cooking the hunt: [[Cooking]]

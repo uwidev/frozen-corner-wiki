@@ -2,7 +2,7 @@
 
 The Gensokyo kitchen. It is the deepest food mod in the pack: crops to forage, four cooking stations,
 sushi made a step at a time, tea with real effects and sake that gets you drunk. If you liked
-[[Farming and Cooking]], this is the long version of it.
+[[Cooking]], this is the long version of it.
 
 It is a subset of the larger Youkais' Homecoming mod, cut down to the food. **Farmer's Delight is
 required**, and its cooking pot is still the basic station; this mod adds the ones above it.
@@ -106,7 +106,7 @@ the dishes that name them.
 ## How it fits here
 
 - **Farmer's Delight** provides the cooking pot, the knife and the cutting board; this mod's stations
-  sit above it and its dishes stack with Farmer's Delight meals in [[Farming and Cooking]].
+  sit above it and its dishes stack with Farmer's Delight meals in [[Cooking]].
 - **Spice of Life Onion** counts each distinct dish, and this mod has 140-plus of them. It is the
   single biggest source of food diversity in the pack.
 - **Tough As Nails** gets the hot dishes from the server's heat tag: miso soup, mapo tofu, lion's head,
@@ -123,5 +123,5 @@ The station mechanics and the effect list above were read from the mod's code an
 
 - The food model it feeds: [[Food]]
 - Warm food and the heat tag: [[Heat and Warmth]]
-- Cooking as a direction: [[Farming and Cooking]]
+- Cooking as a direction: [[Cooking]]
 - Fishing the rivers it uses: [[Fishing]]

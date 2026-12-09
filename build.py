@@ -48,6 +48,36 @@ GROUP_LABELS = {
     "optional": "Optional",
 }
 
+# Curated sidebar order inside a group, by page key (path without .md).
+# Unlisted pages follow, sorted by title, so a new page never disappears.
+NAV_ORDER = {
+    "playing/first-day": 1,
+    "playing/six-habits": 2,
+    "playing/recipes": 3,
+    "guides/farming": 1,
+    "guides/cooking": 2,
+    "guides/fishing": 3,
+    "guides/combat": 4,
+    "guides/expeditions": 5,
+    "systems/cold": 1,
+    "systems/heat": 2,
+    "systems/thirst": 3,
+    "systems/food": 4,
+    "systems/stamina": 5,
+    "systems/combat": 6,
+    "systems/death": 7,
+    "systems/hazards": 8,
+    "systems/inventory": 9,
+    "systems/travel": 10,
+    "systems/map": 11,
+    "systems/world": 12,
+    "reference/settings": 1,
+    "reference/custom-layer": 2,
+    "reference/commands": 3,
+    "reference/fair-play": 4,
+    "reference/changelog": 5,
+}
+
 MD_EXTENSIONS = [
     "extra",
     "sane_lists",
@@ -304,6 +334,7 @@ def nav_html(pages: list[Page], current: Page | None) -> str:
             key=lambda p: (
                 not (p.key.endswith("index") or p.key == "mods"),
                 p.key.count("/") > 1,
+                NAV_ORDER.get(p.key, 10_000),
                 p.title.lower(),
             ),
         )

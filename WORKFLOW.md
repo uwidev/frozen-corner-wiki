@@ -175,6 +175,9 @@ than `###`.
 - Add a row to the right section of `wiki/mods.md`.
 - Add inbound links where a player would arrive: `wiki/index.md`, `wiki/guides/index.md`, and the
   system page the mod touches (a "see [[X]]" line is enough; do not copy the catalog).
+- If the page belongs at a particular spot in the sidebar, add its key (the path without `.md`) to
+  `NAV_ORDER` in `build.py`. Unlisted pages fall in after the ordered ones, by title, so nothing
+  goes missing.
 - If the mod changes a first move, update the guide that recommends it.
 
 ### 7. Update the counts

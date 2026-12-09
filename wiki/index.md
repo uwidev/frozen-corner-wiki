@@ -8,20 +8,31 @@ This wiki is for players. It covers the systems you will actually touch and what
 well here. The in-game **Cirno's Field Guide** is the short version of the same thing; this is the
 long one.
 
-## Start here
+## Read these first
 
-| If you want to | Read |
-| --- | --- |
-| Set the client up | [[Client Setup]] |
-| Join and survive the first hour | [[Your First Day]] |
-| The six things that keep you alive | [[Six Habits]] |
-| Understand the cold before it kills you | [[Cold]] |
-| Know what death costs | [[Death]] |
-| Plan a trip that comes back | [[Expeditions]] |
-| Move around the world | [[Travel]] |
-| Get into a mod's systems | [[Guides]] |
-| Know which mods this wiki actually explains | [[Mods Reference]] |
-| See what changed in each release | [[Changelog]] |
+Five pages, in order, will get you from a fresh install to a working base.
+
+1. **[[Client Setup]]** so the pack and the voice chat work.
+2. **[[Your First Day]]** for the starter kit, the first night and the first grave.
+3. **[[Six Habits]]** for the six things that keep you alive here.
+4. **[[Cold]]** before the first long walk, because the cold is the one system that kills.
+5. **[[Farming]]** or **[[Cooking]]** when you want a base rather than a camp.
+
+After that, read what the situation asks for. Nothing here is a checklist.
+
+## How this wiki is arranged
+
+| Section | What it is for | Start at |
+| --- | --- | --- |
+| Start here | Setup and orientation | [[Client Setup]] |
+| Playing | Your first hours: kit, habits, food and shelter | [[Your First Day]] |
+| Survival Mechanics | One page per mechanic, with the numbers | [[Survival Mechanics]] |
+| Guides | What to try next, and the first moves of each system | [[Guides]] |
+| Mods | The pack, per mod, and which docs to trust | [[Mods Reference]] |
+| Reference | Rules, commands, changes between versions, and what is custom | [[Server Settings]] |
+
+The split that matters: **guides** say what to try, **system pages** say how it works, and
+**reference** settles the rules. Where a guide and a system page disagree, the system page wins.
 
 ## What is different here
 
@@ -38,12 +49,15 @@ Five things will surprise a vanilla player. Everything else follows from these.
 5. **There is no `/home`, and the minimap is off.** Travel is waystones, and direction comes from
    the bar at the top of your screen. Both are deliberate.
 
-The full comparison with a stock modded world is in [[Server Settings]].
+One more thing about the docs: the mods are stock builds, but a lot of what you see was decided
+here. The gamerules, the biome temperatures, the death handling and four small server mods are our
+own layer, and [[The Custom Layer]] lists every piece of it so you can tell which behaviour is the
+mod's and which is the server's.
 
 ## What there is to do
 
 Explore Terralith terrain, YUNG's dungeons and Dungeons Arise ruins, and fight the four bosses in
-[[Mowzie's Mobs]]. Fish, farm and then cook properly with [[Youkai's Feasts]] and Farmer's Delight.
+[[Mowzie's Mobs]]. Fish, farm and then cook properly with [[Fishing]], [[Farming]] and [[Cooking]].
 Tame a [[Touhou Little Maid]], build a sled ([[Snowy Spirit]]) and take it down a hill, or dress six
 snow golems in scarves ([[Winter Overhaul]]) and let them hold the pass. Put the loot in perspective
 with [[Lootr]], take the village jobs ([[Bountiful]]), and photograph or sing about all of it with
@@ -54,8 +68,9 @@ There is no economy and no grind meta, on purpose.
 ## This wiki and external wikis
 
 Most of the mods here are someone else's work with someone else's documentation. Where that
-documentation is good, this wiki links to it rather than repeating it: see [[Mods Reference]]. What you will find written out in full here is the part that only applies to this
-server, because no external wiki can tell you about it.
+documentation is good, this wiki links to it rather than repeating it: see [[Mods Reference]]. What
+you will find written out in full here is the part that only applies to this server, because no
+external wiki can tell you about it.
 
 > Facts here were checked against the live server on 2026-12-06. Where a mod's default and this
 > server disagree, this server wins, and the difference is what these pages describe.
