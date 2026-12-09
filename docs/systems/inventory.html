@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Inventory · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Inventory Vanilla gives you 36 slots and a chest. This pack gives you a dozen containers on top of that, and they are not interchangeable: some you we">
+<meta name="description" content="Inventory Vanilla gives you 36 slots. This pack adds containers that change what a slot can hold, and they are not interchangeable: some you wear, som">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
@@ -30,6 +30,7 @@
 <a class="" href="../guides/index.html">Guides</a>
 <a class="" href="../guides/farming.html">Farming</a>
 <a class="" href="../guides/cooking.html">Cooking</a>
+<a class="" href="../guides/warm-base.html">A Warm Base</a>
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
@@ -45,6 +46,7 @@
 <a class="" href="../systems/death.html">Death</a>
 <a class="" href="../systems/hazards.html">Hazards</a>
 <a class="current" href="../systems/inventory.html">Inventory</a>
+<a class="" href="../systems/storage.html">Storage</a>
 <a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
@@ -69,6 +71,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/settings.html">Server Settings</a>
 <a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
 <a class="" href="../reference/changelog.html">Changelog</a>
@@ -91,9 +94,9 @@
     <article class="content">
       <div class="crumbs">systems</div>
       <h1>Inventory</h1>
-      <p>Vanilla gives you 36 slots and a chest. This pack gives you a dozen containers on top of that, and
-they are not interchangeable: some you wear, some you place, some hold exactly one kind of thing.
-The right one depends on what is filling your bag.</p>
+      <p>Vanilla gives you 36 slots. This pack adds containers that change what a slot can hold, and they are
+not interchangeable: some you wear, some you place, some hold exactly one kind of thing. This page is
+what you carry. What lives at the base is in <a href="../systems/storage.html">Storage</a>.</p>
 <h2 id="at-a-glance">At a glance<a class="hlink" href="#at-a-glance" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -108,11 +111,6 @@ The right one depends on what is filling your bag.</p>
 <td>Quark Backpack</td>
 <td>27 slots</td>
 <td>Worn in the chest slot</td>
-</tr>
-<tr>
-<td>Supplementaries Sack</td>
-<td>9 slots</td>
-<td>Placed, or carried</td>
 </tr>
 <tr>
 <td>Supplementaries Quiver</td>
@@ -135,26 +133,6 @@ The right one depends on what is filling your bag.</p>
 <td>Inventory</td>
 </tr>
 <tr>
-<td>Aquaculture Tackle Box</td>
-<td>Fishing tackle</td>
-<td>Placed</td>
-</tr>
-<tr>
-<td>Farmer's Delight Cabinet</td>
-<td>27 slots</td>
-<td>Placed</td>
-</tr>
-<tr>
-<td>Farmer's Delight Basket</td>
-<td>27 slots</td>
-<td>Placed</td>
-</tr>
-<tr>
-<td>Ender Chest</td>
-<td>27 slots, personal</td>
-<td>Placed, reachable anywhere</td>
-</tr>
-<tr>
 <td>Shulker Box</td>
 <td>27 slots</td>
 <td>Carried</td>
@@ -166,8 +144,8 @@ The right one depends on what is filling your bag.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="on-you">On you<a class="hlink" href="#on-you" title="Permanent link">#</a></h2>
-<h3 id="backpack-quark">Backpack (Quark)<a class="hlink" href="#backpack-quark" title="Permanent link">#</a></h3>
+<p>The placed containers, the trash slot and the rest of the base are in <a href="../systems/storage.html">Storage</a>.</p>
+<h2 id="backpack-quark">Backpack (Quark)<a class="hlink" href="#backpack-quark" title="Permanent link">#</a></h2>
 <p>A backpack is a wearable container with <strong>27 slots</strong>, three rows.</p>
 <ul>
 <li>It occupies the <strong>chest</strong> slot, so you cannot wear it with a chestplate.</li>
@@ -178,7 +156,7 @@ The right one depends on what is filling your bag.</p>
 <li>A worn backpack <strong>stays with you through death</strong>, contents included, because the death system only
   graves your main inventory. A spare backpack sitting in your bag goes into the grave.</li>
 </ul>
-<h3 id="quiver-supplementaries">Quiver (Supplementaries)<a class="hlink" href="#quiver-supplementaries" title="Permanent link">#</a></h3>
+<h2 id="quiver-supplementaries">Quiver (Supplementaries)<a class="hlink" href="#quiver-supplementaries" title="Permanent link">#</a></h2>
 <p>A quiver holds <strong>six stacks of arrows</strong> and is the answer to a bag full of arrow types.</p>
 <ul>
 <li>Arrows you pick up join matching stacks inside it.</li>
@@ -187,21 +165,21 @@ The right one depends on what is filling your bag.</p>
 <li>Your bow fires the selected type, so the quiver is storage and a quick way to change what you
   shoot.</li>
 </ul>
-<h3 id="seed-pouch-quark">Seed Pouch (Quark)<a class="hlink" href="#seed-pouch-quark" title="Permanent link">#</a></h3>
+<h2 id="seed-pouch-quark">Seed Pouch (Quark)<a class="hlink" href="#seed-pouch-quark" title="Permanent link">#</a></h2>
 <p>A seed pouch holds <strong>one kind of seed or sapling</strong>, in bulk.</p>
 <ul>
 <li>Right-click seeds in and out of it.</li>
 <li>While you are holding it, it picks up seeds you walk over.</li>
 <li>Use it on a block to plant a 3x3 patch. One seed type stops filling your bag with spare stacks.</li>
 </ul>
-<h3 id="lunch-basket-supplementaries">Lunch Basket (Supplementaries)<a class="hlink" href="#lunch-basket-supplementaries" title="Permanent link">#</a></h3>
+<h2 id="lunch-basket-supplementaries">Lunch Basket (Supplementaries)<a class="hlink" href="#lunch-basket-supplementaries" title="Permanent link">#</a></h2>
 <p>A lunch basket holds <strong>six stacks of food</strong> and is made for eating on the move.</p>
 <ul>
 <li>Right-click to open or close it. While open, you eat from the food inside.</li>
 <li>Left-click cycles which food is selected, but only while it is closed.</li>
 <li>Shift-right-click places it down as a block.</li>
 </ul>
-<h3 id="lunchbag-and-lunchboxes-spice-of-life-onion">Lunchbag and lunchboxes (Spice of Life Onion)<a class="hlink" href="#lunchbag-and-lunchboxes-spice-of-life-onion" title="Permanent link">#</a></h3>
+<h2 id="lunchbag-and-lunchboxes-spice-of-life-onion">Lunchbag and lunchboxes (Spice of Life Onion)<a class="hlink" href="#lunchbag-and-lunchboxes-spice-of-life-onion" title="Permanent link">#</a></h2>
 <p>The food containers from the food-diversity mod, and they are smarter than they look.</p>
 <table>
 <thead>
@@ -232,109 +210,43 @@ The right one depends on what is filling your bag.</p>
 <p>They hold <strong>food only</strong>, and they pick the item that raises your food diversity the most, or
 loses the least. That makes them the right container for a long trip, when one food slot has to do
 the work of several. The food page has the rest: <a href="../systems/food.html">Food</a>.</p>
-<h3 id="shulker-box-vanilla">Shulker Box (vanilla)<a class="hlink" href="#shulker-box-vanilla" title="Permanent link">#</a></h3>
+<h2 id="shulker-box-vanilla">Shulker Box (vanilla)<a class="hlink" href="#shulker-box-vanilla" title="Permanent link">#</a></h2>
 <p><strong>27 slots</strong>, keeps its contents when you break it, and is what you bring home from the End. It is
 the best way to move a base in one trip. The Christmas resource pack renames them to Shulker Box
 Presents, so the present in your bag is a shulker box.</p>
-<h2 id="at-the-base">At the base<a class="hlink" href="#at-the-base" title="Permanent link">#</a></h2>
-<h3 id="sack-supplementaries">Sack (Supplementaries)<a class="hlink" href="#sack-supplementaries" title="Permanent link">#</a></h3>
-<p>A sack is a placeable <strong>9 slot</strong> container that behaves oddly on purpose.</p>
-<ul>
-<li>Place it and use it like a chest.</li>
-<li>It <strong>falls like sand</strong> if the block under it is removed, which makes it a moving crate.</li>
-<li>Carrying more than two sacks gives you <strong>slowness</strong>. Inventory has a cost here.</li>
-</ul>
-<h3 id="cabinet-farmers-delight">Cabinet (Farmer's Delight)<a class="hlink" href="#cabinet-farmers-delight" title="Permanent link">#</a></h3>
-<p>A cabinet is a <strong>27 slot</strong> chest that looks like furniture. It comes in the vanilla wood types,
-which makes it the easy answer to "where does this go" in a kitchen. Same slots as a chest, better
-looking.</p>
-<h3 id="basket-farmers-delight">Basket (Farmer's Delight)<a class="hlink" href="#basket-farmers-delight" title="Permanent link">#</a></h3>
-<p>A basket is a <strong>27 slot</strong> container that catches items dropped into its open face, like a hopper.</p>
-<ul>
-<li>It does not push items anywhere on its own; it just holds what it catches.</li>
-<li>Place it under a chicken pen to catch eggs, or beside a machine that spits items out.</li>
-<li>The basket is not portable.</li>
-</ul>
-<h3 id="tackle-box-aquaculture">Tackle Box (Aquaculture)<a class="hlink" href="#tackle-box-aquaculture" title="Permanent link">#</a></h3>
-<p>A tackle box is a block for fishing gear: hooks, lines and bobbers live in it, not in your bag. Put
-one at the water you fish from and your fishing kit stops competing with your bait. The fishing
-guide has the kit list: <a href="../guides/fishing.html">Fishing</a>.</p>
-<h3 id="ender-chest-vanilla">Ender Chest (vanilla)<a class="hlink" href="#ender-chest-vanilla" title="Permanent link">#</a></h3>
-<p><strong>27 slots</strong>, personal, with the same contents from every ender chest you open. It does not add
-slots; it moves the stash you already have to wherever you are. Bring a pickaxe with silk touch if
-you want to move the chest itself.</p>
 <h2 id="for-your-maid">For your maid<a class="hlink" href="#for-your-maid" title="Permanent link">#</a></h2>
 <p>A maid has her own inventory, and you can expand it. Small, middle and big backpacks give her 12, 24
 and 36 slots; the Crafting Table and Furnace variants add a portable station, the Ender Chest variant
-links her to your ender chest, and the Tank holds fluid. Right-click her with a backpack to put it on
-and use shears to take it off.</p>
-<p>The full list, and everything else she can do, is in <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a>.</p>
-<h2 id="trash-slot">Trash slot<a class="hlink" href="#trash-slot" title="Permanent link">#</a></h2>
-<p>A single junk slot on your inventory screen:</p>
-<table>
-<thead>
-<tr>
-<th>Key</th>
-<th>Result</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>T</code></td>
-<td>Show or hide the trash slot</td>
-</tr>
-<tr>
-<td><code>Delete</code></td>
-<td>Destroy the hovered item, with a confirmation</td>
-</tr>
-<tr>
-<td><code>Shift</code> + <code>Delete</code></td>
-<td>Destroy without the confirmation</td>
-</tr>
-<tr>
-<td>Undo</td>
-<td>Works once, for the last item only</td>
-</tr>
-</tbody>
-</table>
+links her to your ender chest, and the Tank holds fluid. How to fit one, and everything else she can
+do, is in <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a>.</p>
 <h2 id="practical-rules">Practical rules<a class="hlink" href="#practical-rules" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Keep the bag for what you need, the base for what you might need.</strong> A cabinet or a basket is
   cheap; a full backpack at the wrong moment is not.</li>
-<li><strong>One sack on the road is fine; three is a slow walk.</strong> The sack penalty is real.</li>
-<li><strong>Match the container to the clutter.</strong> Arrows go in the quiver, seeds in the pouch, food in a
-  lunchbox, fishing gear in the tackle box. Each one empties a specific corner of the bag.</li>
-<li><strong>Mine in one direction, drop to the other side.</strong> Snow hides holes and drops; a bag that is full
-  of cobble is a bag that cannot hold the thing you came for.</li>
-<li><strong>Empty the "maybe useful later" pile into a placed sack.</strong> Nine slots of junk are better in a
-  sack than in your bag.</li>
 <li><strong>Wear the backpack, do not carry a spare.</strong> A worn backpack survives death with everything in it;
   a second backpack in your main inventory is graved with the rest of your bag.</li>
+<li><strong>Match the container to the clutter.</strong> Arrows go in the quiver, seeds in the pouch, food in a
+  lunchbox. Each one empties a specific corner of the bag.</li>
 <li><strong>Shulker boxes are for moving, not for daily carrying.</strong> Keep the storage at home and take one
   box when the trip is a move.</li>
+<li><strong>Sacks are weight.</strong> Carrying more than two slows you down. See <a href="../systems/storage.html">Storage</a>.</li>
 </ul>
-<h2 id="looking-things-up">Looking things up<a class="hlink" href="#looking-things-up" title="Permanent link">#</a></h2>
-<p><strong>JEI</strong> shows every recipe. Hover an item and press <code>U</code> to see what it is used in, <code>R</code> to see how to
-make it. Most "how do I make this" questions on this server are answered faster by JEI than by this
-wiki.</p>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
 <p><strong>Upstream:</strong> <a href="https://quarkmod.net">Quark</a> for the backpack and seed pouch,
-<a href="https://github.com/MehVahdJukaar/Supplementaries/wiki">Supplementaries</a> for the sack, quiver and
-lunch basket, <a href="https://github.com/vectorwing/FarmersDelight/wiki">Farmer's Delight</a> for the cabinet
-and basket, and the in-game maid book for maid backpacks. <a href="https://mods.twelveiterations.com/minecraft/trashslot">TrashSlot's own
-page</a> covers its four keys, which is the
-whole mod.</p>
+<a href="https://github.com/MehVahdJukaar/Supplementaries/wiki">Supplementaries</a> for the quiver and lunch
+basket, and the in-game maid book for maid backpacks.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
 <ul>
+<li>Where it all lives at home: <a href="../systems/storage.html">Storage</a></li>
 <li>What death does to your stuff: <a href="../systems/death.html">Death</a></li>
 <li>What you need in a bag for the cold: <a href="../systems/heat.html">Heat and Warmth</a></li>
 <li>What a maid can carry and do: <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li>
 <li>The food containers in context: <a href="../systems/food.html">Food</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/inventory.md</span>
-        <span class="chip">1424 words</span>
+        <span class="chip">917 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -342,27 +254,14 @@ whole mod.</p>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
 <li><a href="#at-a-glance">At a glance</a></li>
-<li><a href="#on-you">On you</a><ul>
 <li><a href="#backpack-quark">Backpack (Quark)</a></li>
 <li><a href="#quiver-supplementaries">Quiver (Supplementaries)</a></li>
 <li><a href="#seed-pouch-quark">Seed Pouch (Quark)</a></li>
 <li><a href="#lunch-basket-supplementaries">Lunch Basket (Supplementaries)</a></li>
 <li><a href="#lunchbag-and-lunchboxes-spice-of-life-onion">Lunchbag and lunchboxes (Spice of Life Onion)</a></li>
 <li><a href="#shulker-box-vanilla">Shulker Box (vanilla)</a></li>
-</ul>
-</li>
-<li><a href="#at-the-base">At the base</a><ul>
-<li><a href="#sack-supplementaries">Sack (Supplementaries)</a></li>
-<li><a href="#cabinet-farmers-delight">Cabinet (Farmer's Delight)</a></li>
-<li><a href="#basket-farmers-delight">Basket (Farmer's Delight)</a></li>
-<li><a href="#tackle-box-aquaculture">Tackle Box (Aquaculture)</a></li>
-<li><a href="#ender-chest-vanilla">Ender Chest (vanilla)</a></li>
-</ul>
-</li>
 <li><a href="#for-your-maid">For your maid</a></li>
-<li><a href="#trash-slot">Trash slot</a></li>
 <li><a href="#practical-rules">Practical rules</a></li>
-<li><a href="#looking-things-up">Looking things up</a></li>
 <li><a href="#read-more-upstream">Read more upstream</a></li>
 <li><a href="#related">Related</a></li>
 </ul>
