@@ -21,6 +21,7 @@ long one.
 | Move around the world | [[Travel]] |
 | Get into a mod's systems | [[Guides]] |
 | Know which mods this wiki actually explains | [[Mods Reference]] |
+| See what changed in each release | [[Changelog]] |
 
 ## What is different here
 
