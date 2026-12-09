@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Client Setup · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Client Setup The client keeps itself in sync with the server from a pack channel. Set it up once, then launching the game is the whole update. What yo">
+<meta name="description" content="Client Setup The client keeps itself in sync with the server from a pack channel. Set it up once, then launching the game is the whole update. There a">
 <link rel="stylesheet" href="assets/wiki.css">
 <link rel="stylesheet" href="assets/pygments.css">
 </head>
@@ -83,32 +83,55 @@
       <h1>Client Setup</h1>
       <p>The client keeps itself in sync with the server from a pack channel. Set it up once, then launching
 the game is the whole update.</p>
+<p>There are two ways in. Pick the one that matches your situation: a fresh instance, or the instance
+you already play on. Both end at the same place.</p>
 <h2 id="what-you-need">What you need<a class="hlink" href="#what-you-need" title="Permanent link">#</a></h2>
 <ul>
 <li>Prism Launcher.</li>
 <li><strong>NeoForge 21.1.268</strong> for <strong>1.21.1</strong>. Prism installs the loader when you create the instance.</li>
 <li><a href="https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest">packwiz-installer-bootstrap.jar</a>.</li>
 </ul>
-<h2 id="set-it-up">Set it up<a class="hlink" href="#set-it-up" title="Permanent link">#</a></h2>
+<h2 id="put-the-installer-in-the-instance">Put the installer in the instance<a class="hlink" href="#put-the-installer-in-the-instance" title="Permanent link">#</a></h2>
+<p>Both paths do these two things to whichever instance they use.</p>
 <ol>
-<li>In Prism Launcher, add an instance, pick <strong>NeoForge</strong>, <strong>1.21.1</strong>, loader <strong>21.1.268</strong>.</li>
 <li>Put <code>packwiz-installer-bootstrap.jar</code> in the instance's <code>minecraft</code> folder.</li>
-<li>
-<p>Edit the instance, open <strong>Settings &gt; Custom Commands</strong>, tick <strong>Override Global Settings</strong>, and
-   paste this into <strong>Pre-launch command</strong>:</p>
-<div class="codehilite"><pre><span></span><code>"$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" -g -s client --pack-folder "$INST_MC_DIR" https://uwidev.github.io/packwiz-cirnos-frozen-corner/prod/pack.toml
+<li>Edit the instance, open <strong>Settings &gt; Custom Commands</strong>, tick <strong>Override Global Settings</strong>, and
+   paste this into <strong>Pre-launch command</strong>:<div class="codehilite"><pre><span></span><code>"$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" -g -s client --pack-folder "$INST_MC_DIR" https://uwidev.github.io/packwiz-cirnos-frozen-corner/prod/pack.toml
 </code></pre></div>
 
 </li>
-<li>
-<p>Launch. The first launch downloads the pack and starts the game.</p>
-</li>
 </ol>
-<p>A finished install has 87 mods, three resource packs and two config files. The Mods screen and
-<strong>Options &gt; Resource Packs</strong> should both show them.</p>
+<p>The command is one line. It runs before every launch, checks the pack and downloads only what
+changed.</p>
+<h2 id="first-time-install">First-time install<a class="hlink" href="#first-time-install" title="Permanent link">#</a></h2>
+<p>Start here if you have never played on the server, or if you want a clean instance.</p>
+<ol>
+<li>In Prism Launcher, add an instance, pick <strong>NeoForge</strong>, <strong>1.21.1</strong>, loader <strong>21.1.268</strong>.</li>
+<li>Do the two steps above on that instance.</li>
+<li>Launch. The first launch downloads the pack and starts the game.</li>
+</ol>
+<h2 id="existing-install-pre-packwiz">Existing install (pre-Packwiz)<a class="hlink" href="#existing-install-pre-packwiz" title="Permanent link">#</a></h2>
+<p>Start here if you already have an instance from the 1.0 or 1.1 mrpack. Keep it. Do not import the
+mrpack again: your worlds, keybinds, options and resource pack choices stay where they are.</p>
+<ol>
+<li>Do the two steps above on that instance.</li>
+<li>Look at the instance's <code>mods</code> folder before the first launch.
+   - On the 1.1.0, 1.1.1 or 1.1.2 pack the mod list is already right, so go to the next step.
+   - On 1.0.2, or if you are not sure what is in there, delete the <code>mods</code> folder. The installer
+     fills it with the exact set.</li>
+<li>Launch.</li>
+</ol>
+<p>The installer only manages the files the pack ships. It does not remove a jar it has never seen, so
+a leftover mod from an older pack stays, and a client with an extra server-side mod fails the
+connection without a clear error. Deleting <code>mods</code> is safe: the installer rebuilds it, and nothing
+else in the instance is touched.</p>
+<h2 id="what-a-finished-client-looks-like">What a finished client looks like<a class="hlink" href="#what-a-finished-client-looks-like" title="Permanent link">#</a></h2>
+<p>87 mods, three resource packs and two config files, whether the instance was new or an old one you
+kept. The Mods screen and <strong>Options &gt; Resource Packs</strong> should both show them.</p>
 <h2 id="turn-the-resource-packs-on">Turn the resource packs on<a class="hlink" href="#turn-the-resource-packs-on" title="Permanent link">#</a></h2>
-<p>The three packs are installed but off, so your own choices are never overwritten. In
-<strong>Options &gt; Resource Packs</strong>, enable them in this order:</p>
+<p>The pack installs the three resource packs but never ships your <code>options.txt</code>, so your own choices
+stay. On a fresh install they start off; on an existing install whatever you had enabled stays
+enabled. In <strong>Options &gt; Resource Packs</strong>, enable the missing ones in this order:</p>
 <ol>
 <li>ChristmasEmissiveShim</li>
 <li>ChristmasPack_26.3_v3.3</li>
@@ -153,7 +176,7 @@ change, as above. Voice chat is the one optional mod inside the set; everything 
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="playing/first-day.html">Your First Day</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">client-setup.md</span>
-        <span class="chip">574 words</span>
+        <span class="chip">863 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="graph.html">neighbourhood</a>
       </div>
@@ -161,7 +184,10 @@ change, as above. Voice chat is the one optional mod inside the set; everything 
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
 <li><a href="#what-you-need">What you need</a></li>
-<li><a href="#set-it-up">Set it up</a></li>
+<li><a href="#put-the-installer-in-the-instance">Put the installer in the instance</a></li>
+<li><a href="#first-time-install">First-time install</a></li>
+<li><a href="#existing-install-pre-packwiz">Existing install (pre-Packwiz)</a></li>
+<li><a href="#what-a-finished-client-looks-like">What a finished client looks like</a></li>
 <li><a href="#turn-the-resource-packs-on">Turn the resource packs on</a></li>
 <li><a href="#your-own-mods-and-resource-packs">Your own mods and resource packs</a></li>
 <li><a href="#updates">Updates</a></li>
