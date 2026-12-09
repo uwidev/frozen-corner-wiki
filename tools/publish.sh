@@ -1,13 +1,16 @@
 #!/bin/sh
-# Publish the wiki: merge dev into prod, rebuild docs/, push, return to dev.
+# Publish the wiki: merge dev into prod, rebuild docs/, push, tag, return to dev.
 #
 # Usage:
 #   tools/publish.sh [--allow-drift]
 #
-# Run it from the dev branch with a clean tree. It refuses to publish when the
-# build has a broken wikilink, and stops on a version warning unless
-# --allow-drift (or WIKI_ALLOW_VERSION_DRIFT=1) acknowledges that the published
-# pin is deliberately ahead of the server repo's prod line.
+# Run it from the dev branch with a clean tree, after the game repo is cut. It
+# refuses to publish when the build has a broken wikilink, and stops on a
+# version warning unless --allow-drift (or WIKI_ALLOW_VERSION_DRIFT=1)
+# acknowledges that the published pin is deliberately ahead of the server
+# repo's prod line. When VERSIONS names a version the game repo has tagged, the
+# published commit is tagged vX.Y.Z and the tag is pushed, so the tag always
+# names text players can read.
 #
 # Set WIKI_STRICT_COVERAGE=1 to also refuse when tools/mod-coverage.py reports
 # a mod that is neither in an article, in mods.md, nor on the ignore list.
@@ -21,9 +24,9 @@ usage() {
   cat <<'EOF'
 usage: tools/publish.sh [--allow-drift]
 
-Merge dev into prod, rebuild docs/, push, and return to dev.
+Merge dev into prod, rebuild docs/, push, tag, and return to dev.
   --allow-drift   publish even when VERSIONS disagrees with the server repo's
-                  prod branch; expected when the pin is one step ahead before a cut
+                  prod branch; expected when production runs ahead of the branch
 EOF
 }
 
@@ -52,6 +55,38 @@ done
 # A version warning means VERSIONS and the server repo's prod disagree. That is
 # usually drift to fix. It is expected while the published pin is one step ahead
 # of the server's prod line, which is what --allow-drift acknowledges.
+PACK=$(awk -F= '/^pack[ \t]*=/{gsub(/[ \t]/,"",$2); print $2; exit}' VERSIONS)
+
+game_repo() {
+  # The server repo is either the parent (deepwiki/ nested in it) or a sibling.
+  for candidate in "$PWD/.." "$PWD/../minecraft"; do
+    if [ -f "$candidate/tools/build_mrpack.py" ]; then
+      (cd "$candidate" && pwd)
+      return 0
+    fi
+  done
+  return 0
+}
+
+tag_release() {
+  if [ -z "$PACK" ]; then
+    printf '   no pack pin in VERSIONS; not tagging\n'
+    return 0
+  fi
+  if git rev-parse --verify --quiet "refs/tags/v$PACK" >/dev/null; then
+    printf '   v%s already on the wiki; tags are snapshots, left alone\n' "$PACK"
+    return 0
+  fi
+  server=$(game_repo)
+  if [ -z "$server" ] || ! git -C "$server" rev-parse --verify --quiet "refs/tags/v$PACK" >/dev/null; then
+    printf '   the server repo has no tag v%s; published without a wiki tag\n' "$PACK"
+    return 0
+  fi
+  git -c tag.gpgSign=false tag -a "v$PACK" -m "Wiki for game version $PACK"
+  GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin "v$PACK"
+  printf '   tagged the published commit v%s and pushed the tag\n' "$PACK"
+}
+
 version_gate() {
   if printf '%s\n' "$1" | grep -q 'warning:'; then
     printf '%s\n' "$1" | grep 'warning:' | sed 's/^/   /'
@@ -98,6 +133,9 @@ fi
 
 printf '== pushing prod\n'
 GIT_SSH_COMMAND='ssh -F /home/timmy/.ssh/config' git push origin prod
+
+printf '== tagging the release\n'
+tag_release
 
 printf '== returning to dev\n'
 git switch dev
