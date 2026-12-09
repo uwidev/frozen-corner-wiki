@@ -52,9 +52,6 @@ GROUP_LABELS = {
 # so a pin never drifts from the page it points at.
 PINNED_PAGES = [
     "reference/changelog",
-    "reference/commands",
-    "reference/settings",
-    "reference/custom-layer",
 ]
 
 # Curated sidebar order inside a group, by page key (path without .md).
