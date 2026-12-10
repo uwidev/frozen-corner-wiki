@@ -7,6 +7,14 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.4.1 (2026-12-10)
+
+- **Your Locator Bar.** The pack now carries a small companion mod, so the bar's style and display
+  options are yours to set, and an option can draw the bar over Jade's tooltip. The server can
+  still stop sending player markers entirely.
+- **Values in icons.** The guide, the book and these pages now give thirst and healing in bar icons
+  instead of hidden numbers.
+
 ## 1.4.0 (2026-12-10)
 
 - **Heat reaches 16 blocks.** Twice the radius of 1.3.0, and the ceiling the temperature mod allows.

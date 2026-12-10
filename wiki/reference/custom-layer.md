@@ -41,6 +41,16 @@ drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage, [[Heat and Wa
 Cache, and [[Thirst]] and [[Food]] for Regen Gate. Each also has a config file in `server/config/`,
 so a value can move without a new mod.
 
+## The one client-side mod
+
+| Mod | What it does | Why it exists |
+| --- | --- | --- |
+| **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and can draw the bar over Jade's tooltip | The bar is the player's UI, and the overlap with Jade is the player's to settle |
+
+It ships inside the client pack, in `overrides/mods/`, and runs only on the client. It is tied to
+Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
+`work/locatorbarlocal/`. See [[The Map]] for what a player can change.
+
 ## Config changes that are not the mod default
 
 | What | Here | Stock |
