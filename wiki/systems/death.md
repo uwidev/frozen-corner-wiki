@@ -17,6 +17,7 @@ These stay on you. You do not have to find them.
 ## What goes into the grave
 
 The rest of your main inventory goes into a **grave where you fell**. Click it to get everything back.
+The stone over it carries your name, so two graves near each other are easy to tell apart.
 
 - Only **you** can open your grave.
 - The grave holds the items, so they are not lost, just inconvenient.
