@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -99,38 +99,39 @@
 the two survival bars: the water in the overworld is dirty, so a canteen filled at a lake is not a
 free refill.</p>
 <h2 id="what-you-can-drink">What you can drink<a class="hlink" href="#what-you-can-drink" title="Permanent link">#</a></h2>
+<p>The bar is ten icons, and a sip is measured in them.</p>
 <table>
 <thead>
 <tr>
 <th>Drink</th>
-<th>Thirst per sip</th>
+<th>Icons per sip</th>
 <th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Dirty water</td>
-<td>1</td>
+<td>½</td>
 <td>Usually gives the <strong>Thirst</strong> effect for 30 seconds</td>
 </tr>
 <tr>
 <td>Normal water</td>
-<td>3</td>
+<td>1½</td>
 <td>Clean, with a small chance of the Thirst effect</td>
 </tr>
 <tr>
 <td>Purified water</td>
-<td>5</td>
+<td>2½</td>
 <td>No effect</td>
 </tr>
 <tr>
 <td>Milk</td>
-<td>2</td>
+<td>1</td>
 <td>No effect</td>
 </tr>
 <tr>
 <td>Juices</td>
-<td>6 to 10</td>
+<td>3 to 5</td>
 <td>No effect</td>
 </tr>
 </tbody>
@@ -147,7 +148,7 @@ tooltip, and it is the reason a mouthful from a lake can leave you thirstier tha
 <li><strong>Rain Collector.</strong> A ring of planks around a piece of string. It catches falling snow as well as
   rain, and right-clicking it with an empty canteen fills the canteen with purified water. In a world
   where it always snows, this is the reliable clean source.</li>
-<li><strong>Water cauldron.</strong> A canteen filled from a cauldron holds normal water, three per sip, even if you
+<li><strong>Water cauldron.</strong> A canteen filled from a cauldron holds normal water, one and a half per sip, even if you
   filled the cauldron with a bucket from a dirty lake.</li>
 <li><strong>Water Cleansing.</strong> A canteen enchantment that purifies any water put into it, so a lake fill
   comes out as purified water.</li>
@@ -155,11 +156,11 @@ tooltip, and it is the reason a mouthful from a lake can leave you thirstier tha
   dirty water bottle or a dirty canteen, so it cannot clean water that is already dirty.</li>
 </ul>
 <h2 id="the-canteen">The canteen<a class="hlink" href="#the-canteen" title="Permanent link">#</a></h2>
-<p>You start with a leather canteen, and it holds five sips. Five sips of normal water is 15 thirst;
-five of dirty water is 5. That is why a lake stop is no longer the same thing as a refill, and why
+<p>You start with a leather canteen, and it holds five sips. Five sips of normal water is seven and a
+half icons; five of dirty water is two and a half. That is why a lake stop is no longer the same thing as a refill, and why
 the rain collector is worth building before the first long trip.</p>
 <h2 id="the-hand-drinking-trap">The hand drinking trap<a class="hlink" href="#the-hand-drinking-trap" title="Permanent link">#</a></h2>
-<p>Crouching and right-clicking a water source with an empty hand still works. It gives you 2 thirst,
+<p>Crouching and right-clicking a water source with an empty hand still works. It gives you a full icon of thirst,
 it still costs <strong>one step of body heat for a minute</strong>, and because every overworld biome is dirty it
 also gives you the Thirst effect. The action bar tells you when the chill lands:</p>
 <blockquote>
@@ -169,8 +170,8 @@ also gives you the Thirst effect. The action bar tells you when the chill lands:
 it somewhere clean.</p>
 <h2 id="sprinting-and-healing">Sprinting and healing<a class="hlink" href="#sprinting-and-healing" title="Permanent link">#</a></h2>
 <ul>
-<li>Sprinting stops at <strong>6 thirst or below</strong>, the same line the hunger bar uses.</li>
-<li>Slow natural regeneration stops when <strong>either bar is below 6</strong>, so hunger and thirst have to
+<li>Sprinting stops at <strong>three icons or below</strong>, the same line the hunger bar uses.</li>
+<li>Slow natural regeneration stops when <strong>either bar is below three icons</strong>, so hunger and thirst have to
   clear that line together. A full bar plus saturation or hydration is still the fast lane.</li>
 </ul>
 <h2 id="how-this-relates-to-cold">How this relates to cold<a class="hlink" href="#how-this-relates-to-cold" title="Permanent link">#</a></h2>
@@ -187,7 +188,7 @@ The dirty water rule, the hand drinking penalty and the healing gate are this se
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/water.html">A Water Plan</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/thirst.md</span>
-        <span class="chip">632 words</span>
+        <span class="chip">657 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

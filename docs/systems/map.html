@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -127,8 +127,12 @@ intended state, not a bug, and working around it is against the rules.</p>
 <h2 id="the-world-map-menu">The world map menu<a class="hlink" href="#the-world-map-menu" title="Permanent link">#</a></h2>
 <p>The map menu still opens, and waypoints work. What is blocked is the <strong>cave view</strong>, so you cannot
 scan underground from the surface.</p>
-<p>The Locator Bar's style is <strong>server controlled</strong>, and the client-side selector is greyed out on
-purpose. Do not try to change it; it will not take, and it is not supposed to.</p>
+<p>The Locator Bar's style is <strong>yours</strong> with the 1.4.1 pack. A small companion mod stops the client
+accepting the server's style packet, so the bar's own options menu unlocks: the style, the marker
+fade distances and the rest are whatever you set. One option draws the bar over Jade's tooltip, for
+when you would rather read the bar than the block under your crosshair.</p>
+<p>The server can still stop sending player markers entirely, and nothing on the client can undo that.
+Without the pack the server's values apply and the selector stays greyed out.</p>
 <h2 id="why-it-is-off">Why it is off<a class="hlink" href="#why-it-is-off" title="Permanent link">#</a></h2>
 <p>A full minimap changes how a survival world feels. You stop learning the terrain and start following a
 dot, and dungeons stop being places and become map annotations. The server wants the walking and the
@@ -151,10 +155,10 @@ can do here.</p>
 <li><a href="../systems/travel.html">Travel</a> for waystones and the no-teleport rule</li>
 <li><a href="../systems/hazards.html">Hazards</a> for the other rules, including fair play</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/travel.html">Travel</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/travel.html">Travel</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/map.md</span>
-        <span class="chip">360 words</span>
+        <span class="chip">422 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

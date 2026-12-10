@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -202,6 +202,26 @@ them, and no other server has them.</p>
 drinking, <a href="../systems/stamina.html">Stamina</a> for Second Wind, <a href="../systems/cold.html">Cold</a> for Cold Coverage, <a href="../systems/heat.html">Heat and Warmth</a> for Heat
 Cache, and <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.html">Food</a> for Regen Gate. Each also has a config file in <code>server/config/</code>,
 so a value can move without a new mod.</p>
+<h2 id="the-one-client-side-mod">The one client-side mod<a class="hlink" href="#the-one-client-side-mod" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Mod</th>
+<th>What it does</th>
+<th>Why it exists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Locator Bar Local</strong></td>
+<td>Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and can draw the bar over Jade's tooltip</td>
+<td>The bar is the player's UI, and the overlap with Jade is the player's to settle</td>
+</tr>
+</tbody>
+</table>
+<p>It ships inside the client pack, in <code>overrides/mods/</code>, and runs only on the client. It is tied to
+Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
+<code>work/locatorbarlocal/</code>. See <a href="../systems/map.html">The Map</a> for what a player can change.</p>
 <h2 id="config-changes-that-are-not-the-mod-default">Config changes that are not the mod default<a class="hlink" href="#config-changes-that-are-not-the-mod-default" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -291,7 +311,7 @@ and check the mod's own docs, or hover the thing in game.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/custom-layer.md</span>
-        <span class="chip">1079 words</span>
+        <span class="chip">1198 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -300,6 +320,7 @@ and check the mod's own docs, or hover the thing in game.</p>
 <ul>
 <li><a href="#the-datapacks">The datapacks</a></li>
 <li><a href="#the-five-server-side-mods">The five server-side mods</a></li>
+<li><a href="#the-one-client-side-mod">The one client-side mod</a></li>
 <li><a href="#config-changes-that-are-not-the-mod-default">Config changes that are not the mod default</a></li>
 <li><a href="#what-is-still-stock">What is still stock</a></li>
 <li><a href="#read-more">Read more</a></li>
