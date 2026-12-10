@@ -14,6 +14,7 @@ implemented by our own datapacks and four small server mods rather than by a mod
 | Cold | the mod's base temperature | the three tiers plus thirst, armour coverage, heat sources and hot food |
 | Combat | vanilla cooldowns | Better Combat, weapon attributes, a stamina budget, a reworked potion |
 | First join | empty inventory | a starter kit and an in-game field guide |
+| Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying |
 | Client | mod defaults | thicker fog, softer snowfall, a Christmas texture pack |
 
 ## The gamerules, in plain terms
