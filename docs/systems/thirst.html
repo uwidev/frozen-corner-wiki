@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thirst · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Thirst Thirst is a real bar, added by Tough As Nails . It drains slowly and refills when you drink. It is not a survival puzzle, but it has one trap t">
+<meta name="description" content="Thirst Thirst is a real bar, added by Tough As Nails . It drains as you work, and it is the scarcer of the two survival bars: the water in the overwor">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.3.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.3.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,6 +34,7 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -94,65 +95,99 @@
     <article class="content">
       <div class="crumbs">systems</div>
       <h1>Thirst</h1>
-      <p>Thirst is a real bar, added by <strong>Tough As Nails</strong>. It drains slowly and refills when you drink. It is
-not a survival puzzle, but it has one trap that catches everyone once.</p>
+      <p>Thirst is a real bar, added by <strong>Tough As Nails</strong>. It drains as you work, and it is the scarcer of
+the two survival bars: the water in the overworld is dirty, so a canteen filled at a lake is not a
+free refill.</p>
 <h2 id="what-you-can-drink">What you can drink<a class="hlink" href="#what-you-can-drink" title="Permanent link">#</a></h2>
 <table>
 <thead>
 <tr>
-<th>Source</th>
-<th>Costs heat?</th>
-<th>Notes</th>
+<th>Drink</th>
+<th>Thirst per sip</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Canteen</td>
-<td>No</td>
-<td>The item you want. Fill it at any water source</td>
+<td>Dirty water</td>
+<td>1</td>
+<td>Usually gives the <strong>Thirst</strong> effect for 30 seconds</td>
 </tr>
 <tr>
-<td>Water bottle</td>
-<td>No</td>
-<td>Cheap, one use</td>
+<td>Normal water</td>
+<td>3</td>
+<td>Clean, with a small chance of the Thirst effect</td>
 </tr>
 <tr>
-<td>Potions, milk, juices</td>
-<td>No</td>
-<td>All exempt</td>
+<td>Purified water</td>
+<td>5</td>
+<td>No effect</td>
 </tr>
 <tr>
-<td>Hand drinking from a lake or river</td>
-<td><strong>Yes</strong></td>
-<td>Crouch, empty hand, right-click water</td>
+<td>Milk</td>
+<td>2</td>
+<td>No effect</td>
+</tr>
+<tr>
+<td>Juices</td>
+<td>6 to 10</td>
+<td>No effect</td>
 </tr>
 </tbody>
 </table>
-<p>Dirty water and purified water make no difference to temperature or thirst. Do not spend time on
-water purification for its own sake; a canteen is the answer to both.</p>
+<p>A sip of dirty water is a third of a clean one, so where you fill the canteen matters as much as
+carrying it. The bar itself is the same one Tough As Nails always draws; only the water underneath
+it changed.</p>
+<h2 id="the-thirst-effect">The Thirst effect<a class="hlink" href="#the-thirst-effect" title="Permanent link">#</a></h2>
+<p><strong>Thirst</strong> makes the bar drain faster than normal for its half minute. Dirty water gives it most of
+the time, normal water occasionally, and purified water never. The effect has its own icon and
+tooltip, and it is the reason a mouthful from a lake can leave you thirstier than you started.</p>
+<h2 id="where-clean-water-comes-from">Where clean water comes from<a class="hlink" href="#where-clean-water-comes-from" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Rain Collector.</strong> A ring of planks around a piece of string. It catches falling snow as well as
+  rain, and right-clicking it with an empty canteen fills the canteen with purified water. In a world
+  where it always snows, this is the reliable clean source.</li>
+<li><strong>Water cauldron.</strong> A canteen filled from a cauldron holds normal water, three per sip, even if you
+  filled the cauldron with a bucket from a dirty lake.</li>
+<li><strong>Water Cleansing.</strong> A canteen enchantment that purifies any water put into it, so a lake fill
+  comes out as purified water.</li>
+<li><strong>Water purifier.</strong> Turns normal water bottles into purified water bottles. It does not accept a
+  dirty water bottle or a dirty canteen, so it cannot clean water that is already dirty.</li>
+</ul>
+<h2 id="the-canteen">The canteen<a class="hlink" href="#the-canteen" title="Permanent link">#</a></h2>
+<p>You start with a leather canteen, and it holds five sips. Five sips of normal water is 15 thirst;
+five of dirty water is 5. That is why a lake stop is no longer the same thing as a refill, and why
+the rain collector is worth building before the first long trip.</p>
 <h2 id="the-hand-drinking-trap">The hand drinking trap<a class="hlink" href="#the-hand-drinking-trap" title="Permanent link">#</a></h2>
-<p>Crouching and right-clicking a water source with an empty hand works: you drink, your thirst goes up,
-and you lose <strong>one step of body heat for a minute</strong>. The action bar tells you when it lands:</p>
+<p>Crouching and right-clicking a water source with an empty hand still works. It gives you 2 thirst,
+it still costs <strong>one step of body heat for a minute</strong>, and because every overworld biome is dirty it
+also gives you the Thirst effect. The action bar tells you when the chill lands:</p>
 <blockquote>
 <p>Cold water chills you. Canteens do not.</p>
 </blockquote>
-<p>That minute of lost heat is harmless in a mild or chilly biome and genuinely dangerous in a freezing
-one, especially at night, where it can be the difference between walking home and freezing.</p>
-<p>The rule that follows is simple: <strong>carry a canteen</strong>, and drink from it. You get a leather canteen
-with the starter kit, so you start with the answer.</p>
-<h2 id="filling-up">Filling up<a class="hlink" href="#filling-up" title="Permanent link">#</a></h2>
-<p>Canteens fill at any water source. Do it when you pass water rather than when you are thirsty, because
-the moment you are thirsty in a freezing biome is the moment you least want to be crouching at a lake.</p>
+<p>So hand drinking is two penalties now, heat and hydration, rather than one. Carry a canteen, and fill
+it somewhere clean.</p>
+<h2 id="sprinting-and-healing">Sprinting and healing<a class="hlink" href="#sprinting-and-healing" title="Permanent link">#</a></h2>
+<ul>
+<li>Sprinting stops at <strong>6 thirst or below</strong>, the same line the hunger bar uses.</li>
+<li>Slow natural regeneration stops when <strong>either bar is below 6</strong>, so hunger and thirst have to
+  clear that line together. A full bar plus saturation or hydration is still the fast lane.</li>
+</ul>
 <h2 id="how-this-relates-to-cold">How this relates to cold<a class="hlink" href="#how-this-relates-to-cold" title="Permanent link">#</a></h2>
-<p>Thirst and temperature are separate bars that interact in exactly one place, which is that hand
-drinking. Everything about the cold is in <a href="../systems/cold.html">Cold</a> and <a href="../systems/heat.html">Heat and Warmth</a>.</p>
+<p>Thirst and temperature are separate bars that interact in exactly one place, which is hand drinking.
+Everything about the cold is in <a href="../systems/cold.html">Cold</a> and <a href="../systems/heat.html">Heat and Warmth</a>.</p>
+<h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
+<ul>
+<li>The practical routine: <a href="../guides/water.html">A Water Plan</a></li>
+<li>The rest of the cold system: <a href="../systems/cold.html">Cold</a> and <a href="../systems/heat.html">Heat and Warmth</a></li>
+</ul>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
 <p><strong>Upstream:</strong> thirst is <a href="https://github.com/Glitchfiend/ToughAsNails/wiki">Tough As Nails</a>.
-The hand drinking penalty is a small server-side mod of our own, so that part exists nowhere else.</p>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
+The dirty water rule, the hand drinking penalty and the healing gate are this server's arrangement.</p>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/water.html">A Water Plan</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/thirst.md</span>
-        <span class="chip">354 words</span>
+        <span class="chip">632 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -160,9 +195,13 @@ The hand drinking penalty is a small server-side mod of our own, so that part ex
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
 <li><a href="#what-you-can-drink">What you can drink</a></li>
+<li><a href="#the-thirst-effect">The Thirst effect</a></li>
+<li><a href="#where-clean-water-comes-from">Where clean water comes from</a></li>
+<li><a href="#the-canteen">The canteen</a></li>
 <li><a href="#the-hand-drinking-trap">The hand drinking trap</a></li>
-<li><a href="#filling-up">Filling up</a></li>
+<li><a href="#sprinting-and-healing">Sprinting and healing</a></li>
 <li><a href="#how-this-relates-to-cold">How this relates to cold</a></li>
+<li><a href="#related">Related</a></li>
 <li><a href="#read-more-upstream">Read more upstream</a></li>
 </ul>
 </div>

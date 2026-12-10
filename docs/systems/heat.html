@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.3.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.3.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,6 +34,7 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -102,10 +103,10 @@ is in <a href="../guides/warm-base.html">A Warm Base</a>.</p>
 <h2 id="how-heat-reaches-you">How heat reaches you<a class="hlink" href="#how-heat-reaches-you" title="Permanent link">#</a></h2>
 <p>Heat does not radiate out of a block in every direction. When your temperature is worked out, the game
 walks the open space you are standing in, one step per block, and counts the hot blocks it touches
-against the cold blocks in that same space, until it has spent <strong>8 steps counted from your own
+against the cold blocks in that same space, until it has spent <strong>16 steps counted from your own
 block</strong>. It is a fill through open air, not a sphere and not a cube, and the wall it stops at is the
 thing it counts.</p>
-<p>The eight are spent from you, not measured to the fire. There is no distance to the heat source in
+<p>The sixteen are spent from you, not measured to the fire. There is no distance to the heat source in
 the calculation at all: the fire is simply the last block the walk reaches. That is the whole answer
 to the maze question, and it is why a fire at the end of a long spiral does nothing even when it is
 a few blocks away through the wall.</p>
@@ -113,8 +114,8 @@ a few blocks away through the wall.</p>
 <ul>
 <li><strong>Walls, floors and glass stop it.</strong> The walk ends at the first solid block, so a fire in the next
   room does nothing and a fire under the floor does nothing: the floor is the first block it meets.</li>
-<li><strong>The budget is walked, not measured.</strong> Eight steps including the one you stand in, so seven
-  blocks of open travel is the practical limit to a fire. A fire ten steps down a crawl or up a
+<li><strong>The budget is walked, not measured.</strong> Sixteen steps including the one you stand in, so fifteen
+  blocks of open travel is the practical limit to a fire. A fire twenty steps down a crawl or up a
   staircase is out of range however close it is straight through the rock.</li>
 <li><strong>It fans out in six directions; a maze cannot extend it.</strong> Every block reachable within the budget
   is explored, so a dead end costs nothing and a spiral simply runs out before it arrives. Shortcuts
@@ -172,15 +173,21 @@ a few blocks away through the wall.</p>
 <p>Doors, trapdoors, water, leaves and thin blocks are open to heat, so a hearth in a doorway or a fire
 under a closed trapdoor still counts. Full blocks and glass are not. If a room is mysteriously cold,
 the usual causes are a solid floor over the fire, a soul fire, or enough ice nearby to outvote it.</p>
-<p>The 8 is a server setting, so treat it as the current budget rather than a law. What it measures is
+<p>The 16 is a server setting, so treat it as the current budget rather than a law. What it measures is
 open air you can walk, and that is why "make the room bigger" can push you out of range while adding
 a doorway can bring you back in. It is also why a fire behind a one block wall is worth nothing while
 the same fire at the same distance in an open room is worth everything.</p>
-<p>The number is also a performance number, and that is why it is eight rather than twelve. The walk
-runs for every player every tick, and a bigger budget covers a volume instead of a line, so the cost
-grows fast: twelve was enough to pull a six player server to about nine ticks per second. Eight is
-the largest budget the server carries comfortably, and wide open halls are the expensive case. If a
-hall feels cold, a second fire is cheaper than asking for a bigger radius.</p>
+<p>The number is also a performance number, and the server carries it in two parts. The walk runs for
+every player, and a bigger budget covers a volume instead of a line, so the cost grows fast: twelve
+blocks, with every player's walk running every tick, was enough to pull a six player server to about
+nine ticks per second, which is why the budget came back down to eight after that test. The second
+part is a caching layer added since: a server mod remembers each player's result for a second, so
+the walk runs about once a second per player instead of once per tick, for roughly a twentieth of
+the cost. That is what pays for sixteen, and sixteen is the ceiling the temperature mod itself
+allows, so there is no tuning above it. Wide open halls and open snowfields are still the expensive
+case, and the cost arrives as a brief stall when a player's cached value is recomputed rather than
+as steady load. If a hall feels cold, a second fire is still cheaper than a bigger radius; if the
+server hitches, the cache window is the cheaper dial than the radius.</p>
 <h2 id="what-counts-as-heat">What counts as heat<a class="hlink" href="#what-counts-as-heat" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -219,7 +226,7 @@ is cold and you cannot work out why, check what colour the flames are.</p>
 <p>Plain ice is in neither column. It is not a heat source, and unlike packed ice it does not actively
 chill either.</p>
 <h2 id="the-heat-is-checked-per-player">The heat is checked per player<a class="hlink" href="#the-heat-is-checked-per-player" title="Permanent link">#</a></h2>
-<p>The 8 block walk starts at your own feet, and it starts one block up if you are standing inside a
+<p>The 16 block walk starts at your own feet, and it starts one block up if you are standing inside a
 block, which is what happens in a deep snow drift. Two players in the same room normally agree, but
 a divider in the middle of it can leave one of them warm and the other not, and a player standing in
 a doorway is in both rooms at once.</p>
@@ -240,7 +247,7 @@ a campfire you can place. That is the whole portable half of the system; the kit
 <a href="../guides/expeditions.html">Expeditions</a>.</p>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
 <p><strong>Upstream:</strong> heat and warmth are Tough As Nails' systems, documented in its
-<a href="https://github.com/Glitchfiend/ToughAsNails/wiki">wiki</a>. The 8 block radius, the soul fire exception
+<a href="https://github.com/Glitchfiend/ToughAsNails/wiki">wiki</a>. The 16 block radius, the soul fire exception
 and the wool steps are this server's arrangement.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
 <ul>
@@ -251,7 +258,7 @@ and the wool steps are this server's arrangement.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/warm-base.html">A Warm Base</a></li><li><a href="../systems/cold.html">Cold</a></li><li><a href="../guides/cooking.html">Cooking</a></li><li><a href="../mods/everlasting-winter.html">Everlasting Winter</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../guides/fishing.html">Fishing</a></li><li><a href="../systems/food.html">Food</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../playing/six-habits.html">Six Habits</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../playing/recipes.html">Survival Recipes</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/thirst.html">Thirst</a></li><li><a href="../systems/travel.html">Travel</a></li><li><a href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/heat.md</span>
-        <span class="chip">1267 words</span>
+        <span class="chip">1375 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
