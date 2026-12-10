@@ -10,8 +10,9 @@ number on the client pack and on the sidebar, so the three always agree.
 ## 1.4.1 (2026-12-10)
 
 - **Your Locator Bar.** The pack now carries a small companion mod, so the bar's style and display
-  options are yours to set, and an option can draw the bar over Jade's tooltip. The server can
-  still stop sending player markers entirely.
+  options are yours to set, and one option called `barMode` decides where the bar draws: behind
+  everything, which is the default, in front of everything, or stock. The server can still stop
+  sending player markers entirely.
 - **Values in icons.** The guide, the book and these pages now give thirst and healing in bar icons
   instead of hidden numbers.
 

@@ -127,10 +127,17 @@ intended state, not a bug, and working around it is against the rules.</p>
 <h2 id="the-world-map-menu">The world map menu<a class="hlink" href="#the-world-map-menu" title="Permanent link">#</a></h2>
 <p>The map menu still opens, and waypoints work. What is blocked is the <strong>cave view</strong>, so you cannot
 scan underground from the surface.</p>
-<p>The Locator Bar's style is <strong>yours</strong> with the 1.4.1 pack. A small companion mod stops the client
-accepting the server's style packet, so the bar's own options menu unlocks: the style, the marker
-fade distances and the rest are whatever you set. One option draws the bar over Jade's tooltip, for
-when you would rather read the bar than the block under your crosshair.</p>
+<p>The Locator Bar's style and placement are <strong>yours</strong> with the 1.4.1 pack. A small companion mod
+stops the client accepting the server's style packet, so the bar's own options menu unlocks: the
+style, the marker fade distances and the rest are whatever you set. The companion adds one more
+option, <code>barMode</code>, in Mods &gt; Locator Bar Local &gt; Config. It sets where the bar sits:</p>
+<ul>
+<li><strong>Behind everything</strong>, the default. Jade's tooltip and the rest of the HUD cover the bar.</li>
+<li><strong>In front of everything.</strong> The bar draws over the tooltip, for when you would rather read the bar
+  than the block under your crosshair.</li>
+<li><strong>Stock.</strong> The bar draws where Locator Bar would have drawn it.</li>
+</ul>
+<p>The change takes effect on the next frame, so no restart.</p>
 <p>The server can still stop sending player markers entirely, and nothing on the client can undo that.
 Without the pack the server's values apply and the selector stays greyed out.</p>
 <h2 id="why-it-is-off">Why it is off<a class="hlink" href="#why-it-is-off" title="Permanent link">#</a></h2>
@@ -158,7 +165,7 @@ can do here.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/travel.html">Travel</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/map.md</span>
-        <span class="chip">422 words</span>
+        <span class="chip">487 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

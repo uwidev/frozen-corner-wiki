@@ -45,7 +45,7 @@ so a value can move without a new mod.
 
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
-| **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and can draw the bar over Jade's tooltip | The bar is the player's UI, and the overlap with Jade is the player's to settle |
+| **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock | The bar is the player's UI, and the overlap with Jade is the player's to settle |
 
 It ships inside the client pack, in `overrides/mods/`, and runs only on the client. It is tied to
 Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
