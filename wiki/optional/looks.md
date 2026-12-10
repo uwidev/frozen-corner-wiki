@@ -38,8 +38,8 @@ blizzard is unreadable on your screen, turn the fog down.
 - **Jade** renders the block or entity you are looking at, top centre.
 - **JEI** is the recipe browser. `R` for how to make, `U` for what it makes.
 - **Appleskin** shows hunger and saturation numbers in the tooltip.
-- **The Locator Bar** style is server controlled and the selector is greyed out on purpose. See
-  [[The Map]].
+- **The Locator Bar** style and placement are yours with the 1.4.1 pack, in Mods > Locator Bar
+  Local > Config. See [[The Map]].
 
 ## Cosmetics
 

@@ -10,7 +10,7 @@ implemented by our own datapacks, five small server mods and one client companio
 | Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border |
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
 | Travel | open teleport commands | waystones only, teleport commands are staff only |
-| Maps | full minimap and cave map | minimap and cave view disabled, direction from the Locator Bar, whose style the pack lets you set |
+| Maps | full minimap and cave map | minimap and cave view disabled, direction from the Locator Bar, whose style and placement the pack lets you set |
 | Cold | the mod's base temperature | the three tiers plus thirst, armour coverage, heat sources and hot food |
 | Combat | vanilla cooldowns | Better Combat, weapon attributes, a stamina budget, a reworked potion |
 | First join | empty inventory | a starter kit and an in-game field guide |

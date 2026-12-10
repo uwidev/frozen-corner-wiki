@@ -17,10 +17,17 @@ intended state, not a bug, and working around it is against the rules.
 The map menu still opens, and waypoints work. What is blocked is the **cave view**, so you cannot
 scan underground from the surface.
 
-The Locator Bar's style is **yours** with the 1.4.1 pack. A small companion mod stops the client
-accepting the server's style packet, so the bar's own options menu unlocks: the style, the marker
-fade distances and the rest are whatever you set. One option draws the bar over Jade's tooltip, for
-when you would rather read the bar than the block under your crosshair.
+The Locator Bar's style and placement are **yours** with the 1.4.1 pack. A small companion mod
+stops the client accepting the server's style packet, so the bar's own options menu unlocks: the
+style, the marker fade distances and the rest are whatever you set. The companion adds one more
+option, `barMode`, in Mods > Locator Bar Local > Config. It sets where the bar sits:
+
+- **Behind everything**, the default. Jade's tooltip and the rest of the HUD cover the bar.
+- **In front of everything.** The bar draws over the tooltip, for when you would rather read the bar
+  than the block under your crosshair.
+- **Stock.** The bar draws where Locator Bar would have drawn it.
+
+The change takes effect on the next frame, so no restart.
 
 The server can still stop sending player markers entirely, and nothing on the client can undo that.
 Without the pack the server's values apply and the selector stays greyed out.
