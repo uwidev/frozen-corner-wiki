@@ -23,7 +23,7 @@ waiting for a night event.
 | Number | What it means |
 | --- | --- |
 | **45 seconds** | How long you can stand in a freezing biome before frostbite starts draining health |
-| **8 blocks** | The radius of a heat source. Warmth is local, and it does not travel with you |
+| **16 blocks** | The radius of a heat source. Warmth is local, and it does not travel with you |
 | **4 pieces** | The armour you need. Four pieces of any material stop frost damage completely |
 
 A chilly biome never damages you, it only slows you. A freezing one is the one on the clock. And
@@ -69,7 +69,7 @@ chilly biome comfortable. Armour alone stops the damage but not the slow; wool i
 
 You cannot carry a fire, but you can carry the makings of one.
 
-- **A campfire plus flint and steel** is 8 blocks of warmth anywhere, for almost nothing. Place it in
+- **A campfire plus flint and steel** is 16 blocks of warmth anywhere, for almost nothing. Place it in
   the space you stand in, because heat only travels through open air. See [[Heat and Warmth]].
 - **Wool is portable warmth**, and hot food eaten before you leave is warmth on a timer. The
   shelter version of both is in [[A Warm Base]].
@@ -78,8 +78,10 @@ You cannot carry a fire, but you can carry the makings of one.
 
 ## Water
 
-- **Fill the canteen at every water source you pass.** Drinking by hand costs body heat, which is a
-  real mistake at night. See [[Thirst]].
+- **Fill the canteen with clean water when you can.** A rain collector or a cauldron gives clean
+  water; a lake gives dirty water, which restores a third as much and usually brings the Thirst effect.
+  Drinking by hand costs body heat, which is a real mistake at night. See [[Thirst]], and
+  [[A Water Plan]] for the base half.
 - **Ponds freeze over**, especially at night. Fill up before you climb, not at the top.
 
 ## On the move

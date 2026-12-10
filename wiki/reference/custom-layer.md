@@ -1,7 +1,7 @@
 # The Custom Layer
 
 Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a
-small layer written on top: nine datapacks, four server-side mods, and a set of config choices.
+small layer written on top: nine datapacks, five server-side mods, and a set of config choices.
 
 A datapack is not a mod. It is server-side game data, so there is nothing to install on your client,
 and it changes what a mod or vanilla does underneath. When a mod's own documentation disagrees with
@@ -20,12 +20,12 @@ and [[Server Settings]].
 | `starter_kit` | Hands out the first-join kit through an advancement | Vanilla starts you with nothing |
 | `frozen_guide` | `/trigger guide`, with a duplicate check and a one hour cooldown | The field guide is a server invention, so re-issuing it is too |
 | `quiet_stamina` | Empties the supported-items tag for Traveling and Untiring | Stamina for Tweakers offers two enchantments that only discount free actions, so they were removed |
-| `snow_drops` | A broken snow layer drops one snowball in total | Vanilla drops one per layer, which is dozens from a shovel pass |
+| `snow_drops` | A broken snow layer drops nothing unless the tool has Silk Touch | Vanilla drops one snowball per layer, which fills the inventory during a shovel pass |
 | `better_combat_compat` | Weapon attributes for modded weapons, chiefly the Naga Fang Dagger | Third-party, not authored here, but repacked to the 1.21.1 format |
 
-## The four server-side mods
+## The five server-side mods
 
-Four jars are written for this world. They are server-only: nothing in the client pack depends on
+Five jars are written for this world. They are server-only: nothing in the client pack depends on
 them, and no other server has them.
 
 | Mod | What it does | Why it exists |
@@ -34,10 +34,12 @@ them, and no other server has them.
 | **Second Wind** | Replaces the Tirelessness effect with a temporary stamina recovery boost, plus a short gate that stops a burst refilling itself | The stock effect broke the stamina budget |
 | **Cold Coverage** | Scales freeze damage by how many armour slots are filled, and stops natural regeneration while you are freezing | The stock freeze immunity is one piece of leather, which is not a gradient |
 | **Heat Cache** | Reuses the heat scan result for 20 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
+| **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 
 The full numbers for each are in the system page that owns the mechanic: [[Thirst]] for hand
-drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage, and [[Heat and Warmth]] for Heat
-Cache. Each also has a config file in `server/config/`, so a value can move without a new mod.
+drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage, [[Heat and Warmth]] for Heat
+Cache, and [[Thirst]] and [[Food]] for Regen Gate. Each also has a config file in `server/config/`,
+so a value can move without a new mod.
 
 ## Config changes that are not the mod default
 

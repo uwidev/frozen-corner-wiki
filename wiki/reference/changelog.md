@@ -7,6 +7,24 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.4.0 (2026-12-10)
+
+- **Heat reaches 16 blocks.** Twice the radius of 1.3.0, and the ceiling the temperature mod allows.
+  One fire, lantern or stove now warms a hall, and a soul lantern or a packed ice cellar chills just
+  as far.
+- **Villagers never lock a trade.** Villager and wandering trader offers stay open, and prices no
+  longer climb with repeated buying. It runs on the server, so there is nothing to install.
+- **Healing keeps going until a bar is nearly empty.** Slow natural regeneration now runs while both
+  hunger and thirst stay at 6 or above, so the bars stop healing on the same line instead of stopping
+  while both are nearly full.
+- **Water is dirty everywhere in the overworld.** Lakes and rivers give dirty water: 1 thirst per
+  sip and usually the Thirst effect. Clean water comes from a rain collector, a cauldron, or a
+  canteen with Water Cleansing, and the canteen values are the mod's stock ones.
+- **Snow layers stop dropping snowballs.** A shovel pass leaves nothing behind. A snow block still
+  gives four snowballs to a plain shovel, so golems and snowball fights stay buildable.
+- **The grave carries your name.** The stone over a grave shows who it belongs to instead of the
+  word "Grave".
+
 ## 1.3.0 (2026-12-09)
 
 The bestiary release. Two new mods are required on both sides, so a 1.1.x client cannot join a

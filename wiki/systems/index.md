@@ -7,7 +7,7 @@ and these pages are the authority; the guides sit on top of them.
 | --- | --- | --- |
 | [[Cold]] | Why am I slowing down, and why am I losing health? | Two layers: frost slow (heat or wool) and frost damage (armour) |
 | [[Heat and Warmth]] | How does warmth reach me, and what counts? | A walk through open air from your feet, with wool and hot food as layers |
-| [[Thirst]] | Why do I need water, and why a canteen? | A real thirst bar, and hand drinking costs warmth |
+| [[Thirst]] | Why do I need water, and why a canteen? | A real thirst bar, dirty water almost everywhere, and hand drinking costs warmth |
 | [[Food]] | How does hunger work, and what is food diversity? | Vanilla hunger heals you; eating 32 different foods gives permanent buffs |
 | [[Stamina]] | Why does swinging a sword tire me? | A combat-only budget; running, jumping and mining are free |
 | [[Combat]] | How does fighting work? | Better Combat arcs, shields, parry windows and stamina on top |
