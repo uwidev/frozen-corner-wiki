@@ -8,7 +8,7 @@ last page of the field guide, deliberately.
 2. **Do not drink from a lake by hand while travelling.** It costs a step of body heat for a minute,
    and dirty water gives you the Thirst effect on top. Carry a canteen, and fill it somewhere clean.
 3. **Do not let hunger run low.** Natural regeneration is your sustained healing, except while you
-   are freezing, and sprinting stops at 6 hunger.
+   are freezing, and sprinting stops at three icons.
 4. **Do not eat one food forever.** The diversity buffs decay if you stop varying, and they reset on
    death.
 5. **Do not walk into the wilds early.** Leather and stone do not belong in a dungeon.

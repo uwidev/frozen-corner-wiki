@@ -30,7 +30,7 @@ You can run, jump, swim and mine all day. You cannot swing forever.
   quickly. This is the counter-intuitive one.
 - **Do not drain the bar on purpose.** The 2 second exhausted state is longer than the pause, and it
   costs you movement exactly when you need it.
-- **Sprinting is limited by hunger, not stamina.** Sprinting stops at 6 hunger or below, so a low
+- **Sprinting is limited by hunger, not stamina.** Sprinting stops at three icons or below, so a low
   food bar stops your escape first.
 
 ## Tirelessness
