@@ -5,8 +5,8 @@ last page of the field guide, deliberately.
 
 1. **Do not stand in freezing cold, or in a cold biome at night, without full armour or heat.**
    Armour stops the damage, heat stops the slow, and you want both.
-2. **Do not drink from a lake by hand while travelling.** It costs a step of body heat for a minute.
-   Carry a canteen.
+2. **Do not drink from a lake by hand while travelling.** It costs a step of body heat for a minute,
+   and dirty water gives you the Thirst effect on top. Carry a canteen, and fill it somewhere clean.
 3. **Do not let hunger run low.** Natural regeneration is your sustained healing, except while you
    are freezing, and sprinting stops at 6 hunger.
 4. **Do not eat one food forever.** The diversity buffs decay if you stop varying, and they reset on
@@ -24,7 +24,7 @@ last page of the field guide, deliberately.
 - A **full set of armour** stops the frost damage, whatever the material.
 - **Natural healing stops while you are freezing.** Food cannot out-heal the frost; warmth restores
   it.
-- A **canteen** is cheaper than the walk home.
+- A **canteen of clean water** is cheaper than the walk home.
 
 ## The one-word version of each
 

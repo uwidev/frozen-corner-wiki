@@ -1,7 +1,7 @@
 # Server Settings
 
 How this server differs from a stock modded world, in one table. Most of the rows below are
-implemented by our own datapacks and four small server mods rather than by a mod's config, so
+implemented by our own datapacks and five small server mods rather than by a mod's config, so
 [[The Custom Layer]] is the inventory behind this page.
 
 | Layer | Stock modded world | This server |
@@ -25,7 +25,7 @@ implemented by our own datapacks and four small server mods rather than by a mod
 | Mob griefing | Off, with four exceptions | Creepers do not take your builds, endermen do not take your walls. Villagers, sheep, allays and piglins keep their own work |
 | Fire spread | Off | A campfire or a stray lava flow will not burn the forest |
 | Insomnia | Off | No phantoms |
-| Natural regeneration | On, except while freezing | Food is your healing, but not while the frost is on you |
+| Natural regeneration | On, except while freezing, and slow healing stops below 6 on either bar | Food is your healing, but not while the frost is on you, and not when hunger or thirst is nearly empty |
 | Sleeping | 30 percent of players | With up to three online, one sleeper is enough |
 | Persistent animals | Off | Wild animals despawn when left far from players, so herds do not pile up. Bred, named, leashed, tamed or fed animals stay. |
 | Animal cap | 15 per area | Enough for food, not a farm of lag |

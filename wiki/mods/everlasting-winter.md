@@ -51,9 +51,10 @@ Two useful consequences:
   [[A Warm Base]].
 - **Snow melts near light.** Snow Real Magic melts layers by light, so a lit path clears itself
   somewhat. It will not keep up with a blizzard, but it helps.
-- **A snow block gives one snowball.** The server replaces the vanilla snow layer loot so a block
-  drops a single snowball instead of one per layer. Snowballs are cheap here, which makes them a real
-  weapon. See [[Snowy Spirit]] for what else snow is good for.
+- **Snow does not give snowballs by the shovelful.** The server replaces the vanilla snow layer loot
+  so a layer drops nothing unless the tool has Silk Touch, which returns the snow itself. Snowballs
+  come from snow blocks, from snow golems and from the usual loot, so they are still a real weapon,
+  just a deliberate one. See [[Snowy Spirit]] for what else snow is good for.
 
 ## How it fits here
 
@@ -64,8 +65,9 @@ Two useful consequences:
   temperature. What matters is the biome tag and what you are wearing. See [[Cold]].
 - **Snowy Spirit's sleds** only make sense in a world where the snow does not melt. The sled, the
   shovelled path and the 12 layer ceiling are one design.
-- **Snowballs are cheap** because every snow block drops one. That is also why the upgraded golems in
-  [[Winter Overhaul]] are worth building.
+- **Upgraded golems are cheap to feed.** A snow block still returns four snowballs to an ordinary
+  shovel, while a broken layer gives nothing, so a golem turret next to a shovelled path never runs
+  dry. See [[Winter Overhaul]].
 
 ## The weather commands
 

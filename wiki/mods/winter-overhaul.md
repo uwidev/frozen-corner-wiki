@@ -69,8 +69,9 @@ wearing a random scarf or winter hat, so a night walk can hand you one for free.
 
 ## How it fits here
 
-- **Every snow block drops one snowball** on this server, so a golem turret is renewable ammunition.
-  Build it next to a shovelled path and it never runs dry.
+- **A snow block returns four snowballs** to an ordinary shovel, while loose snow drops nothing, so a
+  golem turret is renewable ammunition without the inventory flood. Build it next to a shovelled
+  path and it never runs dry.
 - **Ice skates and Snowy Spirit sleds** are two answers to the same problem. Skates are for a flat ice
   road; the sled is for a hill. See [[Snowy Spirit]].
 - **A knit hat is not a helmet**, so wearing one in a freezing biome costs you a piece of the armour
