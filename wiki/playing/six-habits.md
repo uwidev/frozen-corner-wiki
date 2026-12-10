@@ -42,3 +42,4 @@ last page of the field guide, deliberately.
 - The full cold model: [[Cold]]
 - Warmth sources and wool: [[Heat and Warmth]]
 - Why hunger matters for escaping: [[Stamina]]
+- Filling the bar without a lake: [[A Water Plan]]

@@ -64,6 +64,11 @@ it somewhere clean.
 Thirst and temperature are separate bars that interact in exactly one place, which is hand drinking.
 Everything about the cold is in [[Cold]] and [[Heat and Warmth]].
 
+## Related
+
+- The practical routine: [[A Water Plan]]
+- The rest of the cold system: [[Cold]] and [[Heat and Warmth]]
+
 ## Read more upstream
 
 **Upstream:** thirst is [Tough As Nails](https://github.com/Glitchfiend/ToughAsNails/wiki).

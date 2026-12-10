@@ -80,7 +80,8 @@ You cannot carry a fire, but you can carry the makings of one.
 
 - **Fill the canteen with clean water when you can.** A rain collector or a cauldron gives clean
   water; a lake gives dirty water, which restores a third as much and usually brings the Thirst effect.
-  Drinking by hand costs body heat, which is a real mistake at night. See [[Thirst]].
+  Drinking by hand costs body heat, which is a real mistake at night. See [[Thirst]], and
+  [[A Water Plan]] for the base half.
 - **Ponds freeze over**, especially at night. Fill up before you climb, not at the top.
 
 ## On the move

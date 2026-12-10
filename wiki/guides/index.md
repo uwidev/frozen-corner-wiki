@@ -11,6 +11,7 @@ rest is the fun part.
 | --- | --- | --- |
 | [[Farming]] | Seeds, crops, Rich Soil and the animals worth keeping | Take a village plot and replant it at home |
 | [[Cooking]] | The stations, a few dishes to start with, a few to work up to | Light a campfire and fry an egg |
+| [[A Water Plan]] | Dirty water, clean sources, canteens and the trip routine | Build a rain collector and fill the starter canteen |
 | [[A Warm Base]] | Heat placement, roofs, paths and the rooms that matter | Put a campfire in the room you use |
 | [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
@@ -41,7 +42,7 @@ Not tied to one discipline, and cheap once you know about them.
 
 - **A full armour set, any material.** Four pieces stop the frost damage completely. The starter
   leather set already does this, so early upgrades are about fighting, not surviving the cold.
-- **A canteen.** Thirst without the cold water penalty. You start with one.
+- **A canteen and a rain collector.** Clean water at home and on the road. See [[A Water Plan]].
 - **A waystone at home.** Free travel once the network exists, and the first person to activate a
   stone owns it. See [[Travel]].
 - **A cooking pot.** Warm food, diversity and buffs from one block. See [[Cooking]].
