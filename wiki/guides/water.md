@@ -6,21 +6,21 @@ is low and the nearest water is a lake.
 
 ## What the bar is telling you
 
-The thirst bar has 20 points and drains as you work. Two rules make it worth watching:
+The thirst bar is ten icons and drains as you work. Two rules make it worth watching:
 
-- Sprinting stops at **6 thirst or below**, the same line hunger uses.
-- Slow healing stops when hunger or thirst is **below 6**, so both bars have to clear that line.
+- Sprinting stops at **three icons or below**, the same line hunger uses.
+- Slow healing stops when hunger or thirst is **below three icons**, so both bars have to clear that line.
 
 So a low bar is not only a drink problem. It takes away your run and your regeneration at the same
 time, which is exactly when you want both.
 
 ## A lake is not a refill
 
-Every overworld biome fills dirty water. A dirty sip restores 1 thirst and usually gives you the
+Every overworld biome fills dirty water. A dirty sip restores half an icon and usually gives you the
 **Thirst** effect for half a minute, which makes the bar drain faster than normal. Drinking by hand
-is worse: it gives 2 thirst, the effect, and a step of body heat for a minute.
+is worse: it gives a full icon, the effect, and a step of body heat for a minute.
 
-Clean water restores 3 per sip, and purified water restores 5. The canteen holds the same number of
+Clean water restores one and a half icons per sip, and purified water restores two and a half. The canteen holds the same number of
 sips either way, so the entire difference is in where you fill it.
 
 ## Build a rain collector first
@@ -34,7 +34,7 @@ cheapest fix in the whole thirst system, and it belongs in the first day's build
 
 Two more sources once you have them:
 
-- **A water cauldron.** A canteen filled from a cauldron holds normal water, three per sip, even if
+- **A water cauldron.** A canteen filled from a cauldron holds normal water, one and a half per sip, even if
   the water came out of a dirty lake in a bucket.
 - **Water Cleansing.** A canteen enchantment that purifies whatever water is put into it, so a lake
   fill comes out clean.
@@ -53,7 +53,7 @@ and it will not accept dirty water.
 | Diamond | 15 |
 | Netherite | 25 |
 
-Five clean sips is 15 thirst, most of the bar. Five dirty sips is 5, a quarter of it, plus the Thirst
+Five clean sips is seven and a half icons, most of the bar. Five dirty sips is two and a half, a quarter of it, plus the Thirst
 effect. The metal canteens are a real upgrade once the ingots are spare, and a Water Cleansing
 canteen turns any lake into a refill.
 
@@ -64,9 +64,9 @@ canteen turns any lake into a refill.
 - **Drink before the bar is empty.** A canteen saved for an emergency does nothing for the healing
   gate. Top up when thirst passes half, not when it hits the bottom.
 - **Do not hand-drink unless it is an emergency.** It costs heat you may need and adds the effect.
-- **Carry a juice if you have them.** Juices restore 6 to 10 thirst with no effect, which beats any
+- **Carry a juice if you have them.** Juices restore three to five icons with no effect, which beats any
   canteen sip and needs no water at all.
-- **If you are caught dry,** a dirty lake sip is still 1 thirst and better than nothing. Take one,
+- **If you are caught dry,** a dirty lake sip is still half an icon and better than nothing. Take one,
   then wait out the effect somewhere warm rather than drinking more.
 
 ## The effect, and the order to drink in

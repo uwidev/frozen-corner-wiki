@@ -87,7 +87,7 @@ You cannot carry a fire, but you can carry the makings of one.
 ## On the move
 
 - **Walk in daylight and stop before dusk.** The tier change is not gradual.
-- **Sprinting is free here, but it stops at 6 hunger.** The food in the kit is also what keeps you
+- **Sprinting is free here, but it stops at three icons.** The food in the kit is also what keeps you
   able to run, so do not treat it as optional.
 - **Ice is not a road.** A frozen lake is a shortcut until it is a swim. Ice skates make it a real
   road, if you planned for it: see [[Winter Overhaul]].

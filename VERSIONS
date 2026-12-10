@@ -2,4 +2,4 @@
 # tools/build_mrpack.py dependency block; pack is the version players run.
 minecraft = 1.21.1
 neoforge = 21.1.268
-pack = 1.4.0
+pack = 1.4.1

@@ -5,9 +5,9 @@ potions.
 
 ## The basics
 
-- Slow natural regeneration runs while hunger and thirst both stay **at 6 or above**. A full bar plus
+- Slow natural regeneration runs while hunger and thirst both stay **at three icons or above**. A full bar plus
   saturation and hydration is the faster lane, and both bars have to clear the line together.
-- Sprinting stops at **6 hunger or below**, and thirst has the same line. That matters more here than
+- Sprinting stops at **three icons or below**, and thirst has the same line. That matters more here than
   it sounds: sprinting is how you get out of the cold.
 - Starvation on Normal stops at half a heart. You cannot die of hunger, but you will wish you could.
 - Golden apples and potions are the fast heals, for when regeneration is too slow.
