@@ -19,7 +19,7 @@ last page of the field guide, deliberately.
 
 **45 seconds of freezing starts frostbite.**
 
-- A fire, stove, lantern, lamp or glowstone within **8 blocks** is warmth.
+- A fire, stove, lantern, lamp or glowstone within **16 blocks** is warmth.
 - **Two wool pieces** add a step of warmth, a full wool set adds two.
 - A **full set of armour** stops the frost damage, whatever the material.
 - **Natural healing stops while you are freezing.** Food cannot out-heal the frost; warmth restores
