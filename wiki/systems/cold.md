@@ -27,11 +27,11 @@ This is the part most players get wrong. There are two separate effects, and two
 
 **Frost slow** makes you sluggish. Heat and wool stop it.
 
-**Frost damage** is the health you lose. Armour stops it. While you are freezing, natural healing
-stops too, so food will not out-heal the frost; warmth is what restores it.
+**Frost damage** is the health you lose. Armour softens it, it does not stop it. While you are
+freezing, natural healing stops too, so food will not out-heal the frost; warmth is what restores it.
 
-A full armour set stops the damage entirely, but it does not stop the slow. To also stop the slow you
-need warmth: a heat source nearby or wool clothing. See [[Heat and Warmth]].
+A full armour set leaves a fifth of the damage, and it does not stop the slow either. To stop the
+slow you need warmth: a heat source nearby or wool clothing. See [[Heat and Warmth]].
 
 ## Frostbite
 
@@ -52,14 +52,15 @@ because this server disabled that.
 
 | Armour pieces worn | Freeze damage taken |
 | --- | --- |
-| 4 | None |
-| 3 | 10 percent |
+| 4 | 20 percent |
+| 3 | 20 percent |
 | 2 | 25 percent |
 | 1 | 50 percent |
 | 0 | 100 percent |
 
 The material does not matter. Leather, wool, leaf, iron, chain, gold, diamond and netherite all count
-the same. Wear four of anything before you go somewhere cold.
+the same. Wear four of anything before you go somewhere cold, but plan on a heat source as well: the
+last fifth is deliberate, so a set alone never makes the cold free.
 
 ## Signs you are in trouble
 

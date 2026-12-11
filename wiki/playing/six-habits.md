@@ -21,7 +21,8 @@ last page of the field guide, deliberately.
 
 - A fire, stove, lantern, lamp or glowstone within **16 blocks** is warmth.
 - **Two wool pieces** add a step of warmth, a full wool set adds two.
-- A **full set of armour** stops the frost damage, whatever the material.
+- A **full set of armour** leaves a fifth of the frost damage, whatever the material. It softens the
+  cold, it does not end it; a fire is still the answer.
 - **Natural healing stops while you are freezing.** Food cannot out-heal the frost; warmth restores
   it.
 - A **canteen of clean water** is cheaper than the walk home.

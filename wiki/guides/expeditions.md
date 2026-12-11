@@ -104,7 +104,7 @@ You cannot carry a fire, but you can carry the makings of one.
 | What is happening | What to do |
 | --- | --- |
 | Moving slowly, screen frosting at the edges | That is the slow, not damage. Heat or wool stops it |
-| Health dropping with no attacker | Frostbite. Food will not outheal it while you are freezing: get four armour pieces on, or heat, or leave the biome |
+| Health dropping with no attacker | Frostbite. Food will not outheal it while you are freezing: armour only thins it, so get to heat or leave the biome |
 | Lost | Stop. Make heat. Reorient with the Locator Bar before walking further |
 | Night falls mid-route | Sleeping bag, or dig in. Do not push on in the dark |
 | Died | The Locator Bar has a death waypoint. Take a spare kit, not your best one |
