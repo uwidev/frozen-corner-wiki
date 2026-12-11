@@ -42,6 +42,10 @@ While you are freezing, **natural regeneration is suppressed**, so the damage ac
 being healed between hits. Food does not outheal frostbite. Getting warm restores regeneration, which
 is why the answer is heat or armour rather than eating more.
 
+Regeneration **effects** still heal, but a passive one is weakened in the cold. The Spice of Life
+diversity buff heals at a tenth of its rate while you are freezing, so it is a cushion rather than a
+cure: it buys minutes, not immunity. Golden apples and potions are not affected.
+
 New players and respawns get **3 minutes of climate clemency**, during which none of this applies.
 Use it to get a base started.
 
@@ -53,8 +57,8 @@ because this server disabled that.
 | Armour pieces worn | Freeze damage taken |
 | --- | --- |
 | 4 | 20 percent |
-| 3 | 20 percent |
-| 2 | 25 percent |
+| 3 | 25 percent |
+| 2 | 30 percent |
 | 1 | 50 percent |
 | 0 | 100 percent |
 
