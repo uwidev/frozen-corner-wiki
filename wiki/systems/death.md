@@ -23,6 +23,22 @@ The stone over it carries your name, so two graves near each other are easy to t
 - The grave holds the items, so they are not lost, just inconvenient.
 - If you die somewhere you cannot get back to, the items wait. They do not vanish on a timer.
 
+## Finding the grave
+
+The grave is placed where the items actually are, which is not always where you died: in a cave, in
+a ravine or under a low roof it rises until it sits in open air, so it can end up above the spot you
+remember. That is why a death also puts a **Grave Compass** in your inventory.
+
+- The **Locator Bar** draws the grave as a waypoint, tinted red and marked `†`.
+- The **compass needle** points at the same place, so you can follow it when the bar is hidden.
+- The compass tracks the grave itself, not the death spot, so a grave that rose out of a cave
+  points to where it really is.
+- It is a normal compass otherwise. It is yours to keep, drop or store.
+
+Retrieving the grave removes the compass, so it cannot point at something that is already empty.
+The next death removes the old compass first, so only your newest grave ever has one. Items that stay
+with you (hotbar, armour, offhand, keepsakes) never go into the grave and are not behind this.
+
 ## What death actually costs
 
 Two things, and both are permanent:

@@ -11,7 +11,7 @@ and these pages are the authority; the guides sit on top of them.
 | [[Food]] | How does hunger work, and what is food diversity? | Vanilla hunger heals you; eating 32 different foods gives permanent buffs |
 | [[Stamina]] | Why does swinging a sword tire me? | A combat-only budget; running, jumping and mining are free |
 | [[Combat]] | How does fighting work? | Better Combat arcs, shields, parry windows and stamina on top |
-| [[Death]] | What do I lose when I die? | Hotbar and worn gear stay, the rest waits in a grave, 20 percent experience |
+| [[Death]] | What do I lose when I die? | Hotbar and worn gear stay, the rest waits in a grave, 20 percent experience, and a Grave Compass points at it |
 | [[Hazards]] | What in the world can hurt me? | Snow cover, whole falling trees, powder snow and the rest of the landscape |
 | [[Inventory]] | What do I wear and carry? | A backpack, a quiver, seed and food containers, and a shulker for moving |
 | [[Storage]] | Where does it live at the base? | Sacks, cabinets, baskets and an ender chest, each for a different job |
