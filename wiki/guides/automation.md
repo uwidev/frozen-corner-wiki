@@ -9,20 +9,26 @@ This page is for the player who likes making the base work. It lists the blocks 
 what each one actually does here, and a few builds worth trying first. Everything on it is stock
 content in the 1.4.1 pack.
 
-## The chute, first
+## Start with the chute
 
-The block you heard about is real: **Chute**, from Quark's automation set. It is a one-block item
-drop, not a pipe.
+A **Chute** is a small block that drops items. It comes from Quark, the mod behind most of the small
+blocks in the pack, and it is the simplest automation block here: no inventory, no settings, no
+power.
 
-- **It has no inventory.** An item pushed in by a hopper, dropper or pipe leaves the bottom
-  instantly and lands in the middle of the block below.
-- **A hopper or dropper pushing into it is enough.** Nothing has to sit inside.
+The idea is a shaft in block form. Whatever reaches a chute leaves its bottom at once and lands in
+the middle of the block below. A hopper line that ends in a chute becomes a drain, and a chute over
+a hole becomes the mouth of a drop shaft.
+
+- **It has no inventory.** An item pushed in by a hopper, dropper or pipe leaves the bottom at
+  once.
+- **Any automation can feed it.** A hopper or dropper pushing into it is enough; nothing sits inside
+  and nothing needs to be powered.
 - **It can be switched off.** A redstone signal stops it, and so does a solid block underneath.
 - **It drops through hollow logs**, which makes a hidden, climbable shaft.
-- **It is cheap:** four planks and three sticks.
+- **It is cheap:** four planks and three sticks, so it is an early-game experiment, not a project.
 
-Use it when a hopper line will not fit, when the trip is straight down, or when you want to see the
-drop land exactly where you planned.
+Use it when a hopper line will not fit, when the trip is straight down, or when you want the drop to
+land in an exact spot.
 
 ## Vanilla plumbing
 
@@ -45,7 +51,8 @@ none. It costs five iron, two redstone, a crafting table and a dropper, and JEI 
 
 ## Quark's automation blocks
 
-The chute is one of a set. The rest, and what each one is good for:
+The chute is one of a set of automation blocks that Quark adds. The others, and what each one is
+good for:
 
 | Block | What it is for | Cost and catch |
 | --- | --- | --- |
