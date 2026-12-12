@@ -14,7 +14,7 @@ implemented by our own datapacks, five small server mods and one client companio
 | Cold | the mod's base temperature | the three tiers plus thirst, armour coverage, heat sources and hot food |
 | Combat | vanilla cooldowns | Better Combat, weapon attributes, a stamina budget, a reworked potion |
 | First join | empty inventory | a starter kit and an in-game field guide |
-| Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying |
+| Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying. A wandering trader visits every ten minutes when none is within 48 blocks, on top of the vanilla spawner |
 | Client | mod defaults | thicker fog, softer snowfall, a Christmas texture pack |
 
 ## The gamerules, in plain terms
