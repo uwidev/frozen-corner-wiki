@@ -23,7 +23,7 @@ the pen; Cooking is about the kitchen and the buffs. They link to each other whe
 
 ## Everything else to try
 
-Those six have the most moving parts. Other directions worth an evening:
+These have the most moving parts. Other directions worth an evening:
 
 - **Plan a long trip properly.** Kit, route and the bail rule that gets you home: [[Expeditions]].
 - **Make the base run itself.** Hoppers, a chute, a crafter and Quark's pipes: [[Automation and Gadgets]].
