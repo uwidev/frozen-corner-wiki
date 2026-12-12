@@ -50,6 +50,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Mod | What it is | Read |
 | --- | --- | --- |
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
+| Boss Altar | The four repeatable Mowzie's boss fights, the trophies, the relics and the seals | [[Boss Altar]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
