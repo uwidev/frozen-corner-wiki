@@ -16,6 +16,7 @@ rest is the fun part.
 | [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
 | [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
+| [[Automation and Gadgets]] | Hoppers, chutes, pipes, crafters and Quark's redstone blocks | Hang a chute under a hopper and watch the drop land |
 
 The two food guides split the old Farming and Cooking page in half. Farming is about the field and
 the pen; Cooking is about the kitchen and the buffs. They link to each other where the halves meet.
@@ -25,6 +26,7 @@ the pen; Cooking is about the kitchen and the buffs. They link to each other whe
 Those six have the most moving parts. Other directions worth an evening:
 
 - **Plan a long trip properly.** Kit, route and the bail rule that gets you home: [[Expeditions]].
+- **Make the base run itself.** Hoppers, a chute, a crafter and Quark's pipes: [[Automation and Gadgets]].
 - **Fight a boss.** Four of them, each in its own structure, each with a drop worth carrying. Start
   with [[Mowzie's Mobs]].
 - **Cook the long way.** Tea, sushi, sake and a steamer tower. See [[Youkai's Feasts]].

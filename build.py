@@ -66,6 +66,7 @@ NAV_ORDER = {
     "guides/fishing": 4,
     "guides/combat": 5,
     "guides/expeditions": 6,
+    "guides/automation": 7,
     "systems/cold": 1,
     "systems/heat": 2,
     "systems/thirst": 3,

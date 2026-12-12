@@ -60,6 +60,7 @@ you want to move the chest itself.
 
 ## Related
 
+- How items move between containers: [[Automation and Gadgets]]
 - What you wear and carry: [[Inventory]]
 - The kitchen it belongs to: [[Cooking]]
 - The fishing kit it holds: [[Fishing]]
