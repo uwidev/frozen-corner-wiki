@@ -33,7 +33,7 @@ Things that look like bugs and are not:
 
 | What you see | Why |
 | --- | --- |
-| The minimap is missing | It is not installed. Server rule, not a bug. See [[The Map]] |
+| The minimap is off | It is installed but force-disabled by the server. Server rule, not a bug. See [[The Map]] |
 | It says raining and snow falls | The weather names are vanilla; the visual is winter. See [[Everlasting Winter]] |
 | Snow is a block and a half deep | The server sets a 12 layer ceiling. See [[Everlasting Winter]] |
 | Soul campfires are cold | Soul fire is not in the heat tag. See [[Heat and Warmth]] |
@@ -51,7 +51,7 @@ Things that look like bugs and are not:
 
 ## Fair play
 
-Two rules that are the difference between a shared world and a mess: do not add the minimap back or
+Two rules that are the difference between a shared world and a mess: do not clear the minimap ban or
 bypass the cave ban, and do not take what is not yours. Both are explained properly in [[Fair Play]].
 
 ## Read more upstream

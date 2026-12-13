@@ -17,8 +17,9 @@ The next batch, staged on the wiki's `dev` branch. It gets its number and date a
 - **Point at an item in chat.** `[item]` in a chat line becomes the item you are holding, as a card
   anyone can hover for the real tooltip, and `/share` does the same for your main hand. Three-second
   wait, no mod needed. Shift+T is Quark's separate sharing gesture. See [[Commands]].
-- **The minimap is gone.** The minimap mod has left the pack. The cave view of the world map stays
-  blocked by rule, and the surface map keeps showing where players are. See [[The Map]].
+- **The minimap is back as the ban carrier.** The mod is installed but the server switches it off
+  with a status effect. The cave view of the world map stays blocked by rule, and the surface map
+  keeps showing where players are. See [[The Map]].
 
 ## 1.4.2 (2026-12-12)
 

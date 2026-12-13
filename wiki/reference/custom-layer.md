@@ -16,7 +16,7 @@ and [[Server Settings]].
 | --- | --- | --- |
 | `cozy_rules` | The gamerules, the world border and the toughness tags: biome tiers, heating and cooling blocks, hot food, and an empty `freeze_immune_wearables` | The stock rules would drop your inventory, let creepers grief and give leather one-piece freeze immunity |
 | `winter_climate` | 153 biome definitions set to a temperature of -1.0 | The winter mod's own biome modifier does not land in this pack, so this is what actually makes the world cold |
-| `xaero_fairplay` | Applies `xaeroworldmap:no_cave_maps_harmful` to every player without a staff tag, every tick | The cave view reveals dungeons; this turns it off for players and leaves it for staff. The minimap mod is not installed |
+| `xaero_fairplay` | Applies `xaerominimap:no_minimap_harmful` and `xaeroworldmap:no_cave_maps_harmful` to every player without a staff tag, every tick | The minimap HUD and the cave view are turned off for players and left for staff. The minimap jar is installed because it registers the HUD effect |
 | `frostgrave` | Death handling: keeps your hotbar and worn gear, graves the rest | Vanilla drops everything, and an ordinary grave mod would too |
 | `starter_kit` | Hands out the first-join kit through an advancement | Vanilla starts you with nothing |
 | `frozen_guide` | `/trigger guide`, with a duplicate check and a one hour cooldown | The field guide is a server invention, so re-issuing it is too |

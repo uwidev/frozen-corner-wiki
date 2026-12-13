@@ -46,7 +46,7 @@ Five things will surprise a vanilla player. Everything else follows from these.
    mining are free.
 4. **Death is a walk, not a wipe.** You keep your hotbar and your worn gear, the rest waits in a
    grave where you fell, and you pay part of your experience and a little durability.
-5. **There is no `/home`, and there is no minimap.** Travel is waystones, and direction comes from
+5. **There is no `/home`, and the minimap is force-disabled.** Travel is waystones, and direction comes from
    the bar at the top of your screen. Both are deliberate.
 
 One more thing about the docs: the mods are stock builds, but a lot of what you see was decided
