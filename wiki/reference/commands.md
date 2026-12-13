@@ -8,6 +8,7 @@
 | `/list` | Who is online |
 | `/msg` and `/reply` | Private messages |
 | `/me` | Emote |
+| `/share` | Posts the item in your main hand as a hover card. Three-second wait between shares |
 | `/weather` | Runs, but the winter mod overrides what you see |
 | `/trigger` (other) | A few scoreboard triggers exist; nothing you need to memorise |
 
@@ -40,7 +41,7 @@ the rest of the lookup path, are in [[Finding Things Out]].
 
 ## Chat and voice
 
-Text chat is vanilla. Voice is optional and separate; see [[Voice Chat]].
+Text chat is vanilla. Type `[item]` anywhere in a line to post the item you are holding as a card others can hover for the real tooltip; `/share` does the same for your main hand. Shift+T over a slot is Quark's separate sharing gesture, and it is the one that works inside containers. Voice is optional and separate; see [[Voice Chat]].
 
 ## Related
 
