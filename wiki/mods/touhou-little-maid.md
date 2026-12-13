@@ -21,11 +21,11 @@ her.
 ## Tasks
 
 Her work is a task, not a job title. Open the GUI, pick a task, and she does it within 12 blocks of her
-home point. There are 22:
+home point. There are 23:
 
 | Group | Tasks |
 | --- | --- |
-| Fighting | Attack, Bow, Crossbow, Danmaku, Trident, Gun |
+| Fighting | Attack, Bow, Crossbow, Danmaku, Trident, Gun, Defend |
 | Farming | Farm, Sugarcane, Melon, Cocoa, Honey, Grass, Snow, Breed, Shears, Milk |
 | Utility | Feed, Torch, Extinguishing, Fishing, Idle |
 | Playing | Games |
@@ -33,7 +33,10 @@ home point. There are 22:
 - Each task has its own settings in the **Task Config** tab, and each task's tooltip says what it
   needs. Bow, for example, wants a bow in her hand and arrows in your inventory.
 - **Feed** is not a farm task: she feeds **you** when you are hungry, which is quietly one of the
-  best things about her.
+  best things about her. The overhaul's Feed stance selects this task.
+- **Defend** is the overhaul's new task: she guards you within six blocks, targets hostiles that
+  threaten you, ignores mobs in the pack's `cfc:bosses` tag, and returns to you below 30 percent
+  health. The stance command below selects it.
 - **Games** covers the board games, not one task per game.
 - **Danmaku** needs a Hakurei's Gohei in her hand. The Spell addon adds two more tasks below.
 - The **schedule** is separate: Day Shift, Night Shift or All Day, with Work, Idle and Rest activities.
@@ -42,21 +45,64 @@ home point. There are 22:
 
 ## Favorability
 
-Favorability is the long-term progression, from level 0 to level 3 at **0, 64, 192 and 384** points.
+The maid overhaul gives favorability ten levels, at **0, 77, 154, 230, 307, 384, 461, 538, 614,
+691 and 768** points.
 
-| Stat | Level 0 | Level 1 | Level 2 | Level 3 |
-| --- | --- | --- | --- | --- |
-| Health | 20 | 26 | 32 | 40 |
-| Attack damage | 1 | 1 | 1 | 1 |
-| Attack reach | +0 | +0 | +0 | +0 |
-| Sweep range | 1 | 1 | 1 | 1 |
+| Level | Health | Attack |
+| --- | --- | --- |
+| 0 | 20 | 2.0 |
+| 1 | 30 | 3.0 |
+| 2 | 40 | 4.0 |
+| 3 | 80 | 6.0 |
+| 4 | 86 | 6.4 |
+| 5 | 92 | 6.8 |
+| 6 | 98 | 7.2 |
+| 7 | 104 | 7.6 |
+| 8 | 104 | 7.6 |
+| 9 | 104 | 7.6 |
+| 10 | 104 | 7.6 |
 
-Those are the **Vanilla Companion** values, which this server runs. The stock mod is much stronger
-(health up to 80, attack up to 6); the addon exists to stop a maid from out-fighting the player. Her
-real power here is utility, not damage.
+Level 4 is the skill gate, levels 8 and 9 are the buffer, and level 10 is the family gate. The
+overhaul's server companion replaces the Vanilla Companion's four-level table (20, 26, 32 and 40
+health with 1 attack); a maid's real power here is still utility first, but a high-favor maid now
+hits as hard as a mid-tier sword.
 
-Favorability rises from idle play, picnics, sleeping in her bed and board games, and falls when she
-dies. It gates **bauble slots** and, with Vanilla Companion, the broom.
+Favorability rises from idle play, picnics, sleeping in her bed and board games, and from kills: a
+hostile kill shares four points, forty for a mob in the pack's `cfc:bosses` tag, among maids within
+sixteen blocks, with the remainder to the closest. It falls on a hit (one point, five if her owner
+lands it, at most once every ten ticks), on death (one level), on neglect past three days (ten a day,
+stopping at the 66 and 33 percent marks) and on eating a disliked food (five points and nausea).
+It gates **bauble slots**, and level 10 opens the family.
+
+## Family
+
+At favor 10, right-click the maid with a **heart of the sea** to start gestation. The checks are one
+attempt per player per in-game day and one living child per maid; a child cannot start a family of
+her own. Gestation is three in-game days (an hour), and the maid works normally through it.
+
+The child is born at level 3 with 60 percent of the parent's health and half the damage, at 0.65
+scale. She follows the parent, can wear armour and carry a weapon, cannot breed, and does not grow.
+If she dies the parent loses a level, and the parent can try again after the next day. The child's
+backpack, stash and gestation display are pending.
+
+## Stances and the combat HUD
+
+The three stances are mutually exclusive. Change them with `/maidoverhaul stance feed|defend|attack`:
+
+- **Feed** runs the native feed task.
+- **Defend** guards you within six blocks, ignores `cfc:bosses`, and returns to you below 30
+  percent health.
+- **Attack** is native full aggression.
+
+The stance switch is free. `/maidoverhaul attack` orders the nearest maid at the hostile nearest
+you, with a 30 second cooldown on the order itself.
+
+The client companion `maidoverlay` draws a compact HUD at left-center when a maid is in danger: HP
+and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
+danger, and Alt-drag moves it. Staff and the next pack carry it; the Servant Bell screen row is the
+next client pass.
+
+## Gear and storage
 
 ## Gear and storage
 

@@ -42,6 +42,12 @@ Villages are inhabited, warm, and useful in a way vanilla villages are not:
 - They are your **seed stock**: break the wheat in a plot, take the carrots and potatoes, plant them at
   home.
 
+**Wandering traders keep a rhythm**, not a lottery. One arrives at the start of each in-game day for
+two days, then one in-game day passes with none. It lands on natural ground at your own level, one per
+player, in the overworld only, and each visitor serves that day. Kill it or walk away and you wait for
+the next arrival; vanilla's own spawner is off, so the cycle is the only source. The offers change
+with each visitor. See [[Server Settings]] for the rule in one line.
+
 ## Mobs and animals
 
 - Mowzie's Mobs adds bosses and creatures, including several that need real gear and a plan. See
@@ -55,7 +61,7 @@ Villages are inhabited, warm, and useful in a way vanilla villages are not:
   despawn rule is the one that surprises people.
 - **The useful mobs work.** Villagers farm, sheep regrow wool, allays collect and piglins barter;
   creepers and endermen stay blocked. The rule and its four exceptions are in [[Server Settings]].
-- The Nether is hot, so it is where you go to be warm.
+- The Nether is hot, and hot bites: its four hot biomes overheat you after 45 seconds, so visit with cooling rather than as a warm shelter.
 
 ## Weather and snow
 

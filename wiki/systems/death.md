@@ -23,6 +23,22 @@ The stone over it carries your name, so two graves near each other are easy to t
 - The grave holds the items, so they are not lost, just inconvenient.
 - If you die somewhere you cannot get back to, the items wait. They do not vanish on a timer.
 
+## Finding the grave
+
+The grave is placed where the items actually are, which is not always where you died: in a cave, in
+a ravine or under a low roof it rises until it sits in open air, so it can end up above the spot you
+remember. That is why a death also puts a **Grave Compass** in your inventory.
+
+- The **Locator Bar** draws the grave as a waypoint, tinted red and marked `†`.
+- The **compass needle** points at the same place, so you can follow it when the bar is hidden.
+- The compass tracks the grave itself, not the death spot, so a grave that rose out of a cave
+  points to where it really is.
+- It is a normal compass otherwise. It is yours to keep, drop or store.
+
+Retrieving the grave removes the compass, so it cannot point at something that is already empty.
+The next death removes the old compass first, so only your newest grave ever has one. Items that stay
+with you (hotbar, armour, offhand, keepsakes) never go into the grave and are not behind this.
+
 ## What death actually costs
 
 Two things, and both are permanent:
@@ -43,6 +59,20 @@ because it always leaves a proportion behind. You will not see a chat message ab
 durability bars are the only sign.
 
 Items in the grave are never damaged, and items without durability are skipped entirely.
+
+## For staff
+
+Two grave items run the awkward cases, handed out with `/function frostgrave:admin/give_tools`. Both
+print the grave's position, id, owner and age before they act.
+
+- **Grave Returner** (echo shard): moves the stored stacks into the owner's inventory from any
+  distance and any dimension. The owner has to be online, because an offline player has no inventory
+  to fill; otherwise the grave is kept and chat says so.
+- **Grave Buster** (nether star): destroys the grave, its displays and everything stored in it. There
+  is no undo.
+
+The tools match the item, not a permission grade, so give them only to staff. The console route is
+still `/function frostgrave:admin/graves`, `clean`, `clean_player` and `clean_all`.
 
 ## Why it is built this way
 

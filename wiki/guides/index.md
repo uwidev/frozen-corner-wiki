@@ -43,8 +43,9 @@ The [[Mods Reference]] says which of these have good upstream docs and which the
 
 Not tied to one discipline, and cheap once you know about them.
 
-- **A full armour set, any material.** Four pieces stop the frost damage completely. The starter
-  leather set already does this, so early upgrades are about fighting, not surviving the cold.
+- **A full armour set, any material.** Four pieces leave a fifth of the frost damage. The starter
+  leather set covers most of it, so early upgrades are about fighting, and about affording a heat
+  source rather than more armour.
 - **A canteen and a rain collector.** Clean water at home and on the road. See [[A Water Plan]].
 - **A waystone at home.** Free travel once the network exists, and the first person to activate a
   stone owns it. See [[Travel]].

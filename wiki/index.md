@@ -28,7 +28,7 @@ After that, read what the situation asks for. Nothing here is a checklist.
 | Playing | Your first hours: kit, habits, food and shelter | [[Your First Day]] |
 | Survival Mechanics | One page per mechanic, with the numbers | [[Survival Mechanics]] |
 | Guides | What to try next, and the first moves of each system | [[Guides]] |
-| Mods | The pack, per mod, and which docs to trust | [[Mods Reference]] |
+| Mods | The pack, per mod, and which docs to trust | [[Mods Reference]], [[Mod Inventory]] |
 | Reference | Rules, commands, version history, what is custom, and how to look things up | [[Server Settings]] |
 
 The split that matters: **guides** say what to try, **system pages** say how it works, and
@@ -50,9 +50,9 @@ Five things will surprise a vanilla player. Everything else follows from these.
    the bar at the top of your screen. Both are deliberate.
 
 One more thing about the docs: the mods are stock builds, but a lot of what you see was decided
-here. The gamerules, the biome temperatures, the death handling and five small server mods are our
-own layer, and [[The Custom Layer]] inventories every piece of it, so a behaviour can be traced to
-the mod or to us.
+here. The gamerules, the biome temperatures, the death handling and a small set of server and client
+companions are our own layer, and [[The Custom Layer]] inventories every piece of it, so a behaviour
+can be traced to the mod or to us.
 
 ## What there is to do
 

@@ -117,6 +117,14 @@ Heat does not travel with you. Wool does, and so does a hot dish eaten before yo
 a campfire you can place. That is the whole portable half of the system; the kit list is in
 [[Expeditions]].
 
+## Too much heat
+
+The same system has a hot end, and it is not a reward. The Nether's four hot biomes run at hot,
+soul sand valley at warm, and hot is a damage tier after 45 seconds with natural regeneration
+suppressed while it runs. Leaf armour, soul fire and soul lanterns, packed ice, blue ice, a powder
+snow cauldron, Fire Resistance and the Thermoregulator are the answers. The numbers and the cooling
+kit are in [[Cold]].
+
 ## Read more upstream
 
 **Upstream:** heat and warmth are Tough As Nails' systems, documented in its

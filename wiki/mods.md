@@ -1,11 +1,12 @@
 # Mods Reference
 
-The pack runs 90 mods. Most are someone else's work with someone else's documentation, and there is no
+The pack runs 93 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
-pages here are the authoritative version.
+pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
+jar and the relations between them.
 
-The datapacks and the five server-side mods written for this world are a separate layer, and
-[[The Custom Layer]] is the page for those.
+The datapacks, the server-side mods and the companions written for this world are a separate layer,
+and [[The Custom Layer]] is the page for those.
 
 The wiki follows one rule: if a mod has proper upstream docs, link to them and only document what this
 server changes. If the docs are thin, absent, out of date, or the mod has no player-facing explanation
@@ -50,6 +51,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Mod | What it is | Read |
 | --- | --- | --- |
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
+| Boss Lairs | The four Mowzie's bosses come back where they died, with a trophy for a first kill and a seal for a repeat | [[Boss Lairs]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
@@ -84,6 +86,7 @@ settings.
 
 | Mod | What it does here | Read it at | State |
 | --- | --- | --- | --- |
+| Chunk Loaders | Craftable loaders keep a small area running; 49 chunks per player, paused after seven days offline | [Modrinth page](https://modrinth.com/mod/chunk-loaders) | Current |
 | Quark | Building, storage, hundreds of small features | [quarkmod.net](https://quarkmod.net) | Current |
 | Supplementaries | Sacks, ropes, decoration, gadgets | [Supplementaries wiki](https://github.com/MehVahdJukaar/Supplementaries/wiki) | Current for 1.21.1 |
 | Farmer's Delight | Cooking, crops, the Cooking Pot | [Farmer's Delight wiki](https://github.com/vectorwing/FarmersDelight/wiki) | Current |
@@ -128,13 +131,16 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 ## Written for this server
 
-Five small server-only mods are ours, not Modrinth content, and they have no upstream page to link:
-Hand Drinking Chill, Second Wind, Cold Coverage, Heat Cache and Regen Gate. They exist to make cold
-water cost heat, to fix the Tirelessness effect, to scale freeze damage by armour pieces, to keep the
-heat scan from eating the tick budget, and to line the healing gate up on both bars. The settings
-they read are in [[Server Settings]], and [[The Custom Layer]] lists them next to the datapacks.
+Seven small server-only mods are ours, not Modrinth content, and they have no upstream page to link:
+Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate and Boss
+Lairs. They exist to make cold water cost heat, to fix the Tirelessness effect, to scale freeze and
+heat damage by armour pieces, to keep the heat scan from eating the tick budget, to line the healing
+gate up on both bars, and to bring the bosses back. Two more companions run on the client too: Grave
+Tools, which registers the staff grave items, and the Boss Lairs client stub, which registers the
+trophies and seals. The settings they read are in [[Server Settings]], and [[The Custom Layer]] lists
+them next to the datapacks.
 
-The nine datapacks are the other half of that layer, and they are not mods: no client install, no
+The eleven datapacks are the other half of that layer, and they are not mods: no client install, no
 upstream page, just server data that changes what a mod would otherwise do. [[The Custom Layer]] is
 the full inventory.
 

@@ -7,6 +7,42 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.4.2 (2026-12-12)
+
+- **The bosses come back.** A boss death starts a three in-game day clock, and the boss returns at
+  the spot where it died once the area is simulated and no living boss of that kind is within 32
+  blocks. The first kill by a player drops the trophy, a repeat drops a seal, and the stock loot
+  table is untouched. No key and no cost: the boss comes back on its own. See [[Boss Lairs]].
+- **Armour no longer stops the cold.** A full set of four leaves a fifth of the freeze damage instead
+  of immunity, three pieces leave a quarter, two a little under a third, one a half and none
+  everything. Nothing makes you immune, because the cold is meant to keep asking for heat.
+- **The diversity buff is a cushion, not a cure.** While you are freezing, the Regeneration from the
+  Spice of Life buff heals at a tenth of its rate. Golden apples and potions still heal at full
+  strength, so they remain the emergency answer.
+- **Heat bites back.** The Nether's hot biomes now hurt through armour on the same curve as the
+  cold, and natural regeneration is suppressed while you overheat. Leaf armour, soul fire and soul
+  lanterns, packed ice, blue ice, a powder snow cauldron, Fire Resistance and the Thermoregulator
+  are the answers. See [[Cold]].
+- **A compass for your grave.** A death puts a Grave Compass in your inventory. The Locator Bar
+  draws the grave as a red waypoint marked with a cross, the needle points at the grave rather than
+  the death spot, and retrieving the grave removes the compass. See [[Death]].
+- **Traders keep a rhythm.** One wandering trader arrives at the start of each in-game day for two
+  days, then one in-game day passes with none. It lands on natural ground at your own level, once
+  per player, in the overworld only, and killing it or wandering off costs you the rest of that day.
+  Vanilla's own spawner is off, so this cycle is the only source. See [[The World]].
+- **One stone, any colour.** A stonecutter now cuts a waystone into any of the 15 coloured
+  sharestones, and any sharestone back into a waystone. See [[Travel]].
+- **A base that keeps running.** Chunk Loaders joins the pack. Four craftable loaders keep an area
+  of 1, 9, 25 or 49 chunks loaded with no fuel, and random ticks keep running, so crops and trees
+  grow while you are away. The server caps each player at 49 loaded chunks per world and pauses your
+  loaders after seven days offline; they start again when you return. Mobs still spawn only around
+  players. See [[Server Settings]].
+- **Under the hood.** The heat scan is cached for 40 ticks per player instead of 20, so warmth
+  behaves the same at less cost. The Heat Coverage and Boss Lairs companions join the custom layer.
+- **For staff.** Two grave items exist now: the Grave Returner hands a grave's contents back to its
+  owner, and the Grave Buster destroys the grave and its contents. `/function frostgrave:admin/give_tools`
+  hands them out. See [[Death]].
+
 ## 1.4.1 (2026-12-10)
 
 - **Your Locator Bar.** The pack now carries a small companion mod, so the bar's style and display
