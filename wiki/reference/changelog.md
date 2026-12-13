@@ -7,7 +7,7 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
-## 1.4.4 (2026-12-12)
+## 1.4.4 (2026-12-13)
 
 - **The minimap is back as the ban carrier.** The mod is installed but the server switches it off
   with a status effect. The cave view of the world map stays blocked by rule, and the surface map
