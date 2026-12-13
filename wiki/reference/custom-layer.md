@@ -22,7 +22,7 @@ and [[Server Settings]].
 | `frozen_guide` | `/trigger guide`, with a duplicate check and a one hour cooldown | The field guide is a server invention, so re-issuing it is too |
 | `quiet_stamina` | Empties the supported-items tag for Traveling and Untiring | Stamina for Tweakers offers two enchantments that only discount free actions, so they were removed |
 | `snow_drops` | A broken snow layer drops nothing unless the tool has Silk Touch | Vanilla drops one snowball per layer, which fills the inventory during a shovel pass |
-| `waystone_conversion` | 30 shapeless crafting recipes, two dyes each way, between the waystone and the 15 coloured sharestones | The two items are separate with no conversion, so changing your mind meant crafting again |
+| `waystone_conversion` | 15 crafting recipes from a waystone and two dyes, and 15 stonecutter cuts back to the waystone | The two items are separate with no conversion, so changing your mind meant crafting again |
 | `wandering_traders` | One trader at the start of each in-game day for two days, then a day off, on natural ground near each player | Vanilla's spawner makes a visit rare and can fail; this gives it a rhythm people can plan around |
 | `cfc_bosses` | The `cfc:bosses` tag that lists the four respawning bosses | The companion reads a tag instead of hardcoding names |
 | `better_combat_compat` | Weapon attributes for modded weapons, chiefly the Naga Fang Dagger | Third-party, not authored here, but repacked to the 1.21.1 format |

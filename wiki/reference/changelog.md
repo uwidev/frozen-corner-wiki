@@ -11,9 +11,9 @@ number on the client pack and on the sidebar, so the three always agree.
 
 The next batch, staged on the wiki's `dev` branch. It gets its number and date at the cut.
 
-- **Colour costs dye again.** A waystone plus two dyes becomes a sharestone of that colour, and a
-  sharestone plus two dyes of its own colour becomes a waystone again, so recolouring costs four
-  dyes. The stonecutter no longer converts either stone. See [[Travel]].
+- **Dye gives colour, the cut takes it away.** A waystone plus two dyes becomes a sharestone of
+  that colour, and a stonecutter cuts a sharestone back into a waystone for free, with the colour
+  lost. Recolouring costs two dyes: strip the colour, then dye the new one. See [[Travel]].
 
 ## 1.4.2 (2026-12-12)
 
