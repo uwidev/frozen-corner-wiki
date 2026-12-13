@@ -6,8 +6,8 @@ small gear tree, puts different fish in different biomes, and hides a whole meta
 ## First, the ice
 
 Exposed water freezes over in this world, so a fishing trip starts with a shovel or a pick and a hole
-in the ice. Fish the hole; the catch is normal. There is no need to wait for a season, because there
-is no other season.
+in the ice. Fish and junk still bite through a single hole; treasure does not, and that needs a wider
+patch instead (below). There is no need to wait for a season, because there is no other season.
 
 ## The kit, roughly in order
 
@@ -48,6 +48,24 @@ what you are aiming at:
 - **Neptunium sword and axe:** extra damage to enemies in water. The bow shoots arrows cleanly
   through water.
 
+## The treasure hole
+
+Treasure has a rule: the bobber must sit in **open water**, which is a box two blocks out to each
+side, two blocks of water below and two blocks of clear air above. Any ice, snow, roof or solid block
+inside that box spoils it. So a hole in a frozen lake gives you fish and junk and never the good
+stuff.
+
+The setup is a patch, not a hole:
+
+1. Break the ice and shovel the snow across at least a 5 by 5 area, with the fishing spot in the
+   middle. 7 by 7 is the safe version on an uneven shore.
+2. Leave three blocks of water under the surface, and keep the two blocks above it open.
+3. Check the water is source water, not a stream.
+4. Add luck: Luck of the Sea III on the rod and a gold hook or nether star hook. The two stack.
+5. Use a neptunium rod if you have one; it only makes bites come sooner.
+
+The numbers, the rig and the odds are in [[Aquaculture#treasure-in-open-water]].
+
 ## A path that works
 
 1. **Craft an iron rod and an iron hook.** That is already better than the vanilla rod.
@@ -67,8 +85,9 @@ Aquaculture rod. Give her one and she stops catching vanilla cod.
 
 - Fish mounts and messages in a bottle are the flavour layer. The message texts are worth reading.
 - Junk is not all junk: driftwood, tin cans and algae have uses, and boxes and lockboxes hold loot.
-- The Aquaculture wiki is good on rods and hooks but stops around 1.20, so 1.21.1 loot and fish can
-  differ. The [[Mods Reference]] marks it as drifted.
+- The full reference is **[[Aquaculture]]**: every fish by biome, all nine hooks, the loot boxes and
+  the neptunium tree. The upstream wiki is good on the shape of the gear but its fish list is a
+  1.14-era snapshot, so trust the article here for 1.21.1.
 - Aquaculture Delight has its own recipe tree. JEI is the index.
 
 ## Related

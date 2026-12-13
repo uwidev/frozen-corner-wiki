@@ -33,8 +33,8 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 
 | Mod | What it does |
 | --- | --- |
-| Aquaculture 2 | Biome-specific fish, new rods and fishing gear. |
-| Aquaculture Delight | The dishes that bridge Farmer's Delight and Aquaculture. |
+| [[Aquaculture]] | 33 biome-specific fish, five rods, hooks, bait, loot boxes and the neptunium tree. |
+| Aquaculture Delight | Twenty-odd fish dishes that bridge Farmer's Delight and Aquaculture; covered in [[Aquaculture]]. |
 | Farmer's Delight | Cooking pot, new crops, knives and rich soil: the base of the food chain. |
 | [[Festive Delight]] | A Christmas add-on for Farmer's Delight: cinnamon, gingerbread, tea and a roast bird. |
 | Spice of Life: Onion | Rewards a varied diet with stacking buffs, including a slow Regeneration. |
