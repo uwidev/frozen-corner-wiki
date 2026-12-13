@@ -1,8 +1,9 @@
 # Mods Reference
 
-The pack runs 90 mods. Most are someone else's work with someone else's documentation, and there is no
+The pack runs 93 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
-pages here are the authoritative version.
+pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
+jar and the relations between them.
 
 The datapacks, the server-side mods and the companions written for this world are a separate layer,
 and [[The Custom Layer]] is the page for those.
@@ -85,6 +86,7 @@ settings.
 
 | Mod | What it does here | Read it at | State |
 | --- | --- | --- | --- |
+| Chunk Loaders | Craftable loaders keep a small area running; 49 chunks per player, paused after seven days offline | [Modrinth page](https://modrinth.com/mod/chunk-loaders) | Current |
 | Quark | Building, storage, hundreds of small features | [quarkmod.net](https://quarkmod.net) | Current |
 | Supplementaries | Sacks, ropes, decoration, gadgets | [Supplementaries wiki](https://github.com/MehVahdJukaar/Supplementaries/wiki) | Current for 1.21.1 |
 | Farmer's Delight | Cooking, crops, the Cooking Pot | [Farmer's Delight wiki](https://github.com/vectorwing/FarmersDelight/wiki) | Current |

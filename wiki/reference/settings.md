@@ -35,6 +35,7 @@ mods rather than by a mod's config, so
 | Difficulty | Normal | Starvation stops at half a heart |
 | PvP | On | Behave accordingly |
 | View distance | 8 chunks | Modest, for smoothness |
+| Chunk loading | only while a player is nearby | a player can keep up to 49 chunks loaded with craftable chunk loaders, paused after seven days offline; mobs still spawn only near players |
 
 ### The four exceptions
 
