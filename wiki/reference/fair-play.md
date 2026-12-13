@@ -2,13 +2,17 @@
 
 Two rules matter, and both are about keeping a shared world pleasant.
 
-## 1. Do not work around the minimap restriction
+## 1. Do not add the minimap back, and do not bypass the cave ban
 
-The minimap is disabled by server rule, not by accident. A client mod that restores it is a rule
+The minimap mod is not in the pack. The server removed it on purpose; adding it back is a rule
 break, not a clever workaround.
 
-The same goes for anything else that removes a system the server chose: x-ray, a cave-view mod, an
-automated waystone unlocker, a cobble generator that only works because you bypassed the intent.
+The cave view of the world map is disabled by server rule. A cave-view mod, an x-ray pack, or
+anything else that restores underground vision is the same kind of rule break. The surface world
+map shows player positions and is meant to be used.
+
+The same goes for anything else that removes a system the server chose: an automated waystone
+unlocker, a cobble generator that only works because you bypassed the intent.
 
 ## 2. Do not take what is not yours
 

@@ -102,8 +102,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | JEI | Every recipe and every use, R and U. |
 | Locator Bar | The direction bar at the top: coordinates, player heads and waypoints. |
 | PartialHearts | Health drawn in fractions of a heart instead of whole ones. |
-| Xaero's Minimap | The corner minimap. Off for players without a staff tag. |
-| Xaero's World Map | The full-screen explored map. Cave view is blocked for players. |
+| Xaero's World Map | The full-screen explored map, showing every online player. Cave view is blocked for players. |
 
 ### Camera, audio and atmosphere
 
@@ -313,7 +312,6 @@ The declared version range decides whether it engages.
 | Simple Voice Chat | Cloth Config | The in-game config screen. |
 | Sound Physics Remastered | Cloth Config | Its settings screen. |
 | Sound Physics Remastered | Simple Voice Chat | Voice is muffled by walls and echoes in rooms. |
-| Xaero's Minimap | Xaero's World Map | The pair share waypoints, and both maps stay in step. |
 
 The ranges matter. Supplementaries declares its Farmer's Delight hook below 1.3.0 and its Sodium hook
 below 0.8.12-beta.1, and this pack runs later builds of both, so those declarations sit outside
@@ -331,7 +329,7 @@ without either one requiring the other.
 | Better Combat and Mowzie's Mobs | The better_combat_compat datapack gives modded weapons Better Combat attributes, chiefly the Naga Fang Dagger. |
 | Tough As Nails and the content mods | cozy_rules adds their stoves, ovens, lanterns and sconces to the heat tags and Chipped's soul lanterns to the cooling tag. |
 | Tough As Nails and Cold Coverage | The empty freeze_immune_wearables tag removes leather's one-piece immunity, so every armour piece goes through the coverage scale. |
-| Waystones and waystone_conversion | Any of the 15 coloured sharestones cuts into a waystone and back. |
+| Waystones and waystone_conversion | A waystone plus two dyes becomes any of the 15 coloured sharestones, and a stonecutter cuts a sharestone back into a waystone, free, with the colour lost. |
 | Lootr and the structure mods | Dungeon, stronghold and ruins loot is per player instead of first come. |
 | Chipped and Athena | Chipped's variants get connected textures. |
 | Patchouli and the field guide | Cirno's Field Guide is a Patchouli book, so it behaves like every other mod book. |
@@ -361,12 +359,12 @@ left to chance.
 | Quark's Simple Harvest and Right Click Harvest | Simple Harvest is off. Right-click harvest does the replant and costs one seed. |
 | Everlasting Winter's biome modifier and winter_climate | The datapack sets the biome temperatures; the mod's modifier never reaches the registry here. |
 | Locator Bar and Jade | Both draw at the top. The bar's own offset setting moves it, and Jade is not edited. |
-| Xaero's minimap and the map rule | xaero_fairplay applies the harmful effects every tick to players without a staff tag, so the HUD and cave map stay off. |
+| The world map and the cave rule | xaero_fairplay applies the cave effect every tick to players without a staff tag, so the cave map stays off. The surface map shares player positions by design. |
 
 ## What the pack deliberately leaves out
 
 - **No tech mods, automation networks, economy or land claims.** A mod that duplicates an existing mechanism is refused, so the mods here each keep a job.
-- **No map reveal.** The minimap and the cave map are off for players; see [[The Map]].
+- **No cave reveal.** The world map cave view is off for players; the surface map shows player positions by design. See [[The Map]].
 - **No player teleports.** Waystones are the only travel; see [[Travel]].
 
 ## How this page is kept true

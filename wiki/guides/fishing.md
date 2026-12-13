@@ -59,7 +59,8 @@ The setup is a patch, not a hole:
 
 1. Break the ice and shovel the snow across at least a 5 by 5 area, with the fishing spot in the
    middle. 7 by 7 is the safe version on an uneven shore.
-2. Leave three blocks of water under the surface, and keep the two blocks above it open.
+2. Leave three blocks of water under the surface, and keep the top two blocks above it clear. A roof
+   three blocks up is fine, and it is how you keep the snow from closing the hole again.
 3. Check the water is source water, not a stream.
 4. Add luck: Luck of the Sea III on the rod and a gold hook or nether star hook. The two stack.
 5. Use a neptunium rod if you have one; it only makes bites come sooner.

@@ -7,6 +7,19 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## Unreleased (after 1.4.2)
+
+The next batch, staged on the wiki's `dev` branch. It gets its number and date at the cut.
+
+- **Dye gives colour, the cut takes it away.** A waystone plus two dyes becomes a sharestone of
+  that colour, and a stonecutter cuts a sharestone back into a waystone for free, with the colour
+  lost. Recolouring costs two dyes: strip the colour, then dye the new one. See [[Travel]].
+- **Point at an item in chat.** `[item]` in a chat line becomes the item you are holding, as a card
+  anyone can hover for the real tooltip, and `/share` does the same for your main hand. Three-second
+  wait, no mod needed. Shift+T is Quark's separate sharing gesture. See [[Commands]].
+- **The minimap is gone.** The minimap mod has left the pack. The cave view of the world map stays
+  blocked by rule, and the surface map keeps showing where players are. See [[The Map]].
+
 ## 1.4.2 (2026-12-12)
 
 - **The bosses come back.** A boss death starts a three in-game day clock, and the boss returns at

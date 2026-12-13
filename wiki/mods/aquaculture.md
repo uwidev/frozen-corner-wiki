@@ -79,9 +79,10 @@ four iron nuggets.
 Treasure is the third thing a rod can pull up, and it is the only one with a rule attached. The game
 does not roll it unless the bobber sits in **open water**: a box around the bobber two blocks out to
 each side, two blocks of water below the surface and two blocks of clear air above it. Every layer in
-that box has to be water source blocks or clear space. Flowing water, ice, snow, a roof or any
-solid block inside the box is enough to spoil it, and the check runs every tick while the line is
-out.
+that box has to be water source blocks or clear space. Flowing water, ice, snow or any solid block
+inside it spoils the roll, and the check runs every tick while the line is out. Height is the one
+place a build can help: the box reaches two blocks above the surface, so a roof whose lowest block
+sits three blocks up is outside the check and harmless. Two blocks up is not.
 
 That rule is why a hole in the ice catches fish and nothing else: the ice sheet around the hole sits
 inside the box. To fish for treasure here:
@@ -90,7 +91,9 @@ inside the box. To fish for treasure here:
    the fishing spot in the middle, and widen it to 7 by 7 if the shore is uneven.
 2. **Make it deep enough.** Three blocks of water under the surface is the safe figure, because the
    bobber can sit a block low.
-3. **Keep the sky open.** Two blocks of air above the surface, no ice shelf, no roof, no overhang.
+3. **Clear the top two blocks.** Two blocks of air above the surface is the requirement, so a roof
+   at three blocks or higher clears it, and a roof is the usual way to keep the snow off the hole.
+   Anything at two blocks or lower breaks it: a hanging lantern, a low trapdoor, an ice shelf.
 4. **Check the water is still.** It has to be source water at full level. A refilled hole in a lake
    usually is; a stream or a half-settled patch is not.
 5. **Stand in the middle and stay put.** The box moves with the bobber.

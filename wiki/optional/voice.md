@@ -22,7 +22,7 @@ for it, and the server works fine without it.
 ## Etiquette
 
 - Voice is proximity based, so someone standing next to you can hear you. That is the point.
-- Do not install client mods that pipe voice around the range limit. Same rule as the minimap.
+- Do not install client mods that pipe voice around the range limit. Same rule as adding the minimap back.
 - If you are streaming or recording, say so.
 
 ## Read more upstream

@@ -16,13 +16,13 @@ and [[Server Settings]].
 | --- | --- | --- |
 | `cozy_rules` | The gamerules, the world border and the toughness tags: biome tiers, heating and cooling blocks, hot food, and an empty `freeze_immune_wearables` | The stock rules would drop your inventory, let creepers grief and give leather one-piece freeze immunity |
 | `winter_climate` | 153 biome definitions set to a temperature of -1.0 | The winter mod's own biome modifier does not land in this pack, so this is what actually makes the world cold |
-| `xaero_fairplay` | Applies Xaero's harmful effects to every player without a staff tag, every tick | A minimap mod is on by default; this turns the HUD and cave map off for players and leaves them for staff |
+| `xaero_fairplay` | Applies `xaeroworldmap:no_cave_maps_harmful` to every player without a staff tag, every tick | The cave view reveals dungeons; this turns it off for players and leaves it for staff. The minimap mod is not installed |
 | `frostgrave` | Death handling: keeps your hotbar and worn gear, graves the rest | Vanilla drops everything, and an ordinary grave mod would too |
 | `starter_kit` | Hands out the first-join kit through an advancement | Vanilla starts you with nothing |
 | `frozen_guide` | `/trigger guide`, with a duplicate check and a one hour cooldown | The field guide is a server invention, so re-issuing it is too |
 | `quiet_stamina` | Empties the supported-items tag for Traveling and Untiring | Stamina for Tweakers offers two enchantments that only discount free actions, so they were removed |
 | `snow_drops` | A broken snow layer drops nothing unless the tool has Silk Touch | Vanilla drops one snowball per layer, which fills the inventory during a shovel pass |
-| `waystone_conversion` | 30 stonecutter recipes: any of the 15 coloured sharestones into a waystone, and a waystone into any colour | The two items are separate with no conversion, so changing your mind meant crafting again |
+| `waystone_conversion` | 15 crafting recipes from a waystone and two dyes, and 15 stonecutter cuts back to the waystone | The two items are separate with no conversion, so changing your mind meant crafting again |
 | `wandering_traders` | One trader at the start of each in-game day for two days, then a day off, on natural ground near each player | Vanilla's spawner makes a visit rare and can fail; this gives it a rhythm people can plan around |
 | `cfc_bosses` | The `cfc:bosses` tag that lists the four respawning bosses | The companion reads a tag instead of hardcoding names |
 | `better_combat_compat` | Weapon attributes for modded weapons, chiefly the Naga Fang Dagger | Third-party, not authored here, but repacked to the 1.21.1 format |
