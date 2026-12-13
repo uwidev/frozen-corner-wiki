@@ -1,7 +1,9 @@
 # The Map
 
-The minimap mod is not installed. The map you have is the full-screen **world map**, and the
-surface map shows where every online player is. There is no corner HUD.
+The minimap is installed but the server switches it off with a status effect, so the map you have
+is the full-screen **world map**, and the surface map shows where every online player is. There is
+no corner HUD. The jar ships with the pack because the effect is registered by the mod; removing it
+or clearing the effect is a rule break.
 
 ## What you have instead
 
@@ -57,7 +59,7 @@ the rest.
 ## Read more upstream
 
 The world map's own documentation covers the menu, waypoints and the full map. The minimap
-documentation does not apply: the mod is not installed.
+documentation covers a HUD the server switches off, so the world map is the map to read.
 
 ## Related
 

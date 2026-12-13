@@ -101,6 +101,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Jade | What you are looking at, named, with its state and tooltip. |
 | JEI | Every recipe and every use, R and U. |
 | Locator Bar | The direction bar at the top: coordinates, player heads and waypoints. |
+| Xaero's Minimap | Installed so the server can switch it off: its no-minimap effect hides the corner HUD. |
 | PartialHearts | Health drawn in fractions of a heart instead of whole ones. |
 | Xaero's World Map | The full-screen explored map, showing every online player. Cave view is blocked for players. |
 
@@ -359,7 +360,7 @@ left to chance.
 | Quark's Simple Harvest and Right Click Harvest | Simple Harvest is off. Right-click harvest does the replant and costs one seed. |
 | Everlasting Winter's biome modifier and winter_climate | The datapack sets the biome temperatures; the mod's modifier never reaches the registry here. |
 | Locator Bar and Jade | Both draw at the top. The bar's own offset setting moves it, and Jade is not edited. |
-| The world map and the cave rule | xaero_fairplay applies the cave effect every tick to players without a staff tag, so the cave map stays off. The surface map shares player positions by design. |
+| The minimap and cave rules | xaero_fairplay applies the minimap and cave effects every tick to players without a staff tag, so the corner HUD and the cave map stay off. The surface map shares player positions by design. |
 
 ## What the pack deliberately leaves out
 

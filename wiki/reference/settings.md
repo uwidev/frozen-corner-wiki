@@ -11,7 +11,7 @@ mods rather than by a mod's config, so
 | Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border |
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
 | Travel | open teleport commands | waystones only, teleport commands are staff only |
-| Maps | full minimap and cave map | no minimap; the world map cave view is disabled and the surface map shares every player position, direction from the Locator Bar, whose style and placement the pack lets you set |
+| Maps | full minimap and cave map | minimap installed but force-disabled; the world map cave view is disabled and the surface map shares every player position, direction from the Locator Bar, whose style and placement the pack lets you set |
 | Cold | the mod's base temperature | the tiers plus thirst, armour coverage, heat sources and hot food |
 | Combat | vanilla cooldowns | Better Combat, weapon attributes, a stamina budget, a reworked potion |
 | Bosses | one-off fights | the four Mowzie's bosses return at the spot where they died after three in-game days, with a trophy for a first kill and a seal for a repeat |
@@ -57,7 +57,7 @@ Nothing else moved: a creeper still hurts, it just does not demolish anything.
   etiquette, an audit log, and backups.
 - **No economy.** No shops, no currency, no daily chores.
 - **No grind meta.** There is no optimal path to solve.
-- **No minimap mod.** Covered in [[The Map]].
+- **No usable minimap.** It is installed but force-disabled. Covered in [[The Map]].
 - **No teleport commands** for players. Covered in [[Travel]].
 
 ## About the version

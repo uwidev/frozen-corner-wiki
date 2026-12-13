@@ -2,10 +2,10 @@
 
 Two rules matter, and both are about keeping a shared world pleasant.
 
-## 1. Do not add the minimap back, and do not bypass the cave ban
+## 1. Do not enable the minimap, and do not bypass the cave ban
 
-The minimap mod is not in the pack. The server removed it on purpose; adding it back is a rule
-break, not a clever workaround.
+The minimap is in the pack but the server switches it off with a status effect. Removing the jar,
+replacing it, or clearing the effect is a rule break, not a clever workaround.
 
 The cave view of the world map is disabled by server rule. A cave-view mod, an x-ray pack, or
 anything else that restores underground vision is the same kind of rule break. The surface world

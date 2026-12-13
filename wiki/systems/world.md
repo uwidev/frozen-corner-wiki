@@ -78,4 +78,4 @@ and Structory have no documentation worth linking.
 
 - What will actually kill you out there: [[Hazards]]
 - Getting around, and the waystone network: [[Travel]]
-- Why there is no minimap and how the world map shows players: [[The Map]]
+- Why the minimap is force-disabled and how the world map shows players: [[The Map]]

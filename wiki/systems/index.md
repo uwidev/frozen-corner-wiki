@@ -16,7 +16,7 @@ and these pages are the authority; the guides sit on top of them.
 | [[Inventory]] | What do I wear and carry? | A backpack, a quiver, seed and food containers, and a shulker for moving |
 | [[Storage]] | Where does it live at the base? | Sacks, cabinets, baskets and an ender chest, each for a different job |
 | [[Travel]] | How do I get around with no `/home`? | Waystones plus walking, riding and boats |
-| [[The Map]] | Where is the minimap? | It is not installed; the world map shows players and the cave view is off |
+| [[The Map]] | Where is the minimap? | It is installed but force-disabled; the world map shows players and the cave view is off |
 | [[The World]] | What is out there? | Terralith terrain, dungeons and bosses, respawning animals, a 12000 wide border |
 
 If you are new, read [[Cold]] and [[Food]] first; the rest can wait until the situation asks for it.

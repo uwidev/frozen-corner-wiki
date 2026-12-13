@@ -12,7 +12,7 @@ last page of the field guide, deliberately.
 4. **Do not eat one food forever.** The diversity buffs decay if you stop varying, and they reset on
    death.
 5. **Do not walk into the wilds early.** Leather and stone do not belong in a dungeon.
-6. **Do not count on the map for terrain.** There is no minimap. The world map shows players, not
+6. **Do not count on the map for terrain.** The minimap is installed but switched off. The world map shows players, not
    caves. Set waypoints, use the Locator Bar, and know your way home.
 
 ## If you remember only one thing

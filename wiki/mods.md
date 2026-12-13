@@ -75,7 +75,7 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Stamina For Tweakers | [[Stamina]] for the costs and the recovery gate |
 | Spice of Life: Onion | [[Food]] and [[Cooking]] for diversity and thresholds |
 | Right Click Harvest | [[Farming]] for the replant and the seed cost |
-| Locator Bar, Xaero's World Map | [[The Map]] for what is on, what is off and why |
+| Locator Bar, Xaero's World Map, Xaero's Minimap | [[The Map]] for what is on, what is off and why |
 | Simple Fog Control, AppleSkin, Cosmetic Armor Reworked Forked, First-person Model, LambDynamicLights, Exposure: Polaroid | [[Looks and Comfort]] for client preferences |
 | Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
 | FallingTree | [[Hazards]] for whole trees dropping at the cut |
