@@ -45,7 +45,7 @@ the first walk.
 
 ## Direction without a map
 
-The minimap is off and the cave view of the world map is blocked, by server rule. See [[The Map]] for
+The minimap mod is not installed and the cave view of the world map is blocked, by server rule. See [[The Map]] for
 why and what to use instead. Short version: the **Locator Bar** at the top of the screen shows
 nearby players, and waypoints are yours to set.
 
