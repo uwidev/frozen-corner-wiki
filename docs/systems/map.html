@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Map · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="The Map The minimap is installed and deliberately disabled by the server . If yours is missing, that is the intended state, not a bug, and working aro">
+<meta name="description" content="The Map The minimap mod is not installed. The map you have is the full-screen world map , and the surface map shows where every online player is. Ther">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.3, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.3</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -100,8 +100,8 @@
     <article class="content">
       <div class="crumbs">systems</div>
       <h1>The Map</h1>
-      <p>The minimap is installed and <strong>deliberately disabled by the server</strong>. If yours is missing, that is the
-intended state, not a bug, and working around it is against the rules.</p>
+      <p>The minimap mod is not installed. The map you have is the full-screen <strong>world map</strong>, and the
+surface map shows where every online player is. There is no corner HUD.</p>
 <h2 id="what-you-have-instead">What you have instead<a class="hlink" href="#what-you-have-instead" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -112,12 +112,16 @@ intended state, not a bug, and working around it is against the rules.</p>
 </thead>
 <tbody>
 <tr>
+<td>World map</td>
+<td>The explored surface map, plus every online player's position</td>
+</tr>
+<tr>
 <td>Locator Bar</td>
 <td>Nearby players, at the top of the screen</td>
 </tr>
 <tr>
 <td>Waypoints</td>
-<td>Your own markers on the world map menu</td>
+<td>Your own markers on the world map</td>
 </tr>
 <tr>
 <td>Nature's Compass</td>
@@ -129,10 +133,13 @@ intended state, not a bug, and working around it is against the rules.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="the-world-map-menu">The world map menu<a class="hlink" href="#the-world-map-menu" title="Permanent link">#</a></h2>
-<p>The map menu still opens, and waypoints work. What is blocked is the <strong>cave view</strong>, so you cannot
-scan underground from the surface.</p>
-<p>The Locator Bar's style and placement are <strong>yours</strong> with the 1.4.1 pack. A small companion mod
+<h2 id="the-world-map">The world map<a class="hlink" href="#the-world-map" title="Permanent link">#</a></h2>
+<p>Open it with its keybind. The surface map draws every online player's head, for the dimension the
+map is showing, beyond render distance. That is deliberate: it is how you find each other and see
+where people are working.</p>
+<p>What is blocked is the <strong>cave view</strong>. You cannot scan underground from the surface, because that is
+the part that turns dungeons into annotations.</p>
+<p>The Locator Bar's style and placement are <strong>yours</strong> with the client pack. A small companion mod
 stops the client accepting the server's style packet, so the bar's own options menu unlocks: the
 style, the marker fade distances and the rest are whatever you set. The companion adds one more
 option, <code>barMode</code>, in Mods &gt; Locator Bar Local &gt; Config. It sets where the bar sits:</p>
@@ -145,32 +152,32 @@ option, <code>barMode</code>, in Mods &gt; Locator Bar Local &gt; Config. It set
 <p>The change takes effect on the next frame, so no restart.</p>
 <p>The server can still stop sending player markers entirely, and nothing on the client can undo that.
 Without the pack the server's values apply and the selector stays greyed out.</p>
-<h2 id="why-it-is-off">Why it is off<a class="hlink" href="#why-it-is-off" title="Permanent link">#</a></h2>
-<p>A full minimap changes how a survival world feels. You stop learning the terrain and start following a
-dot, and dungeons stop being places and become map annotations. The server wants the walking and the
-noticing.</p>
-<p>The honest trade is that you will get lost occasionally. The border is 6000 blocks from spawn in every
-direction, the Locator Bar shows your friends, and a waystone network fixes the rest.</p>
+<h2 id="why-the-cave-view-is-off">Why the cave view is off<a class="hlink" href="#why-the-cave-view-is-off" title="Permanent link">#</a></h2>
+<p>A cave map changes how a survival world feels: dungeons stop being places and become map
+annotations. The server wants the walking and the noticing, and the shared surface map instead.</p>
+<p>The honest trade is that you will get lost occasionally. The border is 6000 blocks from spawn in
+every direction, the world map and the Locator Bar show your friends, and a waystone network fixes
+the rest.</p>
 <h2 id="practical-navigation">Practical navigation<a class="hlink" href="#practical-navigation" title="Permanent link">#</a></h2>
 <ul>
-<li><strong>Set waypoints at every base and structure you care about.</strong> They are the one map feature you have.</li>
+<li><strong>Set waypoints at every base and structure you care about.</strong> They are the map feature you have.</li>
 <li><strong>Learn the view from spawn.</strong> A rough mental map beats no map.</li>
 <li><strong>Count from the border.</strong> At 6000 blocks out the world simply ends, which is a reliable landmark.</li>
 <li><strong>Build waystones as you explore.</strong> The stone is the map.</li>
-<li><strong>Tame the habit of the Locator Bar.</strong> In a group, it is how you find each other without teleports.</li>
+<li><strong>Use the world map to meet up.</strong> Every online player is on it, so "where are you" has an answer.</li>
 </ul>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
-<p>Nothing useful. The minimap mod is fully disabled, so its documentation does not describe anything you
-can do here.</p>
+<p>The world map's own documentation covers the menu, waypoints and the full map. The minimap
+documentation does not apply: the mod is not installed.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
 <ul>
 <li><a href="../systems/travel.html">Travel</a> for waystones and the no-teleport rule</li>
 <li><a href="../systems/hazards.html">Hazards</a> for the other rules, including fair play</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/travel.html">Travel</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../reference/fair-play.html">Fair Play</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/travel.html">Travel</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/map.md</span>
-        <span class="chip">487 words</span>
+        <span class="chip">545 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -178,8 +185,8 @@ can do here.</p>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
 <li><a href="#what-you-have-instead">What you have instead</a></li>
-<li><a href="#the-world-map-menu">The world map menu</a></li>
-<li><a href="#why-it-is-off">Why it is off</a></li>
+<li><a href="#the-world-map">The world map</a></li>
+<li><a href="#why-the-cave-view-is-off">Why the cave view is off</a></li>
 <li><a href="#practical-navigation">Practical navigation</a></li>
 <li><a href="#read-more-upstream">Read more upstream</a></li>
 <li><a href="#related">Related</a></li>
