@@ -74,6 +74,53 @@ four iron nuggets.
 - **Line and bobber are cosmetics.** Both are dyeable like leather armour, so a rod can be made
   yours without changing how it fishes.
 
+## Treasure in open water
+
+Treasure is the third thing a rod can pull up, and it is the only one with a rule attached. The game
+does not roll it unless the bobber sits in **open water**: a box around the bobber two blocks out to
+each side, two blocks of water below the surface and two blocks of clear air above it. Every layer in
+that box has to be water source blocks or clear space. Flowing water, ice, snow, a roof or any
+solid block inside the box is enough to spoil it, and the check runs every tick while the line is
+out.
+
+That rule is why a hole in the ice catches fish and nothing else: the ice sheet around the hole sits
+inside the box. To fish for treasure here:
+
+1. **Clear a patch, not a hole.** Break the ice and shovel the snow over at least a 5 by 5 area, with
+   the fishing spot in the middle, and widen it to 7 by 7 if the shore is uneven.
+2. **Make it deep enough.** Three blocks of water under the surface is the safe figure, because the
+   bobber can sit a block low.
+3. **Keep the sky open.** Two blocks of air above the surface, no ice shelf, no roof, no overhang.
+4. **Check the water is still.** It has to be source water at full level. A refilled hole in a lake
+   usually is; a stream or a half-settled patch is not.
+5. **Stand in the middle and stay put.** The box moves with the bobber.
+
+Then stack luck, because luck is the only lever that moves the roll:
+
+- **A neptunium rod** so bites come sooner. The wait is the cost, not the odds.
+- **Luck of the Sea III.** A Luck potion adds its level the same way.
+- **A Gold Hook or a Nether Star Hook**, one point of luck each. Hooks do not stack with each other,
+  but their luck stacks with the enchantment.
+- **Bait in the slot**, to shorten the wait between bites.
+
+| Rig | Any treasure | A neptunium hit | Of those, a Neptune's Bounty |
+| --- | --- | --- | --- |
+| Plain rod, no luck | about 1 in 40 | 1 in 200 | 1 in 590 |
+| Luck of the Sea III | 1 in 17 | 1 in 27 | 1 in 80 |
+| Luck of the Sea III and a gold hook | 1 in 15 | 1 in 21 | 1 in 63 |
+
+Aquaculture adds its own fish and junk to the vanilla table at vanilla weights, so treasure is about
+half as common here as in a vanilla world. The neptunium hit is its own entry: a third of the time it
+pays a nugget, a third it rolls the vanilla treasure table again, and a third it is the bounty.
+
+Three names worth keeping straight:
+
+- **Treasure**, the category: a bow, a fishing rod, a name tag, a nautilus shell, a saddle or an
+  enchanted book.
+- **Treasure Chest**, the item: a junk catch that opens into ingots, diamonds and emeralds. It is not
+  the treasure category and does not need open water.
+- **Neptune's Bounty**, the prize: neptunium. Covered below.
+
 ## What else comes out of the water
 
 The junk table is where the odd things live, and some of it is worth the cast:
@@ -94,9 +141,9 @@ The junk table is where the odd things live, and some of it is worth the cast:
 
 ## Neptunium
 
-Neptunium comes from one place: a **Neptune's Bounty**, the rarest thing on the fishing table. Eight
-ingots also craft a bouncy, so the metal compounds once you have any, and gear can be blasted back
-into an ingot instead of being thrown away.
+Neptunium comes from one place: a **Neptune's Bounty**, one third of the rare neptunium roll that
+only open water gives you. Eight ingots also craft another Bounty, so the metal compounds once you
+have any, and gear can be blasted back into an ingot instead of being thrown away.
 
 | Piece | Effect |
 | --- | --- |
