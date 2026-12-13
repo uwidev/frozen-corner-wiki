@@ -32,6 +32,13 @@ blocks, how to use it, and what it does with the rest of the pack.
 | --- | --- | --- |
 | Youkai's Feasts | Gensokyo cooking: crops, pots, sushi, tea, sake, effects | [[Youkai's Feasts]] |
 
+### Water and fishing
+
+| Mod | What it is | Read |
+| --- | --- | --- |
+| Aquaculture | The fishing overhaul: 33 fish, five rods, hooks, bait, loot boxes, neptunium | [[Aquaculture]] |
+| Aquaculture Delight | The twenty-odd fish dishes that feed the Farmer's Delight kitchen | [[Aquaculture]], then JEI |
+
 ### Combat, dungeons and loot
 
 | Mod | What it is | Read |
@@ -111,7 +118,6 @@ Right pages, old numbers. Check the version before trusting a figure.
 | Mod | Read it at | Drift |
 | --- | --- | --- |
 | Tough As Nails | [wiki](https://github.com/Glitchfiend/ToughAsNails/wiki) | Written before the 1.21 port; [[Cold]] and [[Thirst]] win |
-| Aquaculture | [wiki](https://github.com/TeamMetallurgy/Aquaculture/wiki) | Stops around 1.20; [[Fishing]] covers the 1.21.1 gear |
 | Beautify | [wiki](https://github.com/Pandarix/Beautify/wiki) | Recipes for decor are still useful |
 | Farmer's Delight | [wiki](https://github.com/vectorwing/FarmersDelight/wiki) | Current, but the pack adds two more kitchens on top |
 

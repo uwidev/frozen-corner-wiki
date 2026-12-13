@@ -1,0 +1,143 @@
+# Aquaculture
+
+The fishing overhaul. It leaves the vanilla rod alone and builds a bench beside it: 33 fish, five
+rods, nine hooks, three baits, a tackle box to fit them in, and one metal at the bottom of the loot.
+
+## The fish
+
+Two ways to meet them: cast for one, or watch the water. Most have a bucket and can be carried home
+alive; the turtles get spawn eggs instead.
+
+The catch is picked by biome family, not by how the water looks. The mod reads the conventional
+biome tags, so a cold beach, a jungle river and a mushroom shore each have their own list.
+
+| Water | Fish |
+| --- | --- |
+| Cold ocean and cold beach | Atlantic Cod, Blackfish, Pacific Halibut, Pollock, Pink Salmon, Rainbow Trout |
+| Ocean and beach, any temperature | Atlantic Herring, Atlantic Halibut, Jellyfish, Red Grouper, Tuna |
+| Rivers and inland water | Bluegill, Carp, Minnow, Perch, Brown Trout, Muskellunge, Smallmouth Bass, Gar, Catfish |
+| Dry and desert water | Bayad, Boulti, Capitaine, Synodontis |
+| Jungle | Arapaima, Piranha, Tambaqui, Arrau Turtle |
+| Swamp | Leech, Box Turtle |
+| Mushroom fields | Brown Shrooma, Red Shrooma |
+
+Three things the table hides:
+
+- **The cold list is extra, not instead.** A cold-tagged ocean rolls the cold list and the general
+  ocean list, so herring, jellyfish and tuna share the water with cod and halibut.
+- **Frozen biomes lose three.** Gar, Catfish and Smallmouth Bass are excluded from biomes tagged
+  snowy. The rest of the inland list does not mind the cold.
+- **Untagged water fishes inland.** The inland list works by exclusion, so any biome that is not
+  ocean, beach, desert or jungle rolls carp and perch. That is why a modded shore can surprise you.
+
+The Starshell Turtle is gated to Twilight Forest, which this pack does not run, so 32 of the 33 are
+reachable here. Goldfish go the other way: a junk item with no swimming version.
+
+## The rods
+
+| Rod | What it is |
+| --- | --- |
+| Wooden, the vanilla rod | Catches every fish here, but takes no attachments |
+| Iron | The first real step: an iron ingot, a stick and string |
+| Golden | The gold tier, enchantable and repairable with gold |
+| Diamond | The long-lived rod before neptunium |
+| Neptunium | Fish bite sooner on it, and it is the rod you keep |
+
+Only an Aquaculture rod holds parts. A rod wears as you reel a fish in, not per cast, repairs with
+its own metal, and at zero durability reads **Broken** and will not cast until it is repaired.
+
+## The hooks
+
+One hook fits at a time, so a hook is a choice. Everything upgrades from the iron hook, which is
+four iron nuggets.
+
+| Hook | Made from | Effect |
+| --- | --- | --- |
+| Iron | 4 iron nuggets | 20% chance the rod takes no wear |
+| Golden | Iron hook and 4 gold nuggets | One point of luck |
+| Diamond | Iron hook and 4 diamonds | 50% chance the rod takes no wear |
+| Light | Iron hook and 4 feathers | Casts about half again as far |
+| Heavy | Iron hook and 4 iron nuggets | Casts short and drops fast |
+| Double | Two iron hooks | 10% chance of two catches |
+| Redstone | Iron hook and 4 redstone dust | Doubles the reel window, 35 to 70 ticks |
+| Note | Iron hook and a note block | Sounds off when a fish is closing in |
+| Nether Star | Diamond hook and a nether star | 50% no wear and one point of luck |
+
+## Bait and the tackle box
+
+- **Worm farm.** Fences, dirt and planks. Right-click it with anything a composter would take to
+  feed it, then right-click it empty-handed to take worms.
+- **Three baits.** Worms from the farm, minnows and leeches from the water. Bait sits in its own
+  slot, shortens the wait between bites, and is used up on each catch.
+- **Tackle box.** Iron, a chest, a block of iron and something green. It is both the bench where a
+  rod gets its hook, bait, line and bobber fitted and the box that stores the spares.
+- **Line and bobber are cosmetics.** Both are dyeable like leather armour, so a rod can be made
+  yours without changing how it fishes.
+
+## What else comes out of the water
+
+The junk table is where the odd things live, and some of it is worth the cast:
+
+| Catch | What it is |
+| --- | --- |
+| Box | A box of junk: wood, stone, string, leather, seeds, scraps |
+| Lockbox | The good one: gold and iron, glowstone, quartz, redstone, a clock or a compass, a golden apple |
+| Treasure Chest | Ingots, diamonds, emeralds |
+| Neptune's Bounty | Neptunium ingots and neptunium gear |
+| Message in a Bottle | One of 29 notes, all of them jokes |
+| Tin Can | Smelts to an iron nugget |
+| Driftwood | Planks |
+| Fish Bones | Bonemeal |
+| Goldfish | Smelts to a gold nugget |
+| Jellyfish | Crafts to a slimeball |
+| Brown or Red Shrooma | The matching mushroom |
+
+## Neptunium
+
+Neptunium comes from one place: a **Neptune's Bounty**, the rarest thing on the fishing table. Eight
+ingots also craft a bouncy, so the metal compounds once you have any, and gear can be blasted back
+into an ingot instead of being thrown away.
+
+| Piece | Effect |
+| --- | --- |
+| Helmet | Clearer vision underwater |
+| Chestplate | Water breathing |
+| Leggings | Weightless in water |
+| Boots | Faster swimming |
+| Pickaxe and shovel | No mining penalty underwater |
+| Sword and axe | Extra damage to anything in water |
+| Bow | Arrows pass cleanly through water |
+| Hoe | Tilled farmland stays wet |
+| Fillet knife | More fillets from every fish |
+
+The armour pieces work on their own, but the four together are what turn water into a place to build.
+
+## Fishing through the winter
+
+- **Cut a hole first.** Exposed water freezes over here, so a trip starts with a shovel or a pick.
+  [[Fishing]] has the short version of the whole loop.
+- **Standing on ice is cold.** The usual kit applies: a campfire or a wool set nearby. See [[Cold]]
+  and [[Heat and Warmth]].
+- **Fish count as food.** Every species is a new entry in the diversity list, and [[Cooking]] gets
+  twenty-odd dishes out of the catch through Aquaculture Delight.
+- **The maid needs a proper rod.** A maid on a fishing task only brings home Aquaculture fish when
+  her mainhand rod is an Aquaculture rod. See [[Touhou Little Maid]].
+- **Delight is the kitchen end.** Fish and chips, tuna spaghetti, halaszle, turtle meat, and a
+  neptunium knife that yields more fillets on a cutting board. Jellyfish jelly has a small poison
+  chance, which is the joke.
+
+## Read more upstream
+
+**Upstream:** the [Aquaculture wiki](https://github.com/TeamMetallurgy/Aquaculture/wiki) is the
+author's own, six pages, and it is the reason this page exists. It is good on the shape of the gear
+and the tackle box, and its Fishing page was touched in 2025, but its fish list is a 1.14-era
+snapshot: it still lists a frog, sorts Atlantic Halibut into the arctic group, and says nothing about
+the 1.21 hooks, the loot tables or the Delight tree. The Modrinth page repeats the same list. Treat
+this page as the 1.21.1 reference and the wiki as the pictures.
+
+## Related
+
+- The practical version: [[Fishing]]
+- Eating the catch: [[Food]] and [[Cooking]]
+- The cold that comes with it: [[Cold]] and [[Heat and Warmth]]
+- The maid who fishes: [[Touhou Little Maid]]

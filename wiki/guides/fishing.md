@@ -67,8 +67,9 @@ Aquaculture rod. Give her one and she stops catching vanilla cod.
 
 - Fish mounts and messages in a bottle are the flavour layer. The message texts are worth reading.
 - Junk is not all junk: driftwood, tin cans and algae have uses, and boxes and lockboxes hold loot.
-- The Aquaculture wiki is good on rods and hooks but stops around 1.20, so 1.21.1 loot and fish can
-  differ. The [[Mods Reference]] marks it as drifted.
+- The full reference is **[[Aquaculture]]**: every fish by biome, all nine hooks, the loot boxes and
+  the neptunium tree. The upstream wiki is good on the shape of the gear but its fish list is a
+  1.14-era snapshot, so trust the article here for 1.21.1.
 - Aquaculture Delight has its own recipe tree. JEI is the index.
 
 ## Related
