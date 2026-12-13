@@ -81,6 +81,7 @@ both-sides section above because that jar has to run on the server as well.
 | Quark Simple Harvest | Off | On, and it would replant for free next to Right Click Harvest |
 | Waystones | Costs off, inventory button off, no wild waystones, player-only stones, pets stay home | Paid travel and wild stones are the defaults |
 | More Mob Griefing Options | Four mobs re-allowed under the gamerule | The mod enables nothing until you list mobs |
+| Chunk Loaders | Each player is capped at 49 loaded chunks per world | The mod's default cap is unlimited |
 | Locator Bar | Reworked style, Y offset 0 | The mod's default style and offset |
 | Simple Fog Control | Terrain fog 45 to 95 percent of view distance, rain 37 to 85 | Thinner stock fog |
 | ImmediatelyFast | HUD batching off | Batching is on, and it drew the coordinate text over Jade's tooltip |

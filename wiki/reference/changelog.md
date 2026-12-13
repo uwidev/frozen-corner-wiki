@@ -34,6 +34,11 @@ The next batch, staged on the wiki's `dev` branch. It gets its number and date a
   Vanilla's own spawner is off, so this cycle is the only source. See [[The World]].
 - **One stone, any colour.** A stonecutter now cuts a waystone into any of the 15 coloured
   sharestones, and any sharestone back into a waystone. See [[Travel]].
+- **A base that keeps running.** Chunk Loaders joins the pack. Four craftable loaders keep an area
+  of 1, 9, 25 or 49 chunks loaded with no fuel, and random ticks keep running, so crops and trees
+  grow while you are away. The server caps each player at 49 loaded chunks per world and pauses your
+  loaders after seven days offline; they start again when you return. Mobs still spawn only around
+  players. See [[Server Settings]].
 - **Under the hood.** The heat scan is cached for 40 ticks per player instead of 20, so warmth
   behaves the same at less cost. The Heat Coverage and Boss Lairs companions join the custom layer.
 - **For staff.** Two grave items exist now: the Grave Returner hands a grave's contents back to its
