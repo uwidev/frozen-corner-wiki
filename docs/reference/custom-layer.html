@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Custom Layer · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="The Custom Layer Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a small layer written on top: nine da">
+<meta name="description" content="The Custom Layer Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a small layer written on top: eleven ">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,9 +34,9 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/water.html">A Water Plan</a>
-<a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -56,6 +56,7 @@
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
 <a class="" href="../mods/bountiful.html">Bountiful</a>
 <a class="" href="../mods/comforts.html">Comforts</a>
 <a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
@@ -74,6 +75,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/settings.html">Server Settings</a>
 <a class="current" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
 <a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
@@ -98,7 +100,8 @@
       <div class="crumbs">reference</div>
       <h1>The Custom Layer</h1>
       <p>Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a
-small layer written on top: nine datapacks, five server-side mods, and a set of config choices.</p>
+small layer written on top: eleven datapacks, seven server-side mods, a both-sides companion and two
+client-side mods, plus a set of config choices.</p>
 <p>A datapack is not a mod. It is server-side game data, so there is nothing to install on your client,
 and it changes what a mod or vanilla does underneath. When a mod's own documentation disagrees with
 this server, the datapack or the config is usually the reason. This page is the inventory, so you can
@@ -155,14 +158,29 @@ and <a href="../reference/settings.html">Server Settings</a>.</p>
 <td>Vanilla drops one snowball per layer, which fills the inventory during a shovel pass</td>
 </tr>
 <tr>
+<td><code>waystone_conversion</code></td>
+<td>30 stonecutter recipes: any of the 15 coloured sharestones into a waystone, and a waystone into any colour</td>
+<td>The two items are separate with no conversion, so changing your mind meant crafting again</td>
+</tr>
+<tr>
+<td><code>wandering_traders</code></td>
+<td>One trader at the start of each in-game day for two days, then a day off, on natural ground near each player</td>
+<td>Vanilla's spawner makes a visit rare and can fail; this gives it a rhythm people can plan around</td>
+</tr>
+<tr>
+<td><code>cfc_bosses</code></td>
+<td>The <code>cfc:bosses</code> tag that lists the four respawning bosses</td>
+<td>The companion reads a tag instead of hardcoding names</td>
+</tr>
+<tr>
 <td><code>better_combat_compat</code></td>
 <td>Weapon attributes for modded weapons, chiefly the Naga Fang Dagger</td>
 <td>Third-party, not authored here, but repacked to the 1.21.1 format</td>
 </tr>
 </tbody>
 </table>
-<h2 id="the-five-server-side-mods">The five server-side mods<a class="hlink" href="#the-five-server-side-mods" title="Permanent link">#</a></h2>
-<p>Five jars are written for this world. They are server-only: nothing in the client pack depends on
+<h2 id="the-seven-server-side-mods">The seven server-side mods<a class="hlink" href="#the-seven-server-side-mods" title="Permanent link">#</a></h2>
+<p>Seven jars are written for this world. They are server-only: nothing in the client pack depends on
 them, and no other server has them.</p>
 <table>
 <thead>
@@ -189,8 +207,18 @@ them, and no other server has them.</p>
 <td>The stock freeze immunity is one piece of leather, which is not a gradient</td>
 </tr>
 <tr>
+<td><strong>Heat Coverage</strong></td>
+<td>Scales hyperthermia by how many armour slots are filled, and stops natural regeneration while the heat counter runs</td>
+<td>TAN tags hyperthermia as armour-proof, so a full set was worth nothing against the Nether</td>
+</tr>
+<tr>
+<td><strong>Boss Lairs</strong></td>
+<td>Records every boss death and brings the boss back at the spot after a cooldown, with a trophy for the first player kill and a seal for a repeat</td>
+<td>A finite boss list would otherwise run out forever</td>
+</tr>
+<tr>
 <td><strong>Heat Cache</strong></td>
-<td>Reuses the heat scan result for 20 ticks per player</td>
+<td>Reuses the heat scan result for 40 ticks per player</td>
 <td>The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS</td>
 </tr>
 <tr>
@@ -201,10 +229,31 @@ them, and no other server has them.</p>
 </tbody>
 </table>
 <p>The full numbers for each are in the system page that owns the mechanic: <a href="../systems/thirst.html">Thirst</a> for hand
-drinking, <a href="../systems/stamina.html">Stamina</a> for Second Wind, <a href="../systems/cold.html">Cold</a> for Cold Coverage, <a href="../systems/heat.html">Heat and Warmth</a> for Heat
-Cache, and <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.html">Food</a> for Regen Gate. Each also has a config file in <code>server/config/</code>,
-so a value can move without a new mod.</p>
-<h2 id="the-one-client-side-mod">The one client-side mod<a class="hlink" href="#the-one-client-side-mod" title="Permanent link">#</a></h2>
+drinking, <a href="../systems/stamina.html">Stamina</a> for Second Wind, <a href="../systems/cold.html">Cold</a> for Cold Coverage and Heat Coverage, <a href="../systems/heat.html">Heat and Warmth</a> for Heat
+Cache, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.html">Food</a> for Regen Gate, and <a href="../mods/bosslairs.html">Boss Lairs</a> for Boss Lairs. Each also has a config file in
+<code>server/config/</code>, so a value can move without a new mod.</p>
+<h2 id="the-both-sides-companion">The both-sides companion<a class="hlink" href="#the-both-sides-companion" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Mod</th>
+<th>What it does</th>
+<th>Why it exists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grave Tools</strong></td>
+<td>Registers the Grave Returner and Grave Buster items with their names, lore and models; the behaviour still lives in <code>frostgrave</code></td>
+<td>A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one</td>
+</tr>
+</tbody>
+</table>
+<p>Both sides need this jar: the item registry has to match, or a client without it is refused. The
+items are inert, and <code>frostgrave</code> matches their ids. Tools handed out before the ids existed, an
+echo shard and a nether star with the old custom data, still work. Its source is in
+<code>work/gravetools/</code>, and the tools are described in <a href="../systems/death.html">Death</a>.</p>
+<h2 id="the-client-side-mods">The client-side mods<a class="hlink" href="#the-client-side-mods" title="Permanent link">#</a></h2>
 <table>
 <thead>
 <tr>
@@ -219,11 +268,17 @@ so a value can move without a new mod.</p>
 <td>Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock</td>
 <td>The bar is the player's UI, and the overlap with Jade is the player's to settle</td>
 </tr>
+<tr>
+<td><strong>Boss Lairs Client Stub</strong></td>
+<td>Registers the four trophies and four seals on the client so registry sync accepts a server running Boss Lairs</td>
+<td>The server jar cannot hand items to a client that has no registry entry for them</td>
+</tr>
 </tbody>
 </table>
-<p>It ships inside the client pack, in <code>overrides/mods/</code>, and runs only on the client. It is tied to
-Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
-<code>work/locatorbarlocal/</code>. See <a href="../systems/map.html">The Map</a> for what a player can change.</p>
+<p>Both ship inside the client pack, in <code>overrides/mods/</code>, and run only on the client. Locator Bar Local
+is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
+<code>work/locatorbarlocal/</code>. See <a href="../systems/map.html">The Map</a> for what a player can change with it. Grave Tools is in the
+both-sides section above because that jar has to run on the server as well.</p>
 <h2 id="config-changes-that-are-not-the-mod-default">Config changes that are not the mod default<a class="hlink" href="#config-changes-that-are-not-the-mod-default" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -270,6 +325,11 @@ Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
 <td>The mod enables nothing until you list mobs</td>
 </tr>
 <tr>
+<td>Chunk Loaders</td>
+<td>Each player is capped at 49 loaded chunks per world</td>
+<td>The mod's default cap is unlimited</td>
+</tr>
+<tr>
 <td>Locator Bar</td>
 <td>Reworked style, Y offset 0</td>
 <td>The mod's default style and offset</td>
@@ -306,14 +366,15 @@ and check the mod's own docs, or hover the thing in game.</p>
 <h2 id="read-more">Read more<a class="hlink" href="#read-more" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Why each change happened:</strong> <a href="../reference/changelog.html">Changelog</a></li>
+<li><strong>The bosses that come back:</strong> <a href="../mods/bosslairs.html">Boss Lairs</a></li>
 <li><strong>The player-facing summary of the whole layer:</strong> <a href="../reference/settings.html">Server Settings</a></li>
 <li><strong>The system a change belongs to:</strong> <a href="../systems/cold.html">Cold</a>, <a href="../systems/heat.html">Heat and Warmth</a>, <a href="../systems/food.html">Food</a>, <a href="../systems/stamina.html">Stamina</a>, <a href="../systems/death.html">Death</a> and <a href="../systems/thirst.html">Thirst</a></li>
 <li><strong>Which mods the wiki documents itself:</strong> <a href="../mods.html">Mods Reference</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/custom-layer.md</span>
-        <span class="chip">1206 words</span>
+        <span class="chip">1631 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -321,8 +382,9 @@ and check the mod's own docs, or hover the thing in game.</p>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
 <li><a href="#the-datapacks">The datapacks</a></li>
-<li><a href="#the-five-server-side-mods">The five server-side mods</a></li>
-<li><a href="#the-one-client-side-mod">The one client-side mod</a></li>
+<li><a href="#the-seven-server-side-mods">The seven server-side mods</a></li>
+<li><a href="#the-both-sides-companion">The both-sides companion</a></li>
+<li><a href="#the-client-side-mods">The client-side mods</a></li>
 <li><a href="#config-changes-that-are-not-the-mod-default">Config changes that are not the mod default</a></li>
 <li><a href="#what-is-still-stock">What is still stock</a></li>
 <li><a href="#read-more">Read more</a></li>

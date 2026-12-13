@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,9 +34,9 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/water.html">A Water Plan</a>
-<a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -56,6 +56,7 @@
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
 <a class="" href="../mods/bountiful.html">Bountiful</a>
 <a class="" href="../mods/comforts.html">Comforts</a>
 <a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
@@ -74,6 +75,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/settings.html">Server Settings</a>
 <a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
 <a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
@@ -114,7 +116,7 @@ here. The in-game <strong>Memorizable Gensokyo</strong> book is the other refere
 her.</p>
 <h2 id="tasks">Tasks<a class="hlink" href="#tasks" title="Permanent link">#</a></h2>
 <p>Her work is a task, not a job title. Open the GUI, pick a task, and she does it within 12 blocks of her
-home point. There are 22:</p>
+home point. There are 23:</p>
 <table>
 <thead>
 <tr>
@@ -125,7 +127,7 @@ home point. There are 22:</p>
 <tbody>
 <tr>
 <td>Fighting</td>
-<td>Attack, Bow, Crossbow, Danmaku, Trident, Gun</td>
+<td>Attack, Bow, Crossbow, Danmaku, Trident, Gun, Defend</td>
 </tr>
 <tr>
 <td>Farming</td>
@@ -145,7 +147,10 @@ home point. There are 22:</p>
 <li>Each task has its own settings in the <strong>Task Config</strong> tab, and each task's tooltip says what it
   needs. Bow, for example, wants a bow in her hand and arrows in your inventory.</li>
 <li><strong>Feed</strong> is not a farm task: she feeds <strong>you</strong> when you are hungry, which is quietly one of the
-  best things about her.</li>
+  best things about her. The overhaul's Feed stance selects this task.</li>
+<li><strong>Defend</strong> is the overhaul's new task: she guards you within six blocks, targets hostiles that
+  threaten you, ignores mobs in the pack's <code>cfc:bosses</code> tag, and returns to you below 30 percent
+  health. The stance command below selects it.</li>
 <li><strong>Games</strong> covers the board games, not one task per game.</li>
 <li><strong>Danmaku</strong> needs a Hakurei's Gohei in her hand. The Spell addon adds two more tasks below.</li>
 <li>The <strong>schedule</strong> is separate: Day Shift, Night Shift or All Day, with Work, Idle and Rest activities.</li>
@@ -153,54 +158,108 @@ home point. There are 22:</p>
   computer. That is how favorability goes up.</li>
 </ul>
 <h2 id="favorability">Favorability<a class="hlink" href="#favorability" title="Permanent link">#</a></h2>
-<p>Favorability is the long-term progression, from level 0 to level 3 at <strong>0, 64, 192 and 384</strong> points.</p>
+<p>The maid overhaul gives favorability ten levels, at <strong>0, 77, 154, 230, 307, 384, 461, 538, 614,
+691 and 768</strong> points.</p>
 <table>
 <thead>
 <tr>
-<th>Stat</th>
-<th>Level 0</th>
-<th>Level 1</th>
-<th>Level 2</th>
-<th>Level 3</th>
+<th>Level</th>
+<th>Health</th>
+<th>Attack</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Health</td>
+<td>0</td>
 <td>20</td>
-<td>26</td>
-<td>32</td>
+<td>2.0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>30</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>2</td>
 <td>40</td>
+<td>4.0</td>
 </tr>
 <tr>
-<td>Attack damage</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
+<td>3</td>
+<td>80</td>
+<td>6.0</td>
 </tr>
 <tr>
-<td>Attack reach</td>
-<td>+0</td>
-<td>+0</td>
-<td>+0</td>
-<td>+0</td>
+<td>4</td>
+<td>86</td>
+<td>6.4</td>
 </tr>
 <tr>
-<td>Sweep range</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
+<td>5</td>
+<td>92</td>
+<td>6.8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>98</td>
+<td>7.2</td>
+</tr>
+<tr>
+<td>7</td>
+<td>104</td>
+<td>7.6</td>
+</tr>
+<tr>
+<td>8</td>
+<td>104</td>
+<td>7.6</td>
+</tr>
+<tr>
+<td>9</td>
+<td>104</td>
+<td>7.6</td>
+</tr>
+<tr>
+<td>10</td>
+<td>104</td>
+<td>7.6</td>
 </tr>
 </tbody>
 </table>
-<p>Those are the <strong>Vanilla Companion</strong> values, which this server runs. The stock mod is much stronger
-(health up to 80, attack up to 6); the addon exists to stop a maid from out-fighting the player. Her
-real power here is utility, not damage.</p>
-<p>Favorability rises from idle play, picnics, sleeping in her bed and board games, and falls when she
-dies. It gates <strong>bauble slots</strong> and, with Vanilla Companion, the broom.</p>
+<p>Level 4 is the skill gate, levels 8 and 9 are the buffer, and level 10 is the family gate. The
+overhaul's server companion replaces the Vanilla Companion's four-level table (20, 26, 32 and 40
+health with 1 attack); a maid's real power here is still utility first, but a high-favor maid now
+hits as hard as a mid-tier sword.</p>
+<p>Favorability rises from idle play, picnics, sleeping in her bed and board games, and from kills: a
+hostile kill shares four points, forty for a mob in the pack's <code>cfc:bosses</code> tag, among maids within
+sixteen blocks, with the remainder to the closest. It falls on a hit (one point, five if her owner
+lands it, at most once every ten ticks), on death (one level), on neglect past three days (ten a day,
+stopping at the 66 and 33 percent marks) and on eating a disliked food (five points and nausea).
+It gates <strong>bauble slots</strong>, and level 10 opens the family.</p>
+<h2 id="family">Family<a class="hlink" href="#family" title="Permanent link">#</a></h2>
+<p>At favor 10, right-click the maid with a <strong>heart of the sea</strong> to start gestation. The checks are one
+attempt per player per in-game day and one living child per maid; a child cannot start a family of
+her own. Gestation is three in-game days (an hour), and the maid works normally through it.</p>
+<p>The child is born at level 3 with 60 percent of the parent's health and half the damage, at 0.65
+scale. She follows the parent, can wear armour and carry a weapon, cannot breed, and does not grow.
+If she dies the parent loses a level, and the parent can try again after the next day. The child's
+backpack, stash and gestation display are pending.</p>
+<h2 id="stances-and-the-combat-hud">Stances and the combat HUD<a class="hlink" href="#stances-and-the-combat-hud" title="Permanent link">#</a></h2>
+<p>The three stances are mutually exclusive. Change them with <code>/maidoverhaul stance feed|defend|attack</code>:</p>
+<ul>
+<li><strong>Feed</strong> runs the native feed task.</li>
+<li><strong>Defend</strong> guards you within six blocks, ignores <code>cfc:bosses</code>, and returns to you below 30
+  percent health.</li>
+<li><strong>Attack</strong> is native full aggression.</li>
+</ul>
+<p>The stance switch is free. <code>/maidoverhaul attack</code> orders the nearest maid at the hostile nearest
+you, with a 30 second cooldown on the order itself.</p>
+<p>The client companion <code>maidoverlay</code> draws a compact HUD at left-center when a maid is in danger: HP
+and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
+danger, and Alt-drag moves it. Staff and the next pack carry it; the Servant Bell screen row is the
+next client pass.</p>
 <h2 id="gear-and-storage">Gear and storage<a class="hlink" href="#gear-and-storage" title="Permanent link">#</a></h2>
+<h2 id="gear-and-storage_1">Gear and storage<a class="hlink" href="#gear-and-storage_1" title="Permanent link">#</a></h2>
 <ul>
 <li>She has <strong>four armour slots</strong> and hand slots in her GUI. She renders whatever you give her.</li>
 <li><strong>Baubles</strong> go in her bauble slots: item magnets, projectile protection, undead charms and more.</li>
@@ -291,10 +350,10 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li>Backpacks and what else holds things: <a href="../systems/inventory.html">Inventory</a></li>
 <li>The fumo shelf next to her: <a href="../mods/fumo.html">Fumo</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/touhou-little-maid.md</span>
-        <span class="chip">1533 words</span>
+        <span class="chip">1947 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -304,7 +363,10 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li><a href="#getting-one">Getting one</a></li>
 <li><a href="#tasks">Tasks</a></li>
 <li><a href="#favorability">Favorability</a></li>
+<li><a href="#family">Family</a></li>
+<li><a href="#stances-and-the-combat-hud">Stances and the combat HUD</a></li>
 <li><a href="#gear-and-storage">Gear and storage</a></li>
+<li><a href="#gear-and-storage_1">Gear and storage</a></li>
 <li><a href="#the-altar-and-the-shrine">The altar and the shrine</a></li>
 <li><a href="#the-broom">The broom</a></li>
 <li><a href="#her-voice-and-her-chat">Her voice and her chat</a></li>

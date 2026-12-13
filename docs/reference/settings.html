@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Server Settings · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Server Settings How this server differs from a stock modded world, in one table. Most of the rows below are implemented by our own datapacks, five sma">
+<meta name="description" content="Server Settings How this server differs from a stock modded world, in one table. Most of the rows below are implemented by our own datapacks, seven se">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,9 +34,9 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/water.html">A Water Plan</a>
-<a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -56,6 +56,7 @@
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
 <a class="" href="../mods/bountiful.html">Bountiful</a>
 <a class="" href="../mods/comforts.html">Comforts</a>
 <a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
@@ -74,6 +75,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="current" href="../reference/settings.html">Server Settings</a>
 <a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
 <a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
@@ -98,7 +100,8 @@
       <div class="crumbs">reference</div>
       <h1>Server Settings</h1>
       <p>How this server differs from a stock modded world, in one table. Most of the rows below are
-implemented by our own datapacks, five small server mods and one client companion rather than by a mod's config, so
+implemented by our own datapacks, seven server-side mods, a both-sides companion and two client-side
+mods rather than by a mod's config, so
 <a href="../reference/custom-layer.html">The Custom Layer</a> is the inventory behind this page.</p>
 <table>
 <thead>
@@ -137,12 +140,17 @@ implemented by our own datapacks, five small server mods and one client companio
 <tr>
 <td>Cold</td>
 <td>the mod's base temperature</td>
-<td>the three tiers plus thirst, armour coverage, heat sources and hot food</td>
+<td>the tiers plus thirst, armour coverage, heat sources and hot food</td>
 </tr>
 <tr>
 <td>Combat</td>
 <td>vanilla cooldowns</td>
 <td>Better Combat, weapon attributes, a stamina budget, a reworked potion</td>
+</tr>
+<tr>
+<td>Bosses</td>
+<td>one-off fights</td>
+<td>the four Mowzie's bosses return at the spot where they died after three in-game days, with a trophy for a first kill and a seal for a repeat</td>
 </tr>
 <tr>
 <td>First join</td>
@@ -152,7 +160,7 @@ implemented by our own datapacks, five small server mods and one client companio
 <tr>
 <td>Trading</td>
 <td>vanilla merchant stock limits</td>
-<td>villager and wandering trader offers never lock, and prices do not climb with repeat buying</td>
+<td>villager and wandering trader offers never lock, and prices do not climb with repeat buying. One wandering trader arrives at the start of each in-game day for two days, then one in-game day passes with none; a new one each day, on natural ground near you, and no replacement if it is lost</td>
 </tr>
 <tr>
 <td>Client</td>
@@ -193,8 +201,8 @@ implemented by our own datapacks, five small server mods and one client companio
 </tr>
 <tr>
 <td>Natural regeneration</td>
-<td>On, except while freezing, and slow healing stops below three icons on either bar</td>
-<td>Food is your healing, but not while the frost is on you, and not when hunger or thirst is nearly empty</td>
+<td>On, except while freezing or overheating, and slow healing stops below three icons on either bar</td>
+<td>Food is your healing, but not while the cold or the heat is on you, and not when hunger or thirst is nearly empty</td>
 </tr>
 <tr>
 <td>Sleeping</td>
@@ -231,6 +239,11 @@ implemented by our own datapacks, five small server mods and one client companio
 <td>8 chunks</td>
 <td>Modest, for smoothness</td>
 </tr>
+<tr>
+<td>Chunk loading</td>
+<td>only while a player is nearby</td>
+<td>a player can keep up to 49 chunks loaded with craftable chunk loaders, paused after seven days offline; mobs still spawn only near players</td>
+</tr>
 </tbody>
 </table>
 <h3 id="the-four-exceptions">The four exceptions<a class="hlink" href="#the-four-exceptions" title="Permanent link">#</a></h3>
@@ -263,10 +276,10 @@ not assemble your own mod list.</p>
 <li><a href="../reference/commands.html">Commands</a> for what you personally can run</li>
 <li><a href="../reference/fair-play.html">Fair Play</a> for the social rules behind the missing protection mod</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/wildex.html">Wildex Bestiary</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/wildex.html">Wildex Bestiary</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/settings.md</span>
-        <span class="chip">761 words</span>
+        <span class="chip">876 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

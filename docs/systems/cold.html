@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,9 +34,9 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/water.html">A Water Plan</a>
-<a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -56,6 +56,7 @@
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
 <a class="" href="../mods/bountiful.html">Bountiful</a>
 <a class="" href="../mods/comforts.html">Comforts</a>
 <a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
@@ -74,6 +75,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/settings.html">Server Settings</a>
 <a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
 <a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
@@ -100,7 +102,7 @@
       <p>The cold is the main system of this server. It comes from <strong>Tough As Nails</strong>, but the tiers,
 the armour coverage and the grace periods are tuned here, so trust this page over the mod's own
 documentation.</p>
-<p>Cold is a gradient, not a switch. Every biome sits on one of three tiers, and the tier decides how
+<p>Cold is a gradient, not a switch. Every biome sits on one of five tiers, and the tier decides how
 much you suffer.</p>
 <table>
 <thead>
@@ -112,9 +114,9 @@ much you suffer.</p>
 </thead>
 <tbody>
 <tr>
-<td>Mild</td>
-<td>Hot, dry biomes: desert, badlands, savanna, and the Nether</td>
-<td>Nothing</td>
+<td>Freezing</td>
+<td>Snowy plains and taiga, ice spikes, frozen peaks, and Terralith's wintry biomes</td>
+<td>Frostbite after 45 seconds</td>
 </tr>
 <tr>
 <td>Chilly</td>
@@ -122,9 +124,19 @@ much you suffer.</p>
 <td>Frost slow, no damage</td>
 </tr>
 <tr>
-<td>Freezing</td>
-<td>Snowy plains and taiga, ice spikes, frozen peaks, and Terralith's wintry biomes</td>
-<td>Frostbite after 45 seconds</td>
+<td>Mild</td>
+<td>Hot, dry overworld biomes: desert, badlands, savanna</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Warm</td>
+<td>Soul sand valley in the Nether</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Hot</td>
+<td>Nether wastes, crimson forest, warped forest, basalt deltas</td>
+<td>Overheating after 45 seconds</td>
 </tr>
 </tbody>
 </table>
@@ -136,18 +148,42 @@ the cold end. Treat strange biomes as cold until proven otherwise.</p>
 <h2 id="the-two-layers-of-cold">The two layers of cold<a class="hlink" href="#the-two-layers-of-cold" title="Permanent link">#</a></h2>
 <p>This is the part most players get wrong. There are two separate effects, and two separate answers.</p>
 <p><strong>Frost slow</strong> makes you sluggish. Heat and wool stop it.</p>
-<p><strong>Frost damage</strong> is the health you lose. Armour stops it. While you are freezing, natural healing
-stops too, so food will not out-heal the frost; warmth is what restores it.</p>
-<p>A full armour set stops the damage entirely, but it does not stop the slow. To also stop the slow you
-need warmth: a heat source nearby or wool clothing. See <a href="../systems/heat.html">Heat and Warmth</a>.</p>
+<p><strong>Frost damage</strong> is the health you lose. Armour softens it, it does not stop it. While you are
+freezing, natural healing stops too, so food will not out-heal the frost; warmth is what restores it.</p>
+<p>A full armour set leaves a fifth of the damage, and it does not stop the slow either. To stop the
+slow you need warmth: a heat source nearby or wool clothing. See <a href="../systems/heat.html">Heat and Warmth</a>.</p>
 <h2 id="frostbite">Frostbite<a class="hlink" href="#frostbite" title="Permanent link">#</a></h2>
-<p>Freezing is the only tier that hurts. You get <strong>45 seconds</strong> in it before frostbite starts draining
-health, which is enough time to run for shelter, light a fire or dig into a cave.</p>
+<p>Freezing and overheating are the only tiers that hurt. You get <strong>45 seconds</strong> at freezing before frostbite starts draining health, which is enough time to run for shelter, light a fire or dig into a cave.</p>
 <p>While you are freezing, <strong>natural regeneration is suppressed</strong>, so the damage accumulates rather than
 being healed between hits. Food does not outheal frostbite. Getting warm restores regeneration, which
 is why the answer is heat or armour rather than eating more.</p>
+<p>Regeneration <strong>effects</strong> still heal, but a passive one is weakened in the cold. The Spice of Life
+diversity buff heals at a tenth of its rate while you are freezing, so it is a cushion rather than a
+cure: it buys minutes, not immunity. Golden apples and potions are not affected.</p>
 <p>New players and respawns get <strong>3 minutes of climate clemency</strong>, during which none of this applies.
 Use it to get a base started.</p>
+<h2 id="overheating">Overheating<a class="hlink" href="#overheating" title="Permanent link">#</a></h2>
+<p>The hot end is the same shape in reverse. The Nether's four hot biomes run at <strong>hot</strong>, soul sand
+valley is <strong>warm</strong>, and the hot dry overworld biomes stay <strong>mild</strong>: the pack tags desert, badlands,
+savanna and their Terralith cousins as neutral, so they are not heat sources. The Nether is the only
+hot place in the world.</p>
+<p>Hot starts the 45 second clock, and while it runs <strong>natural regeneration is suppressed</strong>, so food
+does not out-heal the heat. The damage is Tough As Nails' <code>toughasnails:hyperthermia</code>, 1 HP every
+two seconds, and this server scales it with the same armour coverage as the cold.</p>
+<p>The answers are the mirror of the cold ones:</p>
+<ul>
+<li><strong>Leaf armour</strong> is the cooling set. Two pieces cool you one step, from hot to warm, which is
+  safe for general travel; four cool you two, which is full protection at the cold end. It is a
+  heat kit only: the same pieces chill you in a cold biome, so change before you leave.</li>
+<li><strong>Soul fire, soul campfires and soul lanterns</strong> (including the Chipped variants and the two soul
+  sconces), <strong>packed ice, blue ice</strong> and a <strong>powder snow cauldron</strong> are cooling blocks. They work
+  within the same sixteen blocks as heat.</li>
+<li><strong>Fire Resistance</strong> stops hyperthermia entirely, so one potion is a three minute answer.</li>
+<li><strong>Ice cream</strong> gives Internal Chill, a powder snow bucket in hand is a step of cooling, and the
+  <strong>Thermoregulator</strong> block burns ice and snow for the same.</li>
+</ul>
+<p>The screen edges glow while the heat is on you and the hearts switch to the overheat sprite. That
+is the warning that the clock ran out, not the damage itself.</p>
 <h2 id="armour-coverage">Armour coverage<a class="hlink" href="#armour-coverage" title="Permanent link">#</a></h2>
 <p>Armour is a coverage gradient, not a one-piece switch. Leather no longer grants immunity on its own,
 because this server disabled that.</p>
@@ -161,15 +197,15 @@ because this server disabled that.</p>
 <tbody>
 <tr>
 <td>4</td>
-<td>None</td>
+<td>20 percent</td>
 </tr>
 <tr>
 <td>3</td>
-<td>10 percent</td>
+<td>25 percent</td>
 </tr>
 <tr>
 <td>2</td>
-<td>25 percent</td>
+<td>30 percent</td>
 </tr>
 <tr>
 <td>1</td>
@@ -182,7 +218,8 @@ because this server disabled that.</p>
 </tbody>
 </table>
 <p>The material does not matter. Leather, wool, leaf, iron, chain, gold, diamond and netherite all count
-the same. Wear four of anything before you go somewhere cold.</p>
+the same. Wear four of anything before you go somewhere cold, but plan on a heat source as well: the
+last fifth is deliberate, so a set alone never makes the cold free.</p>
 <h2 id="signs-you-are-in-trouble">Signs you are in trouble<a class="hlink" href="#signs-you-are-in-trouble" title="Permanent link">#</a></h2>
 <ul>
 <li>Your screen edges start to frost and your movement slows. That is the slow, not the damage.</li>
@@ -195,10 +232,10 @@ the same. Wear four of anything before you go somewhere cold.</p>
 <p><strong>Upstream:</strong> the <a href="https://github.com/Glitchfiend/ToughAsNails/wiki">Tough As Nails wiki</a> explains
 the mod's own body temperature system across 23 pages. It predates the 1.21 port, so where a number
 differs, the one on this page is the server's.</p>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/warm-base.html">A Warm Base</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods/comforts.html">Comforts</a></li><li><a href="../systems/death.html">Death</a></li><li><a href="../mods/everlasting-winter.html">Everlasting Winter</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../guides/fishing.html">Fishing</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/heat.html">Heat and Warmth</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../playing/six-habits.html">Six Habits</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/thirst.html">Thirst</a></li><li><a href="../systems/travel.html">Travel</a></li><li><a href="../mods/winter-overhaul.html">Winter Overhaul</a></li><li><a href="../playing/first-day.html">Your First Day</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/warm-base.html">A Warm Base</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods/comforts.html">Comforts</a></li><li><a href="../systems/death.html">Death</a></li><li><a href="../mods/everlasting-winter.html">Everlasting Winter</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../guides/fishing.html">Fishing</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/heat.html">Heat and Warmth</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../playing/six-habits.html">Six Habits</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../systems/thirst.html">Thirst</a></li><li><a href="../systems/travel.html">Travel</a></li><li><a href="../mods/winter-overhaul.html">Winter Overhaul</a></li><li><a href="../playing/first-day.html">Your First Day</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/cold.md</span>
-        <span class="chip">625 words</span>
+        <span class="chip">1016 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -207,6 +244,7 @@ differs, the one on this page is the server's.</p>
 <ul>
 <li><a href="#the-two-layers-of-cold">The two layers of cold</a></li>
 <li><a href="#frostbite">Frostbite</a></li>
+<li><a href="#overheating">Overheating</a></li>
 <li><a href="#armour-coverage">Armour coverage</a></li>
 <li><a href="#signs-you-are-in-trouble">Signs you are in trouble</a></li>
 <li><a href="#read-more-upstream">Read more upstream</a></li>

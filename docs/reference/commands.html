@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,9 +34,9 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/water.html">A Water Plan</a>
-<a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -56,6 +56,7 @@
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
 <a class="" href="../mods/bountiful.html">Bountiful</a>
 <a class="" href="../mods/comforts.html">Comforts</a>
 <a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
@@ -74,6 +75,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/settings.html">Server Settings</a>
 <a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
 <a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="current" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
@@ -139,6 +141,30 @@
 <code>/time set</code>, <code>/weather clear</code> (it will not stick anyway).</p>
 <p>If a teleport command worked for you, a mistake was made. Travel is waystones, described in
 <a href="../systems/travel.html">Travel</a>.</p>
+<h2 id="staff-tools">Staff tools<a class="hlink" href="#staff-tools" title="Permanent link">#</a></h2>
+<p>A few commands and functions are for staff only:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/bosslairs lairs</code>, <code>seed</code>, <code>respawn</code>, <code>forget</code>, <code>unlock</code></td>
+<td>Inspects and adjusts the boss respawn records. See <a href="../mods/bosslairs.html">Boss Lairs</a></td>
+</tr>
+<tr>
+<td><code>/function frostgrave:admin/give_tools</code></td>
+<td>Gives the Grave Returner and the Grave Buster. See <a href="../systems/death.html">Death</a></td>
+</tr>
+<tr>
+<td><code>/fairplay:staff/grant</code> and <code>/fairplay:staff/revoke</code></td>
+<td>Toggles the map lift for a player</td>
+</tr>
+</tbody>
+</table>
 <h2 id="in-game-books">In-game books<a class="hlink" href="#in-game-books" title="Permanent link">#</a></h2>
 <p><code>/trigger guide</code> gets you another <strong>Cirno's Field Guide</strong>, once an hour. The books themselves, and
 the rest of the lookup path, are in <a href="../reference/finding-things-out.html">Finding Things Out</a>.</p>
@@ -152,7 +178,7 @@ the rest of the lookup path, are in <a href="../reference/finding-things-out.htm
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/finding-things-out.html">Finding Things Out</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/commands.md</span>
-        <span class="chip">213 words</span>
+        <span class="chip">284 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -161,6 +187,7 @@ the rest of the lookup path, are in <a href="../reference/finding-things-out.htm
 <ul>
 <li><a href="#what-you-can-run">What you can run</a></li>
 <li><a href="#what-you-cannot-run">What you cannot run</a></li>
+<li><a href="#staff-tools">Staff tools</a></li>
 <li><a href="#in-game-books">In-game books</a></li>
 <li><a href="#chat-and-voice">Chat and voice</a></li>
 <li><a href="#related">Related</a></li>

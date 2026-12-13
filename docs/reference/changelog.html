@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.1</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.2</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -34,9 +34,9 @@
 <a class="" href="../guides/fishing.html">Fishing</a>
 <a class="" href="../guides/combat.html">Combat and Gear</a>
 <a class="" href="../guides/expeditions.html">Expeditions</a>
-<a class="" href="../guides/water.html">A Water Plan</a>
-<a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -56,6 +56,7 @@
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
 <a class="" href="../mods/bountiful.html">Bountiful</a>
 <a class="" href="../mods/comforts.html">Comforts</a>
 <a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
@@ -74,6 +75,7 @@
 <div class="nav-group"><div class="gtitle">Reference</div>
 <a class="" href="../reference/settings.html">Server Settings</a>
 <a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
 <a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
@@ -102,6 +104,42 @@
 <p>The version number tells you how big a release is. The third digit is a fix, the second is a batch
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.</p>
+<h2 id="142-2026-12-12">1.4.2 (2026-12-12)<a class="hlink" href="#142-2026-12-12" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>The bosses come back.</strong> A boss death starts a three in-game day clock, and the boss returns at
+  the spot where it died once the area is simulated and no living boss of that kind is within 32
+  blocks. The first kill by a player drops the trophy, a repeat drops a seal, and the stock loot
+  table is untouched. No key and no cost: the boss comes back on its own. See <a href="../mods/bosslairs.html">Boss Lairs</a>.</li>
+<li><strong>Armour no longer stops the cold.</strong> A full set of four leaves a fifth of the freeze damage instead
+  of immunity, three pieces leave a quarter, two a little under a third, one a half and none
+  everything. Nothing makes you immune, because the cold is meant to keep asking for heat.</li>
+<li><strong>The diversity buff is a cushion, not a cure.</strong> While you are freezing, the Regeneration from the
+  Spice of Life buff heals at a tenth of its rate. Golden apples and potions still heal at full
+  strength, so they remain the emergency answer.</li>
+<li><strong>Heat bites back.</strong> The Nether's hot biomes now hurt through armour on the same curve as the
+  cold, and natural regeneration is suppressed while you overheat. Leaf armour, soul fire and soul
+  lanterns, packed ice, blue ice, a powder snow cauldron, Fire Resistance and the Thermoregulator
+  are the answers. See <a href="../systems/cold.html">Cold</a>.</li>
+<li><strong>A compass for your grave.</strong> A death puts a Grave Compass in your inventory. The Locator Bar
+  draws the grave as a red waypoint marked with a cross, the needle points at the grave rather than
+  the death spot, and retrieving the grave removes the compass. See <a href="../systems/death.html">Death</a>.</li>
+<li><strong>Traders keep a rhythm.</strong> One wandering trader arrives at the start of each in-game day for two
+  days, then one in-game day passes with none. It lands on natural ground at your own level, once
+  per player, in the overworld only, and killing it or wandering off costs you the rest of that day.
+  Vanilla's own spawner is off, so this cycle is the only source. See <a href="../systems/world.html">The World</a>.</li>
+<li><strong>One stone, any colour.</strong> A stonecutter now cuts a waystone into any of the 15 coloured
+  sharestones, and any sharestone back into a waystone. See <a href="../systems/travel.html">Travel</a>.</li>
+<li><strong>A base that keeps running.</strong> Chunk Loaders joins the pack. Four craftable loaders keep an area
+  of 1, 9, 25 or 49 chunks loaded with no fuel, and random ticks keep running, so crops and trees
+  grow while you are away. The server caps each player at 49 loaded chunks per world and pauses your
+  loaders after seven days offline; they start again when you return. Mobs still spawn only around
+  players. See <a href="../reference/settings.html">Server Settings</a>.</li>
+<li><strong>Under the hood.</strong> The heat scan is cached for 40 ticks per player instead of 20, so warmth
+  behaves the same at less cost. The Heat Coverage and Boss Lairs companions join the custom layer.</li>
+<li><strong>For staff.</strong> Two grave items exist now: the Grave Returner hands a grave's contents back to its
+  owner, and the Grave Buster destroys the grave and its contents. <code>/function frostgrave:admin/give_tools</code>
+  hands them out. See <a href="../systems/death.html">Death</a>.</li>
+</ul>
 <h2 id="141-2026-12-10">1.4.1 (2026-12-10)<a class="hlink" href="#141-2026-12-10" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Your Locator Bar.</strong> The pack now carries a small companion mod, so the bar's style and display
@@ -190,16 +228,17 @@ this page was a local test world.</p>
 <p>Pages describe the current version. When a page and this changelog disagree, the page wins for how
 things work now and this page wins for when it changed. The full difference from a stock modded
 world is on <a href="../reference/settings.html">Server Settings</a>.</p>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/bosslairs.html">Boss Lairs</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/changelog.md</span>
-        <span class="chip">992 words</span>
+        <span class="chip">1514 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
     </article>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
+<li><a href="#142-2026-12-12">1.4.2 (2026-12-12)</a></li>
 <li><a href="#141-2026-12-10">1.4.1 (2026-12-10)</a></li>
 <li><a href="#140-2026-12-10">1.4.0 (2026-12-10)</a></li>
 <li><a href="#130-2026-12-09">1.3.0 (2026-12-09)</a></li>
