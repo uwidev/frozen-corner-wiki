@@ -28,7 +28,7 @@ After that, read what the situation asks for. Nothing here is a checklist.
 | Playing | Your first hours: kit, habits, food and shelter | [[Your First Day]] |
 | Survival Mechanics | One page per mechanic, with the numbers | [[Survival Mechanics]] |
 | Guides | What to try next, and the first moves of each system | [[Guides]] |
-| Mods | The pack, per mod, and which docs to trust | [[Mods Reference]] |
+| Mods | The pack, per mod, and which docs to trust | [[Mods Reference]], [[Mod Inventory]] |
 | Reference | Rules, commands, version history, what is custom, and how to look things up | [[Server Settings]] |
 
 The split that matters: **guides** say what to try, **system pages** say how it works, and

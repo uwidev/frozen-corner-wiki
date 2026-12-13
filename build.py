@@ -83,10 +83,11 @@ NAV_ORDER = {
     "systems/world": 13,
     "reference/settings": 1,
     "reference/custom-layer": 2,
-    "reference/finding-things-out": 3,
-    "reference/commands": 4,
-    "reference/fair-play": 5,
-    "reference/changelog": 6,
+    "reference/mod-inventory": 3,
+    "reference/finding-things-out": 4,
+    "reference/commands": 5,
+    "reference/fair-play": 6,
+    "reference/changelog": 7,
 }
 
 MD_EXTENSIONS = [
