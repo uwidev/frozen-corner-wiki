@@ -1,7 +1,8 @@
 # Server Settings
 
 How this server differs from a stock modded world, in one table. Most of the rows below are
-implemented by our own datapacks, five small server mods and one client companion rather than by a mod's config, so
+implemented by our own datapacks, seven server-side mods, a both-sides companion and two client-side
+mods rather than by a mod's config, so
 [[The Custom Layer]] is the inventory behind this page.
 
 | Layer | Stock modded world | This server |
@@ -11,10 +12,11 @@ implemented by our own datapacks, five small server mods and one client companio
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
 | Travel | open teleport commands | waystones only, teleport commands are staff only |
 | Maps | full minimap and cave map | minimap and cave view disabled, direction from the Locator Bar, whose style and placement the pack lets you set |
-| Cold | the mod's base temperature | the three tiers plus thirst, armour coverage, heat sources and hot food |
+| Cold | the mod's base temperature | the tiers plus thirst, armour coverage, heat sources and hot food |
 | Combat | vanilla cooldowns | Better Combat, weapon attributes, a stamina budget, a reworked potion |
+| Bosses | one-off fights | the four Mowzie's bosses return at the spot where they died after three in-game days, with a trophy for a first kill and a seal for a repeat |
 | First join | empty inventory | a starter kit and an in-game field guide |
-| Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying. A wandering trader visits every ten minutes when none is within 48 blocks, on top of the vanilla spawner |
+| Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying. One wandering trader arrives at the start of each in-game day for two days, then one in-game day passes with none; a new one each day, on natural ground near you, and no replacement if it is lost |
 | Client | mod defaults | thicker fog, softer snowfall, a Christmas texture pack |
 
 ## The gamerules, in plain terms
@@ -25,7 +27,7 @@ implemented by our own datapacks, five small server mods and one client companio
 | Mob griefing | Off, with four exceptions | Creepers do not take your builds, endermen do not take your walls. Villagers, sheep, allays and piglins keep their own work |
 | Fire spread | Off | A campfire or a stray lava flow will not burn the forest |
 | Insomnia | Off | No phantoms |
-| Natural regeneration | On, except while freezing, and slow healing stops below three icons on either bar | Food is your healing, but not while the frost is on you, and not when hunger or thirst is nearly empty |
+| Natural regeneration | On, except while freezing or overheating, and slow healing stops below three icons on either bar | Food is your healing, but not while the cold or the heat is on you, and not when hunger or thirst is nearly empty |
 | Sleeping | 30 percent of players | With up to three online, one sleeper is enough |
 | Persistent animals | Off | Wild animals despawn when left far from players, so herds do not pile up. Bred, named, leashed, tamed or fed animals stay. |
 | Animal cap | 15 per area | Enough for food, not a farm of lag |

@@ -1,7 +1,8 @@
 # The Custom Layer
 
 Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a
-small layer written on top: nine datapacks, five server-side mods, and a set of config choices.
+small layer written on top: eleven datapacks, seven server-side mods, a both-sides companion and two
+client-side mods, plus a set of config choices.
 
 A datapack is not a mod. It is server-side game data, so there is nothing to install on your client,
 and it changes what a mod or vanilla does underneath. When a mod's own documentation disagrees with
@@ -21,11 +22,14 @@ and [[Server Settings]].
 | `frozen_guide` | `/trigger guide`, with a duplicate check and a one hour cooldown | The field guide is a server invention, so re-issuing it is too |
 | `quiet_stamina` | Empties the supported-items tag for Traveling and Untiring | Stamina for Tweakers offers two enchantments that only discount free actions, so they were removed |
 | `snow_drops` | A broken snow layer drops nothing unless the tool has Silk Touch | Vanilla drops one snowball per layer, which fills the inventory during a shovel pass |
+| `waystone_conversion` | 30 stonecutter recipes: any of the 15 coloured sharestones into a waystone, and a waystone into any colour | The two items are separate with no conversion, so changing your mind meant crafting again |
+| `wandering_traders` | One trader at the start of each in-game day for two days, then a day off, on natural ground near each player | Vanilla's spawner makes a visit rare and can fail; this gives it a rhythm people can plan around |
+| `cfc_bosses` | The `cfc:bosses` tag that lists the four respawning bosses | The companion reads a tag instead of hardcoding names |
 | `better_combat_compat` | Weapon attributes for modded weapons, chiefly the Naga Fang Dagger | Third-party, not authored here, but repacked to the 1.21.1 format |
 
-## The five server-side mods
+## The seven server-side mods
 
-Five jars are written for this world. They are server-only: nothing in the client pack depends on
+Seven jars are written for this world. They are server-only: nothing in the client pack depends on
 them, and no other server has them.
 
 | Mod | What it does | Why it exists |
@@ -33,23 +37,38 @@ them, and no other server has them.
 | **Hand Drinking Chill** | Drinking from a water source with an empty hand costs one body-temperature step for 60 seconds, with one action bar line | Without it, a canteen has no reason to exist in a cold world |
 | **Second Wind** | Replaces the Tirelessness effect with a temporary stamina recovery boost, plus a short gate that stops a burst refilling itself | The stock effect broke the stamina budget |
 | **Cold Coverage** | Scales freeze damage by how many armour slots are filled, and stops natural regeneration while you are freezing | The stock freeze immunity is one piece of leather, which is not a gradient |
-| **Heat Cache** | Reuses the heat scan result for 20 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
+| **Heat Coverage** | Scales hyperthermia by how many armour slots are filled, and stops natural regeneration while the heat counter runs | TAN tags hyperthermia as armour-proof, so a full set was worth nothing against the Nether |
+| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown, with a trophy for the first player kill and a seal for a repeat | A finite boss list would otherwise run out forever |
+| **Heat Cache** | Reuses the heat scan result for 40 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 
 The full numbers for each are in the system page that owns the mechanic: [[Thirst]] for hand
-drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage, [[Heat and Warmth]] for Heat
-Cache, and [[Thirst]] and [[Food]] for Regen Gate. Each also has a config file in `server/config/`,
-so a value can move without a new mod.
+drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Coverage, [[Heat and Warmth]] for Heat
+Cache, [[Thirst]] and [[Food]] for Regen Gate, and [[Boss Lairs]] for Boss Lairs. Each also has a config file in
+`server/config/`, so a value can move without a new mod.
 
-## The one client-side mod
+## The both-sides companion
+
+| Mod | What it does | Why it exists |
+| --- | --- | --- |
+| **Grave Tools** | Registers the Grave Returner and Grave Buster items with their names, lore and models; the behaviour still lives in `frostgrave` | A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one |
+
+Both sides need this jar: the item registry has to match, or a client without it is refused. The
+items are inert, and `frostgrave` matches their ids. Tools handed out before the ids existed, an
+echo shard and a nether star with the old custom data, still work. Its source is in
+`work/gravetools/`, and the tools are described in [[Death]].
+
+## The client-side mods
 
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
 | **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock | The bar is the player's UI, and the overlap with Jade is the player's to settle |
+| **Boss Lairs Client Stub** | Registers the four trophies and four seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
 
-It ships inside the client pack, in `overrides/mods/`, and runs only on the client. It is tied to
-Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
-`work/locatorbarlocal/`. See [[The Map]] for what a player can change.
+Both ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
+is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
+`work/locatorbarlocal/`. See [[The Map]] for what a player can change with it. Grave Tools is in the
+both-sides section above because that jar has to run on the server as well.
 
 ## Config changes that are not the mod default
 
@@ -81,6 +100,7 @@ and check the mod's own docs, or hover the thing in game.
 ## Read more
 
 - **Why each change happened:** [[Changelog]]
+- **The bosses that come back:** [[Boss Lairs]]
 - **The player-facing summary of the whole layer:** [[Server Settings]]
 - **The system a change belongs to:** [[Cold]], [[Heat and Warmth]], [[Food]], [[Stamina]], [[Death]] and [[Thirst]]
 - **Which mods the wiki documents itself:** [[Mods Reference]]

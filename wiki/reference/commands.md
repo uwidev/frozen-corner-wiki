@@ -23,6 +23,16 @@ These are **staff only**:
 If a teleport command worked for you, a mistake was made. Travel is waystones, described in
 [[Travel]].
 
+## Staff tools
+
+A few commands and functions are for staff only:
+
+| Tool | What it does |
+| --- | --- |
+| `/bosslairs lairs`, `seed`, `respawn`, `forget`, `unlock` | Inspects and adjusts the boss respawn records. See [[Boss Lairs]] |
+| `/function frostgrave:admin/give_tools` | Gives the Grave Returner and the Grave Buster. See [[Death]] |
+| `/fairplay:staff/grant` and `/fairplay:staff/revoke` | Toggles the map lift for a player |
+
 ## In-game books
 
 `/trigger guide` gets you another **Cirno's Field Guide**, once an hour. The books themselves, and

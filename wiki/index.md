@@ -50,9 +50,9 @@ Five things will surprise a vanilla player. Everything else follows from these.
    the bar at the top of your screen. Both are deliberate.
 
 One more thing about the docs: the mods are stock builds, but a lot of what you see was decided
-here. The gamerules, the biome temperatures, the death handling and five small server mods are our
-own layer, and [[The Custom Layer]] inventories every piece of it, so a behaviour can be traced to
-the mod or to us.
+here. The gamerules, the biome temperatures, the death handling and a small set of server and client
+companions are our own layer, and [[The Custom Layer]] inventories every piece of it, so a behaviour
+can be traced to the mod or to us.
 
 ## What there is to do
 

@@ -79,6 +79,9 @@ The **Gong** in the Wrought Chamber is decoration and does nothing. It looks imp
 - **The ice crystal is stealable**, so a Frostmaw fight can be won without killing it.
 - **Bosses heal if a player respawns nearby**, which stops the die-and-return trick. Bring food and a
   plan, or come back later.
+- **Bosses come back.** A kill starts a three in-game day clock, and the boss returns where it died
+  once the area is simulated and no living one of its kind is within 32 blocks. A repeat kill still
+  drops the stock table, plus a seal. See [[Boss Lairs]].
 
 ## Read more upstream
 
