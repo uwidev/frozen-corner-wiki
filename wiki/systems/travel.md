@@ -12,7 +12,7 @@ Travel is **waystones**, plus walking, riding and boats.
 | Cost | Free. No experience, no distance cost |
 | Other dimensions | Included. A stone network crosses the Nether and the End |
 | Wild generation | None. Stones do not generate in the wild |
-| Conversion | A stonecutter turns a waystone into any of the 15 colored sharestones, and a sharestone back into a waystone |
+| Conversion | A waystone plus two dyes becomes a sharestone of that colour, and a sharestone plus two dyes of its colour becomes a waystone again |
 | Villages | Some villages have a stone already |
 | Discovery | **Per player.** A stone joins your list the first time *you* right-click it |
 | Owning | The first player to activate an unowned stone becomes its owner |

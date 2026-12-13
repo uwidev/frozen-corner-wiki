@@ -30,8 +30,8 @@ number on the client pack and on the sidebar, so the three always agree.
   days, then one in-game day passes with none. It lands on natural ground at your own level, once
   per player, in the overworld only, and killing it or wandering off costs you the rest of that day.
   Vanilla's own spawner is off, so this cycle is the only source. See [[The World]].
-- **One stone, any colour.** A stonecutter now cuts a waystone into any of the 15 coloured
-  sharestones, and any sharestone back into a waystone. See [[Travel]].
+- **One stone, any colour.** A waystone plus two dyes becomes a sharestone of that colour, and a
+  sharestone plus two dyes of its own colour becomes a waystone again. See [[Travel]].
 - **A base that keeps running.** Chunk Loaders joins the pack. Four craftable loaders keep an area
   of 1, 9, 25 or 49 chunks loaded with no fuel, and random ticks keep running, so crops and trees
   grow while you are away. The server caps each player at 49 loaded chunks per world and pauses your

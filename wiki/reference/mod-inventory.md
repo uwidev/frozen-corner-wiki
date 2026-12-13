@@ -329,7 +329,7 @@ without either one requiring the other.
 | Better Combat and Mowzie's Mobs | The better_combat_compat datapack gives modded weapons Better Combat attributes, chiefly the Naga Fang Dagger. |
 | Tough As Nails and the content mods | cozy_rules adds their stoves, ovens, lanterns and sconces to the heat tags and Chipped's soul lanterns to the cooling tag. |
 | Tough As Nails and Cold Coverage | The empty freeze_immune_wearables tag removes leather's one-piece immunity, so every armour piece goes through the coverage scale. |
-| Waystones and waystone_conversion | Any of the 15 coloured sharestones cuts into a waystone and back. |
+| Waystones and waystone_conversion | A waystone plus two dyes becomes any of the 15 coloured sharestones, and a sharestone plus two dyes of its own colour becomes a waystone again. |
 | Lootr and the structure mods | Dungeon, stronghold and ruins loot is per player instead of first come. |
 | Chipped and Athena | Chipped's variants get connected textures. |
 | Patchouli and the field guide | Cirno's Field Guide is a Patchouli book, so it behaves like every other mod book. |
