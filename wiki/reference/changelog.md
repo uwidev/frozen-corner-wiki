@@ -7,9 +7,7 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
-## Unreleased
-
-The next batch, staged on the wiki's `dev` branch. It gets its number and date at the cut.
+## 1.4.2 (2026-12-12)
 
 - **The bosses come back.** A boss death starts a three in-game day clock, and the boss returns at
   the spot where it died once the area is simulated and no living boss of that kind is within 32
