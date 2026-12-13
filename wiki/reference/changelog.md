@@ -9,6 +9,9 @@ number on the client pack and on the sidebar, so the three always agree.
 
 ## 1.4.4 (2026-12-13)
 
+- **Sharing moves to V.** `T` belongs to the trash slot again, and sharing a hovered item gets its
+  own key, `V`, with a container open. The pack carries the keybind, so update the pack to get it;
+  the chat word and `/share` work either way. See [[Commands]].
 - **The minimap is back as the ban carrier.** The mod is installed but the server switches it off
   with a status effect. The cave view of the world map stays blocked by rule, and the surface map
   keeps showing where players are. See [[The Map]].

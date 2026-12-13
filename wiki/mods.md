@@ -131,7 +131,7 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 | Handcrafted, Chipped, Beautify, Macaw's Holidays | JEI. Thousands of blocks, no catalogue worth reading |
 | Jade | Hover at things. That is the mod |
 | JEI | `R` for recipe, `U` for uses. The wiki is for developers |
-| TrashSlot | Its [own small page](https://mods.twelveiterations.com/minecraft/trashslot) covers the four keys |
+| TrashSlot | Its [own small page](https://mods.twelveiterations.com/minecraft/trashslot) covers the four keys. `T` shows and hides the slot; sharing moved to `V` inside a container |
 | Nature's Compass | Right-click for biomes, shift-right-click to reset. Covered in [[Travel]] |
 | Cosmetic Armor Reworked | Cosmetic slots over your real gear. Covered in [[Looks and Comfort]] |
 
