@@ -7,6 +7,12 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.4.5 (2026-12-14)
+
+- **Sharing moves to V.** `T` belongs to the trash slot again, and sharing a hovered item gets its
+  own key, `V`, with a container open. The pack carries the keybind, so update the pack to get it;
+  the chat word and `/share` work either way. See [[Commands]].
+
 ## 1.4.4 (2026-12-13)
 
 - **The minimap is back as the ban carrier.** The mod is installed but the server switches it off

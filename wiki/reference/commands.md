@@ -41,7 +41,7 @@ the rest of the lookup path, are in [[Finding Things Out]].
 
 ## Chat and voice
 
-Text chat is vanilla. Type `[item]` anywhere in a line to post the item you are holding as a card others can hover for the real tooltip; `/share` does the same for your main hand. Shift+T over a slot is Quark's separate sharing gesture, and it is the one that works inside containers. Voice is optional and separate; see [[Voice Chat]].
+Text chat is vanilla. Type `[item]` anywhere in a line to post the item you are holding as a card others can hover for the real tooltip; `/share` does the same for your main hand. With the pack installed, `V` over a slot does the same inside any container, which is the one place a click cannot reach. Voice is optional and separate; see [[Voice Chat]].
 
 ## Related
 
