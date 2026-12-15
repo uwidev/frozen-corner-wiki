@@ -6,6 +6,12 @@ This is the biggest single mod in the pack after Quark, and the one with the mos
 The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
 
+> **Live production is 1.4.5, not the overhaul preview on this page.** The ten-level favor table,
+> family, stances, Defend task, HUD and the 23-task roster below belong to the undeployed
+> `maidoverhaul` companion and its client. Production still runs four favor levels
+> (0, 64, 192 and 384), the Vanilla Companion stats, and no Defend or family. For the live numbers
+> and items see [[Maid Combat]], [[Maid Upgrades]] and [[Touhou Little Maid: Spell]].
+
 ## Getting one
 
 - **Tame a maid with cake.** That is the whole ritual. She follows you after that.
@@ -174,13 +180,16 @@ Four addons are installed, and together they are what makes a maid feel alive.
 chat, so it needs a configured model and a persona. The Maid Settings screen has global and per-maid
 switches, and maid-to-maid chat is off by default.
 
-**Spell** adds **Spell Combat** and **Ranged Spell** tasks, which need a spell book on her. Unlike the
-original mod, **spell cards are not items here**: the library they come from is not installed, so what
-you get is the spell book, the whitelist and the baubles.
+**Spell** adds **Spell Combat** and **Ranged Spell** tasks. On 1.4.5 there is no spell provider
+because Iron's Spellbooks is not installed: the tasks can still be selected (the 1.9.2 code does not
+enforce the spell-book requirement), Spell Combat falls back to an 8-tick melee attack, and Ranged
+Spell does nothing. The passive baubles still work and are the main source of the boss-fight
+outliers. See [[Touhou Little Maid: Spell]] and [[Maid Combat]].
 
-**Vanilla Companion** is the balance patch: the stat table above, the broom cost, no ranged on the
-broom, and slower danmaku charging. If a guide written for the base mod promises a level 3 maid who
-soloes a boss, that is not this server.
+**Vanilla Companion** is the live balance patch: it sets the four-level table (20, 26, 32 and 40
+health, attack 1.0), the broom cost, no ranged on the broom, and a 35-tick Danmaku charge base. The
+ten-level table above is the undeployed overhaul preview. Even with the live four-level table, the
+passive TLM Spell baubles are strong enough to solo a Warden; see [[Maid Combat]].
 
 ## Practical advice
 

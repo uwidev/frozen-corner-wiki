@@ -58,6 +58,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Mod | What it is | Read |
 | --- | --- | --- |
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
+| Touhou Little Maid: Spell | Spell tasks and baubles, the Warden-fight outliers, and what is inactive without Iron's Spellbooks | [[Touhou Little Maid: Spell]] |
 | Boss Lairs | The four Mowzie's bosses come back where they died, with a trophy for a first kill and a seal for a repeat | [[Boss Lairs]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
