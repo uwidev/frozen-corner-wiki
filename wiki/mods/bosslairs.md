@@ -31,6 +31,39 @@ One death schedules one return. If it dies again, the clock starts again from th
 A boss killed before this system existed has no record, so it has nothing to come back from. That is
 what the staff command below is for.
 
+## Raid mechanics
+
+All four bosses are a static raid tier at 1,024 health and 15 base attack, with no player-count
+scaling. The health bands are:
+
+| Health | Phase | What changes |
+| --- | --- | --- |
+| 676 or more | Base | No phase buff or phase wave |
+| 675 down to 338 | Phase one | Speed I and the first add wave |
+| 337 or less | Phase two | Strength I, Speed I and the second add wave |
+
+The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 60
+seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,
+Resistance I and a final wave. A boss pulled more than 48 blocks from where it loaded is brought
+home and loses its target. One companion bar shows green before phase one, yellow in phase one and
+red in phase two or enrage, with `Phase 1`, `Phase 2` or `Enraged` in the name. The stock Mowzie's
+bars are off, so there is no longer a second, always-visible bar. The companion bar appears when the
+boss has a live target and lingers for five seconds after the target is lost.
+
+Naga has no jungle requirement. It targets survival players within 50 blocks of its home, and a
+summoned Naga now gets that 50 block home. The phase adds are Wroughtnaut vindicators, Frostmaw
+strays, Umvuthi Umvuthana and Naga cave spiders. Frostmaw's slam and Umvuthi's Solar Beam and
+Supernova are stock low-health abilities that unlock below 60 percent, so they arrive late in phase
+one.
+
+For preparation, a level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an
+enchanted golden apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance I
+while worn. A normal Potion of the Turtle Master is Resistance III with Slowness IV; the
+glowstone-enhanced version is Resistance IV with Slowness VI. There is no vanilla Potion of
+Resistance. With full diamond armour, Resistance I handles ordinary hits and a normal slam, while
+Supernova and an enraged slam still need Resistance III or IV. Resistance IV is the comfortable
+setting. Three players are the intended group; solo is possible but slow.
+
 ## Trophies and seals
 
 Both are keepsakes with no mechanic. They exist to show which fights you have finished.
