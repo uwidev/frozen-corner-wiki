@@ -33,36 +33,47 @@ what the staff command below is for.
 
 ## Raid mechanics
 
-All four bosses are a static raid tier at 1,024 health and 15 base attack, with no player-count
-scaling. The health bands are:
+All four bosses are a static raid tier, with no player-count scaling. Their health and attack are
+384/6 (Wroughtnaut), 768/6 (Frostmaw), 768/5 (Umvuthi) and 640/6 (Naga). The two health bands are
+fractions, so the exact numbers differ by boss:
 
-| Health | Phase | What changes |
+| Phase | Threshold | What changes |
 | --- | --- | --- |
-| 676 or more | Base | No phase buff or phase wave |
-| 675 down to 338 | Phase one | Speed I and the first add wave |
-| 337 or less | Phase two | Strength I, Speed I and the second add wave |
+| Base | Above 66 percent | No phase buff or phase wave |
+| Phase one | At or below 66 percent | Speed I and the first add wave |
+| Phase two | At or below 33 percent | Strength I, Speed I and the second add wave |
 
-The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 60
+The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 180
 seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,
-Resistance I and a final wave. A boss pulled more than 48 blocks from where it loaded is brought
-home and loses its target. One companion bar shows green before phase one, yellow in phase one and
-red in phase two or enrage, with `Phase 1`, `Phase 2` or `Enraged` in the name. The stock Mowzie's
-bars are off, so there is no longer a second, always-visible bar. The companion bar appears when the
-boss has a live target and lingers for five seconds after the target is lost.
+Resistance I and a final wave. It stays enraged until it dies, and losing the target resets the
+clock. A boss pulled more than 24 blocks from where it loaded is brought home and loses its target.
+Frostmaw also gets a 16 block home so its stock wander stops drifting away. Naga has no jungle
+requirement. It targets survival players within 50 blocks of its home, and a summoned Naga now gets
+that 50 block home.
 
-Naga has no jungle requirement. It targets survival players within 50 blocks of its home, and a
-summoned Naga now gets that 50 block home. The phase adds are Wroughtnaut vindicators, Frostmaw
-strays, Umvuthi Umvuthana and Naga cave spiders. Frostmaw's slam and Umvuthi's Solar Beam and
-Supernova are stock low-health abilities that unlock below 60 percent, so they arrive late in phase
-one.
+The original Mowzie's stylized bars are back for Wroughtnaut, Frostmaw and Umvuthi. The companion
+hides them while the boss is idle and shows them when combat starts. Naga has no original bar, so it
+keeps the companion bar, green before phase one, yellow in phase one and red in phase two or enrage,
+with `Phase 1`, `Phase 2` or `Enraged` in the name. The stock bars do not show phase colours or
+labels; the action-bar messages announce phases and enrage. Naga's bar appears when it has a live
+target and lingers for five seconds after the target is lost.
 
-For preparation, a level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an
-enchanted golden apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance I
-while worn. A normal Potion of the Turtle Master is Resistance III with Slowness IV; the
-glowstone-enhanced version is Resistance IV with Slowness VI. There is no vanilla Potion of
-Resistance. With full diamond armour, Resistance I handles ordinary hits and a normal slam, while
-Supernova and an enraged slam still need Resistance III or IV. Resistance IV is the comfortable
-setting. Three players are the intended group; solo is possible but slow.
+Balance is set around full diamond armour with no Protection and no Resistance. A single hit from a
+boss is capped at 16 after armour, so no full-health player is one-shot; the largest single hit is
+the enraged Frostmaw slam. Fire and magic still bypass armour, and Umvuthi's burn is fire ticks that
+the cap does not cover, so do not stand in Supernova. Resistance is a bonus, not a requirement. A
+level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an enchanted golden
+apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance I while worn. A
+normal Potion of the Turtle Master is Resistance III with Slowness IV; the glowstone-enhanced
+version is Resistance IV with Slowness VI. There is no vanilla Potion of Resistance.
+
+Wroughtnaut only takes damage from behind during the recovery of its vertical axe slam, and the
+stock fight allows one hit in that window. Back hits do four times normal damage and its health is
+384, so the whole window is one good hit, not a combo. Frostmaw is never invulnerable; use the recovery after its
+swipes, slam and ice breath. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova
+unlock below 60 percent health. Naga flies; hit it while it spits or swoops and it falls to the
+ground, then use that grounded window for sword damage. The phase adds are Wroughtnaut vindicators,
+Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders.
 
 ## Trophies and seals
 
