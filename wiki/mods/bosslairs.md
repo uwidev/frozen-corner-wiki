@@ -2,17 +2,9 @@
 
 The four Mowzie's bosses are not once-per-world fights. Kill one and it leaves a record of where it
 fell. After three in-game days it comes back at that spot, at full health, ready for another round.
-The first kill by a player drops that boss's **trophy**, a repeat drops a **boss seal**, and the
-boss's own loot table is never filtered, so a repeat kill still drops the gear it always did.
-
-| Boss | First kill by a player | Later kills |
-| --- | --- | --- |
-| Ferrous Wroughtnaut | Wroughtnaut trophy, plus the stock table (Wrought helm and axe) | Stock table, plus a seal |
-| Frostmaw | Frostmaw trophy, plus the stock table (Ice Crystal and the Petiole disc) | Stock table, plus a seal |
-| Umvuthi | Umvuthi trophy, plus the stock table (Sol Visage) | Stock table, plus a seal |
-| Naga | Naga trophy, plus the stock table (Naga fang) | Stock table, plus a seal |
-
-The Sculptor is a parkour trial, not one of the four, and it does not respawn.
+Every kill drops only the boss's own stock loot table, which is never filtered. Bosses no longer
+drop trophies or seals; the old items remain legacy keepsakes with no mechanic. The Sculptor is a
+parkour trial, not one of the four, and it does not respawn.
 
 ## When the boss comes back
 
@@ -43,13 +35,15 @@ fractions, so the exact numbers differ by boss:
 | Phase one | At or below 66 percent | Speed I and the first add wave |
 | Phase two | At or below 33 percent | Strength I, Speed I and the second add wave |
 
-The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 180
+The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 300
 seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,
 Resistance I and a final wave. It stays enraged until it dies, and losing the target resets the
 clock. A boss pulled more than 24 blocks from where it loaded is brought home and loses its target.
-Frostmaw also gets a 16 block home so its stock wander stops drifting away. Naga has no jungle
-requirement. It targets survival players within 50 blocks of its home, and a summoned Naga now gets
-that 50 block home.
+The Naga is exempt, because that pull fired during its swoop; it keeps its stock 50 block home and
+target range. Frostmaw also gets a 16 block home so its stock wander stops drifting away. Naga has
+no jungle requirement. It targets survival players within 50 blocks of its home, and a summoned
+Naga now gets that 50 block home. Umvuthi no longer heals while it has no target; its healer cranes
+and their Sunblock invulnerability are still stock.
 
 The original Mowzie's stylized bars are back for Wroughtnaut, Frostmaw and Umvuthi. The companion
 hides them while the boss is idle and shows them when combat starts. Naga has no original bar, so it
@@ -58,10 +52,11 @@ with `Phase 1`, `Phase 2` or `Enraged` in the name. The stock bars do not show p
 labels; the action-bar messages announce phases and enrage. Naga's bar appears when it has a live
 target and lingers for five seconds after the target is lost.
 
-Balance is set around full diamond armour with no Protection and no Resistance. A single hit from a
-boss is capped at 16 after armour, so no full-health player is one-shot; the largest single hit is
-the enraged Frostmaw slam. Fire and magic still bypass armour, and Umvuthi's burn is fire ticks that
-the cap does not cover, so do not stand in Supernova. Resistance is a bonus, not a requirement. A
+Balance is set around a three-player group in diamond armour with Protection II on all four pieces,
+Feather Falling II, Sharpness II and Unbreaking II, and no Resistance. A single hit from a boss is
+still capped at 16 after armour, so no full-health player is one-shot; the largest single hit is the
+enraged Frostmaw slam. Fire and magic still bypass armour, and Umvuthi's burn is fire ticks that the
+cap does not cover, so do not stand in Supernova. Resistance is a bonus, not a requirement. A
 level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an enchanted golden
 apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance I while worn. A
 normal Potion of the Turtle Master is Resistance III with Slowness IV; the glowstone-enhanced
@@ -69,21 +64,20 @@ version is Resistance IV with Slowness VI. There is no vanilla Potion of Resista
 
 Wroughtnaut only takes damage from behind during the recovery of its vertical axe slam, and the
 stock fight allows one hit in that window. Back hits do four times normal damage and its health is
-384, so the whole window is one good hit, not a combo. Frostmaw is never invulnerable; use the recovery after its
-swipes, slam and ice breath. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova
-unlock below 60 percent health. Naga flies; hit it while it spits or swoops and it falls to the
-ground, then use that grounded window for sword damage. The phase adds are Wroughtnaut vindicators,
-Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders.
+384, so the whole window is one good hit, not a combo. Frostmaw is never invulnerable; use the
+recovery after its swipes, slam and ice breath. The Wroughtnaut's slam and Frostmaw's smash used to
+destroy a raised shield in one hit because Mowzie's calls a hardcoded 400 durability break; that path
+is now capped at 16, so a shield survives several blocks, while Shield Expansion's normal wear still
+applies. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
+health. Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it
+falls to the ground, then use that grounded window for sword damage. The phase adds are Wroughtnaut
+vindicators, Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders.
 
-## Trophies and seals
+## No trophies or seals
 
-Both are keepsakes with no mechanic. They exist to show which fights you have finished.
-
-- **Per player.** The trophy goes to the player who lands the killing blow, once. Everyone else can
-  still get their own trophy from their own first kill.
-- **The stock loot arrives either way.** A repeat is not a downgrade, it is the same boss, the same
-  table, plus the seal.
-- **Nothing has to be crafted or spent.** The boss comes back on its own; there is no key and no cost.
+Bosses no longer drop trophies or seals. Those items belonged to the shelved boss altars; their
+registry entries remain so old stacks and existing worlds stay valid, but every kill now drops only
+the stock Mowzie's loot. Nothing has to be crafted or spent: the boss comes back on its own.
 
 ## For staff
 
@@ -95,7 +89,6 @@ Both are keepsakes with no mechanic. They exist to show which fights you have fi
 | `/bosslairs respawn <boss>` | Returns a recorded boss immediately, if its area is simulated and nothing is standing |
 | `/bosslairs seed <boss>` | Writes a record at your own position and starts the clock, for a boss killed before the system ran |
 | `/bosslairs forget <boss>` | Drops the records for that boss |
-| `/bosslairs unlock <boss>` | Marks you as already holding that trophy, so your next kill of it gives the seal instead |
 
 The four ids are `ferrous_wroughtnaut`, `frostmaw`, `umvuthi` and `naga`.
 

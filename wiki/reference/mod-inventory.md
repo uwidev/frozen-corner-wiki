@@ -171,12 +171,12 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | --- | --- | --- |
 | Grave Tools | Both | Registers the Grave Returner and Grave Buster staff items that the death handling uses. |
 | Locator Bar Local | Client | Refuses the server's bar style, so the player's own placement and offsets hold. |
-| Boss Lairs Client Stub | Client | Registers the trophies and seals, so a client can join a server that hands them out. |
+| Boss Lairs Client Stub | Client | Registers the legacy trophies and seals so registry sync still accepts a server running Boss Lairs. |
 
 ### What else the pack carries
 
 - **Three winter resource packs**, enabled by default: the Christmas pack, its emissive shim, and Soft Snowfall.
-- **Cirno's Field Guide**, a Patchouli book written for this world, plus the boss trophy models.
+- **Cirno's Field Guide**, a Patchouli book written for this world, plus the legacy boss trophy models.
 - **Twelve datapacks**, which are server data rather than mods. [[The Custom Layer]] lists them.
 
 ## The server side
@@ -243,7 +243,7 @@ this second list and a client does not check it. It is here because it explains 
 | Heat Coverage | The same scale for hyperthermia, which armour normally does nothing against. |
 | Heat Cache | Caches the heat scan so the wide radius stays affordable. |
 | Regen Gate | Lines the slow healing gate up on hunger and thirst together. |
-| [[Boss Lairs]] | Brings the four bosses back where they died, with a trophy for the first kill and a seal for a repeat. |
+| [[Boss Lairs]] | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. |
 
 The companions are described in [[The Custom Layer]], and the mechanic each one tunes is on
 [[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]] and [[Boss Lairs]].
@@ -346,7 +346,7 @@ These are the cases where a missing client piece fails the join instead of quiet
 | --- | --- |
 | More Mob Griefing Options | It registers a command argument type, so a client without it cannot use the gamerule command. |
 | Grave Tools | It registers two items, and the item registry has to match between client and server. |
-| Boss Lairs | The server jar registers trophies and seals; the client stub registers the same items, and a client without them is refused. |
+| Boss Lairs | The server jar registers the legacy trophies and seals; the client stub registers the same items, and a client without them is refused. Nothing drops them. |
 | Chunk Loaders | It registers blocks, so the pack has to carry it on both sides; a client without it is refused. |
 | Waystones | Not a registry mod, but the client's enableCosts has to match the server's, or it greys out destinations it thinks are unaffordable. |
 

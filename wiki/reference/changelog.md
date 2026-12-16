@@ -7,6 +7,25 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## Next batch (unreleased)
+
+- **The Wroughtnaut's enrage waits five minutes.** The old three-minute trigger fired during normal
+  play, so it is now 300 seconds of continuous combat; losing the target still resets the clock.
+- **Shields survive the Wroughtnaut and Frostmaw.** Their hardcoded shield break no longer destroys a
+  diamond shield in one hit; one block takes at most 16 durability, then Shield Expansion's normal
+  wear applies.
+- **The Naga stays in its dive.** The companion's 24 block pull no longer teleports it home during a
+  swoop; its stock 50 block home and target range remain.
+- **Umvuthi stops healing while idle.** Being pushed out of target range no longer restores its
+  health. The healer cranes and their invulnerability are unchanged.
+- **The tuning target is a three-player group.** Balance is for diamond gear with lower-mid enchants
+  (Protection II, Feather Falling II, Sharpness II, Unbreaking II), not full diamond with no
+  Protection. Health and attack are unchanged.
+- **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
+  stay in existing inventories and worlds; they are inert keepsakes.
+- **This batch is on the local feature branch, not production.** The 1.4.5 pack and server still
+  carry the old values.
+
 ## 1.4.5 (2026-12-14)
 
 - **Sharing moves to V.** `T` belongs to the trash slot again, and sharing a hovered item gets its

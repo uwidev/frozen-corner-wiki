@@ -59,7 +59,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | --- | --- | --- |
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
 | Touhou Little Maid: Spell | Spell tasks and baubles, the Warden-fight outliers, and what is inactive without Iron's Spellbooks | [[Touhou Little Maid: Spell]] |
-| Boss Lairs | The four Mowzie's bosses come back where they died, with a trophy for a first kill and a seal for a repeat | [[Boss Lairs]] |
+| Boss Lairs | The four Mowzie's bosses come back where they died; the legacy trophies and seals are no longer dropped | [[Boss Lairs]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
@@ -144,7 +144,7 @@ Lairs. They exist to make cold water cost heat, to fix the Tirelessness effect, 
 heat damage by armour pieces, to keep the heat scan from eating the tick budget, to line the healing
 gate up on both bars, and to bring the bosses back. Two more companions run on the client too: Grave
 Tools, which registers the staff grave items, and the Boss Lairs client stub, which registers the
-trophies and seals. The settings they read are in [[Server Settings]], and [[The Custom Layer]] lists
+legacy trophies and seals. The settings they read are in [[Server Settings]], and [[The Custom Layer]] lists
 them next to the datapacks.
 
 The eleven datapacks are the other half of that layer, and they are not mods: no client install, no

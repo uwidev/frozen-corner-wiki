@@ -16,8 +16,8 @@ tells you what to do with the drops.
 | **Umvuthi, the Sunbird** | Umvuthana Grove, savanna | Sits on his throne and fights; summons Umvuthana followers including healing cranes as he loses health | Sol Visage, Umvuthana masks |
 | **Tongbi, the Sculptor** | The Monastery, mountains and peaks | Not a fight: give him a **Bluff Rod** and pass his parkour test, 60 blocks up with a 400 second clock, no placing, breaking, flying or teleporting | Earthrend Gauntlet, then the Geomancer set |
 
-The three combat bosses are found by exploring. There is no summoning ritual and no respawn: once a
-boss is dead, the next one is in a different structure.
+The three combat bosses are found by exploring. There is no summoning ritual, but [[Boss Lairs]]
+brings each one back where it died after three in-game days.
 
 ## The gear
 
@@ -80,8 +80,8 @@ The **Gong** in the Wrought Chamber is decoration and does nothing. It looks imp
 - **Bosses heal if a player respawns nearby**, which stops the die-and-return trick. Bring food and a
   plan, or come back later.
 - **Bosses come back.** A kill starts a three in-game day clock, and the boss returns where it died
-  once the area is simulated and no living one of its kind is within 32 blocks. A repeat kill still
-  drops the stock table, plus a seal. See [[Boss Lairs]].
+  once the area is simulated and no living one of its kind is within 32 blocks. Bosses drop only
+  their stock loot, with no trophy or seal. See [[Boss Lairs]].
 
 ## Read more upstream
 

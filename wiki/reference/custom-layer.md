@@ -38,7 +38,7 @@ them, and no other server has them.
 | **Second Wind** | Replaces the Tirelessness effect with a temporary stamina recovery boost, plus a short gate that stops a burst refilling itself | The stock effect broke the stamina budget |
 | **Cold Coverage** | Scales freeze damage by how many armour slots are filled, and stops natural regeneration while you are freezing | The stock freeze immunity is one piece of leather, which is not a gradient |
 | **Heat Coverage** | Scales hyperthermia by how many armour slots are filled, and stops natural regeneration while the heat counter runs | TAN tags hyperthermia as armour-proof, so a full set was worth nothing against the Nether |
-| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown, with a trophy for the first player kill and a seal for a repeat | A finite boss list would otherwise run out forever |
+| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops | A finite boss list would otherwise run out forever |
 | **Heat Cache** | Reuses the heat scan result for 40 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 
@@ -63,7 +63,7 @@ echo shard and a nether star with the old custom data, still work. Its source is
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
 | **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock | The bar is the player's UI, and the overlap with Jade is the player's to settle |
-| **Boss Lairs Client Stub** | Registers the four trophies and four seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
+| **Boss Lairs Client Stub** | Registers the four legacy trophies and four legacy seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
 
 Both ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
