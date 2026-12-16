@@ -213,7 +213,7 @@ this second list and a client does not check it. It is here because it explains 
 | --- | --- |
 | Radium | The Lithium port: server tick performance. |
 | spark | The profiler. Profiles are written to file and decoded later. |
-| TabTPS | TPS and tick time in the tab list, boss bar or action bar. |
+| Tab List | Server TPS and tick time in the player list footer. |
 
 ### Gameplay changes only the server makes
 
@@ -293,9 +293,9 @@ jar's own metadata, so it matches the builds in the pack.
 | Youkai's Feasts | Farmer's Delight |
 | YUNG's Better Dungeons, Mineshafts, Strongholds, Witch Huts (server) | YUNG's API |
 
-Four declared dependencies are libraries that ride inside their parent jar instead of standing beside
-it: XaeroLib in the Xaero mods, Apollo Lib in Lithostitched, Biolith in Quark, and the Adventure stack
-in TabTPS. They have no row of their own because the pack does not install them separately.
+Three declared dependencies are libraries that ride inside their parent jar instead of standing beside
+it: XaeroLib in the Xaero mods, Apollo Lib in Lithostitched, and Biolith in Quark. They have no row of
+their own because the pack does not install them separately.
 
 Two companions declare their parent as optional, because they still start without it: Hand Drinking
 Chill exists for Tough As Nails, and Second Wind for Stamina For Tweakers. Locator Bar Local is built
