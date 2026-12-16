@@ -39,6 +39,13 @@ baubles are Time Trace Ring, Spring Bloom: Return, Spell Range Table, Spell Whit
 Overlimit Core; those are called out in the catalog. The base TLM protection baubles, including
 Magic Protect, are a separate group and are not part of this add-on.
 
+Chaos Book does more than split hits. It zeroes the target's invulnerable time before each split
+piece and again when the split finishes, so the target has no i-frames left for the maid's next
+swing. That reset is what lets Dreamcloud Crystal's +100 percent melee attack speed turn into
+extra landed hits: without Chaos Book, vanilla's hit cooldown absorbs the faster swings. The reset
+belongs to Chaos Book, is per original hit rather than per split piece, and does not change
+Danmaku timing. [[Maid Combat]] has the full interaction.
+
 ## Bauble catalog
 
 Every item in this table is bound to a TLM bauble slot in 1.9.2. "Altar" means the recipe is
@@ -48,7 +55,7 @@ the live 1.4.5 behavior, including the tooltip differences explained in [[Maid C
 | Item | Registry id | Availability | What it does |
 | --- | --- | --- | --- |
 | Bleeding Heart | `bleeding_heart` | Altar | Heals maid and owner for 10 percent of normal damage she deals; per damage instance, not per true-damage tick |
-| Chaos Book | `chaos_book` | Altar | Splits an original hit into 5 pieces of at least 3.0 and adds true damage of 5.0 or 1 percent of target max health; Dreamcloud Crystal doubles the true portion |
+| Chaos Book | `chaos_book` | Altar | Splits an original hit into 5 pieces of at least 3.0, adds true damage of 5.0 or 1 percent of target max health, and clears the target's i-frames after the split so later swings land; Dreamcloud Crystal doubles the true portion |
 | Double Heart Chain | `double_heart_chain` | Altar | Final damage split; with Dreamcloud Crystal always halves the hit, otherwise shares 50 percent with an owner within 32 blocks |
 | Dreamcloud Crystal | `dream_cat_crystal` | Altar, no Iron's required | +50 percent health, +100 percent attack speed, final damage x0.7 capped at 40, revive, random buffs, true damage, repair and other-maid aura |
 | Flow Core | `flow_core` | Altar | Heals 2.5 percent of max health per favor level every 10 ticks; reduces damage 15 percent per favor level |

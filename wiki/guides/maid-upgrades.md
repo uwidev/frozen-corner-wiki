@@ -18,12 +18,17 @@ about what you can make, what you cannot, and the order that gets the most out o
 | Reliable damage | A Multishot Gohei | 1 diamond, 2 paper, 2 sticks, then anvil books | Danmaku needs only the Gohei; Multishot multiplies the whole stack |
 | Stop a boss burst | Soul Book and Flow Core | Altar recipes | Soul caps a hit at 20 percent max health; Flow reduces each hit and heals |
 | The big multiplier | Dreamcloud Crystal | Altar recipe, no Iron's required | +50 percent health, x0.7 final damage, revive, and true damage on every hit |
-| Boss damage | Chaos Book | Altar recipe | Turns a weak projectile into a 15-damage floor plus true damage |
+| Boss damage | Chaos Book | Altar recipe | Turns a weak projectile into a 15-damage floor plus true damage, and clears the target's i-frames after each hit so fast melee lands |
 | Warden sonic boom | Magic Protect Bauble | Altar recipe | Cancels sonic boom outright; the Warden's other attacks still need defense |
 | Armor and weapon | Normal equipment | Craft, enchant and equip | Any armor and weapon work; there is no maid-only equipment tier |
 
 The first three rows are the cheap baseline. The Dream and Chaos rows are where the observed
 damage becomes disproportionate. Neither requires Iron's Spellbooks.
+
+Chaos Book's i-frame reset is easy to miss. After it splits a hit, the target has no invulnerable
+time left, so Dreamcloud Crystal's +100 percent melee attack speed lands every swing instead of
+being absorbed by vanilla's hit cooldown. The pair is the high-damage melee stack. Without Chaos
+Book, the faster swings do not add landed hits.
 
 ## Favor and the bauble rows
 

@@ -78,6 +78,11 @@ The Gohei adds 4 damage and removes 2 attack speed. Both Gohei variants have the
 2.0 attack speed. Sharpness and other weapon enchantments raise the hit normally. The numbers in
 the table exclude armor, enchantment protection and all baubles.
 
+The swing intervals are what the task schedules, not always what lands. Vanilla ignores an equal
+hit while the target's invulnerable time is above 10, so a Dreamcloud Crystal sword's 6-tick swings
+still land at the ordinary 12-tick pace on their own. Chaos Book clears the timer; the Chaos Book
+section below works through what that changes.
+
 Attack reach is `ENTITY_INTERACTION_RANGE` plus the favor reach bonus. The base is **2.0 blocks**,
 and production adds **0** at all levels, so a maid's melee check requires the target to be under
 2.0 blocks away. Stock TLM would add up to 5 blocks. A maid on a broom does not use ranged attacks;
@@ -189,10 +194,20 @@ no Resistance step and no Warden resistance check in between.
 ### Chaos Book
 
 On each original maid hit, Chaos Book replaces the direct hit with **5 separate damage instances**
-of `max(original / 5, 3.0)` each. It zeroes the target's invulnerable time before each piece. The
-total direct damage is therefore `max(original, 15.0)`, so any hit below 15 is raised to 15 and any
-larger hit keeps its value, split five ways. Against a 2.2-damage Danmaku projectile, five 3.0 hits
-are 15 regular damage.
+of `max(original / 5, 3.0)` each. It zeroes the target's invulnerable time before each piece and
+again when the split finishes. The total direct damage is therefore `max(original, 15.0)`, so any
+hit below 15 is raised to 15 and any larger hit keeps its value, split five ways. Against a
+2.2-damage Danmaku projectile, five 3.0 hits are 15 regular damage.
+
+The final reset matters beyond the split. The target begins the maid's next swing with
+`invulnerableTime` at 0, so the melee task's full attack rate reaches it. Without Chaos Book,
+vanilla ignores an equal hit while that timer is above 10: a Dreamcloud Crystal sword's 6-tick
+swings are wasted at 6-tick spacing and land only at the ordinary 12-tick pace. With Chaos Book
+equipped they all land. Compare a netherite sword at favor 3: Chaos Book without Dreamcloud
+Crystal gives its 12-tick task cooldown about 1.67 landed hits per second; adding Dreamcloud
+Crystal doubles attack speed from 1.6 to 3.2, shortens the schedule to 6 ticks, and the 6-tick
+swings now land, about 3.33 hits per second. The reset is per original hit, not per split piece.
+Danmaku is unaffected because its charge and shoot intervals never read attack speed.
 
 Each original hit also queues true damage of `max(5.0, 1 percent of target max health)` times **2**
 when Dreamcloud Crystal is equipped, or times 1 without it. A 500 HP Warden takes
@@ -206,8 +221,12 @@ three Chaos true requests and not fifteen.
 ### Dreamcloud Crystal
 
 At max favor, with 40 base health, Dreamcloud Crystal adds +50 percent max health, to 60 HP, and
-+100 percent attack speed. The attack speed applies to the melee cooldown; it does not change
-Danmaku charge. The tooltip lists most of the effects but not the attack-speed bonus.
++100 percent attack speed. The attack speed applies to the melee cooldown only, never to Danmaku
+charge. The tooltip lists most of the effects but not the attack-speed bonus. The doubled rate is
+not extra hits by itself: vanilla ignores an equal hit while the target's invulnerable time is
+above 10, so a 6-tick sword schedule lands at the ordinary 12-tick pace unless something clears
+the timer. Chaos Book does that on every hit, which is why the two baubles are paired for fast
+melee; the reset is described under Chaos Book above.
 
 On ordinary damage it applies `min(amount * 0.7, 40)` as the final multiplier and absolute cap. It
 is the last health handler before Double Heart Chain, if that is present. It blocks all
