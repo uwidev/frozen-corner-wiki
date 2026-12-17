@@ -26,7 +26,7 @@ what the staff command below is for.
 ## Raid mechanics
 
 All four bosses are a static raid tier, with no player-count scaling. Their health and attack are
-960/20 (Wroughtnaut), 1920/12 (Frostmaw), 1920/5 (Umvuthi) and 1600/12 (Naga). The health text and
+960/20 (Wroughtnaut), 2800/12 (Frostmaw), 2800/5 (Umvuthi) and 1600/12 (Naga). The health text and
 bars show the real maximum, not a 1,024 clamp. The two health bands are
 fractions, so the exact numbers differ by boss:
 
@@ -54,11 +54,12 @@ labels; the action-bar messages announce phases and enrage. Naga's bar appears w
 target and lingers for five seconds after the target is lost.
 
 Balance is set around a three-player group in diamond armour with Protection II on all four pieces,
-Feather Falling II, Sharpness II and Unbreaking II, and no Resistance. A single hit from a boss is
-still capped at 16 after armour, so no full-health player is one-shot; the largest single hit is the
-enraged Frostmaw slam. Fire and magic still bypass armour, and Umvuthi's burn is fire ticks that the
-cap does not cover, so do not stand in Supernova. Resistance is a bonus, not a requirement. A
-level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an enchanted golden
+Feather Falling II, Sharpness II and Unbreaking II, and no Resistance. There is no per-hit player
+cap. The largest single hit is the enraged Frostmaw slam, about 8.6 hearts after Protection II; its
+ordinary slam is about 4.5 hearts and its phase two slam about 6.4. Fire and magic still bypass
+armour, and Umvuthi's burn is fire ticks, so do not stand in Supernova. The tier assumes Protection
+II; without it the biggest slams can one-shot a full-health player. Resistance is a bonus, not a
+requirement. A level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an enchanted golden
 apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance I while worn. A
 normal Potion of the Turtle Master is Resistance III with Slowness IV; the glowstone-enhanced
 version is Resistance IV with Slowness VI. There is no vanilla Potion of Resistance.

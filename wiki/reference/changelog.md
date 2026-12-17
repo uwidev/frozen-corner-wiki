@@ -21,12 +21,15 @@ number on the client pack and on the sidebar, so the three always agree.
 - **The tuning target is a three-player group.** Balance is for diamond gear with lower-mid enchants
   (Protection II, Feather Falling II, Sharpness II, Unbreaking II), not full diamond with no
   Protection.
-- **Bosses got tougher.** Health is now 960 (Wroughtnaut), 1920 (Frostmaw and Umvuthi) and 1600
+- **Bosses got tougher.** Health is now 960 (Wroughtnaut), 2800 (Frostmaw and Umvuthi) and 1600
   (Naga), and attack is 20, 12, 5 and 12. The max-health ceiling is lifted to 4,096 to fit them,
   and a client companion makes Jade and the health bars show the real value. Naga's poison ball is
-  now 6 magic, about four hearts on a direct hit. The Wroughtnaut's enraged ordinary swing is the requested four hearts on the baseline
-  kit; Frostmaw's phase two swipe is about 1.75 hearts; Naga's enraged melee is about 2.3 hearts.
-  Wroughtnaut still allows one back hit per slam.
+  6 magic, about four hearts total on a direct hit including poison; it does not grow with Naga's
+  Strength. Frostmaw's slam is 2.3 times its attack: about 4.5 hearts ordinarily, 6.4 in phase two
+  and 8.6 when enraged after Protection II, so there is no per-hit player cap. The Wroughtnaut's
+  enraged ordinary swing is the requested four hearts on the baseline kit; Frostmaw's phase two
+  swipe is about 1.75 hearts; Naga's enraged melee is about 2.3 hearts. Wroughtnaut still allows one
+  back hit per slam.
 - **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
   stay in existing inventories and worlds; they are inert keepsakes.
 - **This batch is on the local feature branch, not production.** The 1.4.5 pack and server still
