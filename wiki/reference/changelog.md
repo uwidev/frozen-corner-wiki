@@ -24,7 +24,7 @@ number on the client pack and on the sidebar, so the three always agree.
 - **Bosses got tougher.** Health is now 960 (Wroughtnaut), 1920 (Frostmaw and Umvuthi) and 1600
   (Naga), and attack is 20, 12, 5 and 12. The max-health ceiling is lifted to 4,096 to fit them,
   and a client companion makes Jade and the health bars show the real value. Naga's poison ball is
-  now 9 magic. The Wroughtnaut's enraged ordinary swing is the requested four hearts on the baseline
+  now 6 magic, about four hearts on a direct hit. The Wroughtnaut's enraged ordinary swing is the requested four hearts on the baseline
   kit; Frostmaw's phase two swipe is about 1.75 hearts; Naga's enraged melee is about 2.3 hearts.
   Wroughtnaut still allows one back hit per slam.
 - **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
