@@ -26,7 +26,7 @@ what the staff command below is for.
 ## Raid mechanics
 
 All four bosses are a static raid tier, with no player-count scaling. Their health and attack are
-384/6 (Wroughtnaut), 768/6 (Frostmaw), 768/5 (Umvuthi) and 640/6 (Naga). The two health bands are
+960/20 (Wroughtnaut), 1920/12 (Frostmaw), 1920/5 (Umvuthi) and 1600/8 (Naga). The two health bands are
 fractions, so the exact numbers differ by boss:
 
 | Phase | Threshold | What changes |
@@ -64,13 +64,14 @@ version is Resistance IV with Slowness VI. There is no vanilla Potion of Resista
 
 Wroughtnaut only takes damage from behind during the recovery of its vertical axe slam, and the
 stock fight allows one hit in that window. Back hits do four times normal damage and its health is
-384, so the whole window is one good hit, not a combo. Frostmaw is never invulnerable; use the
+960, so the whole window is still one good hit, not a combo, but the fight takes more of them. Frostmaw is never invulnerable; use the
 recovery after its swipes, slam and ice breath. The Wroughtnaut's slam and Frostmaw's smash used to
 destroy a raised shield in one hit because Mowzie's calls a hardcoded 400 durability break; that path
 is now capped at 16, so a shield survives several blocks, while Shield Expansion's normal wear still
 applies. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
 health. Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it
-falls to the ground, then use that grounded window for sword damage. The phase adds are Wroughtnaut
+falls to the ground, then use that grounded window for sword damage. A Naga that respawns from a
+lair is lifted out of snow or another solid block so it does not suffocate. The phase adds are Wroughtnaut
 vindicators, Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders.
 
 ## No trophies or seals
