@@ -26,7 +26,8 @@ what the staff command below is for.
 ## Raid mechanics
 
 All four bosses are a static raid tier, with no player-count scaling. Their health and attack are
-960/20 (Wroughtnaut), 1920/12 (Frostmaw), 1920/5 (Umvuthi) and 1600/8 (Naga). The two health bands are
+960/20 (Wroughtnaut), 1920/12 (Frostmaw), 1920/5 (Umvuthi) and 1600/12 (Naga). The health text and
+bars show the real maximum, not a 1,024 clamp. The two health bands are
 fractions, so the exact numbers differ by boss:
 
 | Phase | Threshold | What changes |
