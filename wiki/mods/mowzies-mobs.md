@@ -11,7 +11,7 @@ tells you what to do with the drops.
 
 | Boss | Where | The fight | What it gives |
 | --- | --- | --- | --- |
-| **Ferrous Wroughtnaut** | Wrought Chamber, underground, every non-ocean biome | Armoured from the front and sides; only its **back** takes damage. It gets its axe stuck in the ground after a slam: that is your window | Wrought Helm, Axe of a Thousand Metals |
+| **Ferrous Wroughtnaut** | Wrought Chamber, underground, every non-ocean biome | Takes only 10 percent damage outside its slam recovery, or 15 percent from behind. After a slam the recovery opens all sides to normal damage; a hit from behind still does four times damage, staggers it and ends the slam | Wrought Helm, Axe of a Thousand Metals |
 | **Frostmaw** | Frostmaw Spawn, snowy non-forest biomes, asleep | A yeti that freezes the ground and throws ice | Ice Crystal, a music disc |
 | **Umvuthi, the Sunbird** | Umvuthana Grove, savanna | Sits on his throne and fights; summons Umvuthana followers including healing cranes as he loses health | Sol Visage, Umvuthana masks |
 | **Tongbi, the Sculptor** | The Monastery, mountains and peaks | Not a fight: give him a **Bluff Rod** and pass his parkour test, 60 blocks up with a 400 second clock, no placing, breaking, flying or teleporting | Earthrend Gauntlet, then the Geomancer set |

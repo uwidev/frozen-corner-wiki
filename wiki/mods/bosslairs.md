@@ -65,9 +65,11 @@ normal Potion of the Turtle Master is Resistance III with Slowness IV; the glows
 version is Resistance IV with Slowness VI. There is no vanilla Potion of Resistance.
 
 Wroughtnaut takes only 10 percent of entity damage outside the recovery of its vertical axe slam,
-or 15 percent from behind. During the recovery only a hit from behind lands, the first hit ends the
-slam, and that hit does four times normal damage. Its health is 1200, so a group can all chip
-between slams while the window is still one large back hit per slam. Frostmaw is never invulnerable; use the
+or 15 percent from behind, and those hits do not stagger or interrupt it. During the recovery it
+takes normal damage from every direction without being staggered. A hit from behind is the
+exception: it does four times normal damage, staggers the boss and ends the slam. Only that behind
+hit causes hitstun. Its health is 1200, so a group can hit from all sides in the window while the
+behind hit remains the large finisher. Frostmaw is never invulnerable; use the
 recovery after its swipes, slam and ice breath. The Wroughtnaut's slam and Frostmaw's smash used to
 destroy a raised shield in one hit because Mowzie's calls a hardcoded 400 durability break; that path
 is now capped at 16, so a shield survives several blocks, while Shield Expansion's normal wear still

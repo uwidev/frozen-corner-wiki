@@ -28,9 +28,15 @@ number on the client pack and on the sidebar, so the three always agree.
   Strength. Frostmaw's slam is 2.3 times its attack: about 4.5 hearts ordinarily, 6.4 in phase two
   and 8.6 when enraged after Protection II, so there is no per-hit player cap. The Wroughtnaut takes
   10 percent of entity damage outside its vertical slam recovery, or 15 percent from behind, so a
-  group can all chip between slams; the recovery window itself still allows one hit from behind for
-  four times normal damage. Its enraged ordinary swing is the requested four hearts on the baseline
-  kit; Frostmaw's phase two swipe is about 1.75 hearts; Naga's enraged melee is about 2.3 hearts.
+  group can all chip between slams; during the recovery it takes normal damage from all sides,
+  while a hit from behind still does four times normal damage and ends the slam. Its enraged
+  ordinary swing is the requested four hearts on the baseline kit; Frostmaw's phase two swipe is
+  about 1.75 hearts; Naga's enraged melee is about 2.3 hearts.
+- **The Wroughtnaut flinches only from a back hit in the recovery.** Outside the slam recovery chip
+  hits no longer stagger or interrupt it. During the recovery front and side hits deal normal
+  damage without staggering or ending the slam; a behind hit does 4x, plays the hurt animation and
+  ends the slam. The back arc uses the same 220 degree test as the back bonus, including at the
+  wrap-around angle.
 - **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
   stay in existing inventories and worlds; they are inert keepsakes.
 - **This batch is on the local feature branch, not production.** The 1.4.5 pack and server still
