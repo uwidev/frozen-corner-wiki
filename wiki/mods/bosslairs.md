@@ -26,7 +26,7 @@ what the staff command below is for.
 ## Raid mechanics
 
 All four bosses are a static raid tier, with no player-count scaling. Their health and attack are
-960/20 (Wroughtnaut), 2800/12 (Frostmaw), 2800/5 (Umvuthi) and 1600/12 (Naga). The health text and
+1200/20 (Wroughtnaut), 2800/12 (Frostmaw), 2800/5 (Umvuthi) and 1600/12 (Naga). The health text and
 bars show the real maximum, not a 1,024 clamp. The two health bands are
 fractions, so the exact numbers differ by boss:
 
@@ -64,9 +64,10 @@ apple gives Resistance I for five minutes, and the Mask of Misery gives Resistan
 normal Potion of the Turtle Master is Resistance III with Slowness IV; the glowstone-enhanced
 version is Resistance IV with Slowness VI. There is no vanilla Potion of Resistance.
 
-Wroughtnaut only takes damage from behind during the recovery of its vertical axe slam, and the
-stock fight allows one hit in that window. Back hits do four times normal damage and its health is
-960, so the whole window is still one good hit, not a combo, but the fight takes more of them. Frostmaw is never invulnerable; use the
+Wroughtnaut takes only 10 percent of entity damage outside the recovery of its vertical axe slam,
+or 15 percent from behind. During the recovery only a hit from behind lands, the first hit ends the
+slam, and that hit does four times normal damage. Its health is 1200, so a group can all chip
+between slams while the window is still one large back hit per slam. Frostmaw is never invulnerable; use the
 recovery after its swipes, slam and ice breath. The Wroughtnaut's slam and Frostmaw's smash used to
 destroy a raised shield in one hit because Mowzie's calls a hardcoded 400 durability break; that path
 is now capped at 16, so a shield survives several blocks, while Shield Expansion's normal wear still
