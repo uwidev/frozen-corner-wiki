@@ -25,21 +25,28 @@ what the staff command below is for.
 
 ## Raid mechanics
 
-All four bosses are a static raid tier, with no player-count scaling. Their health and attack are
-1200/20 (Wroughtnaut), 2800/12 (Frostmaw), 2800/5 (Umvuthi) and 1600/12 (Naga). The health text and
-bars show the real maximum, not a 1,024 clamp. The two health bands are
+All four bosses have fixed health and attack, with no scaling on their stats. Their health and
+attack are 1200/20 (Wroughtnaut), 2800/12 (Frostmaw), 2800/5 (Umvuthi) and 1600/12 (Naga). The
+health text and bars show the real maximum, not a 1,024 clamp. The two health bands are
 fractions, so the exact numbers differ by boss:
 
 | Phase | Threshold | What changes |
 | --- | --- | --- |
 | Base | Above 66 percent | No phase buff or phase wave |
-| Phase one | At or below 66 percent | Speed I and the first add wave |
-| Phase two | At or below 33 percent | Strength I, Speed I and the second add wave |
+| Phase one | At or below 66 percent | Speed I and the first player-scaled add wave |
+| Phase two | At or below 33 percent | Strength I, Speed I and the second player-scaled add wave |
+
+The health and attack values stay fixed. Phase and enrage add counts are balanced for three nearby
+players and scale with alive non-creative, non-spectator players within 32 blocks: each configured
+entry rounds up, spawns at least one and caps at 32 per entry. Fewer than three nearby players
+reduce the waves; more increase them.
 
 The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 300
 seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,
-Resistance I and a final wave. It stays enraged until it dies, and losing the target resets the
-clock. A boss pulled more than 24 blocks from where it loaded is brought home and loses its target.
+Resistance I and an opening wave. It stays enraged until it dies. After the opening wave, the
+scaled enrage add wave repeats every 20 seconds while the boss has a live target. Losing the target
+before enrage resets the trigger clock; while enraged, losing the target resets the wave timer. A
+boss pulled more than 24 blocks from where it loaded is brought home and loses its target.
 The Naga is exempt, because that pull fired during its swoop; it keeps its stock 50 block home and
 target range. Frostmaw also gets a 16 block home so its stock wander stops drifting away. Naga has
 no jungle requirement. It targets survival players within 50 blocks of its home, and a summoned
@@ -77,7 +84,8 @@ applies. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unl
 health. Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it
 falls to the ground, then use that grounded window for sword damage. A Naga that respawns from a
 lair is lifted out of snow or another solid block so it does not suffocate. The phase adds are Wroughtnaut
-vindicators, Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders.
+vindicators, Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders. Their counts scale with
+nearby players as described above.
 
 ## No trophies or seals
 
