@@ -38,9 +38,12 @@ fractions, so the exact numbers differ by boss:
 
 The health and attack values stay fixed. Phase and enrage add counts are balanced for three nearby
 players and scale with alive non-creative, non-spectator players within 19.2 blocks (80 percent of
-the default 24 block leash): each configured entry rounds up, spawns at least one and caps at 32
-per entry. The baseline of three is the player count where configured counts stay unchanged, not a
-minimum or cap. Fewer than three nearby players reduce the waves; more increase them.
+the default 24 block leash). Fewer than three nearby players reduce the waves proportionally; more
+increase them logarithmically, with each doubling above three adding half the configured count.
+For example, six nearby players turn base 2 and base 3 entries into 3 and 5 adds instead of the
+old linear 4 and 6, and ten nearby turn them into 4 and 6. Each configured entry rounds up, spawns
+at least one and caps at 32. The baseline of three is the player count where configured counts stay
+unchanged, not a minimum or cap.
 
 The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 300
 seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,

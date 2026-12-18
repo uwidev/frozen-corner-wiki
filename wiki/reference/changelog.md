@@ -12,9 +12,10 @@ number on the client pack and on the sidebar, so the three always agree.
 - **Boss adds scale with nearby players.** The Wroughtnaut, Frostmaw, Umvuthi and Naga phase and
   enrage add counts use three nearby players as the baseline. Only alive, non-creative,
   non-spectator players within 19.2 blocks (80 percent of the default 24 block leash) count; fewer
-  players spawn fewer adds (at least one per configured entry), more spawn more, up to 32 per
-  entry. The baseline is where configured counts stay unchanged, not a minimum or cap. Boss health
-  and attack stay fixed.
+  players spawn fewer adds, and above three the growth slows logarithmically: each doubling adds
+  half the configured count. For example, six nearby players turn base 2 and base 3 entries into 3
+  and 5 adds. Each entry keeps at least one and caps at 32. The baseline is where configured counts
+  stay unchanged, not a minimum or cap. Boss health and attack stay fixed.
 - **Enrage keeps calling reinforcements.** After the opening wave, an enraged boss repeats its add
   wave every 40 seconds while it has a live target, leaving time to run to the adds, kill them and
   damage the boss. Losing the target resets the wave timer.
