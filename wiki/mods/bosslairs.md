@@ -37,14 +37,15 @@ fractions, so the exact numbers differ by boss:
 | Phase two | At or below 33 percent | Strength I, Speed I and the second player-scaled add wave |
 
 The health and attack values stay fixed. Phase and enrage add counts are balanced for three nearby
-players and scale with alive non-creative, non-spectator players within 32 blocks: each configured
-entry rounds up, spawns at least one and caps at 32 per entry. Fewer than three nearby players
-reduce the waves; more increase them.
+players and scale with alive non-creative, non-spectator players within 19.2 blocks (80 percent of
+the default 24 block leash): each configured entry rounds up, spawns at least one and caps at 32
+per entry. The baseline of three is the player count where configured counts stay unchanged, not a
+minimum or cap. Fewer than three nearby players reduce the waves; more increase them.
 
 The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 300
 seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,
 Resistance I and an opening wave. It stays enraged until it dies. After the opening wave, the
-scaled enrage add wave repeats every 20 seconds while the boss has a live target. Losing the target
+scaled enrage add wave repeats every 40 seconds while the boss has a live target. Losing the target
 before enrage resets the trigger clock; while enraged, losing the target resets the wave timer. A
 boss pulled more than 24 blocks from where it loaded is brought home and loses its target.
 The Naga is exempt, because that pull fired during its swoop; it keeps its stock 50 block home and

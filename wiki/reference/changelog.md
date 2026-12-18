@@ -11,10 +11,13 @@ number on the client pack and on the sidebar, so the three always agree.
 
 - **Boss adds scale with nearby players.** The Wroughtnaut, Frostmaw, Umvuthi and Naga phase and
   enrage add counts use three nearby players as the baseline. Only alive, non-creative,
-  non-spectator players within 32 blocks count; fewer players spawn fewer adds (at least one per
-  configured entry), more spawn more, up to 32 per entry. Boss health and attack stay fixed.
+  non-spectator players within 19.2 blocks (80 percent of the default 24 block leash) count; fewer
+  players spawn fewer adds (at least one per configured entry), more spawn more, up to 32 per
+  entry. The baseline is where configured counts stay unchanged, not a minimum or cap. Boss health
+  and attack stay fixed.
 - **Enrage keeps calling reinforcements.** After the opening wave, an enraged boss repeats its add
-  wave every 20 seconds while it has a live target. Losing the target resets the wave timer.
+  wave every 40 seconds while it has a live target, leaving time to run to the adds, kill them and
+  damage the boss. Losing the target resets the wave timer.
 - **The Wroughtnaut's enrage waits five minutes.** The old three-minute trigger fired during normal
   play, so it is now 300 seconds of continuous combat; losing the target still resets the clock.
 - **Shields survive the Wroughtnaut and Frostmaw.** Their hardcoded shield break no longer destroys a
