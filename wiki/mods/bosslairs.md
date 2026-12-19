@@ -78,16 +78,34 @@ with `Phase 1`, `Phase 2` or `Enraged` in the name. The stock bars do not show p
 labels; the action-bar messages announce phases and enrage. Naga's bar appears when it has a live
 target and lingers for five seconds after the target is lost.
 
-Balance is set around a three-player group in diamond armour with Protection II on all four pieces,
-Feather Falling II, Sharpness II and Unbreaking II, and no Resistance. There is no per-hit player
-cap. The largest single hit is the enraged Frostmaw slam, about 8.6 hearts after Protection II; its
+### Minimum kit
+
+The tier is tuned for a three-player group, and this is the reliable minimum loadout: full diamond
+armour with Protection II on all four pieces and Feather Falling II on the boots, a Sharpness II
+sword with Unbreaking II, a Shield Expansion diamond shield with Unbreaking II, a Power II bow with
+Unbreaking II and arrows, golden apples and cooked food. An axe with Sharpness II is optional, and
+no Resistance is required. Without Protection II the biggest slams can one-shot a full-health
+player, so lower armour is not the minimum. The same kit works solo, but the fight is longer and
+each wave still spawns at least one add per entry. There is no per-hit player cap.
+
+- **Ferrous Wroughtnaut:** the shield, Protection II and a Sharpness II sword or axe. Block the
+  vertical slam with the shield, then hit during the recovery; a hit from behind is the big one.
+- **Frostmaw:** the shield and Protection II, plus the baseline Feather Falling II boots for the icy
+  terrain. Use the recoveries after its swipes, slam and ice breath.
+- **Umvuthi:** Protection II and golden apples. A fire resistance potion is a sensible extra, not a
+  requirement, if you leave the Supernova telegraph. Kill the healer cranes.
+- **Naga:** Protection II and the bow. Use the bow while it flies, or hit it as it spits or swoops;
+  a hit during those attacks drops it to the ground for the sword window. Milk clears the poison and
+  is optional.
+
+The largest single hit is the enraged Frostmaw slam, about 8.6 hearts after Protection II; its
 ordinary slam is about 4.5 hearts and its phase two slam about 6.4. Fire and magic still bypass
-armour, and Umvuthi's burn is fire ticks, so do not stand in Supernova. The tier assumes Protection
-II; without it the biggest slams can one-shot a full-health player. Resistance is a bonus, not a
-requirement. A level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an enchanted golden
-apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance I while worn. A
-normal Potion of the Turtle Master is Resistance III with Slowness IV; the glowstone-enhanced
-version is Resistance IV with Slowness VI. There is no vanilla Potion of Resistance.
+armour, and Umvuthi's burn is fire ticks, so do not stand in Supernova. Resistance is a bonus, not a
+requirement. A level-2 beacon (3x3 plus 5x5, 34 blocks) gives Resistance I within 30 blocks, an
+enchanted golden apple gives Resistance I for five minutes, and the Mask of Misery gives Resistance
+I while worn. A normal Potion of the Turtle Master is Resistance III with Slowness IV; the
+glowstone-enhanced version is Resistance IV with Slowness VI. There is no vanilla Potion of
+Resistance.
 
 Wroughtnaut takes only 10 percent of entity damage outside the recovery of its vertical axe slam,
 or 15 percent from behind, and those hits do not stagger or interrupt it. During the recovery it
