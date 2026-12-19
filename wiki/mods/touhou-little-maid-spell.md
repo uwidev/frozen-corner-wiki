@@ -1,19 +1,19 @@
 # Touhou Little Maid: Spell
 
-TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.4.5. Most of its spell
+TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.0. Most of its spell
 system is inactive here because Iron's Spellbooks is not installed and no spell provider is
-registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, are
-what turn a normal Multishot Gohei into the observed Warden kill. This page is the add-on catalog;
-the exact formulas and the worked fight are in [[Maid Combat]], and the recipes are in
-[[Maid Upgrades]].
+registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, were
+what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the 1.5.0 tuning keeps both but
+scales the damage down. This page is the add-on catalog; the exact formulas and the worked fight
+are in [[Maid Combat]], and the recipes are in [[Maid Upgrades]].
 
-## What runs on 1.4.5
+## What runs here
 
-The add-on's spell providers are conditional on their source mods. Production does not have Iron's
-Spellbooks, Goety, Ars Nouveau, Psi, Useful Magic, SlashBlade or Youkai's Homecoming. It does have
-Youkai's Feasts, which is a different cooking mod and does not provide spell support. No provider
-is registered, so no maid can cast a spell, no spell cooldown starts, no spell book is read and no
-spell blacklist has anything to act on.
+The add-on's spell providers are conditional on their source mods. The server does not have
+Iron's Spellbooks, Goety, Ars Nouveau, Psi, Useful Magic, SlashBlade or Youkai's Homecoming. It
+does have Youkai's Feasts, which is a different cooking mod and does not provide spell support. No
+provider is registered, so no maid can cast a spell, no spell cooldown starts, no spell book is read
+and no spell blacklist has anything to act on.
 
 Two details make the task behavior less obvious than the tooltip suggests:
 
@@ -26,11 +26,11 @@ Two details make the task behavior less obvious than the tooltip suggests:
   a real damage task even with no spells. Target pickup and cast range are 24 blocks, the melee
   reach is 2.5 plus 1 block, and the far range is 8.5.
 - **`Ranged Spell` has no physical fallback.** Every 5 ticks it clears invulnerable time and tries
-  to cast. It never deals damage on production.
+  to cast. It never deals damage here.
 - **The spell-side numbers are live but unreachable.** The spell damage multiplier is 1.0, the
   cooldown multiplier is 1.0, the melee interval is 8 ticks and the far interval is 5 ticks. These
-  values apply to the spell task, not to TLM's `Danmaku Attack` task. The observed Warden maid used
-  the TLM task, so these multipliers are not part of her 74 DPS.
+  values apply to the spell task, not to TLM's `Danmaku Attack` task. The 1.4.5 Warden maid used
+  the TLM task, so these multipliers are not part of that 74 DPS log.
 
 The TLM Spell baubles that use tick, hurt or death events work without a provider: Chaos Book,
 Dreamcloud Crystal, Soul Book, Flow Core, Silver Cercis Crown, Bleeding Heart, Ember Blood Ring,
@@ -49,24 +49,24 @@ Danmaku timing. [[Maid Combat]] has the full interaction.
 ## Bauble catalog
 
 Every item in this table is bound to a TLM bauble slot in 1.9.2. "Altar" means the recipe is
-available on 1.4.5; the exact ingredients and power are in [[Maid Upgrades]]. The effect column is
-the live 1.4.5 behavior, including the tooltip differences explained in [[Maid Combat]].
+available here; the exact ingredients and power are in [[Maid Upgrades]]. The effect column is the
+1.5.0 behavior, including the tooltip differences explained in [[Maid Combat]].
 
 | Item | Registry id | Availability | What it does |
 | --- | --- | --- | --- |
 | Bleeding Heart | `bleeding_heart` | Altar | Heals maid and owner for 10 percent of normal damage she deals; per damage instance, not per true-damage tick |
-| Chaos Book | `chaos_book` | Altar | Splits an original hit into 5 pieces of at least 3.0, adds true damage of 5.0 or 1 percent of target max health, and clears the target's i-frames after the split so later swings land; Dreamcloud Crystal doubles the true portion |
+| Chaos Book | `chaos_book` | Altar | Splits an original hit into 5 pieces of at least 0.10, adds true damage of 0.12 or 0.024 percent of target max health, and clears the target's i-frames after the split so later swings land; Dreamcloud Crystal's extra true damage is off in this tuning |
 | Double Heart Chain | `double_heart_chain` | Altar | Final damage split; with Dreamcloud Crystal always halves the hit, otherwise shares 50 percent with an owner within 32 blocks |
-| Dreamcloud Crystal | `dream_cat_crystal` | Altar, no Iron's required | +50 percent health, +100 percent attack speed, final damage x0.7 capped at 40, revive, random buffs, true damage, repair and other-maid aura |
-| Flow Core | `flow_core` | Altar | Heals 2.5 percent of max health per favor level every 10 ticks; reduces damage 15 percent per favor level |
+| Dreamcloud Crystal | `dream_cat_crystal` | Altar, no Iron's required | +50 percent health, +100 percent attack speed, final damage x0.85 capped at 40, revive, random buffs, repair and other-maid aura; extra true damage is off in this tuning |
+| Flow Core | `flow_core` | Altar | Heals 0.1 percent of max health per favor level every 30 ticks; reduces damage 3 percent per favor level |
 | Fragrant Ingenuity | `fragrant_ingenuity` | Altar | Gives the maid +2 favor when she eats; when she feeds the owner, gives the owner 1 or 2 random beneficial effects |
 | Hairpin | `hairpin` | No recipe or loot source found | Routes ordinary damage through the owner's defenses while the owner takes no health loss; removes negative effects every 10 ticks; blocks negative effects at favor 3; extends new beneficial effects at favor 2 |
 | Molten Fox Leaf | `molten_fox_leaf` | Altar | Lava walking, fire and hot-floor immunity; shared with the owner within 16 blocks |
 | Floating Fox Leaf | `floating_fox_leaf` | Altar | Water walking and reduced sinking; shared with the owner within 16 blocks |
 | Wound Rime Blade | `wound_rime_blade` | Altar | Adds 15 suppress-heal charges per hit and prevents target healing while charges remain; not in the observed kit |
-| Silver Cercis Crown | `sliver_cercis` | Altar | Retaliates for 0.8 times the requested health drop to the last attacker; Dreamcloud Crystal triggers it every hit at 1.6 times |
+| Silver Cercis Crown | `sliver_cercis` | Altar | Retaliates for 0.1 times the requested health drop to the last attacker; Dreamcloud Crystal triggers it every hit at 0.2 times |
 | Soul Book | `soul_book` | Altar | Caps one hit at 20 percent of max health and cancels a hit arriving within 10 ticks of the last allowed one |
-| Ember Blood Ring | `spring_ring` | Altar | Outgoing damage +0 to +50 percent based on missing health; skips Chaos Book split pieces |
+| Ember Blood Ring | `spring_ring` | Altar | Outgoing damage +0 to +26.316 percent based on missing health; skips Chaos Book split pieces |
 | Rock Crystal | `rock_crystal` | Altar | +8 knockback resistance every 10 ticks; the vanilla cap makes this full knockback immunity |
 | Time Trace Ring | `quick_chant_ring` | Altar | Spell cooldown reduction of 25 percent per favor level; inert without a spell provider |
 | Spring Bloom: Return | `spring_bloom_return` | Altar | Needs spell casts for stacks; without casts its heal, cooldown refund and effect cleanse never trigger |
@@ -76,41 +76,40 @@ the live 1.4.5 behavior, including the tooltip differences explained in [[Maid C
 | Spell Whitelist | `blue_note` | Altar | Opens a spell-marking interface; no spells to mark |
 | Spell Range Table | `spell_range_table` | Altar | Cast while sitting or riding only; inert without spells |
 | Spell Overlimit Core | `spell_overlimit_core` | No recipe or loot source found | Its bauble is a no-op; it only appears in a spell-book compatibility check, which is inert here |
-| Staranchor Pearl | `staranchor_pearl` | Iron's-gated | Void protection and a Void Walk action; not obtainable on production |
+| Staranchor Pearl | `staranchor_pearl` | Iron's-gated | Void protection and a Void Walk action; not obtainable here |
 
 The `spell_white_list` name in the code is the binding for the item registered as `blue_note`, whose
 display name is Spell Whitelist. There is no second Spell Whitelist item.
 
 ### Iron's-only bindings and items
 
-Two bauble bindings are not registered on production because they require Iron's Spellbooks:
+Two bauble bindings are not registered here because they require Iron's Spellbooks:
 
 - **Spell Enhancement Core** (`spell_enhancement_core`) has a craftable altar recipe but no active
   bauble binding without Iron's. It is a display item here and does nothing for a maid.
 - **Arc Cross** (`arc_cross`) has a recipe only when Iron's Spellbooks is loaded. It is not
-  craftable and not bound on 1.4.5. The Goety-gated bindings are absent because Goety is not
+  craftable and not bound here. The Goety-gated bindings are absent because Goety is not
   installed.
 
 The add-on also has player items that are not maid baubles. **Wind Seeking Bell**
 (`wind_seeking_bell`) searches for and enters The Retreat; it does not affect maid combat.
 **Returning Star** (`returning_star`) and **Starglint Dagger** (`starglint_dagger`) are tied to the
 Stellar Witch and are gated behind Iron's Spellbooks. **Nebula Core** (`nebula_core`) is a Winefox
-drop and trade item, not a craft. None of these is required for the production Dreamcloud Crystal
-recipe.
+drop and trade item, not a craft. None of these is required for the Dreamcloud Crystal recipe.
 
 ## Boss and structure content
 
 The boss content in this add-on is conditional on Iron's Spellbooks. **Winefox** and the **Stellar
-Endshore** structure are not available on production; their structures and boss code are loaded
+Endshore** structure are not available here; their structures and boss code are loaded
 only with Iron's. The Stellar Witch and AstroMancer trades are part of that same tree. The Starfall
 Garden is a separate structure that can appear without Iron's, but it is not the Winefox fight and
 does not provide the boss drops.
 
 This is why the item tooltips are misleading in places. The Nebula Core's tooltip calls it a
 Stellar Witch reward and the Arc Cross recipe references Iron's materials, but those paths are not
-open on 1.4.5. The Dreamcloud Crystal tooltip still says it removes spell cooldowns and grants a
+open here. The Dreamcloud Crystal tooltip still says it removes spell cooldowns and grants a
 Curios slot; both functions are also inactive here because there are no spell providers and no
-Curios. The production crystal is still strong for the non-spell reasons listed above.
+Curios. The crystal is still strong for the non-spell reasons listed above.
 
 The installed 1.9.2 data also has no normal acquisition path for two of the strongest-looking items:
 
@@ -123,24 +122,24 @@ The installed 1.9.2 data also has no normal acquisition path for two of the stro
   effect without spells.
 
 **Staranchor Pearl** is not craftable either. Its only loot table is the Starwatch Tower chest, which
-is Iron's-gated, and its other sources are AstroMancer and Winefox trades. It does not appear on
-production.
+is Iron's-gated, and its other sources are AstroMancer and Winefox trades. It does not appear here.
 
 ## Tuning map
 
-The live values are the defaults in the production configs under
-`config/touhou_little_maid_spell/`. The table lists the keys that decide the observed numbers, so a
-later balance change can be traced to one setting rather than to a tooltip.
+The live values are the 1.5.0 values in the server configs under
+`config/touhou_little_maid_spell/`, with Maid Overhaul's runtime overrides applied where noted.
+The table lists the keys that decide the numbers above, so a later balance change can be traced to
+one setting rather than to a tooltip.
 
 | Key | Live value | What it controls |
 | --- | --- | --- |
-| `silverCercisTrueDamageMultiplier` | 0.8 | Silver Cercis retaliation, doubled by Dreamcloud Crystal to 1.6 |
+| `silverCercisTrueDamageMultiplier` | 0.1 | Silver Cercis retaliation, doubled by Dreamcloud Crystal to 0.2 (Maid Overhaul effective value) |
 | `silverCercisTriggerCount` | 3 | Hits needed without Dreamcloud Crystal |
 | `silverCercisCooldownTicks` | 5 | Trigger interval without Dreamcloud Crystal |
-| `springRingMaxDamageBonus` | 0.5 | Ember Blood Ring cap |
-| `flowCoreHealthRegenRate` | 0.025 | Heal percent of max health per favor level per tick interval |
-| `flowCoreDamageReduction` | 0.15 | Damage reduction per favor level |
-| `flowCoreTickInterval` | 10 | Ticks between Flow Core heals |
+| `springRingMaxDamageBonus` | 0.26316 | Ember Blood Ring cap |
+| `flowCoreHealthRegenRate` | 0.001 | Heal percent of max health per favor level per tick interval |
+| `flowCoreDamageReduction` | 0.03 | Damage reduction per favor level (Maid Overhaul overrides the config minimum) |
+| `flowCoreTickInterval` | 30 | Ticks between Flow Core heals |
 | `bleedingHeartHealRatio` | 0.1 | Bleed healing fraction of normal damage dealt |
 | `doubleHeartChainShareRatio` | 0.5 | Share when Dreamcloud Crystal is absent |
 | `doubleHeartChainMaxDistance` | 32.0 | Owner sharing range |
@@ -158,12 +157,12 @@ The direct damage and true-damage keys are the ones a Warden-kill baseline is mo
 | Key | Live value | What it controls |
 | --- | --- | --- |
 | `chaosBookDamageSplitCount` | 5 | Number of pieces per original hit |
-| `chaosBookMinSplitDamage` | 3.0 | Floor per piece, which makes every hit below 15 become 15 |
-| `chaosBookTrueDamageMin` | 5.0 | True-damage floor per original hit |
-| `chaosBookTrueDamagePercent` | 0.01 | True damage as a fraction of target max health |
+| `chaosBookMinSplitDamage` | 0.10 | Floor per piece, so a hit below 0.5 becomes 0.5 |
+| `chaosBookTrueDamageMin` | 0.12 | True-damage floor per original hit (Maid Overhaul effective value) |
+| `chaosBookTrueDamagePercent` | 0.00024 | True damage as a fraction of target max health (Maid Overhaul effective value) |
 | `soulBookDamageThresholdPercent` | 0.2 | Cap as a fraction of maid max health |
 | `soulBookDamageIntervalThreshold` | 10 | Ticks after an allowed hit before another is allowed |
-| `dreamCrystalExtraTrueDamageEnabled` | true | Adds true damage equal to each original hit |
+| `dreamCrystalExtraTrueDamageEnabled` | false | Adds true damage equal to each original hit when enabled |
 | `dreamCrystalUseEffectWhitelist` | true | Uses the whitelist instead of the blacklist for random beneficial effects |
 | `dreamCrystalEffectWhitelist` | regex list | Vanilla and installed mods allowed for random effects |
 | `dreamCrystalEffectBlacklist` | list | Exclusions, including invisibility and listed modded effects |

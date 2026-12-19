@@ -1,6 +1,6 @@
 # Mods Reference
 
-The next pack runs 102 mods. Most are someone else's work with someone else's documentation, and there is no
+The 1.5.0 pack runs 102 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
 jar and the relations between them.
@@ -86,6 +86,10 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Flat EXP Costs, I Feel Bad | [[Experience]] for the 100 XP level curve and the enchanting and anvil prices |
 | Enchantment Gate | [[Experience]] for the lower enchanting gates and the preserved offer power |
 | XP Cost Display | [[Experience]] for the XP-price display and what a client without it sees |
+| Sign Locks | [[Storage]] for locking containers and doors with `[Private]` and `[More Users]` signs |
+| Carry On | [[Inventory]] for lifting a single-block container or a small mob |
+| Mob AI Tweaks | [[Combat]] for extra moves and tactics on ordinary mobs |
+| BetterEnd: New Dawn, Bigger End Cities | [[The World]] for the new End biomes, materials and larger End Cities |
 
 If one of these grows into something a player has to learn, it graduates to an article in this
 folder and the row above is replaced by a link.
@@ -143,13 +147,15 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 Small server-only mods are ours, not Modrinth content, and have no upstream page to link. They
 include Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate,
-Enchantment Gate and Boss Lairs. They exist to make cold water cost heat, to fix the Tirelessness
-effect, to scale freeze and heat damage by armour pieces, to keep the heat scan from eating the
-tick budget, to line the healing gate up on both bars, to lower the enchanting requirements without
-weakening the offers, and to bring the bosses back. Some companions run on both sides or
-only on the client: Grave Tools registers the staff grave items, XP Cost Display draws the XP
-prices, and other jars change the client HUD or controls. The settings they read are in [[Server
-Settings]], and [[The Custom Layer]] lists them next to the datapacks.
+Enchantment Gate, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks and Item Share. They exist to
+make cold water cost heat, to fix the Tirelessness effect, to scale freeze and heat damage by
+armour pieces, to keep the heat scan from eating the tick budget, to line the healing gate up on
+both bars, to lower the enchanting requirements without weakening the offers, to bring the bosses
+back, to overhaul maids, to give the four bosses phases and adds, to lock containers with signs,
+and to share items as hover cards. Some companions run on both sides or only on the client: Grave
+Tools registers the staff grave items, XP Cost Display draws the XP prices, and the client HUD and
+control jars are in [[The Custom Layer]]. The settings they read are in [[Server Settings]], and
+[[The Custom Layer]] lists them next to the datapacks.
 
 The thirteen datapacks are the other half of that layer, and they are not mods: no client install,
 no upstream page, just server data that changes what a mod would otherwise do. [[The Custom Layer]]

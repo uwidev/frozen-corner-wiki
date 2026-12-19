@@ -7,8 +7,30 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
-## Next batch (unreleased)
+## 1.5.0 (2026-12-19)
 
+- **Maids now have ten favor levels.** Favor thresholds are 0, 77, 154, 230, 307, 384, 461, 538,
+  614, 691 and 768 points, with health rising from 20 to 104 and attack from 2.0 to 7.6. Favor
+  comes from idle play, picnics, sleeping in her bed, board games and shared hostile kills; it falls
+  on hits, death, neglect past three days and disliked food. Your maids no longer sweep each other
+  or you. At level 10, right-click with a heart of the sea to start a three-day gestation; the child
+  is born at level 3 with 60 percent of the parent's health, half the damage and 0.65 scale, cannot
+  breed, and costs the parent a level if she dies. Stances are
+  `/maidoverhaul stance feed|defend|attack`; Defend guards you within six blocks, ignores the four
+  raid bosses and returns below 30 percent health. A compact combat HUD shows the maid in trouble
+  and the one you last commanded; Alt-drag moves it. Maid damage is scaled to the three-player
+  stamina benchmark, so the displayed health and attack are no longer the final damage you see.
+  See [[Touhou Little Maid]] and [[Maid Combat]].
+- **Containers and doors can be locked with signs.** Hold a normal sign and right-click a chest,
+  barrel, shulker box, dispenser, dropper, furnace, smoker, lectern, beacon or door to attach a
+  `[Private]` sign. Add players with `[More Users]`; only players who have joined the server can
+  be named. Hoppers, droppers, pistons, explosions, redstone doors and Carry On respect the lock.
+  An op can open or break a locked block, and the owner's `[Private]` sign is the way to unlock.
+  See [[Storage]].
+- **Lower enchanting gates keep full offers.** The second enchanting row asks for at most level 10
+  and the top row at most level 20; the first row stays vanilla. The enchantment is still rolled
+  at its original power, including the top row's full 30. If a row is locked by level, the tooltip
+  still shows the red requirement above the XP price. See [[Experience]].
 - **XP is a flat 100 per level.** The enchanting table's offers cost 100, 200 and 300 XP, exactly
   one, two and three levels, and an anvil operation costs 100 XP for each level of its vanilla
   cost. The first row keeps its usual level gate; the second row asks for at most level 10 and the
@@ -59,8 +81,19 @@ number on the client pack and on the sidebar, so the three always agree.
   wrap-around angle.
 - **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
   stay in existing inventories and worlds; they are inert keepsakes.
-- **This batch is on the local feature branch, not production.** The 1.4.5 pack and server still
-  carry the old values.
+- **The End has more to find.** Better End adds End biomes, plants, materials and structures, and
+  Bigger End Cities makes End Cities larger and more branching. Only End chunks generated after
+  the update change; the End you have already loaded stays as it was.
+- **Carry On lets you move containers and small mobs.** With empty hands, hold Shift and
+  right-click a single-block container or a small mob to lift it, then right-click to place it.
+  Contents and data come along. A loaded container or a large mob slows you. Hostile mobs,
+  waystones, beds, players, maids and locked containers are protected; spawners can still be
+  carried. See [[Inventory]].
+- **Ordinary mobs fight differently.** Mob AI Tweaks adds moves and tactics to many ordinary mobs
+  and some bosses, and the Ender Dragon and Wither fights change. A Warden shows a health bar
+  while it fights and a bell can stun it. See [[Hazards]] and [[Combat]].
+- **Tab List replaces TabTPS.** The player list footer shows server TPS and tick time (MSPT) for
+  every player. TPS near 20 is healthy; MSPT near 50 or below keeps up. No client mod is needed.
 
 ## 1.4.5 (2026-12-14)
 

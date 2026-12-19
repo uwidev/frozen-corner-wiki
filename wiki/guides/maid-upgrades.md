@@ -1,24 +1,23 @@
 # Maid Upgrades
 
-A maid's power in 1.4.5 comes from three layers: favor levels for health and bauble slots, ordinary
+A maid's power in 1.5.0 comes from three layers: favor levels for health and bauble slots, ordinary
 equipment for weapon and armor, and TLM Spell baubles for the multipliers that decide boss fights.
 The spell system itself is mostly inactive because Iron's Spellbooks is not installed, but several
 of the strongest passive baubles still work. The exact effects are in [[Maid Combat]]; this guide is
 about what you can make, what you cannot, and the order that gets the most out of the altar.
 
-> **Scope.** This is pack 1.4.5, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
-> Affection 1.7.5.3 and no Iron's Spellbooks or Curios. The ten-level favor and overhaul items in
-> [[Touhou Little Maid]] are not live.
+> **Scope.** This is pack 1.5.0, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
+> Affection 1.7.5.3, the server's Maid Overhaul companion and no Iron's Spellbooks or Curios.
 
 ## The short version
 
 | Goal | What to get | How | Why it matters |
 | --- | --- | --- | --- |
-| More gear slots | Favor level 3 | Raise favor to 384 | 30 bauble slots instead of 10, and 40 base health |
+| More gear slots | Favor level 3 | Raise favor to 230 | 30 bauble slots instead of 10, and 80 base health |
 | Reliable damage | A Multishot Gohei | 1 diamond, 2 paper, 2 sticks, then anvil books | Danmaku needs only the Gohei; Multishot multiplies the whole stack |
 | Stop a boss burst | Soul Book and Flow Core | Altar recipes | Soul caps a hit at 20 percent max health; Flow reduces each hit and heals |
-| The big multiplier | Dreamcloud Crystal | Altar recipe, no Iron's required | +50 percent health, x0.7 final damage, revive, and true damage on every hit |
-| Boss damage | Chaos Book | Altar recipe | Turns a weak projectile into a 15-damage floor plus true damage, and clears the target's i-frames after each hit so fast melee lands |
+| The big multiplier | Dreamcloud Crystal | Altar recipe, no Iron's required | +50 percent health, incoming damage x0.85 (still capped at 40), revive, and extra true damage when enabled |
+| Boss damage | Chaos Book | Altar recipe | Raises a weak hit to a split floor and queues true damage, and clears the target's i-frames after each hit so fast melee lands |
 | Warden sonic boom | Magic Protect Bauble | Altar recipe | Cancels sonic boom outright; the Warden's other attacks still need defense |
 | Armor and weapon | Normal equipment | Craft, enchant and equip | Any armor and weapon work; there is no maid-only equipment tier |
 
@@ -32,25 +31,27 @@ Book, the faster swings do not add landed hits.
 
 ## Favor and the bauble rows
 
-Favor is still the stock four-level curve at 0, 64, 192 and 384. There is no level above 3. The
-Vanilla Companion mixin sets the live health to 20, 26, 32 and 40 and leaves attack damage at 1.0 at
-every level. The live bauble limit is:
+Favor now runs ten levels, from 0 through 768 points. The Maid Overhaul table is in
+[[Touhou Little Maid]]; at max favor the maid has 104 HP and 7.6 base attack, and Dreamcloud
+Crystal raises her max health by 50 percent to 156. The bauble rows still unlock at favor levels
+2 and 3, now at 154 and 230 points:
 
 | Favor | Bauble slots you can use |
 | --- | --- |
-| Below 192 | 10 |
-| 192 to 383 | 20 |
-| 384 and up | 30 |
+| Below 154 | 10 |
+| 154 to 229 | 20 |
+| 230 and up | 30 |
 
 The handler has 30 internal slots at all times. The extra rows are locked by the container, so a
-maid at favor 0 cannot use a second-row bauble by moving the item. Plan around the 10 and 20 slot
-stages. The base display is 10 slots at 0 and 1, 20 at 2 and 30 at 3.
+maid below 154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20
+slot stages.
 
-Favor also sets the health that Flow Core and Soul Book scale from. A 384-favor maid has 40 HP; a
-Dreamcloud Crystal raises that to 60. Flow Core heals `max health * 0.025 * favor level` every 10
-ticks and reduces damage by 15 percent per favor level. At 60 HP and level 3 that is 4.5 HP every
-0.5 seconds and a 45 percent reduction. With no Dream Crystal the same formulas use 40 HP but still
-level 3, so the heal is 3 HP every 0.5 seconds and the reduction is still 45 percent.
+Favor also sets the health that Flow Core and Soul Book scale from. Under the 1.5.0 tuning Flow
+Core heals `max health * 0.001 * favor level` every 30 ticks and reduces incoming damage by 3
+percent per favor level (effective values; the stock config file still shows its own lower clamp).
+At 104 HP and level 10 that is about 1.04 HP every 1.5 seconds and a 30 percent reduction; with
+Dreamcloud Crystal at 156 HP the heal is about 1.56 HP. The Soul Book cap stays at 20 percent of max
+health, so it scales with the larger health pool.
 
 ## Using the altar
 
@@ -102,7 +103,7 @@ repair, that cost is small.
 
 ## TLM Spell combat baubles
 
-These recipes work on 1.4.5 except where a row says the recipe is gated. All are altar recipes, so
+These recipes work on this server except where a row says the recipe is gated. All are altar recipes, so
 they use the same power bank as the base table. The `Item` column includes the registry id where
 the in-game name is not obvious.
 
@@ -119,9 +120,9 @@ the in-game name is not obvious.
 | Soul Book (`soul_book`) | 0.4 | 1 book, 1 golden apple, 2 diamond, 1 totem of undying, 1 ghast tear |
 | Dreamcloud Crystal (`dream_cat_crystal`) | 0.9 | 1 quick_chant_ring, 1 double_heart_chain, 1 chaos_book, 1 anchor_core, 1 ultramarine_orb_elixir, 1 magic_protect_bauble |
 
-This is the production recipe for Dreamcloud Crystal. The other 1.9.2 recipes for the crystal are
-enabled only when Iron's Spellbooks or one of the crossover mods is installed; the production
-recipe above requires no spell mod. It consumes a **Magic Protect Bauble**, so make two if you want
+This is the server's recipe for Dreamcloud Crystal. The other 1.9.2 recipes for the crystal are
+enabled only when Iron's Spellbooks or one of the crossover mods is installed; the recipe above
+requires no spell mod. It consumes a **Magic Protect Bauble**, so make two if you want
 to keep one equipped. It also consumes a time-trace, double-heart and anchor core. Those are the
 items the observed maid no longer has in her kit.
 
@@ -133,9 +134,9 @@ early-game default.
 ## Other TLM Spell baubles
 
 These are the remaining active bindings and the two Iron's-only recipes. None is the Warden-kill
-offense; some are inert, and the last two are not available on production.
+offense; some are inert, and the last two are not available here.
 
-| Item | Power | Ingredients | Effect on 1.4.5 |
+| Item | Power | Ingredients | Effect here |
 | --- | --- | --- | --- |
 | Quick Chant Ring (`quick_chant_ring`, Time Trace Ring) | 0.3 | 2 gold ingot, 2 redstone, 1 ender pearl | Spell cooldown reduction only. Inert without a spell provider |
 | Fragrant Ingenuity (`fragrant_ingenuity`) | 0.5 | 4 string, 4 leather, 1 cake, 1 gold ingot | Favor on eating; buffs the owner when the maid feeds her |
@@ -150,14 +151,14 @@ offense; some are inert, and the last two are not available on production.
 | Spell Enhancement Core (`spell_enhancement_core`) | 0.4 | 2 amethyst shard, 2 ender eye, 1 diamond | Recipe runs, but the bauble binding needs Iron's. No maid effect here |
 | Arc Cross (`arc_cross`) | 0.6 | Iron's-gated recipe | Recipe is gated by Iron's Spellbooks and does not appear without it |
 
-The exact Spell Enhancement and Arc Cross recipes are not worth planning around on production. The
+The exact Spell Enhancement and Arc Cross recipes are not worth planning around here. The
 first is craftable but unbound; the second has its recipe loaded only with Iron's Spellbooks. The
 five spell-cooldown and spell-range items above are inert because no spell provider is installed,
 even though the items can be equipped and their tooltips still speak about casting.
 
 ## Dreamcloud Crystal and what it consumes
 
-The production recipe is deliberately a chain. You need:
+The recipe is deliberately a chain. You need:
 
 1. **Chaos Book**: a wither skeleton skull, a nether star, blaze rod, two redstone and a book.
 2. **Double Heart Chain**: four chain and a Bleeding Heart. Bleeding Heart needs a heart of the sea.
@@ -168,25 +169,26 @@ The production recipe is deliberately a chain. You need:
 Production uses the no-Iron's recipe, which uses the Magic Protect Bauble in place of the Nebula
 Core. The alternate recipes that use a Nebula Core are the Iron's-enabled variants and are not
 active here. The Nebula Core itself is a Winefox drop or trade, and Winefox is not accessible on
-production without Iron's.
+this server without Iron's.
 
-After you make the crystal, its exact 1.4.5 combat effects are in [[Maid Combat]]: 60 max health at
-favor 3, +100 percent attack speed, final damage x0.7 with a 40-damage cap, a 100-percent revive
-chance that decays by 10 percent per revive in 120 seconds, two random beneficial effects every 30
-seconds, true damage on each hit and other maids within 20 blocks getting +50 percent attack damage
-and one third spell cooldown.
+After you make the crystal, its exact 1.5.0 combat effects are in [[Maid Combat]]: +50 percent max
+health (104 to 156 at favor 10), +100 percent melee attack speed, incoming damage multiplied by
+0.85 with the 40-damage cap, a 100-percent revive chance that decays by 10 percent per revive in 120
+seconds, two random beneficial effects every 30 seconds, and other maids within 20 blocks getting
++50 percent attack damage and one third spell cooldown. The extra true damage on each hit is off
+in the 1.5.0 tuning.
 
-## What cannot be built on 1.4.5
+## What cannot be built here
 
 | Item | What the installed data shows | What it means |
 | --- | --- | --- |
 | Hairpin (`hairpin`) | No recipe, loot table, trade or advancement references it in the 1.9.2 data. It is in the creative tab and a book illustration | No normal survival path. The observed maid has one, so its origin is outside the installed progression. It is the item that routes damage through the owner's defenses |
 | Spell Overlimit Core (`spell_overlimit_core`) | No recipe, loot or trade. Its bauble class has no effect; it is only a check when adding spell books | Unobtainable and inert without Iron's. Do not plan around it |
-| Staranchor Pearl (`staranchor_pearl`) | No recipe. The only loot table is the Iron's-gated Starwatch Tower chest, and its other sources are AstroMancer and Winefox trades | Not available on production |
-| Nebula Core (`nebula_core`) | No recipe. Dropped and traded by Winefox, which requires Iron's | Not available on production; the active Dream recipe does not use it |
+| Staranchor Pearl (`staranchor_pearl`) | No recipe. The only loot table is the Iron's-gated Starwatch Tower chest, and its other sources are AstroMancer and Winefox trades | Not available here |
+| Nebula Core (`nebula_core`) | No recipe. Dropped and traded by Winefox, which requires Iron's | Not available here; the active Dream recipe does not use it |
 | Arc Cross (`arc_cross`) | Recipe is loaded only with Iron's Spellbooks | Cannot be crafted or used here |
 | Spell Enhancement Core (`spell_enhancement_core`) | Recipe is loaded, but its bauble binding needs Iron's | Craftable display item with no maid effect |
-| Return/Star items (`returning_star`, `starglint_dagger`) | Non-altar recipes gated by Iron's | Not part of the production maid tree |
+| Return/Star items (`returning_star`, `starglint_dagger`) | Non-altar recipes gated by Iron's | Not part of the maid tree here |
 
 The Hairpin is the standout exception. Its mechanics are real if it is already present: it samples
 the owner's defenses for every ordinary hit, the owner does not lose the health, and the maid takes
@@ -246,6 +248,6 @@ the Warden's sonic boom.
 ## Related
 
 - [[Maid Combat]] for every exact stat, formula and the worked Warden fight.
-- [[Touhou Little Maid]] for the base mod, favor and the undeployed overhaul preview.
+- [[Touhou Little Maid]] for the base mod, favor and the ten-level table.
 - [[Touhou Little Maid: Spell]] for the add-on and its provider gating.
 - [[Combat and Gear]] for the player's own equipment path.

@@ -17,6 +17,7 @@ implemented by our own datapacks, server-side mods and companions rather than by
 | Bosses | one-off fights | the four Mowzie's bosses return at the spot where they died after three in-game days, with only their stock loot and no trophy or seal |
 | First join | empty inventory | a starter kit and an in-game field guide |
 | Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying. One wandering trader arrives at the start of each in-game day for two days, then one in-game day passes with none; a new one each day, on natural ground near you, and no replacement if it is lost |
+| Storage | chests open to anyone | Sign Locks lets you lock containers and doors with `[Private]` signs and share them with `[More Users]`; see [[Storage]] |
 | Client | mod defaults | thicker fog, softer snowfall, a Christmas texture pack |
 
 ## The gamerules, in plain terms

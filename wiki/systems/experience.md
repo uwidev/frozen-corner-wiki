@@ -49,6 +49,14 @@ are drawn by the XP Cost Display companion in the pack; without that jar the ser
 same XP, but the screen shows vanilla-style level prices, and the anvil can still say Too Expensive
 at 40 levels and up.
 
+## Login and the total XP counter
+
+At login the server aligns the hidden total XP counter with your bar: 100 XP per level plus the
+current fraction of the next level. It does not change your level, your bar progress or the next
+level's price. A level 31 player stays level 31 with the same bar and still needs 100 XP for the
+next level. The alignment only keeps the total used by the anvil and enchanting price checks in
+step with the bar; [[Death]] then takes 20 percent of the completed levels' XP from it.
+
 ## Death
 
 A death takes 20 percent of the XP banked in your completed levels, never your partial progress

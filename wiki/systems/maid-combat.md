@@ -1,64 +1,79 @@
 # Maid Combat
 
-This is the live 1.4.5 reference for what a maid can do in a fight. Production is not running the
-maid overhaul: favor stops at level 3, the attack stat is 1.0 at every level, and almost all of the
-damage growth in the observed Warden kill comes from two TLM Spell baubles. The stat sheet looks
-weak while the effective numbers are not.
+This is the 1.5.0 reference for what a maid can do in a fight. The server's Maid Overhaul companion
+gives favor ten levels, raises health and attack with favor, and scales every maid hit down to a
+benchmarked fraction of the rolled damage. The stat sheet still looks modest next to a player, and
+the effective numbers are lower than the tooltip suggests.
 
 All values below are for the server's Normal difficulty. HP means health points; 2 HP is one heart.
-"Stock" means the unmodified mod default when the server and add-ons have not overridden it.
+"Stock" means the unmodified mod default when the server and add-ons have not overridden it. The
+observed Warden log in the last section was measured on 1.4.5, before the overhaul; it is kept as
+history, not as a 1.5.0 projection.
 
-> **Scope.** This page covers TLM 1.5.4, Vanilla Companion 1.1.0 and TLM Spell 1.9.2 as installed
-> in pack 1.4.5. The ten-level favor table, stances, Defend task, family and HUD in
-> [[Touhou Little Maid]] are the undeployed overhaul and do not run here.
+> **Scope.** This page covers TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0, Affection
+> 1.7.5.3 and the server's Maid Overhaul 0.1.0 as installed in pack 1.5.0.
 
 ## What changes a maid's numbers
 
 | Component | Installed build | What it changes |
 | --- | --- | --- |
 | Touhou Little Maid | 1.5.4 | Melee, Danmaku, favor thresholds, bauble slots, tasks, altar |
-| Touhou Little Maid: Vanilla Companion | 1.1.0 | Health and attack by favor, attack reach, Danmaku charge time |
+| Touhou Little Maid: Vanilla Companion | 1.1.0 | Broom cost, no ranged attacks on the broom, 35-tick Danmaku charge base |
 | Touhou Little Maid: Spell | 1.9.2 | Two tasks, 23 bauble bindings, boss content |
 | Touhou Maid: Affection | 1.7.5.3 | Player rescue only, not a maid heal or revive |
+| Maid Overhaul (server) | 0.1.0 | Ten-level favor and stat table, favor events, child and gestation, stances, Defend task, outgoing and defensive combat tuning, HUD data, friendly fire guard |
 
 Iron's Spellbooks and Curios are not installed. TLM Spell spell providers are inactive. That
 matters for the combat conclusion: passive baubles such as Dreamcloud Crystal, Chaos Book, Soul
 Book, Flow Core and Magic Protect still work, while the spell system around them does not. The
 Spell add-on's own article is [[Touhou Little Maid: Spell]]; the recipes are in [[Maid Upgrades]].
 
-> **Baseline conclusion.** Production's stat sheet is already below stock TLM: top health is 40
-> against 80, base attack is 1.0 against 6.0, and favor buys no reach. The Warden outlier still
-> appears because Chaos Book and Dreamcloud Crystal turn one 2.2-damage projectile into 15 regular
-> plus 12.2 true damage, and Multishot triples that to 81.6 per volley. Spell casting, the Defend
-> task and the ten-level table are not part of the kill. Hairpin is an extra layer in the observed
-> kit, but the damage and the fixed sustain do not depend on it.
+> **Baseline conclusion.** A maid at high favor has 104 HP and 7.6 base attack, and every hit is
+> then scaled to 12.43 percent of the rolled melee damage (or the Danmaku scale, 73.94 percent
+> times the favor factor). Passive baubles still carry the boss damage: Chaos Book splits and
+> converts a hit, Dreamcloud Crystal raises health, adds attack speed and now multiplies incoming
+> damage by 0.85, and the pair still produces far more than the tooltip. Nothing here needs a
+> spell provider.
 
 ## Favor and the stat sheet
 
-Favor thresholds are unchanged from stock: **0, 64, 192 and 384**, giving levels 0 to 3. Level 3 is
-the maximum. Production uses the Vanilla Companion values, not the stock TLM table.
+Favor uses ten levels at **0, 77, 154, 230, 307, 384, 461, 538, 614, 691 and 768** points. The
+Maid Overhaul table replaces the four-level Vanilla Companion table.
 
-| Favor points | Level | Max health (live) | Base attack damage (live) | Bauble slots |
+| Favor points | Level | Max health | Base attack damage | Bauble slots |
 | --- | --- | --- | --- | --- |
-| 0 to 63 | 0 | 20 | 1.0 | 10 |
-| 64 to 191 | 1 | 26 | 1.0 | 10 |
-| 192 to 383 | 2 | 32 | 1.0 | 20 |
-| 384 and up | 3 | 40 | 1.0 | 30 |
+| 0 to 76 | 0 | 20 | 2.0 | 10 |
+| 77 to 153 | 1 | 30 | 3.0 | 10 |
+| 154 to 229 | 2 | 40 | 4.0 | 20 |
+| 230 to 306 | 3 | 80 | 6.0 | 30 |
+| 307 to 383 | 4 | 86 | 6.4 | 30 |
+| 384 to 460 | 5 | 92 | 6.8 | 30 |
+| 461 to 537 | 6 | 98 | 7.2 | 30 |
+| 538 to 613 | 7 | 104 | 7.6 | 30 |
+| 614 to 690 | 8 | 104 | 7.6 | 30 |
+| 691 to 767 | 9 | 104 | 7.6 | 30 |
+| 768 and up | 10 | 104 | 7.6 | 30 |
 
 The combat additions that are easy to miss:
 
 - **Base attack speed is 4.0** at every level. It is not increased by favor.
-- **Attack damage is 1.0 at every level** in production. Stock TLM would be 2.0, 3.0, 4.0 and 6.0
-  and would give 0, 1, 3 and 5 blocks of extra attack reach by level. Vanilla Companion removes
-  both the attack growth and the reach bonus.
-- **Max health** is 20, 26, 32 and 40, compared with stock TLM's 20, 30, 40 and 80. Vanilla
-  Companion halves maximum health relative to stock at the top level.
+- **Attack damage grows with favor**, from 2.0 to 7.6, but it is the input to TLM's roll, not the
+  damage the victim takes. Maid Overhaul's `finalDamageScale 0.1243` multiplies every non-Chaos
+  maid hit after the roll, so a 7.6 base plus weapon damage lands at about one eighth of the
+  tooltip. Danmaku has its own scale, described below.
+- **Attack reach is still the Vanilla Companion value**: the favor reach bonus is removed, so the
+  melee check stays at the base 2.0 blocks. A broom blocks ranged attacks; that is travel, not a
+  combat upgrade.
 - **The bauble handler always has 30 slots**, but the container locks the second row below favor 2
-  and the third row below favor 3. Ten slots is the working limit until 192 favor, and 20 until 384.
-- **Dreamcloud Crystal raises max health by 50 percent** through an attribute modifier. At favor 3
-  that turns 40 HP into **60 HP**. At lower favor it scales with the current base.
+  and the third row below favor 3. Ten slots is the working limit until 154 favor, 20 until 230,
+  and 30 from then on. The extra rows are a jump at level 3, not a per-level gain.
+- **Dreamcloud Crystal raises max health by 50 percent** through an attribute modifier. At favor 10
+  that turns 104 HP into **156 HP**; at lower favor it scales with the current base.
 - **The maid has a 36-slot backpack**, not additional combat slots. Curios is absent, so the
   Dreamcloud Crystal's Curios slot bonus and the separate Curios accessory inventory do nothing.
+- **Same-owner friendly fire is blocked**: a maid's sweep or spell cannot hurt her owner or another
+  maid of the same owner. The owner's direct hit still lands and still carries its favor cost;
+  TLM's own sweep guard covers the player's sweep while one of their maids is in range.
 
 ## Melee attacks
 
@@ -76,7 +91,11 @@ speed modifiers apply, and the weapon's enchantments apply normally.
 
 The Gohei adds 4 damage and removes 2 attack speed. Both Gohei variants have the same 5.0 damage at
 2.0 attack speed. Sharpness and other weapon enchantments raise the hit normally. The numbers in
-the table exclude armor, enchantment protection and all baubles.
+the table are the rolled hit and raw DPS before Maid Overhaul's final scale. Every ordinary melee
+hit is multiplied by **0.1243**; a Dreamcloud Crystal melee swing is multiplied by an additional
+**0.5077**. A netherite sword's 8.0 rolled hit therefore lands as about 0.99 before armor (0.50
+with Dreamcloud Crystal). The numbers still exclude armor, enchantment protection and other
+baubles.
 
 The swing intervals are what the task schedules, not always what lands. Vanilla ignores an equal
 hit while the target's invulnerable time is above 10, so a Dreamcloud Crystal sword's 6-tick swings
@@ -84,9 +103,9 @@ still land at the ordinary 12-tick pace on their own. Chaos Book clears the time
 section below works through what that changes.
 
 Attack reach is `ENTITY_INTERACTION_RANGE` plus the favor reach bonus. The base is **2.0 blocks**,
-and production adds **0** at all levels, so a maid's melee check requires the target to be under
-2.0 blocks away. Stock TLM would add up to 5 blocks. A maid on a broom does not use ranged attacks;
-that is a travel mode, not a combat upgrade.
+and Vanilla Companion adds **0** at all levels, so a maid's melee check requires the target to be
+under 2.0 blocks away. Stock TLM would add up to 5 blocks. A maid on a broom does not use ranged
+attacks; that is a travel mode, not a combat upgrade.
 
 ## Danmaku
 
@@ -109,16 +128,14 @@ repair-combining; it does not block Mending or Unbreaking.
 "Visible" means the maid can see the entity, can attack it, and it has the same entity type as the
 current target. The fan size counts those entities, not the number of hits taken.
 
-Per-projectile damage is the **base attack damage** times the pattern multiplier. It is not the
-weapon's added damage and not the maid's total attack-damage attribute. On production the base value
-is 1.0, so the actual per-projectile values are:
-
-| Pattern | Multiplier | Damage per projectile |
-| --- | --- | --- |
-| Single target, no Multishot | 1.0 | 2.0 |
-| Single target, Multishot | 1.2 | 2.2 |
-| 8-shot fan | 1.2 | 2.2 |
-| 32-shot fan | 1.5 | 2.5 |
+Per-projectile damage is the **base attack damage** times the pattern multiplier, then Maid
+Overhaul's Danmaku scale. It is not the weapon's added damage and not the maid's total
+attack-damage attribute. The base value now follows favor (2.0 at level 0 to 7.6 at levels 7 to
+10). The Danmaku scale is `0.7394 * danmakuLevelScale(level)`: level 0 and 1 use 1.8392, levels 2
+to 5 taper to 1.0, levels 5 to 7 rise to 1.0965, and levels 7 to 10 taper to 1.0885. At level 3
+(6.0 base attack, factor 1.4196) a single aimed shot lands at about 6.3 before armor, a Multishot
+volley at about 7.6 per projectile, and a 32-shot fan at about 9.4 per projectile. Use the in-game
+damage numbers for a live target rather than the tooltip.
 
 The Gohei's +4 weapon damage does not enter this calculation. Dreamcloud Crystal's attack-speed
 bonus also does not change the charge time or the 2-tick shot cooldown. Quick Charge is separate:
@@ -142,7 +159,7 @@ at level 4 each hit refreshes Slowness V for a minute.
 
 ## Spell Combat and Ranged Spell without Iron's Spellbooks
 
-TLM Spell adds two tasks but none of the spell providers on production. Their tooltip asks for a
+TLM Spell adds two tasks but none of the spell providers are installed here. Their tooltip asks for a
 spell book, and `hasSpellBook` returns true anyway, so the tasks can be selected without one. What
 they then do is very different.
 
@@ -152,7 +169,7 @@ they then do is very different.
   This ignores weapon attack speed and the normal attack cooldown. With a netherite sword at 8
   damage per hit that is 20 raw DPS before enchantments, Chaos Book or Dreamcloud Crystal.
 - **Ranged Spell** has no physical fallback. Every 5 ticks it zeroes the target's invulnerable time
-  and attempts a cast. There is no spell to cast, so it never deals damage on production.
+  and attempts a cast. There is no spell to cast, so it never deals damage here.
 - **All spell casting, spell cooldowns, spell range and spell blacklists are inactive.** Time Trace
   Ring, Spring Bloom: Return, Spell Range Table, Spell Whitelist, Spell Overlimit Core and Spell
   Enhancement Core lose their spell-side functions. Baubles with passive combat handlers still work.
@@ -194,33 +211,34 @@ no Resistance step and no Warden resistance check in between.
 ### Chaos Book
 
 On each original maid hit, Chaos Book replaces the direct hit with **5 separate damage instances**
-of `max(original / 5, 3.0)` each. It zeroes the target's invulnerable time before each piece and
-again when the split finishes. The total direct damage is therefore `max(original, 15.0)`, so any
-hit below 15 is raised to 15 and any larger hit keeps its value, split five ways. Against a
-2.2-damage Danmaku projectile, five 3.0 hits are 15 regular damage.
+of `max(original / 5, 0.10)` each. It zeroes the target's invulnerable time before each piece and
+again when the split finishes. The total direct damage is therefore `max(original, 0.5)`, so any
+hit below 0.5 is raised to 0.5 and any larger hit keeps its value, split five ways. At 1.5.0's
+melee scale the split pieces are small, so the reset is usually worth more than the floor.
 
 The final reset matters beyond the split. The target begins the maid's next swing with
 `invulnerableTime` at 0, so the melee task's full attack rate reaches it. Without Chaos Book,
 vanilla ignores an equal hit while that timer is above 10: a Dreamcloud Crystal sword's 6-tick
 swings are wasted at 6-tick spacing and land only at the ordinary 12-tick pace. With Chaos Book
-equipped they all land. Compare a netherite sword at favor 3: Chaos Book without Dreamcloud
-Crystal gives its 12-tick task cooldown about 1.67 landed hits per second; adding Dreamcloud
-Crystal doubles attack speed from 1.6 to 3.2, shortens the schedule to 6 ticks, and the 6-tick
-swings now land, about 3.33 hits per second. The reset is per original hit, not per split piece.
-Danmaku is unaffected because its charge and shoot intervals never read attack speed.
+equipped they all land. At max favor, Chaos Book without Dreamcloud Crystal gives a netherite
+sword's 12-tick task cooldown about 1.67 landed hits per second; adding Dreamcloud Crystal doubles
+attack speed from 1.6 to 3.2, shortens the schedule to 6 ticks, and the 6-tick swings now land,
+about 3.33 hits per second. The reset is per original hit, not per split piece. Danmaku is
+unaffected because its charge and shoot intervals never read attack speed.
 
-Each original hit also queues true damage of `max(5.0, 1 percent of target max health)` times **2**
-when Dreamcloud Crystal is equipped, or times 1 without it. A 500 HP Warden takes
-`max(5, 5) * 2 = 10` Chaos true damage per projectile. This true portion is queued once per original
-hit, not once per split piece. The split pieces use `InfoDamageSource` and are not themselves split
-again or allowed to trigger the hurt-head true-damage handlers.
+Each original hit also queues true damage of `max(0.12, 0.00024 * target max health)`; the 1.5.0
+tuning writes those effective values at runtime. A 500 HP Warden takes `max(0.12, 0.12) = 0.12`
+Chaos true damage per projectile. Dreamcloud Crystal's separate extra-true-damage effect is
+disabled in this tuning. This true portion is queued once per original hit, not once per split
+piece. The split pieces use `InfoDamageSource` and are not themselves split again or allowed to
+trigger the hurt-head true-damage handlers.
 
 The head handlers only run for the original hit. That is why a three-projectile volley produces
 three Chaos true requests and not fifteen.
 
 ### Dreamcloud Crystal
 
-At max favor, with 40 base health, Dreamcloud Crystal adds +50 percent max health, to 60 HP, and
+At max favor, with 104 base health, Dreamcloud Crystal adds +50 percent max health, to 156 HP, and
 +100 percent attack speed. The attack speed applies to the melee cooldown only, never to Danmaku
 charge. The tooltip lists most of the effects but not the attack-speed bonus. The doubled rate is
 not extra hits by itself: vanilla ignores an equal hit while the target's invulnerable time is
@@ -228,32 +246,32 @@ above 10, so a 6-tick sword schedule lands at the ordinary 12-tick pace unless s
 the timer. Chaos Book does that on every hit, which is why the two baubles are paired for fast
 melee; the reset is described under Chaos Book above.
 
-On ordinary damage it applies `min(amount * 0.7, 40)` as the final multiplier and absolute cap. It
-is the last health handler before Double Heart Chain, if that is present. It blocks all
-non-beneficial effects and immunizes the wearer to fire, drowning, explosion, direct vanilla magic
-and lava. The sonic boom is neither direct magic nor one of those types, so it is not in this
+On ordinary damage the 1.5.0 tuning multiplies the final amount by **0.85** and keeps the absolute
+cap of 40. It is the last health handler before Double Heart Chain, if that is present. It blocks
+all non-beneficial effects and immunizes the wearer to fire, drowning, explosion, direct vanilla
+magic and lava. The sonic boom is neither direct magic nor one of those types, so it is not in this
 immune list.
 
 It also has these combat-relevant effects:
 
-- **Extra true damage**: each original hit queues true damage equal to the hit amount, adjusted for
-  target invulnerability frames. This adds 2.2 true to a 2.2-projectile hit. It is not multiplied by
-  Chaos Book's split count and does not recurse during queued true damage.
-- **Splash**: enemies within 5 blocks of the primary target take 10 percent of the true-damage bonus
-  as true damage. Players and maids are excluded. The observed fight had no other valid targets in
-  range, so the Warden took no splash damage.
+- **Extra true damage**: the 1.5.0 tuning sets this off. When enabled it would queue true damage
+  equal to the hit amount, adjusted for target invulnerability frames; with it off, the splash
+  below has no bonus to share.
+- **Splash**: enemies within 5 blocks of the primary target take 10 percent of the true-damage
+  bonus as true damage. Players and maids are excluded.
 - **Aura**: other maids within 20 blocks get +50 percent attack damage and one third spell cooldown.
   The wearer is excluded. The attack-damage modifier is a normal attribute modifier, so it boosts
   melee weapon damage but not the base attack value Danmaku reads.
 - **Repair**: repairs 1 durability per second on the wearer's items, including armor, weapons,
   shields and baubles.
 - **Random buffs**: every 600 ticks, 30 seconds, gives two distinct beneficial effects at amplifier
-  1 to 9, which is level 2 to 10, for 600 to 1200 ticks, 30 to 60 seconds. The production whitelist
-  uses `regex:` patterns for vanilla and several installed mods; the blacklist excludes invisibility
-  and listed modded effects. A high-level Resistance roll is possible.
+  1 to 9, which is level 2 to 10, for 600 to 1200 ticks, 30 to 60 seconds. The whitelist uses
+  `regex:` patterns for vanilla and several installed mods; the blacklist excludes invisibility and
+  listed modded effects. A high-level Resistance roll is possible.
 - **Dimension buffs**: every 20 ticks, in the Overworld the wearer gets Saturation II, Resistance II
-  and Regeneration II for 300 ticks. In the Nether it gets Strength III, Speed III and Haste III. In
-  the End it gets Night Vision IV, Resistance IV and Strength IV.
+  and Regeneration I (the 1.5.0 tuning lowers that effect) for 300 ticks. In the Nether it gets
+  Strength III, Speed III and Haste III. In the End it gets Night Vision IV, Resistance IV and
+  Strength IV.
 - **Revival**: on death, the chance is `max(0, 1 - 0.1 * n)` where `n` is successful revives in the
   last 2400 ticks (120 seconds). It restores full health and gives 300 ticks, 15 seconds, of
   invulnerability. The item is not consumed. The first revive is 100 percent, the tenth 10 percent
@@ -262,42 +280,40 @@ It also has these combat-relevant effects:
   boss entity tag that the maid has hit within the last 6000 ticks. Non-boss mobs already targeting
   her may keep their current target until the next target change.
 - **Owner interactions**: the aura affects other maids, not the owner. The wearer repairs her own
-  items. The revive and the true-damage add are on the wearer, not nearby maids.
+  items. The revive is on the wearer, not nearby maids; the extra true damage is off in this tuning.
 
-The 40-damage cap and the 0.7 multiplier are applied after armor and Resistance. Against a 60 HP
-maid the Soul Book cap of 12 is much tighter than the Dream cap.
+The 40-damage cap and the 0.85 multiplier are applied after armor and Resistance. At max favor the
+Soul Book cap is 20 percent of 156 HP, or 31.2, so the Dream cap is not the tighter layer.
 
 ### Silver Cercis Crown
 
 Silver Cercis watches the requested health decrease before Soul Book, Flow Core or Dreamcloud
 Crystal process it. The target is the maid's last attacker, or her current target if the last
-attacker is not combat-alive. It deals true damage equal to **0.8 times the requested health drop**,
-and **1.6 times** that drop when Dreamcloud Crystal is equipped.
+attacker is not combat-alive. The 1.5.0 tuning sets the multiplier to **0.1 times the requested
+health drop**, and **0.2 times** that drop when Dreamcloud Crystal is equipped.
 
 With Dreamcloud Crystal it triggers on every hit. Without it, it needs 3 hits or more than 5 ticks
-since the last trigger. It can reflect even though the maid loses no health. Against a Normal
-Warden melee hit after armor and Resistance, the requested drop is 8.4, so the Dream version queues
-**13.44 true damage** to the Warden. A protection bauble that cancels the hit outright prevents this
-health-write path. Soul Book cancels later, inside the health write after Silver has already seen
-the requested drop, so Silver still fires on a Soul Book-blocked hit.
+since the last trigger. It can reflect even though the maid loses no health. A protection bauble
+that cancels the hit outright prevents this health-write path. Soul Book cancels later, inside the
+health write after Silver has already seen the requested drop, so Silver still fires on a
+Soul Book-blocked hit.
 
 ### Bleeding Heart
 
 On each damage event where the maid is the source, Bleeding Heart heals the owner, if she has one
 in the same dimension, and the maid by **10 percent of the post-mitigation damage**. It fires on
-each Chaos Book split piece. A three-projectile volley against the Warden produces 15 pieces of
-3.0, so it heals each of them **4.5 HP per volley**. True damage does not fire a damage event, so
-Dreamcloud Crystal's true bonus and Chaos Book's true portion do not heal. The heal is not limited
-by distance to the owner.
+each Chaos Book split piece, so a hit split five ways heals from each small piece. True damage does
+not fire a damage event, so Chaos Book's true portion does not heal. The heal is not limited by
+distance to the owner.
 
 ### Ember Blood Ring
 
 On outgoing damage, before the hit is resolved, it computes
-`percent = clamp(1 - current health / max health, 0, 0.5)` and multiplies the hit by
-`1 + percent`. It is +0 percent at full health and +50 percent at half health or below. The code
-uses missing health only; the tooltip's "below or above" wording does not describe a second branch.
-It skips the Chaos Book split events (`chaos_book` and `chaos_book2`) so those five pieces do not
-multiply again.
+`percent = clamp(1 - current health / max health, 0, 0.26316)` and multiplies the hit by
+`1 + percent`. It is +0 percent at full health and +26.316 percent at 26.316 percent health or
+below; the 1.5.0 tuning lowers the cap from the stock 0.5. The code uses missing health only; the
+tooltip's "below or above" wording does not describe a second branch. It skips the Chaos Book split
+events (`chaos_book` and `chaos_book2`) so those five pieces do not multiply again.
 
 ### Lesser offensive baubles
 
@@ -311,7 +327,7 @@ multiply again.
 - **Spring Bloom: Return**: needs spell casts to build stacks. None of its trigger, heal or cooldown
   parts run without a spell provider.
 - **Time Trace Ring**: reduces spell cooldown by 25 percent per favor level. It has no spell cooldown
-  to reduce on production.
+  to reduce here.
 - **Spell Range Table, Spell Whitelist and Spell Overlimit Core**: their only spell-side functions
   are inert without providers. Spell Overlimit Core's bauble class itself does nothing; it is
   checked only when deciding whether a spell book can be added.
@@ -363,43 +379,45 @@ order matters because some effects see the requested health drop and some see th
    multiplier if applicable. This happens before the next two steps.
 4. **Soul Book** caps the hit at 20 percent of max health and cancels a hit entirely if it arrives
    within 10 ticks of the last allowed one. It sets the allowed-hit timestamp only for a hit it lets
-   through. At 60 HP the cap is 12. The 10-tick window is 0.5 seconds; a Normal Warden's melee
-   interval is longer, so that window rarely binds in this fight.
-5. **Flow Core** multiplies by `1 - 0.15 * favor level`, and heals `max health * 0.025 * favor level`
-   every 10 ticks. At favor 3 the damage multiplier is 0.55 and the heal is 4.5 HP every 0.5 seconds,
-   or 9 HP per second.
-6. **Dreamcloud Crystal** multiplies by 0.7 and caps the final hit at 40. The cap is not the live
-   constraint at 60 HP with Soul Book present.
+   through. At 156 HP with Dreamcloud Crystal the cap is 31.2; at 104 HP without it the cap is 20.8.
+   The 10-tick window is 0.5 seconds; a Normal Warden's melee interval is longer, so that window
+   rarely binds in this fight.
+5. **Flow Core** multiplies by `1 - 0.03 * favor level` (the 1.5.0 effective value) and heals
+   `max health * 0.001 * favor level` every 30 ticks. At favor 10 the damage multiplier is 0.7 and
+   the heal is 1.56 HP every 1.5 seconds at 156 HP.
+6. **Dreamcloud Crystal** multiplies by 0.85 and caps the final hit at 40. The cap is not the live
+   constraint at 156 HP with Soul Book present.
 7. **Double Heart Chain**, if present, is the final handler. With Dreamcloud Crystal it always halves
    the damage and does not involve the owner. Without Dreamcloud Crystal, if the owner is within 32
    blocks, the maid and owner each take 50 percent, with the owner actually damaged. It is not in the
    observed kit.
 
-For a Normal Warden melee hit on the observed maid, assuming no Hairpin and no Double Heart Chain:
+For a Normal Warden melee hit on a max-favor maid, assuming no Hairpin and no Double Heart Chain:
 30 raw, armor 20 and toughness 10 gives 14.0, Resistance II (40 percent) gives 8.4, Flow Core gives
-4.62, and Dreamcloud Crystal gives **3.234 HP**. Soul Book's 12 HP cap does not apply because 8.4
-is already below it. Her 60 HP can absorb about 18 such hits before healing.
+5.88, and Dreamcloud Crystal gives **4.998 HP**. Soul Book's 31.2 HP cap does not apply because 8.4
+is already below it. At 156 HP the maid can absorb about 31 such hits before healing; without
+Dreamcloud Crystal, the same hit lands at 5.88 against 104 HP.
 
-Had the hit been on Hard, 45 raw becomes 27.0 after armor, 16.2 after Resistance II, is clamped to
-12 by Soul Book, then becomes 6.6 after Flow and 4.62 after Dream. The Soul Book cap is meaningful
-above 16.2 post-armor and Resistance damage; it is not what drove the Normal result.
+Had the hit been on Hard, 45 raw becomes 27.0 after armor, 16.2 after Resistance II, is still below
+the Soul Book cap, then becomes 11.34 after Flow and 9.639 after Dream. The Soul Book cap is
+meaningful above 31.2 post-armor and Resistance damage; it is not what drove the Normal result.
 
-The healing on top of that is larger than the damage the Warden can land. Flow Core gives 9 HP per
-second and Regeneration II gives about 0.8 HP per second. A full three-projectile Chaos volley
-heals 4.5 HP via Bleeding Heart, about 4.1 HP per second at a 1.1-second volley. That is roughly
-13.9 HP per second of fixed sustain before random buffs, in addition to a 3.234 HP cost per melee
-hit. A Normal Warden's sonic boom is 10 damage and bypasses armor, but Magic Protect cancels it for one
-durability. Slowness from Impeding, full knockback immunity from Rock Crystal and Darkness immunity
-from Dreamcloud Crystal add control and defense without changing those numbers.
+The sustained healing is much smaller than in the 1.4.5 log. Flow Core gives about 1 HP per second
+at 156 HP and favor 10, and Regeneration I adds a little on top. Bleeding Heart heals 10 percent of
+each small post-mitigation piece, so the old one-sided sustain is gone and the maid now trades
+damage for hit points more evenly. A Normal Warden's sonic boom is 10 damage and bypasses armor,
+but Magic Protect cancels it for one durability. Slowness from Impeding, full knockback immunity
+from Rock Crystal and Darkness immunity from Dreamcloud Crystal add control and defense without
+changing those numbers.
 
 ### What the layered defense does not cover
 
 - Dreamcloud Crystal does not include `sonic_boom` or indirect magic in its own immunity list.
   Magic Protect does, so the cancellation depends on that bauble being equipped and having
   durability.
-- Soul Book's 20 percent cap does not reduce a hit already below 12 on this build, and the 10-tick
-  window does not help against a slower attacker. It is the 40 HP and above high-hit cases where the
-  cap becomes the main layer.
+- Soul Book's 20 percent cap does not reduce a hit already below 20.8 (104 HP) or 31.2 (156 HP with
+  Dreamcloud Crystal), and the 10-tick window does not help against a slower attacker. It is the
+  high-hit cases above that floor where the cap becomes the main layer.
 - True damage ignores these health-write reductions. TLM Spell's own true damage rejects maids as
   targets, and the Warden has no true-damage attack to use against her. Another mod's true damage or
   a non-maid bypass path would not be covered by this analysis.
@@ -410,7 +428,9 @@ from Dreamcloud Crystal add control and defense without changing those numbers.
 
 ## The observed Warden kill
 
-The production log from 15 December 2026 records a level 3 Danmaku maid fighting a 500 HP Warden.
+This section is the 15 December 2026 log from 1.4.5, before Maid Overhaul's combat scaling and
+defensive retune. It is kept as the historical baseline; the numbers below are **not** 1.5.0
+damage. The log records a level 3 Danmaku maid fighting a 500 HP Warden.
 Her relevant offensive stack was a Multishot Gohei with Quick Charge 3, Chaos Book and Dreamcloud
 Crystal. The offhand shield is not used by the Danmaku task.
 
@@ -474,26 +494,25 @@ additional layer, and an unusually strong one, but it is not the sole cause of e
 - **Enchantments:** normal anvil and enchanting behavior applies where the item supports it. TLM's
   Gohei supports Multishot, Quick Charge, Speedy, Impeding, Ender's Ender, Mending and Unbreaking as
   listed above. Power, Punch, Flame and Infinity are not Danmaku enchantments.
-- **Spell books and scrolls:** none can be cast on production because no spell provider is loaded.
+- **Spell books and scrolls:** none can be cast here because no spell provider is loaded.
   Iron's Spellbooks, Goety, Ars Nouveau, Psi, Useful Magic and SlashBlade are not installed. The
   Youkai's Feasts cooking mod is not Youkai's Homecoming, so its cooking effects do not enable spell
   providers either.
 
 ## Where these values come from
 
-The live values were read from the installed TLM 1.5.4, Vanilla Companion 1.1.0 and TLM Spell 1.9.2
-jars and the production configs, not from tooltips alone. The observed kit and the Warden kill log
-are from the 15 December 2026 snapshot of the live server. The tooltip omissions and differences
-called out above are: Dreamcloud Crystal's +100 percent attack speed, its silent target-acquisition
-guard, Hairpin's owner-health sampling with no owner damage, and the 1.9.2 recipe gaps. The stock
-comparison uses the same TLM 1.5.4 favor methods before Vanilla Companion's mixin. The two pages
-that cover the remaining systems are [[Maid Upgrades]] for acquisition and [[Touhou Little Maid:
-Spell]] for the add-on catalog. The general player combat rules, including shields, parry windows
-and stamina, are in [[Combat]].
+The values were read from the installed TLM 1.5.4, Vanilla Companion 1.1.0, TLM Spell 1.9.2 and
+Maid Overhaul 0.1.0 jars and the server configs, not from tooltips alone. The observed kit and the
+Warden kill log are from the 15 December 2026 snapshot of 1.4.5 and are historical. The tooltip
+omissions and differences called out above are: Dreamcloud Crystal's +100 percent attack speed,
+its silent target-acquisition guard, Hairpin's owner-health sampling with no owner damage, and the
+1.9.2 recipe gaps. The two pages that cover the remaining systems are [[Maid Upgrades]] for
+acquisition and [[Touhou Little Maid: Spell]] for the add-on catalog. The general player combat
+rules, including shields, parry windows and stamina, are in [[Combat]].
 
 ## Related
 
-- [[Touhou Little Maid]] for the base mod and the undeployed overhaul preview.
-- [[Maid Upgrades]] for recipes, altar power and what is craftable on production.
+- [[Touhou Little Maid]] for the base mod, favor and the ten-level table.
+- [[Maid Upgrades]] for recipes, altar power and what is craftable here.
 - [[Touhou Little Maid: Spell]] for the add-on's items, boss content and provider gating.
 - [[Combat]] for the player's own combat rules.

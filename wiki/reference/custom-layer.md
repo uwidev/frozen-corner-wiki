@@ -43,10 +43,16 @@ them, and no other server has them.
 | **Heat Cache** | Reuses the heat scan result for 40 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 | **Enchantment Gate** | Lowers the enchanting table's second-row requirement to at most level 10 and top-row requirement to at most level 20, while each offer is still rolled at its original power | Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment |
+| **Maid Overhaul** | Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, combat scaling and defense tuning, HUD sender and same-owner friendly fire guard | The owner wanted maids to progress past four favor levels and to have a clear combat role on this server |
+| **Raid Bosses** | Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change | Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash |
+| **Sign Locks** | Locks vanilla containers and doors with `[Private]` and `[More Users]` signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility | The owner wanted storage protection without a land-claim plugin. See [[Storage]] |
+| **Item Share** | Turns the share word in chat or `/share` into a hover card of the held item, with an optional client keybind | Item cards are useful for trading and showing gear, and the server sends them without a client jar |
 
 The full numbers for each are in the system page that owns the mechanic: [[Thirst]] for hand
 drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Coverage, [[Heat and Warmth]] for Heat
-Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Gate, and [[Boss Lairs]] for Boss Lairs. Each also has a config file in
+Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Gate and XP Cost Display,
+[[Boss Lairs]] for Boss Lairs, [[Touhou Little Maid]] and [[Maid Combat]] for Maid Overhaul and Maid
+Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]] for Item Share. Each also has a config file in
 `server/config/`, so a value can move without a new mod.
 
 ## The both-sides companions
@@ -72,8 +78,11 @@ the vanilla level display, while the server charges the same XP. Its source is i
 | --- | --- | --- |
 | **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock | The bar is the player's UI, and the overlap with Jade is the player's to settle |
 | **Boss Lairs Client Stub** | Registers the four legacy trophies and four legacy seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
+| **Maid Overlay** | Draws the maid combat HUD, Jade and maid GUI status rows, and the Servant Bell stance row | The server sends the HUD data; the client needs the drawing code |
+| **Raid Bosses Client** | Lifts the same max-health ceiling on the client so Jade and the health bars show the real boss health | A client clamps max health at 1,024, so the real 1,200, 1,600 and 2,800 values would show as 1,024 |
+| **Item Share Keybind** | Sends the hovered or held stack to the server when you press the share key in a container; a focused text box keeps the key | The chat share works without it, but a key inside a container needs a client keybind |
 
-Both ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
+They ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
 `work/locatorbarlocal/`. See [[The Map]] for what a player can change with it. Grave Tools is in the
 both-sides section above because that jar has to run on the server as well.
@@ -91,6 +100,9 @@ both-sides section above because that jar has to run on the server as well.
 | Waystones | Costs off, inventory button off, no wild waystones, player-only stones, pets stay home | Paid travel and wild stones are the defaults |
 | More Mob Griefing Options | Four mobs re-allowed under the gamerule | The mod enables nothing until you list mobs |
 | Chunk Loaders | Each player is capped at 49 loaded chunks per world | The mod's default cap is unlimited |
+| Maid favor and combat | Ten favor levels, a scaled combat multiplier and the defensive retune | TLM's four-level curve and Vanilla Companion's stat mixin |
+| Boss combat | Phases, adds, enrage, leash and alt bars on top of Mowzie's static config | Mowzie's config has only static health and attack multipliers |
+| Sign Locks | Sign locks on containers and doors, with automation guards | The reference is a Fabric mod and is not installed stock |
 | Locator Bar | Reworked style, Y offset 0 | The mod's default style and offset |
 | Simple Fog Control | Terrain fog 45 to 95 percent of view distance, rain 37 to 85 | Thinner stock fog |
 | ImmediatelyFast | HUD batching off | Batching is on, and it drew the coordinate text over Jade's tooltip |

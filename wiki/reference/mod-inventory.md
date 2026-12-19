@@ -1,6 +1,6 @@
 # Mod Inventory
 
-The next client pack holds 102 mods and seven jars written for this world. The local server runs
+The 1.5.0 client pack holds 102 mods and seven jars written for this world. The local server runs
 126 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 

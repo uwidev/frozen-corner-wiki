@@ -16,7 +16,7 @@ and these pages are the authority; the guides sit on top of them.
 | [[Experience]] | What is XP worth? | Every level is 100 XP; the enchanting table and anvil show and charge XP; the lower enchanting gates keep full offer strength; ordinary work pays XP |
 | [[Hazards]] | What in the world can hurt me? | Snow cover, whole falling trees, powder snow and the rest of the landscape |
 | [[Inventory]] | What do I wear and carry? | A backpack, a quiver, seed and food containers, and a shulker for moving |
-| [[Storage]] | Where does it live at the base? | Sacks, cabinets, baskets and an ender chest, each for a different job |
+| [[Storage]] | Where does it live at the base? | Sacks, cabinets, baskets and an ender chest, each for a different job; sign locks on containers and doors |
 | [[Travel]] | How do I get around with no `/home`? | Waystones plus walking, riding and boats |
 | [[The Map]] | Where is the minimap? | It is installed but force-disabled; the world map shows players and the cave view is off |
 | [[The World]] | What is out there? | Terralith terrain, dungeons and bosses, respawning animals, a 12000 wide border |

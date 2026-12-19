@@ -6,11 +6,9 @@ This is the biggest single mod in the pack after Quark, and the one with the mos
 The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
 
-> **Live production is 1.4.5, not the overhaul preview on this page.** The ten-level favor table,
-> family, stances, Defend task, HUD and the 23-task roster below belong to the undeployed
-> `maidoverhaul` companion and its client. Production still runs four favor levels
-> (0, 64, 192 and 384), the Vanilla Companion stats, and no Defend or family. For the live numbers
-> and items see [[Maid Combat]], [[Maid Upgrades]] and [[Touhou Little Maid: Spell]].
+The ten-level favor table, family, stances, Defend task, 23-task roster and HUD below are part of
+pack 1.5.0. The detailed combat numbers and altar recipes are in [[Maid Combat]] and
+[[Maid Upgrades]].
 
 ## Getting one
 
@@ -105,10 +103,8 @@ you, with a 30 second cooldown on the order itself.
 
 The client companion `maidoverlay` draws a compact HUD at left-center when a maid is in danger: HP
 and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
-danger, and Alt-drag moves it. Staff and the next pack carry it; the Servant Bell screen row is the
+danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the Servant Bell screen row is the
 next client pass.
-
-## Gear and storage
 
 ## Gear and storage
 
@@ -182,16 +178,16 @@ Four addons are installed, and together they are what makes a maid feel alive.
 chat, so it needs a configured model and a persona. The Maid Settings screen has global and per-maid
 switches, and maid-to-maid chat is off by default.
 
-**Spell** adds **Spell Combat** and **Ranged Spell** tasks. On 1.4.5 there is no spell provider
-because Iron's Spellbooks is not installed: the tasks can still be selected (the 1.9.2 code does not
+**Spell** adds **Spell Combat** and **Ranged Spell** tasks. There is no spell provider because
+Iron's Spellbooks is not installed: the tasks can still be selected (the 1.9.2 code does not
 enforce the spell-book requirement), Spell Combat falls back to an 8-tick melee attack, and Ranged
 Spell does nothing. The passive baubles still work and are the main source of the boss-fight
 outliers. See [[Touhou Little Maid: Spell]] and [[Maid Combat]].
 
-**Vanilla Companion** is the live balance patch: it sets the four-level table (20, 26, 32 and 40
-health, attack 1.0), the broom cost, no ranged on the broom, and a 35-tick Danmaku charge base. The
-ten-level table above is the undeployed overhaul preview. Even with the live four-level table, the
-passive TLM Spell baubles are strong enough to solo a Warden; see [[Maid Combat]].
+**Vanilla Companion** still supplies the broom cost, no ranged on the broom, and a 35-tick Danmaku
+charge base. The server's **Maid Overhaul** companion supersedes its four-level balance patch with
+the ten-level table above and its own combat scaling; the stats and scaling are in
+[[Maid Combat]].
 
 ## Practical advice
 
