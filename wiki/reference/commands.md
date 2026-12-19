@@ -30,9 +30,10 @@ A few commands and functions are for staff only:
 
 | Tool | What it does |
 | --- | --- |
-| `/bosslairs lairs`, `seed`, `respawn`, `forget`, `unlock` | Inspects and adjusts the boss respawn records. See [[Boss Lairs]] |
+| `/bosslairs lairs`, `seed`, `respawn`, `forget` | Inspects and adjusts the boss respawn records. See [[Boss Lairs]] |
 | `/function frostgrave:admin/give_tools` | Gives the Grave Returner and the Grave Buster. See [[Death]] |
 | `/fairplay:staff/grant` and `/fairplay:staff/revoke` | Toggles the map lift for a player |
+| `/chestlockdebug`, `/debuglockedchest`, `/chestlocklang` | Sign Locks diagnostics for a locked block and the message language |
 
 ## In-game books
 

@@ -1,27 +1,30 @@
 # Mowzie's Mobs
 
-The combat content mod: four bosses, a pile of smaller creatures, and the best weapons in the pack.
-None of its gear is crafted. You take it off something.
+The combat content mod: its bosses, a pile of smaller creatures, and the best weapons in the pack.
+Most of its gear comes off those fights; a few pieces are crafted from what they leave behind.
 
 The mod's own documentation is a community wiki generated from the mod, not the author's writing. It is
 accurate about the current version, but it is written as a bestiary, so this page is the version that
 tells you what to do with the drops.
 
-## The four bosses
+## The bosses
 
 | Boss | Where | The fight | What it gives |
 | --- | --- | --- | --- |
-| **Ferrous Wroughtnaut** | Wrought Chamber, underground, every non-ocean biome | Armoured from the front and sides; only its **back** takes damage. It gets its axe stuck in the ground after a slam: that is your window | Wrought Helm, Axe of a Thousand Metals |
+| **Ferrous Wroughtnaut** | Wrought Chamber, underground, every non-ocean biome | Takes only 10 percent damage outside its slam recovery, or 15 percent from behind. After a slam the recovery opens all sides to normal damage; a hit from behind still does four times damage, staggers it and ends the slam | Wrought Helm, Axe of a Thousand Metals |
 | **Frostmaw** | Frostmaw Spawn, snowy non-forest biomes, asleep | A yeti that freezes the ground and throws ice | Ice Crystal, a music disc |
 | **Umvuthi, the Sunbird** | Umvuthana Grove, savanna | Sits on his throne and fights; summons Umvuthana followers including healing cranes as he loses health | Sol Visage, Umvuthana masks |
+| **Naga** | Rocky shores and hills at night, under open sky | Flies and spits poison. A hit while it spits or swoops drops it to the ground; that grounded window is where sword damage lands. Its poison ball is about four hearts | Naga Fang, which crafts the dagger and darts and brews Potion of Poison Resistance |
 | **Tongbi, the Sculptor** | The Monastery, mountains and peaks | Not a fight: give him a **Bluff Rod** and pass his parkour test, 60 blocks up with a 400 second clock, no placing, breaking, flying or teleporting | Earthrend Gauntlet, then the Geomancer set |
 
-The three combat bosses are found by exploring. There is no summoning ritual and no respawn: once a
-boss is dead, the next one is in a different structure.
+The four combat bosses are found by exploring. There is no summoning ritual, but [[Boss Lairs]]
+brings each one back where it died after three in-game days. The reliable minimum loadout and
+per-boss gear tips are also in [[Boss Lairs]].
 
 ## The gear
 
-Everything here is worth carrying, and none of it is craftable.
+Everything here is worth carrying. Most of it drops from bosses; the dagger, darts and tools are
+crafted from what the bosses leave behind.
 
 | Item | Source | What it does |
 | --- | --- | --- |
@@ -32,7 +35,8 @@ Everything here is worth carrying, and none of it is craftable.
 | Umvuthana masks | Umvuthana | Six masks: Bliss (jump), Faith (health), Fear (speed), Fury (strength), Misery (resistance), Rage (haste) |
 | Earthrend Gauntlet | Sculptor's test | The reason to pass the parkour test |
 | Geomancer set | Sculptor | Staff, beads, robe, belt and sandals that reward standing still and falling far |
-| Naga Fang Dagger | Naga | Poisons, and does double damage from behind |
+| Naga Fang | Naga | Crafts the Naga Fang Dagger and darts, and brews Potion of Poison Resistance |
+| Naga Fang Dagger | Crafted from a Naga Fang | Poisons, and does double damage from behind |
 | Spear | Crafted | Flint, feather and two sticks; more reach than a sword |
 | Blowgun and darts | Crafted | Three bamboo and two string; darts only, and they poison |
 
@@ -68,7 +72,7 @@ The **Gong** in the Wrought Chamber is decoration and does nothing. It looks imp
   parry is for. See [[Combat]].
 - **Stamina** is the real limiter. A long fight is a series of short exchanges, not a swing spam. See
   [[Stamina]].
-- **Dungeon gear has no recipe**, so a boss drop is one of the few genuinely scarce items in the pack.
+- **Boss gear has no recipe**, so a boss drop is one of the few genuinely scarce items in the pack.
   Do not carry the Ice Crystal into lava.
 
 ## Server settings that matter
@@ -80,8 +84,8 @@ The **Gong** in the Wrought Chamber is decoration and does nothing. It looks imp
 - **Bosses heal if a player respawns nearby**, which stops the die-and-return trick. Bring food and a
   plan, or come back later.
 - **Bosses come back.** A kill starts a three in-game day clock, and the boss returns where it died
-  once the area is simulated and no living one of its kind is within 32 blocks. A repeat kill still
-  drops the stock table, plus a seal. See [[Boss Lairs]].
+  once the area is simulated and no living one of its kind is within 32 blocks. Bosses drop only
+  their stock loot, with no trophy or seal. See [[Boss Lairs]].
 
 ## Read more upstream
 

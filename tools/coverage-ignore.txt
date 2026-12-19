@@ -14,8 +14,11 @@
 architectury-api
 athena-ctm
 balm
+bclib-neoforge
 cloth-config
+connector
 creativecore
+forgified-fabric-api
 geckolib
 glitchcore
 kotlin-for-forge
@@ -23,7 +26,11 @@ lithostitched
 mezzconfig
 playeranimator
 resourceful-lib
+supermartijn642s-config-lib
+supermartijn642s-core-lib
 syrup-library
+wunderlib-neoforge
+worldweaver-neoforge
 yacl
 yungs-api
 zeta
@@ -42,6 +49,7 @@ sodium
 ambientsounds
 first-person-model
 not-enough-animations
+partialhearts
 pf-neoforge
 sound-physics-remastered
 windy

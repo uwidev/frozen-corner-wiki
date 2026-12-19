@@ -1,8 +1,8 @@
 # The Custom Layer
 
 Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a
-small layer written on top: eleven datapacks, seven server-side mods, a both-sides companion and two
-client-side mods, plus a set of config choices.
+small layer written on top: our datapacks, server-side mods, companions, and a set of config
+choices.
 
 A datapack is not a mod. It is server-side game data, so there is nothing to install on your client,
 and it changes what a mod or vanilla does underneath. When a mod's own documentation disagrees with
@@ -26,10 +26,11 @@ and [[Server Settings]].
 | `wandering_traders` | One trader at the start of each in-game day for two days, then a day off, on natural ground near each player | Vanilla's spawner makes a visit rare and can fail; this gives it a rhythm people can plan around |
 | `cfc_bosses` | The `cfc:bosses` tag that lists the four respawning bosses | The companion reads a tag instead of hardcoding names |
 | `better_combat_compat` | Weapon attributes for modded weapons, chiefly the Naga Fang Dagger | Third-party, not authored here, but repacked to the 1.21.1 format |
+| `skelun_xp_reward_system` | Pays XP for cutting, digging, farming, harvesting, mining and travelling | Third-party, not authored here; the official 1.21.1 datapack for the flat XP change |
 
-## The seven server-side mods
+## The server-side mods
 
-Seven jars are written for this world. They are server-only: nothing in the client pack depends on
+These jars are written for this world. They are server-only: nothing in the client pack depends on
 them, and no other server has them.
 
 | Mod | What it does | Why it exists |
@@ -38,34 +39,50 @@ them, and no other server has them.
 | **Second Wind** | Replaces the Tirelessness effect with a temporary stamina recovery boost, plus a short gate that stops a burst refilling itself | The stock effect broke the stamina budget |
 | **Cold Coverage** | Scales freeze damage by how many armour slots are filled, and stops natural regeneration while you are freezing | The stock freeze immunity is one piece of leather, which is not a gradient |
 | **Heat Coverage** | Scales hyperthermia by how many armour slots are filled, and stops natural regeneration while the heat counter runs | TAN tags hyperthermia as armour-proof, so a full set was worth nothing against the Nether |
-| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown, with a trophy for the first player kill and a seal for a repeat | A finite boss list would otherwise run out forever |
+| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops | A finite boss list would otherwise run out forever |
 | **Heat Cache** | Reuses the heat scan result for 40 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
+| **Enchantment Gate** | Lowers the enchanting table's second-row requirement to at most level 10 and top-row requirement to at most level 20, while each offer is still rolled at its original power | Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment |
+| **Maid Overhaul** | Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, combat scaling and defense tuning, HUD sender and same-owner friendly fire guard | The owner wanted maids to progress past four favor levels and to have a clear combat role on this server |
+| **Raid Bosses** | Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change | Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash |
+| **Sign Locks** | Locks vanilla containers and doors with `[Private]` and `[More Users]` signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility | The owner wanted storage protection without a land-claim plugin. See [[Storage]] |
+| **Item Share** | Turns the share word in chat or `/share` into a hover card of the held item, with an optional client keybind | Item cards are useful for trading and showing gear, and the server sends them without a client jar |
 
 The full numbers for each are in the system page that owns the mechanic: [[Thirst]] for hand
 drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Coverage, [[Heat and Warmth]] for Heat
-Cache, [[Thirst]] and [[Food]] for Regen Gate, and [[Boss Lairs]] for Boss Lairs. Each also has a config file in
+Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Gate and XP Cost Display,
+[[Boss Lairs]] for Boss Lairs, [[Touhou Little Maid]] and [[Maid Combat]] for Maid Overhaul and Maid
+Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]] for Item Share. Each also has a config file in
 `server/config/`, so a value can move without a new mod.
 
-## The both-sides companion
+## The both-sides companions
 
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
 | **Grave Tools** | Registers the Grave Returner and Grave Buster items with their names, lore and models; the behaviour still lives in `frostgrave` | A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one |
+| **XP Cost Display** | Shows the enchanting table and anvil prices in XP, and removes the anvil's misleading chat lines | The stock client still draws level prices, including Too Expensive at 40 levels, while the server charges XP |
 
-Both sides need this jar: the item registry has to match, or a client without it is refused. The
-items are inert, and `frostgrave` matches their ids. Tools handed out before the ids existed, an
-echo shard and a nether star with the old custom data, still work. Its source is in
+Grave Tools is required on both sides: the item registry has to match, or a client without it is
+refused. The items are inert, and `frostgrave` matches their ids. Tools handed out before the ids
+existed, an echo shard and a nether star with the old custom data, still work. Its source is in
 `work/gravetools/`, and the tools are described in [[Death]].
+
+XP Cost Display is optional on the client. Its server half sends Flat EXP Costs' values over an
+optional channel, and its client half draws the prices. A client without it still joins and sees
+the vanilla level display, while the server charges the same XP. Its source is in
+`work/flatxpdisplay/`, and [[Experience]] describes the rules.
 
 ## The client-side mods
 
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
 | **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock | The bar is the player's UI, and the overlap with Jade is the player's to settle |
-| **Boss Lairs Client Stub** | Registers the four trophies and four seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
+| **Boss Lairs Client Stub** | Registers the four legacy trophies and four legacy seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
+| **Maid Overlay** | Draws the maid combat HUD, Jade and maid GUI status rows, and the Servant Bell stance row | The server sends the HUD data; the client needs the drawing code |
+| **Raid Bosses Client** | Lifts the same max-health ceiling on the client so Jade and the health bars show the real boss health | A client clamps max health at 1,024, so the real 1,200, 1,600 and 2,800 values would show as 1,024 |
+| **Item Share Keybind** | Sends the hovered or held stack to the server when you press the share key in a container; a focused text box keeps the key | The chat share works without it, but a key inside a container needs a client keybind |
 
-Both ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
+They ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
 `work/locatorbarlocal/`. See [[The Map]] for what a player can change with it. Grave Tools is in the
 both-sides section above because that jar has to run on the server as well.
@@ -79,9 +96,13 @@ both-sides section above because that jar has to run on the server as well.
 | Powder snow | Off | On |
 | Crops and farmland | Kept under snow | The mod's default breaks them |
 | Quark Simple Harvest | Off | On, and it would replant for free next to Right Click Harvest |
+| Experience | 100 XP per level, enchanting 100, 200 and 300 XP, anvil 100 XP per level of cost; Enchantment Gate lowers the second and top gates while keeping the offers at full strength | The vanilla level curve and level-priced enchanting and anvils |
 | Waystones | Costs off, inventory button off, no wild waystones, player-only stones, pets stay home | Paid travel and wild stones are the defaults |
 | More Mob Griefing Options | Four mobs re-allowed under the gamerule | The mod enables nothing until you list mobs |
 | Chunk Loaders | Each player is capped at 49 loaded chunks per world | The mod's default cap is unlimited |
+| Maid favor and combat | Ten favor levels, a scaled combat multiplier and the defensive retune | TLM's four-level curve and Vanilla Companion's stat mixin |
+| Boss combat | Phases, adds, enrage, leash and alt bars on top of Mowzie's static config | Mowzie's config has only static health and attack multipliers |
+| Sign Locks | Sign locks on containers and doors, with automation guards | The reference is a Fabric mod and is not installed stock |
 | Locator Bar | Reworked style, Y offset 0 | The mod's default style and offset |
 | Simple Fog Control | Terrain fog 45 to 95 percent of view distance, rain 37 to 85 | Thinner stock fog |
 | ImmediatelyFast | HUD batching off | Batching is on, and it drew the coordinate text over Jade's tooltip |
@@ -103,5 +124,5 @@ and check the mod's own docs, or hover the thing in game.
 - **Why each change happened:** [[Changelog]]
 - **The bosses that come back:** [[Boss Lairs]]
 - **The player-facing summary of the whole layer:** [[Server Settings]]
-- **The system a change belongs to:** [[Cold]], [[Heat and Warmth]], [[Food]], [[Stamina]], [[Death]] and [[Thirst]]
+- **The system a change belongs to:** [[Cold]], [[Heat and Warmth]], [[Food]], [[Stamina]], [[Death]], [[Thirst]] and [[Experience]]
 - **Which mods the wiki documents itself:** [[Mods Reference]]

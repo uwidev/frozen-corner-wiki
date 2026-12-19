@@ -15,6 +15,7 @@ rest is the fun part.
 | [[A Warm Base]] | Heat placement, roofs, paths and the rooms that matter | Put a campfire in the room you use |
 | [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
+| [[Maid Upgrades]] | Favor slots, altar recipes, TLM Spell baubles and what is craftable | Give her a gohei and aim for favor 384 |
 | [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
 | [[Vanilla Automation]] | Hoppers, droppers, the crafter and the plumbing every base starts with | Build a hopper line from a chest to a chest |
 | [[Automation Additions]] | What Quark adds on top: chutes, pipes, the trough and the redstone gadgets | Hang a chute under a hopper and watch the drop land |
@@ -32,7 +33,7 @@ These have the most moving parts. Other directions worth an evening:
   with [[Mowzie's Mobs]].
 - **Cook the long way.** Tea, sushi, sake and a steamer tower. See [[Youkai's Feasts]].
 - **Build a sled and take it somewhere.** [[Snowy Spirit]].
-- **Tame a maid** and give her a job. See [[Touhou Little Maid]].
+- **Tame a maid** and give her a job. See [[Touhou Little Maid]], then [[Maid Upgrades]].
 - **Go and look at things.** The world is the content; see [[The World]].
 - **Make the base beautiful.** Quark, Supplementaries, Handcrafted, Macaw's Holidays and the rest of
   the decor set. See [[Looks and Comfort]].

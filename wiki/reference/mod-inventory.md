@@ -1,7 +1,7 @@
 # Mod Inventory
 
-The client pack holds 93 mods and three jars written for this world. The server runs 31 more jars that
-no player installs. This page is the full inventory: what each jar does, what it needs from another
+The 1.5.0 client pack holds 102 mods and seven jars written for this world. The local server runs
+126 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 
 [[Mods Reference]] says which documentation to trust for a mod. [[The Custom Layer]] is the page for the
@@ -170,19 +170,24 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Mod | Sides | What it does |
 | --- | --- | --- |
 | Grave Tools | Both | Registers the Grave Returner and Grave Buster staff items that the death handling uses. |
+| XP Cost Display | Both | Shows the real XP prices on the enchanting table and anvil. The client half is optional; a client without it still joins and sees level prices. |
+| Item Share Keybind | Client | Sends the hovered stack from an open container to the server's share card; the world keeps `V` for voice and the maid interactions. |
 | Locator Bar Local | Client | Refuses the server's bar style, so the player's own placement and offsets hold. |
-| Boss Lairs Client Stub | Client | Registers the trophies and seals, so a client can join a server that hands them out. |
+| Maid Overlay | Client | Draws the maid combat HUD, the Jade status rows and the Servant Bell stance row. |
+| Boss Lairs Client Stub | Client | Registers the legacy trophies and seals so registry sync still accepts a server running Boss Lairs. |
+| Raid Bosses Client | Client | Lifts the client health-bar clamp so the tuned boss health values show. |
 
 ### What else the pack carries
 
 - **Three winter resource packs**, enabled by default: the Christmas pack, its emissive shim, and Soft Snowfall.
-- **Cirno's Field Guide**, a Patchouli book written for this world, plus the boss trophy models.
-- **Twelve datapacks**, which are server data rather than mods. [[The Custom Layer]] lists them.
+- **Cirno's Field Guide**, a Patchouli book written for this world, plus the legacy boss trophy models.
+- **Thirteen datapacks**, which are server data rather than mods. [[The Custom Layer]] lists them.
 
 ## The server side
 
-The server runs the pack mods that have a server half, plus 31 jars of its own. A player never installs
-this second list and a client does not check it. It is here because it explains parts of the world.
+The server runs the pack mods that have a server half, plus its own server-only jars. A player
+never installs this second list and a client does not check it. It is here because it explains
+parts of the world.
 
 ### World generation and structures
 
@@ -213,7 +218,7 @@ this second list and a client does not check it. It is here because it explains 
 | --- | --- |
 | Radium | The Lithium port: server tick performance. |
 | spark | The profiler. Profiles are written to file and decoded later. |
-| TabTPS | TPS and tick time in the tab list, boss bar or action bar. |
+| Tab List | Server TPS and tick time in the player list footer. |
 
 ### Gameplay changes only the server makes
 
@@ -223,6 +228,8 @@ this second list and a client does not check it. It is here because it explains 
 | Respawning Animals | Wild animals despawn when left far from players; bred, named or tamed ones stay. |
 | Right Click Harvest | Right-click a crop to harvest and replant it, for one seed of that crop. |
 | Infinite Trading | Villager and wandering trader offers never lock up. |
+| Flat EXP Costs | Charges enchanting and anvil operations in XP instead of levels. |
+| I Feel Bad | Flattens the level curve to 100 XP per level and leaves the other survival rules alone. |
 
 ### Libraries only the server needs
 
@@ -230,10 +237,11 @@ this second list and a client does not check it. It is here because it explains 
 | --- | --- |
 | CraterLib | The library Simple Discord Link is built on. |
 | Collective | Serilum's shared library, needed by Infinite Trading. |
+| Deimos | The config library Flat EXP Costs needs. |
 | JamLib | The library Right Click Harvest needs, itself built on Architectury. |
 | Puzzles Lib | The library Respawning Animals needs. |
 
-### The seven companions written here
+### The server-only companions written here
 
 | Mod | What it does |
 | --- | --- |
@@ -243,7 +251,12 @@ this second list and a client does not check it. It is here because it explains 
 | Heat Coverage | The same scale for hyperthermia, which armour normally does nothing against. |
 | Heat Cache | Caches the heat scan so the wide radius stays affordable. |
 | Regen Gate | Lines the slow healing gate up on hunger and thirst together. |
-| [[Boss Lairs]] | Brings the four bosses back where they died, with a trophy for the first kill and a seal for a repeat. |
+| Enchantment Gate | Lowers the second and top enchanting requirements to at most level 10 and 20 while keeping each offer's original power. |
+| Item Share | Turns `[item]` in a chat line or `/share` into a hover card for the held stack. |
+| Maid Overhaul | Replaces TLM's favor curve, adds stances and the defend task, and sends the maid HUD feed. |
+| Sign Locks | Locks supported containers and doors with signs and guards redstone, hopper and piston paths. |
+| [[Boss Lairs]] | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. |
+| Raid Bosses | Adds phases, adds, enrage, leashes and tuning to the four Mowzie's bosses and lifts the max-health ceiling. |
 
 The companions are described in [[The Custom Layer]], and the mechanic each one tunes is on
 [[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]] and [[Boss Lairs]].
@@ -293,9 +306,9 @@ jar's own metadata, so it matches the builds in the pack.
 | Youkai's Feasts | Farmer's Delight |
 | YUNG's Better Dungeons, Mineshafts, Strongholds, Witch Huts (server) | YUNG's API |
 
-Four declared dependencies are libraries that ride inside their parent jar instead of standing beside
-it: XaeroLib in the Xaero mods, Apollo Lib in Lithostitched, Biolith in Quark, and the Adventure stack
-in TabTPS. They have no row of their own because the pack does not install them separately.
+Three declared dependencies are libraries that ride inside their parent jar instead of standing beside
+it: XaeroLib in the Xaero mods, Apollo Lib in Lithostitched, and Biolith in Quark. They have no row of
+their own because the pack does not install them separately.
 
 Two companions declare their parent as optional, because they still start without it: Hand Drinking
 Chill exists for Tough As Nails, and Second Wind for Stamina For Tweakers. Locator Bar Local is built
@@ -346,7 +359,7 @@ These are the cases where a missing client piece fails the join instead of quiet
 | --- | --- |
 | More Mob Griefing Options | It registers a command argument type, so a client without it cannot use the gamerule command. |
 | Grave Tools | It registers two items, and the item registry has to match between client and server. |
-| Boss Lairs | The server jar registers trophies and seals; the client stub registers the same items, and a client without them is refused. |
+| Boss Lairs | The server jar registers the legacy trophies and seals; the client stub registers the same items, and a client without them is refused. Nothing drops them. |
 | Chunk Loaders | It registers blocks, so the pack has to carry it on both sides; a client without it is refused. |
 | Waystones | Not a registry mod, but the client's enableCosts has to match the server's, or it greys out destinations it thinks are unaffordable. |
 

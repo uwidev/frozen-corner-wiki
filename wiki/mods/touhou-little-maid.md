@@ -6,6 +6,10 @@ This is the biggest single mod in the pack after Quark, and the one with the mos
 The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
 
+The ten-level favor table, family, stances, Defend task, 23-task roster and HUD below are part of
+pack 1.5.0. The detailed combat numbers and altar recipes are in [[Maid Combat]] and
+[[Maid Upgrades]].
+
 ## Getting one
 
 - **Tame a maid with cake.** That is the whole ritual. She follows you after that.
@@ -99,10 +103,8 @@ you, with a 30 second cooldown on the order itself.
 
 The client companion `maidoverlay` draws a compact HUD at left-center when a maid is in danger: HP
 and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
-danger, and Alt-drag moves it. Staff and the next pack carry it; the Servant Bell screen row is the
+danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the Servant Bell screen row is the
 next client pass.
-
-## Gear and storage
 
 ## Gear and storage
 
@@ -112,6 +114,8 @@ next client pass.
   (18 slots plus a portable station), an **Ender Chest** backpack, and a **Tank** backpack holding
   10,000 mB of fluid. Right-click her with the backpack to put it on, and use shears to take it off.
 - **Glass bottle on a maid** takes her stored experience. It is her experience, so ask first.
+  Her experience is stored as raw XP points, not on the player level curve. Each bottle takes 12
+  stored points, and throwing it returns 3 to 11 XP, so bottling is lossy. See [[Experience]].
 
 ## The altar and the shrine
 
@@ -174,13 +178,16 @@ Four addons are installed, and together they are what makes a maid feel alive.
 chat, so it needs a configured model and a persona. The Maid Settings screen has global and per-maid
 switches, and maid-to-maid chat is off by default.
 
-**Spell** adds **Spell Combat** and **Ranged Spell** tasks, which need a spell book on her. Unlike the
-original mod, **spell cards are not items here**: the library they come from is not installed, so what
-you get is the spell book, the whitelist and the baubles.
+**Spell** adds **Spell Combat** and **Ranged Spell** tasks. There is no spell provider because
+Iron's Spellbooks is not installed: the tasks can still be selected (the 1.9.2 code does not
+enforce the spell-book requirement), Spell Combat falls back to an 8-tick melee attack, and Ranged
+Spell does nothing. The passive baubles still work and are the main source of the boss-fight
+outliers. See [[Touhou Little Maid: Spell]] and [[Maid Combat]].
 
-**Vanilla Companion** is the balance patch: the stat table above, the broom cost, no ranged on the
-broom, and slower danmaku charging. If a guide written for the base mod promises a level 3 maid who
-soloes a boss, that is not this server.
+**Vanilla Companion** still supplies the broom cost, no ranged on the broom, and a 35-tick Danmaku
+charge base. The server's **Maid Overhaul** companion supersedes its four-level balance patch with
+the ten-level table above and its own combat scaling; the stats and scaling are in
+[[Maid Combat]].
 
 ## Practical advice
 

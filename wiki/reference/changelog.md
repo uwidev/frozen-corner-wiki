@@ -7,6 +7,94 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.0 (2026-12-19)
+
+- **Maids now have ten favor levels.** Favor thresholds are 0, 77, 154, 230, 307, 384, 461, 538,
+  614, 691 and 768 points, with health rising from 20 to 104 and attack from 2.0 to 7.6. Favor
+  comes from idle play, picnics, sleeping in her bed, board games and shared hostile kills; it falls
+  on hits, death, neglect past three days and disliked food. Your maids no longer sweep each other
+  or you. At level 10, right-click with a heart of the sea to start a three-day gestation; the child
+  is born at level 3 with 60 percent of the parent's health, half the damage and 0.65 scale, cannot
+  breed, and costs the parent a level if she dies. Stances are
+  `/maidoverhaul stance feed|defend|attack`; Defend guards you within six blocks, ignores the four
+  raid bosses and returns below 30 percent health. A compact combat HUD shows the maid in trouble
+  and the one you last commanded; Alt-drag moves it. Maid damage is scaled to the three-player
+  stamina benchmark, so the displayed health and attack are no longer the final damage you see.
+  See [[Touhou Little Maid]] and [[Maid Combat]].
+- **Containers and doors can be locked with signs.** Hold a normal sign and right-click a chest,
+  barrel, shulker box, dispenser, dropper, furnace, smoker, lectern, beacon or door to attach a
+  `[Private]` sign. Add players with `[More Users]`; only players who have joined the server can
+  be named. Hoppers, droppers, pistons, explosions, redstone doors and Carry On respect the lock.
+  An op can open or break a locked block, and the owner's `[Private]` sign is the way to unlock.
+  See [[Storage]].
+- **Lower enchanting gates keep full offers.** The second enchanting row asks for at most level 10
+  and the top row at most level 20; the first row stays vanilla. The enchantment is still rolled
+  at its original power, including the top row's full 30. If a row is locked by level, the tooltip
+  still shows the red requirement above the XP price. See [[Experience]].
+- **XP is a flat 100 per level.** The enchanting table's offers cost 100, 200 and 300 XP, exactly
+  one, two and three levels, and an anvil operation costs 100 XP for each level of its vanilla
+  cost. The first row keeps its usual level gate; the second row asks for at most level 10 and the
+  top row for at most level 20, without weakening the enchantment, which is still rolled at its
+  original power. Level 30 takes 3000 XP, more than vanilla's 1395. The 40-level Too Expensive wall
+  is gone. The table rows and the anvil label show the XP price. Mining, digging, cutting wood,
+  harvesting, farming and travelling now pay XP as well as the usual sources.
+- **Death follows the flat curve.** The 20 percent experience penalty still applies only to points
+  in completed levels, so it is now a fifth of your completed levels: level 30 drops to 24 and
+  loses 600 XP. Partial progress toward the next level is untouched.
+- **Boss adds scale with nearby players.** The Wroughtnaut, Frostmaw, Umvuthi and Naga phase and
+  enrage add counts use three nearby players as the baseline. Only alive, non-creative,
+  non-spectator players within 19.2 blocks (80 percent of the default 24 block leash) count; fewer
+  players spawn fewer adds, and above three the growth slows logarithmically: each doubling adds
+  half the configured count. For example, six nearby players turn base 2 and base 3 entries into 3
+  and 5 adds. Each entry keeps at least one and caps at 32. The baseline is where configured counts
+  stay unchanged, not a minimum or cap. Boss health and attack stay fixed.
+- **Enrage keeps calling reinforcements.** After the opening wave, an enraged boss repeats its add
+  wave every 40 seconds while it has a live target, leaving time to run to the adds, kill them and
+  damage the boss. Losing the target resets the wave timer.
+- **The Wroughtnaut's enrage waits five minutes.** The old three-minute trigger fired during normal
+  play, so it is now 300 seconds of continuous combat; losing the target still resets the clock.
+- **Shields survive the Wroughtnaut and Frostmaw.** Their hardcoded shield break no longer destroys a
+  diamond shield in one hit; one block takes at most 16 durability, then Shield Expansion's normal
+  wear applies.
+- **The Naga stays in its dive.** The companion's 24 block pull no longer teleports it home during a
+  swoop; its stock 50 block home and target range remain.
+- **Umvuthi stops healing while idle.** Being pushed out of target range no longer restores its
+  health. The healer cranes and their invulnerability are unchanged.
+- **The tuning target is a three-player group.** Balance is for diamond gear with lower-mid enchants
+  (Protection II, Feather Falling II, Sharpness II, Unbreaking II), not full diamond with no
+  Protection.
+- **Bosses got tougher.** Health is now 1200 (Wroughtnaut), 2800 (Frostmaw and Umvuthi) and 1600
+  (Naga), and attack is 20, 12, 5 and 12. The max-health ceiling is lifted to 4,096 to fit them,
+  and a client companion makes Jade and the health bars show the real value. Naga's poison ball is
+  6 magic, about four hearts total on a direct hit including poison; it does not grow with Naga's
+  Strength. Frostmaw's slam is 2.3 times its attack: about 4.5 hearts ordinarily, 6.4 in phase two
+  and 8.6 when enraged after Protection II, so there is no per-hit player cap. The Wroughtnaut takes
+  10 percent of entity damage outside its vertical slam recovery, or 15 percent from behind, so a
+  group can all chip between slams; during the recovery it takes normal damage from all sides,
+  while a hit from behind still does four times normal damage and ends the slam. Its enraged
+  ordinary swing is the requested four hearts on the baseline kit; Frostmaw's phase two swipe is
+  about 1.75 hearts; Naga's enraged melee is about 2.3 hearts.
+- **The Wroughtnaut flinches only from a back hit in the recovery.** Outside the slam recovery chip
+  hits no longer stagger or interrupt it. During the recovery front and side hits deal normal
+  damage without staggering or ending the slam; a behind hit does 4x, plays the hurt animation and
+  ends the slam. The back arc uses the same 220 degree test as the back bonus, including at the
+  wrap-around angle.
+- **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
+  stay in existing inventories and worlds; they are inert keepsakes.
+- **The End has more to find.** Better End adds End biomes, plants, materials and structures, and
+  Bigger End Cities makes End Cities larger and more branching. The End was reset for 1.5.0, so
+  the current End generates with these features from the start; the old End is gone.
+- **Carry On lets you move containers and small mobs.** With empty hands, hold Shift and
+  right-click a single-block container or a small mob to lift it, then right-click to place it.
+  Contents and data come along. A loaded container or a large mob slows you. Hostile mobs,
+  waystones, beds, players, maids and locked containers are protected; spawners can still be
+  carried. See [[Inventory]].
+- **Ordinary mobs fight differently.** Mob AI Tweaks adds moves and tactics to many ordinary mobs
+  and some bosses, and the Ender Dragon and Wither fights change. A Warden shows a health bar
+  while it fights and a bell can stun it. See [[Hazards]] and [[Combat]].
+- **Tab List replaces TabTPS.** The player list footer shows server TPS and tick time (MSPT) for
+  every player. TPS near 20 is healthy; MSPT near 50 or below keeps up. No client mod is needed.
+
 ## 1.4.5 (2026-12-14)
 
 - **Sharing moves to V.** `T` belongs to the trash slot again, and sharing a hovered item gets its

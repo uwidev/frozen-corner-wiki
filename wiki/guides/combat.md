@@ -35,7 +35,7 @@ Youkai's Feasts dishes carry combat effects too, and the effect list is in [[You
    is the single biggest survivability upgrade you can craft early.
 2. **Practise the parry on something slow.** Time the raise, take the stagger, and hit the opening.
    The timing is the skill.
-3. **Iron gear and an axe.** Enchant Sharpness and Protection when you have a table and levels.
+3. **Iron gear and an axe.** Enchant Sharpness and Protection when you have a table, lapis and XP.
 4. **Take one Tirelessness potion into the first real dungeon.** It speeds recovery; it does not make
    you immune, so it changes a fight, not a mistake.
 5. **Hunt a Mowzie's boss when you can spare the gear.** Their drops are the weapons and masks worth

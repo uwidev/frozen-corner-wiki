@@ -1,6 +1,6 @@
 # Mods Reference
 
-The pack runs 93 mods. Most are someone else's work with someone else's documentation, and there is no
+The 1.5.0 pack runs 102 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
 jar and the relations between them.
@@ -58,7 +58,9 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Mod | What it is | Read |
 | --- | --- | --- |
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
-| Boss Lairs | The four Mowzie's bosses come back where they died, with a trophy for a first kill and a seal for a repeat | [[Boss Lairs]] |
+| Touhou Little Maid: Spell | Spell tasks and baubles, the Warden-fight outliers, and what is inactive without Iron's Spellbooks | [[Touhou Little Maid: Spell]] |
+| Boss Lairs | The four Mowzie's bosses come back where they died; the legacy trophies and seals are no longer dropped | [[Boss Lairs]] |
+| Raid Bosses | Phases, player-scaled add waves and enrage on the four Mowzie's bosses | [[Boss Lairs]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
@@ -79,9 +81,16 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Simple Fog Control, AppleSkin, Cosmetic Armor Reworked Forked, First-person Model, LambDynamicLights, Exposure: Polaroid | [[Looks and Comfort]] for client preferences |
 | Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
 | FallingTree | [[Hazards]] for whole trees dropping at the cut |
-| Hand Drinking Chill, Second Wind, Cold Coverage, Heat Cache, Regen Gate | [[The Custom Layer]], plus the system page each one tunes |
+| Hand Drinking Chill, Second Wind, Cold Coverage, Heat Cache, Regen Gate, Enchantment Gate | [[The Custom Layer]], plus the system page each one tunes |
 | Infinite Trading | [[Server Settings]] for traders whose offers never lock |
 | More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
+| Flat EXP Costs, I Feel Bad | [[Experience]] for the 100 XP level curve and the enchanting and anvil prices |
+| Enchantment Gate | [[Experience]] for the lower enchanting gates and the preserved offer power |
+| XP Cost Display | [[Experience]] for the XP-price display and what a client without it sees |
+| Sign Locks | [[Storage]] for locking containers and doors with `[Private]` and `[More Users]` signs |
+| Carry On | [[Inventory]] for lifting a single-block container or a small mob |
+| Mob AI Tweaks | [[Combat]] for extra moves and tactics on ordinary mobs |
+| BetterEnd: New Dawn, Bigger End Cities | [[The World]] for the new End biomes, materials and larger End Cities |
 
 If one of these grows into something a player has to learn, it graduates to an article in this
 folder and the row above is replaced by a link.
@@ -137,18 +146,21 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 ## Written for this server
 
-Seven small server-only mods are ours, not Modrinth content, and they have no upstream page to link:
-Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate and Boss
-Lairs. They exist to make cold water cost heat, to fix the Tirelessness effect, to scale freeze and
-heat damage by armour pieces, to keep the heat scan from eating the tick budget, to line the healing
-gate up on both bars, and to bring the bosses back. Two more companions run on the client too: Grave
-Tools, which registers the staff grave items, and the Boss Lairs client stub, which registers the
-trophies and seals. The settings they read are in [[Server Settings]], and [[The Custom Layer]] lists
-them next to the datapacks.
+Small server-only mods are ours, not Modrinth content, and have no upstream page to link. They
+include Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate,
+Enchantment Gate, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks and Item Share. They exist to
+make cold water cost heat, to fix the Tirelessness effect, to scale freeze and heat damage by
+armour pieces, to keep the heat scan from eating the tick budget, to line the healing gate up on
+both bars, to lower the enchanting requirements without weakening the offers, to bring the bosses
+back, to overhaul maids, to give the four bosses phases and adds, to lock containers with signs,
+and to share items as hover cards. Some companions run on both sides or only on the client: Grave
+Tools registers the staff grave items, XP Cost Display draws the XP prices, and the client HUD and
+control jars are in [[The Custom Layer]]. The settings they read are in [[Server Settings]], and
+[[The Custom Layer]] lists them next to the datapacks.
 
-The eleven datapacks are the other half of that layer, and they are not mods: no client install, no
-upstream page, just server data that changes what a mod would otherwise do. [[The Custom Layer]] is
-the full inventory.
+The thirteen datapacks are the other half of that layer, and they are not mods: no client install,
+no upstream page, just server data that changes what a mod would otherwise do. [[The Custom Layer]]
+is the full inventory.
 
 ## The in-game books
 
