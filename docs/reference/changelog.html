@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -37,6 +37,7 @@
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
+<a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -53,6 +54,8 @@
 <a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/experience.html">Experience</a>
+<a class="" href="../systems/maid-combat.html">Maid Combat</a>
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
@@ -68,6 +71,7 @@
 <a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
 <a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
 <a class="" href="../mods/wildex.html">Wildex Bestiary</a>
 <a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
@@ -105,6 +109,94 @@
 <p>The version number tells you how big a release is. The third digit is a fix, the second is a batch
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.</p>
+<h2 id="150-2026-12-19">1.5.0 (2026-12-19)<a class="hlink" href="#150-2026-12-19" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Maids now have ten favor levels.</strong> Favor thresholds are 0, 77, 154, 230, 307, 384, 461, 538,
+  614, 691 and 768 points, with health rising from 20 to 104 and attack from 2.0 to 7.6. Favor
+  comes from idle play, picnics, sleeping in her bed, board games and shared hostile kills; it falls
+  on hits, death, neglect past three days and disliked food. Your maids no longer sweep each other
+  or you. At level 10, right-click with a heart of the sea to start a three-day gestation; the child
+  is born at level 3 with 60 percent of the parent's health, half the damage and 0.65 scale, cannot
+  breed, and costs the parent a level if she dies. Stances are
+  <code>/maidoverhaul stance feed|defend|attack</code>; Defend guards you within six blocks, ignores the four
+  raid bosses and returns below 30 percent health. A compact combat HUD shows the maid in trouble
+  and the one you last commanded; Alt-drag moves it. Maid damage is scaled to the three-player
+  stamina benchmark, so the displayed health and attack are no longer the final damage you see.
+  See <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> and <a href="../systems/maid-combat.html">Maid Combat</a>.</li>
+<li><strong>Containers and doors can be locked with signs.</strong> Hold a normal sign and right-click a chest,
+  barrel, shulker box, dispenser, dropper, furnace, smoker, lectern, beacon or door to attach a
+  <code>[Private]</code> sign. Add players with <code>[More Users]</code>; only players who have joined the server can
+  be named. Hoppers, droppers, pistons, explosions, redstone doors and Carry On respect the lock.
+  An op can open or break a locked block, and the owner's <code>[Private]</code> sign is the way to unlock.
+  See <a href="../systems/storage.html">Storage</a>.</li>
+<li><strong>Lower enchanting gates keep full offers.</strong> The second enchanting row asks for at most level 10
+  and the top row at most level 20; the first row stays vanilla. The enchantment is still rolled
+  at its original power, including the top row's full 30. If a row is locked by level, the tooltip
+  still shows the red requirement above the XP price. See <a href="../systems/experience.html">Experience</a>.</li>
+<li><strong>XP is a flat 100 per level.</strong> The enchanting table's offers cost 100, 200 and 300 XP, exactly
+  one, two and three levels, and an anvil operation costs 100 XP for each level of its vanilla
+  cost. The first row keeps its usual level gate; the second row asks for at most level 10 and the
+  top row for at most level 20, without weakening the enchantment, which is still rolled at its
+  original power. Level 30 takes 3000 XP, more than vanilla's 1395. The 40-level Too Expensive wall
+  is gone. The table rows and the anvil label show the XP price. Mining, digging, cutting wood,
+  harvesting, farming and travelling now pay XP as well as the usual sources.</li>
+<li><strong>Death follows the flat curve.</strong> The 20 percent experience penalty still applies only to points
+  in completed levels, so it is now a fifth of your completed levels: level 30 drops to 24 and
+  loses 600 XP. Partial progress toward the next level is untouched.</li>
+<li><strong>Boss adds scale with nearby players.</strong> The Wroughtnaut, Frostmaw, Umvuthi and Naga phase and
+  enrage add counts use three nearby players as the baseline. Only alive, non-creative,
+  non-spectator players within 19.2 blocks (80 percent of the default 24 block leash) count; fewer
+  players spawn fewer adds, and above three the growth slows logarithmically: each doubling adds
+  half the configured count. For example, six nearby players turn base 2 and base 3 entries into 3
+  and 5 adds. Each entry keeps at least one and caps at 32. The baseline is where configured counts
+  stay unchanged, not a minimum or cap. Boss health and attack stay fixed.</li>
+<li><strong>Enrage keeps calling reinforcements.</strong> After the opening wave, an enraged boss repeats its add
+  wave every 40 seconds while it has a live target, leaving time to run to the adds, kill them and
+  damage the boss. Losing the target resets the wave timer.</li>
+<li><strong>The Wroughtnaut's enrage waits five minutes.</strong> The old three-minute trigger fired during normal
+  play, so it is now 300 seconds of continuous combat; losing the target still resets the clock.</li>
+<li><strong>Shields survive the Wroughtnaut and Frostmaw.</strong> Their hardcoded shield break no longer destroys a
+  diamond shield in one hit; one block takes at most 16 durability, then Shield Expansion's normal
+  wear applies.</li>
+<li><strong>The Naga stays in its dive.</strong> The companion's 24 block pull no longer teleports it home during a
+  swoop; its stock 50 block home and target range remain.</li>
+<li><strong>Umvuthi stops healing while idle.</strong> Being pushed out of target range no longer restores its
+  health. The healer cranes and their invulnerability are unchanged.</li>
+<li><strong>The tuning target is a three-player group.</strong> Balance is for diamond gear with lower-mid enchants
+  (Protection II, Feather Falling II, Sharpness II, Unbreaking II), not full diamond with no
+  Protection.</li>
+<li><strong>Bosses got tougher.</strong> Health is now 1200 (Wroughtnaut), 2800 (Frostmaw and Umvuthi) and 1600
+  (Naga), and attack is 20, 12, 5 and 12. The max-health ceiling is lifted to 4,096 to fit them,
+  and a client companion makes Jade and the health bars show the real value. Naga's poison ball is
+  6 magic, about four hearts total on a direct hit including poison; it does not grow with Naga's
+  Strength. Frostmaw's slam is 2.3 times its attack: about 4.5 hearts ordinarily, 6.4 in phase two
+  and 8.6 when enraged after Protection II, so there is no per-hit player cap. The Wroughtnaut takes
+  10 percent of entity damage outside its vertical slam recovery, or 15 percent from behind, so a
+  group can all chip between slams; during the recovery it takes normal damage from all sides,
+  while a hit from behind still does four times normal damage and ends the slam. Its enraged
+  ordinary swing is the requested four hearts on the baseline kit; Frostmaw's phase two swipe is
+  about 1.75 hearts; Naga's enraged melee is about 2.3 hearts.</li>
+<li><strong>The Wroughtnaut flinches only from a back hit in the recovery.</strong> Outside the slam recovery chip
+  hits no longer stagger or interrupt it. During the recovery front and side hits deal normal
+  damage without staggering or ending the slam; a behind hit does 4x, plays the hurt animation and
+  ends the slam. The back arc uses the same 220 degree test as the back bonus, including at the
+  wrap-around angle.</li>
+<li><strong>Bosses drop no trophies or seals.</strong> Every kill drops only the stock Mowzie's loot. The old items
+  stay in existing inventories and worlds; they are inert keepsakes.</li>
+<li><strong>The End has more to find.</strong> Better End adds End biomes, plants, materials and structures, and
+  Bigger End Cities makes End Cities larger and more branching. The End was reset for 1.5.0, so
+  the current End generates with these features from the start; the old End is gone.</li>
+<li><strong>Carry On lets you move containers and small mobs.</strong> With empty hands, hold Shift and
+  right-click a single-block container or a small mob to lift it, then right-click to place it.
+  Contents and data come along. A loaded container or a large mob slows you. Hostile mobs,
+  waystones, beds, players, maids and locked containers are protected; spawners can still be
+  carried. See <a href="../systems/inventory.html">Inventory</a>.</li>
+<li><strong>Ordinary mobs fight differently.</strong> Mob AI Tweaks adds moves and tactics to many ordinary mobs
+  and some bosses, and the Ender Dragon and Wither fights change. A Warden shows a health bar
+  while it fights and a bell can stun it. See <a href="../systems/hazards.html">Hazards</a> and <a href="../systems/combat.html">Combat</a>.</li>
+<li><strong>Tab List replaces TabTPS.</strong> The player list footer shows server TPS and tick time (MSPT) for
+  every player. TPS near 20 is healthy; MSPT near 50 or below keeps up. No client mod is needed.</li>
+</ul>
 <h2 id="145-2026-12-14">1.4.5 (2026-12-14)<a class="hlink" href="#145-2026-12-14" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Sharing moves to V.</strong> <code>T</code> belongs to the trash slot again, and sharing a hovered item gets its
@@ -253,13 +345,14 @@ world is on <a href="../reference/settings.html">Server Settings</a>.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/bosslairs.html">Boss Lairs</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/changelog.md</span>
-        <span class="chip">1717 words</span>
+        <span class="chip">2995 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
     </article>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
+<li><a href="#150-2026-12-19">1.5.0 (2026-12-19)</a></li>
 <li><a href="#145-2026-12-14">1.4.5 (2026-12-14)</a></li>
 <li><a href="#144-2026-12-13">1.4.4 (2026-12-13)</a></li>
 <li><a href="#143-2026-12-12">1.4.3 (2026-12-12)</a></li>

@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -37,6 +37,7 @@
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
+<a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -53,6 +54,8 @@
 <a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/experience.html">Experience</a>
+<a class="" href="../systems/maid-combat.html">Maid Combat</a>
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
@@ -68,6 +71,7 @@
 <a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="current" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
 <a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
 <a class="" href="../mods/wildex.html">Wildex Bestiary</a>
 <a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
@@ -104,6 +108,9 @@
 This is the biggest single mod in the pack after Quark, and the one with the most moving parts.</p>
 <p>The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game <strong>Memorizable Gensokyo</strong> book is the other reference, and it is accurate.</p>
+<p>The ten-level favor table, family, stances, Defend task, 23-task roster and HUD below are part of
+pack 1.5.0. The detailed combat numbers and altar recipes are in <a href="../systems/maid-combat.html">Maid Combat</a> and
+<a href="../guides/maid-upgrades.html">Maid Upgrades</a>.</p>
 <h2 id="getting-one">Getting one<a class="hlink" href="#getting-one" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Tame a maid with cake.</strong> That is the whole ritual. She follows you after that.</li>
@@ -257,17 +264,18 @@ backpack, stash and gestation display are pending.</p>
 you, with a 30 second cooldown on the order itself.</p>
 <p>The client companion <code>maidoverlay</code> draws a compact HUD at left-center when a maid is in danger: HP
 and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
-danger, and Alt-drag moves it. Staff and the next pack carry it; the Servant Bell screen row is the
+danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the Servant Bell screen row is the
 next client pass.</p>
 <h2 id="gear-and-storage">Gear and storage<a class="hlink" href="#gear-and-storage" title="Permanent link">#</a></h2>
-<h2 id="gear-and-storage_1">Gear and storage<a class="hlink" href="#gear-and-storage_1" title="Permanent link">#</a></h2>
 <ul>
 <li>She has <strong>four armour slots</strong> and hand slots in her GUI. She renders whatever you give her.</li>
 <li><strong>Baubles</strong> go in her bauble slots: item magnets, projectile protection, undead charms and more.</li>
 <li><strong>Backpacks</strong> come in 12, 24 and 36 slots. Variants: a <strong>Crafting Table</strong> and a <strong>Furnace</strong> backpack
   (18 slots plus a portable station), an <strong>Ender Chest</strong> backpack, and a <strong>Tank</strong> backpack holding
   10,000 mB of fluid. Right-click her with the backpack to put it on, and use shears to take it off.</li>
-<li><strong>Glass bottle on a maid</strong> takes her stored experience. It is her experience, so ask first.</li>
+<li><strong>Glass bottle on a maid</strong> takes her stored experience. It is her experience, so ask first.
+  Her experience is stored as raw XP points, not on the player level curve. Each bottle takes 12
+  stored points, and throwing it returns 3 to 11 XP, so bottling is lossy. See <a href="../systems/experience.html">Experience</a>.</li>
 </ul>
 <h2 id="the-altar-and-the-shrine">The altar and the shrine<a class="hlink" href="#the-altar-and-the-shrine" title="Permanent link">#</a></h2>
 <p>The altar is her crafting table, and it is a structure, not an item:</p>
@@ -321,12 +329,15 @@ Place it and ride it, and it flies, <strong>but only with a maid aboard</strong>
 <p><strong>Self-Talk</strong> makes her mutter, greet you when you log in, and chat with other maids. It reuses the AI
 chat, so it needs a configured model and a persona. The Maid Settings screen has global and per-maid
 switches, and maid-to-maid chat is off by default.</p>
-<p><strong>Spell</strong> adds <strong>Spell Combat</strong> and <strong>Ranged Spell</strong> tasks, which need a spell book on her. Unlike the
-original mod, <strong>spell cards are not items here</strong>: the library they come from is not installed, so what
-you get is the spell book, the whitelist and the baubles.</p>
-<p><strong>Vanilla Companion</strong> is the balance patch: the stat table above, the broom cost, no ranged on the
-broom, and slower danmaku charging. If a guide written for the base mod promises a level 3 maid who
-soloes a boss, that is not this server.</p>
+<p><strong>Spell</strong> adds <strong>Spell Combat</strong> and <strong>Ranged Spell</strong> tasks. There is no spell provider because
+Iron's Spellbooks is not installed: the tasks can still be selected (the 1.9.2 code does not
+enforce the spell-book requirement), Spell Combat falls back to an 8-tick melee attack, and Ranged
+Spell does nothing. The passive baubles still work and are the main source of the boss-fight
+outliers. See <a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a> and <a href="../systems/maid-combat.html">Maid Combat</a>.</p>
+<p><strong>Vanilla Companion</strong> still supplies the broom cost, no ranged on the broom, and a 35-tick Danmaku
+charge base. The server's <strong>Maid Overhaul</strong> companion supersedes its four-level balance patch with
+the ten-level table above and its own combat scaling; the stats and scaling are in
+<a href="../systems/maid-combat.html">Maid Combat</a>.</p>
 <h2 id="practical-advice">Practical advice<a class="hlink" href="#practical-advice" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Tame her early.</strong> A base with a maid in it is more pleasant than an empty one, and the mod's charm
@@ -351,10 +362,10 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li>Backpacks and what else holds things: <a href="../systems/inventory.html">Inventory</a></li>
 <li>The fumo shelf next to her: <a href="../mods/fumo.html">Fumo</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/aquaculture.html">Aquaculture</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/aquaculture.html">Aquaculture</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/touhou-little-maid.md</span>
-        <span class="chip">1947 words</span>
+        <span class="chip">2035 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -367,7 +378,6 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li><a href="#family">Family</a></li>
 <li><a href="#stances-and-the-combat-hud">Stances and the combat HUD</a></li>
 <li><a href="#gear-and-storage">Gear and storage</a></li>
-<li><a href="#gear-and-storage_1">Gear and storage</a></li>
 <li><a href="#the-altar-and-the-shrine">The altar and the shrine</a></li>
 <li><a href="#the-broom">The broom</a></li>
 <li><a href="#her-voice-and-her-chat">Her voice and her chat</a></li>

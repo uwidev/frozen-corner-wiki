@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -37,6 +37,7 @@
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
+<a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -53,6 +54,8 @@
 <a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/experience.html">Experience</a>
+<a class="" href="../systems/maid-combat.html">Maid Combat</a>
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
@@ -68,6 +71,7 @@
 <a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
 <a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
 <a class="" href="../mods/wildex.html">Wildex Bestiary</a>
 <a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
@@ -166,6 +170,32 @@ guide has the kit list: <a href="../guides/fishing.html">Fishing</a>.</p>
 <p><strong>27 slots</strong>, personal, with the same contents from every ender chest you open. It does not add
 slots; it moves the stash you already have to wherever you are. Bring a pickaxe with silk touch if
 you want to move the chest itself.</p>
+<h2 id="locking-containers-sign-locks">Locking containers (Sign Locks)<a class="hlink" href="#locking-containers-sign-locks" title="Permanent link">#</a></h2>
+<p>The server carries <strong>Sign Locks</strong>, a sign-based lock for containers and doors. It is not a land
+claim; it protects one chest, barrel, shulker box, dispenser, dropper, furnace, smoker, lectern,
+beacon or door at a time.</p>
+<ul>
+<li><strong>To lock:</strong> hold a normal sign (not a hanging sign) and right-click the block while not
+  sneaking. One sign is used and a <code>[Private]</code> sign with your name appears on the block.</li>
+<li><strong>To share:</strong> a player with access holds a sign and right-clicks the locked block to add a
+  <code>[More Users]</code> sign, then writes names on lines 2 to 4. The owner can also put extra names on
+  lines 2 and 3 of the owner sign. Names must match players who have joined the server at least
+  once and must fit on a sign line.</li>
+<li><strong>To unlock:</strong> break the owner <code>[Private]</code> sign. Breaking a locked block itself needs an op.</li>
+<li><strong>Double chests and doors:</strong> both halves of a double chest and both halves of a door are one
+  lock. Two separately locked chests that are later merged deny non-ops until an op breaks one
+  side. Double doors are not linked.</li>
+<li><strong>Automation:</strong> hoppers, hopper minecarts, droppers, pistons, explosions and redstone doors
+  respect the lock, and a locked door's support block cannot be broken by a non-op. Carry On will
+  not pick up a locked container.</li>
+<li><strong>Ops:</strong> permission level 2 can open, manage and break locks that are not theirs. Each bypass
+  sends a chat notice starting <code>SignLock: OP bypass:</code> and is logged.</li>
+<li><strong>Limits:</strong> only the vanilla lockable families are covered. Modded containers and automation
+  that bypasses vanilla hopper and dropper paths are not. An owner renaming the owner line gets a
+  confirmation screen; the saved owner, not the sign text, is the authority.</li>
+</ul>
+<p>Sign Locks is a server-side companion, so there is no client mod to install. The details for
+staff are in <a href="../reference/custom-layer.html">The Custom Layer</a>.</p>
 <h2 id="practical-rules">Practical rules<a class="hlink" href="#practical-rules" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>The base is the "might need it" pile.</strong> A cabinet is cheap; filling the bag with it is not.</li>
@@ -183,11 +213,12 @@ you want to move the chest itself.</p>
 <li>The kitchen it belongs to: <a href="../guides/cooking.html">Cooking</a></li>
 <li>The fishing kit it holds: <a href="../guides/fishing.html">Fishing</a></li>
 <li>What death does to your stuff: <a href="../systems/death.html">Death</a></li>
+<li>How the lock is configured: <a href="../reference/custom-layer.html">The Custom Layer</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/automation-additions.html">Automation Additions</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../guides/vanilla-automation.html">Vanilla Automation</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/automation-additions.html">Automation Additions</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../guides/vanilla-automation.html">Vanilla Automation</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/storage.md</span>
-        <span class="chip">513 words</span>
+        <span class="chip">845 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -200,6 +231,7 @@ you want to move the chest itself.</p>
 <li><a href="#basket-farmers-delight">Basket (Farmer's Delight)</a></li>
 <li><a href="#tackle-box-aquaculture">Tackle Box (Aquaculture)</a></li>
 <li><a href="#ender-chest-vanilla">Ender Chest (vanilla)</a></li>
+<li><a href="#locking-containers-sign-locks">Locking containers (Sign Locks)</a></li>
 <li><a href="#practical-rules">Practical rules</a></li>
 <li><a href="#related">Related</a></li>
 </ul>

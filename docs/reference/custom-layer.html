@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Custom Layer · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="The Custom Layer Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a small layer written on top: eleven ">
+<meta name="description" content="The Custom Layer Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a small layer written on top: our dat">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -37,6 +37,7 @@
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
+<a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -53,6 +54,8 @@
 <a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/experience.html">Experience</a>
+<a class="" href="../systems/maid-combat.html">Maid Combat</a>
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
@@ -68,6 +71,7 @@
 <a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
 <a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
 <a class="" href="../mods/wildex.html">Wildex Bestiary</a>
 <a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
@@ -101,8 +105,8 @@
       <div class="crumbs">reference</div>
       <h1>The Custom Layer</h1>
       <p>Almost every jar in the pack is a stock Modrinth build. What makes this server its own thing is a
-small layer written on top: eleven datapacks, seven server-side mods, a both-sides companion and two
-client-side mods, plus a set of config choices.</p>
+small layer written on top: our datapacks, server-side mods, companions, and a set of config
+choices.</p>
 <p>A datapack is not a mod. It is server-side game data, so there is nothing to install on your client,
 and it changes what a mod or vanilla does underneath. When a mod's own documentation disagrees with
 this server, the datapack or the config is usually the reason. This page is the inventory, so you can
@@ -178,10 +182,15 @@ and <a href="../reference/settings.html">Server Settings</a>.</p>
 <td>Weapon attributes for modded weapons, chiefly the Naga Fang Dagger</td>
 <td>Third-party, not authored here, but repacked to the 1.21.1 format</td>
 </tr>
+<tr>
+<td><code>skelun_xp_reward_system</code></td>
+<td>Pays XP for cutting, digging, farming, harvesting, mining and travelling</td>
+<td>Third-party, not authored here; the official 1.21.1 datapack for the flat XP change</td>
+</tr>
 </tbody>
 </table>
-<h2 id="the-seven-server-side-mods">The seven server-side mods<a class="hlink" href="#the-seven-server-side-mods" title="Permanent link">#</a></h2>
-<p>Seven jars are written for this world. They are server-only: nothing in the client pack depends on
+<h2 id="the-server-side-mods">The server-side mods<a class="hlink" href="#the-server-side-mods" title="Permanent link">#</a></h2>
+<p>These jars are written for this world. They are server-only: nothing in the client pack depends on
 them, and no other server has them.</p>
 <table>
 <thead>
@@ -214,7 +223,7 @@ them, and no other server has them.</p>
 </tr>
 <tr>
 <td><strong>Boss Lairs</strong></td>
-<td>Records every boss death and brings the boss back at the spot after a cooldown, with a trophy for the first player kill and a seal for a repeat</td>
+<td>Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops</td>
 <td>A finite boss list would otherwise run out forever</td>
 </tr>
 <tr>
@@ -227,13 +236,40 @@ them, and no other server has them.</p>
 <td>Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line</td>
 <td>The stock gate leaves a bar that is nearly full unable to heal</td>
 </tr>
+<tr>
+<td><strong>Enchantment Gate</strong></td>
+<td>Lowers the enchanting table's second-row requirement to at most level 10 and top-row requirement to at most level 20, while each offer is still rolled at its original power</td>
+<td>Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment</td>
+</tr>
+<tr>
+<td><strong>Maid Overhaul</strong></td>
+<td>Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, combat scaling and defense tuning, HUD sender and same-owner friendly fire guard</td>
+<td>The owner wanted maids to progress past four favor levels and to have a clear combat role on this server</td>
+</tr>
+<tr>
+<td><strong>Raid Bosses</strong></td>
+<td>Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change</td>
+<td>Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash</td>
+</tr>
+<tr>
+<td><strong>Sign Locks</strong></td>
+<td>Locks vanilla containers and doors with <code>[Private]</code> and <code>[More Users]</code> signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility</td>
+<td>The owner wanted storage protection without a land-claim plugin. See <a href="../systems/storage.html">Storage</a></td>
+</tr>
+<tr>
+<td><strong>Item Share</strong></td>
+<td>Turns the share word in chat or <code>/share</code> into a hover card of the held item, with an optional client keybind</td>
+<td>Item cards are useful for trading and showing gear, and the server sends them without a client jar</td>
+</tr>
 </tbody>
 </table>
 <p>The full numbers for each are in the system page that owns the mechanic: <a href="../systems/thirst.html">Thirst</a> for hand
 drinking, <a href="../systems/stamina.html">Stamina</a> for Second Wind, <a href="../systems/cold.html">Cold</a> for Cold Coverage and Heat Coverage, <a href="../systems/heat.html">Heat and Warmth</a> for Heat
-Cache, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.html">Food</a> for Regen Gate, and <a href="../mods/bosslairs.html">Boss Lairs</a> for Boss Lairs. Each also has a config file in
+Cache, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.html">Food</a> for Regen Gate, <a href="../systems/experience.html">Experience</a> for Enchantment Gate and XP Cost Display,
+<a href="../mods/bosslairs.html">Boss Lairs</a> for Boss Lairs, <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> and <a href="../systems/maid-combat.html">Maid Combat</a> for Maid Overhaul and Maid
+Overlay, <a href="../systems/storage.html">Storage</a> for Sign Locks, <a href="../systems/inventory.html">Inventory</a> for Carry On, and <a href="../reference/commands.html">Commands</a> for Item Share. Each also has a config file in
 <code>server/config/</code>, so a value can move without a new mod.</p>
-<h2 id="the-both-sides-companion">The both-sides companion<a class="hlink" href="#the-both-sides-companion" title="Permanent link">#</a></h2>
+<h2 id="the-both-sides-companions">The both-sides companions<a class="hlink" href="#the-both-sides-companions" title="Permanent link">#</a></h2>
 <table>
 <thead>
 <tr>
@@ -248,12 +284,21 @@ Cache, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.
 <td>Registers the Grave Returner and Grave Buster items with their names, lore and models; the behaviour still lives in <code>frostgrave</code></td>
 <td>A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one</td>
 </tr>
+<tr>
+<td><strong>XP Cost Display</strong></td>
+<td>Shows the enchanting table and anvil prices in XP, and removes the anvil's misleading chat lines</td>
+<td>The stock client still draws level prices, including Too Expensive at 40 levels, while the server charges XP</td>
+</tr>
 </tbody>
 </table>
-<p>Both sides need this jar: the item registry has to match, or a client without it is refused. The
-items are inert, and <code>frostgrave</code> matches their ids. Tools handed out before the ids existed, an
-echo shard and a nether star with the old custom data, still work. Its source is in
+<p>Grave Tools is required on both sides: the item registry has to match, or a client without it is
+refused. The items are inert, and <code>frostgrave</code> matches their ids. Tools handed out before the ids
+existed, an echo shard and a nether star with the old custom data, still work. Its source is in
 <code>work/gravetools/</code>, and the tools are described in <a href="../systems/death.html">Death</a>.</p>
+<p>XP Cost Display is optional on the client. Its server half sends Flat EXP Costs' values over an
+optional channel, and its client half draws the prices. A client without it still joins and sees
+the vanilla level display, while the server charges the same XP. Its source is in
+<code>work/flatxpdisplay/</code>, and <a href="../systems/experience.html">Experience</a> describes the rules.</p>
 <h2 id="the-client-side-mods">The client-side mods<a class="hlink" href="#the-client-side-mods" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -271,12 +316,27 @@ echo shard and a nether star with the old custom data, still work. Its source is
 </tr>
 <tr>
 <td><strong>Boss Lairs Client Stub</strong></td>
-<td>Registers the four trophies and four seals on the client so registry sync accepts a server running Boss Lairs</td>
+<td>Registers the four legacy trophies and four legacy seals on the client so registry sync accepts a server running Boss Lairs</td>
 <td>The server jar cannot hand items to a client that has no registry entry for them</td>
+</tr>
+<tr>
+<td><strong>Maid Overlay</strong></td>
+<td>Draws the maid combat HUD, Jade and maid GUI status rows, and the Servant Bell stance row</td>
+<td>The server sends the HUD data; the client needs the drawing code</td>
+</tr>
+<tr>
+<td><strong>Raid Bosses Client</strong></td>
+<td>Lifts the same max-health ceiling on the client so Jade and the health bars show the real boss health</td>
+<td>A client clamps max health at 1,024, so the real 1,200, 1,600 and 2,800 values would show as 1,024</td>
+</tr>
+<tr>
+<td><strong>Item Share Keybind</strong></td>
+<td>Sends the hovered or held stack to the server when you press the share key in a container; a focused text box keeps the key</td>
+<td>The chat share works without it, but a key inside a container needs a client keybind</td>
 </tr>
 </tbody>
 </table>
-<p>Both ship inside the client pack, in <code>overrides/mods/</code>, and run only on the client. Locator Bar Local
+<p>They ship inside the client pack, in <code>overrides/mods/</code>, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
 <code>work/locatorbarlocal/</code>. See <a href="../systems/map.html">The Map</a> for what a player can change with it. Grave Tools is in the
 both-sides section above because that jar has to run on the server as well.</p>
@@ -316,6 +376,11 @@ both-sides section above because that jar has to run on the server as well.</p>
 <td>On, and it would replant for free next to Right Click Harvest</td>
 </tr>
 <tr>
+<td>Experience</td>
+<td>100 XP per level, enchanting 100, 200 and 300 XP, anvil 100 XP per level of cost; Enchantment Gate lowers the second and top gates while keeping the offers at full strength</td>
+<td>The vanilla level curve and level-priced enchanting and anvils</td>
+</tr>
+<tr>
 <td>Waystones</td>
 <td>Costs off, inventory button off, no wild waystones, player-only stones, pets stay home</td>
 <td>Paid travel and wild stones are the defaults</td>
@@ -329,6 +394,21 @@ both-sides section above because that jar has to run on the server as well.</p>
 <td>Chunk Loaders</td>
 <td>Each player is capped at 49 loaded chunks per world</td>
 <td>The mod's default cap is unlimited</td>
+</tr>
+<tr>
+<td>Maid favor and combat</td>
+<td>Ten favor levels, a scaled combat multiplier and the defensive retune</td>
+<td>TLM's four-level curve and Vanilla Companion's stat mixin</td>
+</tr>
+<tr>
+<td>Boss combat</td>
+<td>Phases, adds, enrage, leash and alt bars on top of Mowzie's static config</td>
+<td>Mowzie's config has only static health and attack multipliers</td>
+</tr>
+<tr>
+<td>Sign Locks</td>
+<td>Sign locks on containers and doors, with automation guards</td>
+<td>The reference is a Fabric mod and is not installed stock</td>
 </tr>
 <tr>
 <td>Locator Bar</td>
@@ -369,13 +449,13 @@ and check the mod's own docs, or hover the thing in game.</p>
 <li><strong>Why each change happened:</strong> <a href="../reference/changelog.html">Changelog</a></li>
 <li><strong>The bosses that come back:</strong> <a href="../mods/bosslairs.html">Boss Lairs</a></li>
 <li><strong>The player-facing summary of the whole layer:</strong> <a href="../reference/settings.html">Server Settings</a></li>
-<li><strong>The system a change belongs to:</strong> <a href="../systems/cold.html">Cold</a>, <a href="../systems/heat.html">Heat and Warmth</a>, <a href="../systems/food.html">Food</a>, <a href="../systems/stamina.html">Stamina</a>, <a href="../systems/death.html">Death</a> and <a href="../systems/thirst.html">Thirst</a></li>
+<li><strong>The system a change belongs to:</strong> <a href="../systems/cold.html">Cold</a>, <a href="../systems/heat.html">Heat and Warmth</a>, <a href="../systems/food.html">Food</a>, <a href="../systems/stamina.html">Stamina</a>, <a href="../systems/death.html">Death</a>, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/experience.html">Experience</a></li>
 <li><strong>Which mods the wiki documents itself:</strong> <a href="../mods.html">Mods Reference</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/custom-layer.md</span>
-        <span class="chip">1635 words</span>
+        <span class="chip">2275 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -383,8 +463,8 @@ and check the mod's own docs, or hover the thing in game.</p>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
 <li><a href="#the-datapacks">The datapacks</a></li>
-<li><a href="#the-seven-server-side-mods">The seven server-side mods</a></li>
-<li><a href="#the-both-sides-companion">The both-sides companion</a></li>
+<li><a href="#the-server-side-mods">The server-side mods</a></li>
+<li><a href="#the-both-sides-companions">The both-sides companions</a></li>
 <li><a href="#the-client-side-mods">The client-side mods</a></li>
 <li><a href="#config-changes-that-are-not-the-mod-default">Config changes that are not the mod default</a></li>
 <li><a href="#what-is-still-stock">What is still stock</a></li>

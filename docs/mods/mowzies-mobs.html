@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mowzie&#x27;s Mobs · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Mowzie&#x27;s Mobs The combat content mod: four bosses, a pile of smaller creatures, and the best weapons in the pack. None of its gear is crafted. You tak">
+<meta name="description" content="Mowzie&#x27;s Mobs The combat content mod: its bosses, a pile of smaller creatures, and the best weapons in the pack. Most of its gear comes off those figh">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.4.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.4.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -37,6 +37,7 @@
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
+<a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
 <div class="nav-group"><div class="gtitle">Systems</div>
 <a class="" href="../systems/index.html">Survival Mechanics</a>
@@ -53,6 +54,8 @@
 <a class="" href="../systems/travel.html">Travel</a>
 <a class="" href="../systems/map.html">The Map</a>
 <a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/experience.html">Experience</a>
+<a class="" href="../systems/maid-combat.html">Maid Combat</a>
 </div>
 <div class="nav-group"><div class="gtitle">Mods</div>
 <a class="" href="../mods.html">Mods Reference</a>
@@ -68,6 +71,7 @@
 <a class="current" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
 <a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
 <a class="" href="../mods/wildex.html">Wildex Bestiary</a>
 <a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
@@ -100,12 +104,12 @@
     <article class="content">
       <div class="crumbs">mods</div>
       <h1>Mowzie&#x27;s Mobs</h1>
-      <p>The combat content mod: four bosses, a pile of smaller creatures, and the best weapons in the pack.
-None of its gear is crafted. You take it off something.</p>
+      <p>The combat content mod: its bosses, a pile of smaller creatures, and the best weapons in the pack.
+Most of its gear comes off those fights; a few pieces are crafted from what they leave behind.</p>
 <p>The mod's own documentation is a community wiki generated from the mod, not the author's writing. It is
 accurate about the current version, but it is written as a bestiary, so this page is the version that
 tells you what to do with the drops.</p>
-<h2 id="the-four-bosses">The four bosses<a class="hlink" href="#the-four-bosses" title="Permanent link">#</a></h2>
+<h2 id="the-bosses">The bosses<a class="hlink" href="#the-bosses" title="Permanent link">#</a></h2>
 <table>
 <thead>
 <tr>
@@ -119,7 +123,7 @@ tells you what to do with the drops.</p>
 <tr>
 <td><strong>Ferrous Wroughtnaut</strong></td>
 <td>Wrought Chamber, underground, every non-ocean biome</td>
-<td>Armoured from the front and sides; only its <strong>back</strong> takes damage. It gets its axe stuck in the ground after a slam: that is your window</td>
+<td>Takes only 10 percent damage outside its slam recovery, or 15 percent from behind. After a slam the recovery opens all sides to normal damage; a hit from behind still does four times damage, staggers it and ends the slam</td>
 <td>Wrought Helm, Axe of a Thousand Metals</td>
 </tr>
 <tr>
@@ -135,6 +139,12 @@ tells you what to do with the drops.</p>
 <td>Sol Visage, Umvuthana masks</td>
 </tr>
 <tr>
+<td><strong>Naga</strong></td>
+<td>Rocky shores and hills at night, under open sky</td>
+<td>Flies and spits poison. A hit while it spits or swoops drops it to the ground; that grounded window is where sword damage lands. Its poison ball is about four hearts</td>
+<td>Naga Fang, which crafts the dagger and darts and brews Potion of Poison Resistance</td>
+</tr>
+<tr>
 <td><strong>Tongbi, the Sculptor</strong></td>
 <td>The Monastery, mountains and peaks</td>
 <td>Not a fight: give him a <strong>Bluff Rod</strong> and pass his parkour test, 60 blocks up with a 400 second clock, no placing, breaking, flying or teleporting</td>
@@ -142,10 +152,12 @@ tells you what to do with the drops.</p>
 </tr>
 </tbody>
 </table>
-<p>The three combat bosses are found by exploring. There is no summoning ritual and no respawn: once a
-boss is dead, the next one is in a different structure.</p>
+<p>The four combat bosses are found by exploring. There is no summoning ritual, but <a href="../mods/bosslairs.html">Boss Lairs</a>
+brings each one back where it died after three in-game days. The reliable minimum loadout and
+per-boss gear tips are also in <a href="../mods/bosslairs.html">Boss Lairs</a>.</p>
 <h2 id="the-gear">The gear<a class="hlink" href="#the-gear" title="Permanent link">#</a></h2>
-<p>Everything here is worth carrying, and none of it is craftable.</p>
+<p>Everything here is worth carrying. Most of it drops from bosses; the dagger, darts and tools are
+crafted from what the bosses leave behind.</p>
 <table>
 <thead>
 <tr>
@@ -191,8 +203,13 @@ boss is dead, the next one is in a different structure.</p>
 <td>Staff, beads, robe, belt and sandals that reward standing still and falling far</td>
 </tr>
 <tr>
-<td>Naga Fang Dagger</td>
+<td>Naga Fang</td>
 <td>Naga</td>
+<td>Crafts the Naga Fang Dagger and darts, and brews Potion of Poison Resistance</td>
+</tr>
+<tr>
+<td>Naga Fang Dagger</td>
+<td>Crafted from a Naga Fang</td>
 <td>Poisons, and does double damage from behind</td>
 </tr>
 <tr>
@@ -238,7 +255,7 @@ boss is dead, the next one is in a different structure.</p>
   parry is for. See <a href="../systems/combat.html">Combat</a>.</li>
 <li><strong>Stamina</strong> is the real limiter. A long fight is a series of short exchanges, not a swing spam. See
   <a href="../systems/stamina.html">Stamina</a>.</li>
-<li><strong>Dungeon gear has no recipe</strong>, so a boss drop is one of the few genuinely scarce items in the pack.
+<li><strong>Boss gear has no recipe</strong>, so a boss drop is one of the few genuinely scarce items in the pack.
   Do not carry the Ice Crystal into lava.</li>
 </ul>
 <h2 id="server-settings-that-matter">Server settings that matter<a class="hlink" href="#server-settings-that-matter" title="Permanent link">#</a></h2>
@@ -250,8 +267,8 @@ boss is dead, the next one is in a different structure.</p>
 <li><strong>Bosses heal if a player respawns nearby</strong>, which stops the die-and-return trick. Bring food and a
   plan, or come back later.</li>
 <li><strong>Bosses come back.</strong> A kill starts a three in-game day clock, and the boss returns where it died
-  once the area is simulated and no living one of its kind is within 32 blocks. A repeat kill still
-  drops the stock table, plus a seal. See <a href="../mods/bosslairs.html">Boss Lairs</a>.</li>
+  once the area is simulated and no living one of its kind is within 32 blocks. Bosses drop only
+  their stock loot, with no trophy or seal. See <a href="../mods/bosslairs.html">Boss Lairs</a>.</li>
 </ul>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
 <p><strong>Upstream:</strong> the <a href="https://mc-wiki.net/mowzies-mobs/">Mowzie's Mobs guide</a> is a community wiki with
@@ -268,14 +285,14 @@ longer exists: Umvuthi and the Sol Visage replaced them.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/bosslairs.html">Boss Lairs</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../guides/combat.html">Combat and Gear</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/wildex.html">Wildex Bestiary</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/mowzies-mobs.md</span>
-        <span class="chip">1094 words</span>
+        <span class="chip">1222 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
     </article>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
-<li><a href="#the-four-bosses">The four bosses</a></li>
+<li><a href="#the-bosses">The bosses</a></li>
 <li><a href="#the-gear">The gear</a></li>
 <li><a href="#the-smaller-creatures">The smaller creatures</a></li>
 <li><a href="#how-it-fits-here">How it fits here</a></li>

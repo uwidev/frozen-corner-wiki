@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Touhou Little Maid: Spell · Cirno&#x27;s Frozen Corner</title>
+<meta name="description" content="Touhou Little Maid: Spell TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.0. Most of its spell system is inactive here be">
+<link rel="stylesheet" href="../assets/wiki.css">
+<link rel="stylesheet" href="../assets/pygments.css">
+</head>
+<body data-base="../">
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
+    <div class="searchbox">
+      <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
+      <div class="results" id="results"></div>
+    </div>
+    <div class="nav-scroll">
+      <nav class="nav"><div class="nav-group"><div class="gtitle">Start here</div>
+<a class="" href="../index.html">Cirno&#x27;s Frozen Corner</a>
+<a class="" href="../client-setup.html">Client Setup</a>
+</div>
+<div class="nav-group"><div class="gtitle">Playing</div>
+<a class="" href="../playing/first-day.html">Your First Day</a>
+<a class="" href="../playing/six-habits.html">Six Habits</a>
+<a class="" href="../playing/recipes.html">Survival Recipes</a>
+</div>
+<div class="nav-group"><div class="gtitle">Guides</div>
+<a class="" href="../guides/index.html">Guides</a>
+<a class="" href="../guides/farming.html">Farming</a>
+<a class="" href="../guides/cooking.html">Cooking</a>
+<a class="" href="../guides/warm-base.html">A Warm Base</a>
+<a class="" href="../guides/fishing.html">Fishing</a>
+<a class="" href="../guides/combat.html">Combat and Gear</a>
+<a class="" href="../guides/expeditions.html">Expeditions</a>
+<a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
+<a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/water.html">A Water Plan</a>
+<a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
+</div>
+<div class="nav-group"><div class="gtitle">Systems</div>
+<a class="" href="../systems/index.html">Survival Mechanics</a>
+<a class="" href="../systems/cold.html">Cold</a>
+<a class="" href="../systems/heat.html">Heat and Warmth</a>
+<a class="" href="../systems/thirst.html">Thirst</a>
+<a class="" href="../systems/food.html">Food</a>
+<a class="" href="../systems/stamina.html">Stamina</a>
+<a class="" href="../systems/combat.html">Combat</a>
+<a class="" href="../systems/death.html">Death</a>
+<a class="" href="../systems/hazards.html">Hazards</a>
+<a class="" href="../systems/inventory.html">Inventory</a>
+<a class="" href="../systems/storage.html">Storage</a>
+<a class="" href="../systems/travel.html">Travel</a>
+<a class="" href="../systems/map.html">The Map</a>
+<a class="" href="../systems/world.html">The World</a>
+<a class="" href="../systems/experience.html">Experience</a>
+<a class="" href="../systems/maid-combat.html">Maid Combat</a>
+</div>
+<div class="nav-group"><div class="gtitle">Mods</div>
+<a class="" href="../mods.html">Mods Reference</a>
+<a class="" href="../mods/aquaculture.html">Aquaculture</a>
+<a class="" href="../mods/bosslairs.html">Boss Lairs</a>
+<a class="" href="../mods/bountiful.html">Bountiful</a>
+<a class="" href="../mods/comforts.html">Comforts</a>
+<a class="" href="../mods/everlasting-winter.html">Everlasting Winter</a>
+<a class="" href="../mods/festive-delight.html">Festive Delight</a>
+<a class="" href="../mods/fumo.html">Fumo</a>
+<a class="" href="../mods/immersive-melodies.html">Immersive Melodies</a>
+<a class="" href="../mods/lootr.html">Lootr</a>
+<a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
+<a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
+<a class="current" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
+<a class="" href="../mods/wilder-nature.html">Wilder Nature</a>
+<a class="" href="../mods/wildex.html">Wildex Bestiary</a>
+<a class="" href="../mods/winter-overhaul.html">Winter Overhaul</a>
+<a class="" href="../mods/youkais-feasts.html">Youkai&#x27;s Feasts</a>
+</div>
+<div class="nav-group"><div class="gtitle">Reference</div>
+<a class="" href="../reference/settings.html">Server Settings</a>
+<a class="" href="../reference/custom-layer.html">The Custom Layer</a>
+<a class="" href="../reference/mod-inventory.html">Mod Inventory</a>
+<a class="" href="../reference/finding-things-out.html">Finding Things Out</a>
+<a class="" href="../reference/commands.html">Commands</a>
+<a class="" href="../reference/fair-play.html">Fair Play</a>
+<a class="" href="../reference/changelog.html">Changelog</a>
+</div>
+<div class="nav-group"><div class="gtitle">Optional</div>
+<a class="" href="../optional/looks.html">Looks and Comfort</a>
+<a class="" href="../optional/voice.html">Voice Chat</a>
+</div></nav>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="pinned"><div class="gtitle">Pinned</div><a class="" href="../reference/changelog.html">Changelog</a></div>
+      <div class="nav-footer">
+        <button onclick="toggleTheme()">Theme</button>
+        <a class="chip" href="../graph.html">Graph</a>
+        <a class="chip" href="../all.html">All pages</a>
+      </div>
+    </div>
+  </aside>
+  <main class="main">
+    <article class="content">
+      <div class="crumbs">mods</div>
+      <h1>Touhou Little Maid: Spell</h1>
+      <p>TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.0. Most of its spell
+system is inactive here because Iron's Spellbooks is not installed and no spell provider is
+registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, were
+what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the 1.5.0 tuning keeps both but
+scales the damage down. This page is the add-on catalog; the exact formulas and the worked fight
+are in <a href="../systems/maid-combat.html">Maid Combat</a>, and the recipes are in <a href="../guides/maid-upgrades.html">Maid Upgrades</a>.</p>
+<h2 id="what-runs-here">What runs here<a class="hlink" href="#what-runs-here" title="Permanent link">#</a></h2>
+<p>The add-on's spell providers are conditional on their source mods. The server does not have
+Iron's Spellbooks, Goety, Ars Nouveau, Psi, Useful Magic, SlashBlade or Youkai's Homecoming. It
+does have Youkai's Feasts, which is a different cooking mod and does not provide spell support. No
+provider is registered, so no maid can cast a spell, no spell cooldown starts, no spell book is read
+and no spell blacklist has anything to act on.</p>
+<p>Two details make the task behavior less obvious than the tooltip suggests:</p>
+<ul>
+<li><strong>The spell-book requirement is not enforced.</strong> <code>hasSpellBook</code> returns true in 1.9.2, so the two
+  add-on tasks can be selected without a spell book. This is why <code>Spell Combat</code> and <code>Ranged Spell</code>
+  appear usable even though no spell content is loaded.</li>
+<li><strong><code>Spell Combat</code> has a melee fallback.</strong> Every 8 ticks it clears the target's invulnerable time,
+  tries to cast, and if the target is within 3.5 blocks calls the normal maid melee attack. This
+  loop ignores the weapon's attack speed and the normal attack cooldown. With a strong weapon it is
+  a real damage task even with no spells. Target pickup and cast range are 24 blocks, the melee
+  reach is 2.5 plus 1 block, and the far range is 8.5.</li>
+<li><strong><code>Ranged Spell</code> has no physical fallback.</strong> Every 5 ticks it clears invulnerable time and tries
+  to cast. It never deals damage here.</li>
+<li><strong>The spell-side numbers are live but unreachable.</strong> The spell damage multiplier is 1.0, the
+  cooldown multiplier is 1.0, the melee interval is 8 ticks and the far interval is 5 ticks. These
+  values apply to the spell task, not to TLM's <code>Danmaku Attack</code> task. The 1.4.5 Warden maid used
+  the TLM task, so these multipliers are not part of that 74 DPS log.</li>
+</ul>
+<p>The TLM Spell baubles that use tick, hurt or death events work without a provider: Chaos Book,
+Dreamcloud Crystal, Soul Book, Flow Core, Silver Cercis Crown, Bleeding Heart, Ember Blood Ring,
+Rock Crystal, Double Heart Chain and the rest of the movement and utility set. The spell-only
+baubles are Time Trace Ring, Spring Bloom: Return, Spell Range Table, Spell Whitelist and Spell
+Overlimit Core; those are called out in the catalog. The base TLM protection baubles, including
+Magic Protect, are a separate group and are not part of this add-on.</p>
+<p>Chaos Book does more than split hits. It zeroes the target's invulnerable time before each split
+piece and again when the split finishes, so the target has no i-frames left for the maid's next
+swing. That reset is what lets Dreamcloud Crystal's +100 percent melee attack speed turn into
+extra landed hits: without Chaos Book, vanilla's hit cooldown absorbs the faster swings. The reset
+belongs to Chaos Book, is per original hit rather than per split piece, and does not change
+Danmaku timing. <a href="../systems/maid-combat.html">Maid Combat</a> has the full interaction.</p>
+<h2 id="bauble-catalog">Bauble catalog<a class="hlink" href="#bauble-catalog" title="Permanent link">#</a></h2>
+<p>Every item in this table is bound to a TLM bauble slot in 1.9.2. "Altar" means the recipe is
+available here; the exact ingredients and power are in <a href="../guides/maid-upgrades.html">Maid Upgrades</a>. The effect column is the
+1.5.0 behavior, including the tooltip differences explained in <a href="../systems/maid-combat.html">Maid Combat</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Registry id</th>
+<th>Availability</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bleeding Heart</td>
+<td><code>bleeding_heart</code></td>
+<td>Altar</td>
+<td>Heals maid and owner for 10 percent of normal damage she deals; per damage instance, not per true-damage tick</td>
+</tr>
+<tr>
+<td>Chaos Book</td>
+<td><code>chaos_book</code></td>
+<td>Altar</td>
+<td>Splits an original hit into 5 pieces of at least 0.10, adds true damage of 0.12 or 0.024 percent of target max health, and clears the target's i-frames after the split so later swings land; Dreamcloud Crystal's extra true damage is off in this tuning</td>
+</tr>
+<tr>
+<td>Double Heart Chain</td>
+<td><code>double_heart_chain</code></td>
+<td>Altar</td>
+<td>Final damage split; with Dreamcloud Crystal always halves the hit, otherwise shares 50 percent with an owner within 32 blocks</td>
+</tr>
+<tr>
+<td>Dreamcloud Crystal</td>
+<td><code>dream_cat_crystal</code></td>
+<td>Altar, no Iron's required</td>
+<td>+50 percent health, +100 percent attack speed, final damage x0.85 capped at 40, revive, random buffs, repair and other-maid aura; extra true damage is off in this tuning</td>
+</tr>
+<tr>
+<td>Flow Core</td>
+<td><code>flow_core</code></td>
+<td>Altar</td>
+<td>Heals 0.1 percent of max health per favor level every 30 ticks; reduces damage 3 percent per favor level</td>
+</tr>
+<tr>
+<td>Fragrant Ingenuity</td>
+<td><code>fragrant_ingenuity</code></td>
+<td>Altar</td>
+<td>Gives the maid +2 favor when she eats; when she feeds the owner, gives the owner 1 or 2 random beneficial effects</td>
+</tr>
+<tr>
+<td>Hairpin</td>
+<td><code>hairpin</code></td>
+<td>No recipe or loot source found</td>
+<td>Routes ordinary damage through the owner's defenses while the owner takes no health loss; removes negative effects every 10 ticks; blocks negative effects at favor 3; extends new beneficial effects at favor 2</td>
+</tr>
+<tr>
+<td>Molten Fox Leaf</td>
+<td><code>molten_fox_leaf</code></td>
+<td>Altar</td>
+<td>Lava walking, fire and hot-floor immunity; shared with the owner within 16 blocks</td>
+</tr>
+<tr>
+<td>Floating Fox Leaf</td>
+<td><code>floating_fox_leaf</code></td>
+<td>Altar</td>
+<td>Water walking and reduced sinking; shared with the owner within 16 blocks</td>
+</tr>
+<tr>
+<td>Wound Rime Blade</td>
+<td><code>wound_rime_blade</code></td>
+<td>Altar</td>
+<td>Adds 15 suppress-heal charges per hit and prevents target healing while charges remain; not in the observed kit</td>
+</tr>
+<tr>
+<td>Silver Cercis Crown</td>
+<td><code>sliver_cercis</code></td>
+<td>Altar</td>
+<td>Retaliates for 0.1 times the requested health drop to the last attacker; Dreamcloud Crystal triggers it every hit at 0.2 times</td>
+</tr>
+<tr>
+<td>Soul Book</td>
+<td><code>soul_book</code></td>
+<td>Altar</td>
+<td>Caps one hit at 20 percent of max health and cancels a hit arriving within 10 ticks of the last allowed one</td>
+</tr>
+<tr>
+<td>Ember Blood Ring</td>
+<td><code>spring_ring</code></td>
+<td>Altar</td>
+<td>Outgoing damage +0 to +26.316 percent based on missing health; skips Chaos Book split pieces</td>
+</tr>
+<tr>
+<td>Rock Crystal</td>
+<td><code>rock_crystal</code></td>
+<td>Altar</td>
+<td>+8 knockback resistance every 10 ticks; the vanilla cap makes this full knockback immunity</td>
+</tr>
+<tr>
+<td>Time Trace Ring</td>
+<td><code>quick_chant_ring</code></td>
+<td>Altar</td>
+<td>Spell cooldown reduction of 25 percent per favor level; inert without a spell provider</td>
+</tr>
+<tr>
+<td>Spring Bloom: Return</td>
+<td><code>spring_bloom_return</code></td>
+<td>Altar</td>
+<td>Needs spell casts for stacks; without casts its heal, cooldown refund and effect cleanse never trigger</td>
+</tr>
+<tr>
+<td>Ender Pocket</td>
+<td><code>ender_pocket</code></td>
+<td>Altar</td>
+<td>Remote access to maid backpacks</td>
+</tr>
+<tr>
+<td>Anchor Core</td>
+<td><code>anchor_core</code></td>
+<td>Altar</td>
+<td>Force-loads the maid's chunk and blocks abnormal save, capture, conversion and loot-drop paths</td>
+</tr>
+<tr>
+<td>Transmog Necklace</td>
+<td><code>transmog_necklace</code></td>
+<td>Altar</td>
+<td>Cosmetic halo style</td>
+</tr>
+<tr>
+<td>Spell Whitelist</td>
+<td><code>blue_note</code></td>
+<td>Altar</td>
+<td>Opens a spell-marking interface; no spells to mark</td>
+</tr>
+<tr>
+<td>Spell Range Table</td>
+<td><code>spell_range_table</code></td>
+<td>Altar</td>
+<td>Cast while sitting or riding only; inert without spells</td>
+</tr>
+<tr>
+<td>Spell Overlimit Core</td>
+<td><code>spell_overlimit_core</code></td>
+<td>No recipe or loot source found</td>
+<td>Its bauble is a no-op; it only appears in a spell-book compatibility check, which is inert here</td>
+</tr>
+<tr>
+<td>Staranchor Pearl</td>
+<td><code>staranchor_pearl</code></td>
+<td>Iron's-gated</td>
+<td>Void protection and a Void Walk action; not obtainable here</td>
+</tr>
+</tbody>
+</table>
+<p>The <code>spell_white_list</code> name in the code is the binding for the item registered as <code>blue_note</code>, whose
+display name is Spell Whitelist. There is no second Spell Whitelist item.</p>
+<h3 id="irons-only-bindings-and-items">Iron's-only bindings and items<a class="hlink" href="#irons-only-bindings-and-items" title="Permanent link">#</a></h3>
+<p>Two bauble bindings are not registered here because they require Iron's Spellbooks:</p>
+<ul>
+<li><strong>Spell Enhancement Core</strong> (<code>spell_enhancement_core</code>) has a craftable altar recipe but no active
+  bauble binding without Iron's. It is a display item here and does nothing for a maid.</li>
+<li><strong>Arc Cross</strong> (<code>arc_cross</code>) has a recipe only when Iron's Spellbooks is loaded. It is not
+  craftable and not bound here. The Goety-gated bindings are absent because Goety is not
+  installed.</li>
+</ul>
+<p>The add-on also has player items that are not maid baubles. <strong>Wind Seeking Bell</strong>
+(<code>wind_seeking_bell</code>) searches for and enters The Retreat; it does not affect maid combat.
+<strong>Returning Star</strong> (<code>returning_star</code>) and <strong>Starglint Dagger</strong> (<code>starglint_dagger</code>) are tied to the
+Stellar Witch and are gated behind Iron's Spellbooks. <strong>Nebula Core</strong> (<code>nebula_core</code>) is a Winefox
+drop and trade item, not a craft. None of these is required for the Dreamcloud Crystal recipe.</p>
+<h2 id="boss-and-structure-content">Boss and structure content<a class="hlink" href="#boss-and-structure-content" title="Permanent link">#</a></h2>
+<p>The boss content in this add-on is conditional on Iron's Spellbooks. <strong>Winefox</strong> and the <strong>Stellar
+Endshore</strong> structure are not available here; their structures and boss code are loaded
+only with Iron's. The Stellar Witch and AstroMancer trades are part of that same tree. The Starfall
+Garden is a separate structure that can appear without Iron's, but it is not the Winefox fight and
+does not provide the boss drops.</p>
+<p>This is why the item tooltips are misleading in places. The Nebula Core's tooltip calls it a
+Stellar Witch reward and the Arc Cross recipe references Iron's materials, but those paths are not
+open here. The Dreamcloud Crystal tooltip still says it removes spell cooldowns and grants a
+Curios slot; both functions are also inactive here because there are no spell providers and no
+Curios. The crystal is still strong for the non-spell reasons listed above.</p>
+<p>The installed 1.9.2 data also has no normal acquisition path for two of the strongest-looking items:</p>
+<ul>
+<li><strong>Hairpin</strong> appears in the creative tab, the English language file and a book illustration, but no
+  recipe, loot table, trade or advancement references it. The observed maid has one, so its origin
+  is unexplained by the current pack. Its owner-defense route is the item's real effect and should
+  not be mistaken for a standard TLM or TLM Spell mechanic.</li>
+<li><strong>Spell Overlimit Core</strong> has no recipe, loot, trade or code reward. Its class has no tick or event
+  handler of its own; the only reference is a spell-book compatibility check, and that check has no
+  effect without spells.</li>
+</ul>
+<p><strong>Staranchor Pearl</strong> is not craftable either. Its only loot table is the Starwatch Tower chest, which
+is Iron's-gated, and its other sources are AstroMancer and Winefox trades. It does not appear here.</p>
+<h2 id="tuning-map">Tuning map<a class="hlink" href="#tuning-map" title="Permanent link">#</a></h2>
+<p>The live values are the 1.5.0 values in the server configs under
+<code>config/touhou_little_maid_spell/</code>, with Maid Overhaul's runtime overrides applied where noted.
+The table lists the keys that decide the numbers above, so a later balance change can be traced to
+one setting rather than to a tooltip.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Live value</th>
+<th>What it controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>silverCercisTrueDamageMultiplier</code></td>
+<td>0.1</td>
+<td>Silver Cercis retaliation, doubled by Dreamcloud Crystal to 0.2 (Maid Overhaul effective value)</td>
+</tr>
+<tr>
+<td><code>silverCercisTriggerCount</code></td>
+<td>3</td>
+<td>Hits needed without Dreamcloud Crystal</td>
+</tr>
+<tr>
+<td><code>silverCercisCooldownTicks</code></td>
+<td>5</td>
+<td>Trigger interval without Dreamcloud Crystal</td>
+</tr>
+<tr>
+<td><code>springRingMaxDamageBonus</code></td>
+<td>0.26316</td>
+<td>Ember Blood Ring cap</td>
+</tr>
+<tr>
+<td><code>flowCoreHealthRegenRate</code></td>
+<td>0.001</td>
+<td>Heal percent of max health per favor level per tick interval</td>
+</tr>
+<tr>
+<td><code>flowCoreDamageReduction</code></td>
+<td>0.03</td>
+<td>Damage reduction per favor level (Maid Overhaul overrides the config minimum)</td>
+</tr>
+<tr>
+<td><code>flowCoreTickInterval</code></td>
+<td>30</td>
+<td>Ticks between Flow Core heals</td>
+</tr>
+<tr>
+<td><code>bleedingHeartHealRatio</code></td>
+<td>0.1</td>
+<td>Bleed healing fraction of normal damage dealt</td>
+</tr>
+<tr>
+<td><code>doubleHeartChainShareRatio</code></td>
+<td>0.5</td>
+<td>Share when Dreamcloud Crystal is absent</td>
+</tr>
+<tr>
+<td><code>doubleHeartChainMaxDistance</code></td>
+<td>32.0</td>
+<td>Owner sharing range</td>
+</tr>
+<tr>
+<td><code>quickChantRingCooldownReduction</code></td>
+<td>0.25</td>
+<td>Spell cooldown per favor level, inert here</td>
+</tr>
+<tr>
+<td><code>rockCrystalKnockbackResistance</code></td>
+<td>8</td>
+<td>Knockback resistance before the vanilla cap</td>
+</tr>
+<tr>
+<td><code>hairpinBeneficialEffectExtension</code></td>
+<td>1.15</td>
+<td>Beneficial-effect duration multiplier at favor 2 and up</td>
+</tr>
+<tr>
+<td><code>hairpinMinExtensionTicks</code></td>
+<td>300</td>
+<td>Minimum added ticks for a beneficial effect</td>
+</tr>
+<tr>
+<td><code>fragrantIngenuityFavorabilityGain</code></td>
+<td>2</td>
+<td>Favor per food eaten by the maid</td>
+</tr>
+<tr>
+<td><code>fragrantIngenuityBuffDuration</code></td>
+<td>2400</td>
+<td>Owner buff duration, 120 seconds</td>
+</tr>
+<tr>
+<td><code>floatingFoxLeafOwnerRange</code></td>
+<td>16.0</td>
+<td>Owner water-walking range</td>
+</tr>
+<tr>
+<td><code>moltenFoxLeafOwnerRange</code></td>
+<td>16.0</td>
+<td>Owner lava-walking range</td>
+</tr>
+</tbody>
+</table>
+<p>The direct damage and true-damage keys are the ones a Warden-kill baseline is most sensitive to:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Live value</th>
+<th>What it controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chaosBookDamageSplitCount</code></td>
+<td>5</td>
+<td>Number of pieces per original hit</td>
+</tr>
+<tr>
+<td><code>chaosBookMinSplitDamage</code></td>
+<td>0.10</td>
+<td>Floor per piece, so a hit below 0.5 becomes 0.5</td>
+</tr>
+<tr>
+<td><code>chaosBookTrueDamageMin</code></td>
+<td>0.12</td>
+<td>True-damage floor per original hit (Maid Overhaul effective value)</td>
+</tr>
+<tr>
+<td><code>chaosBookTrueDamagePercent</code></td>
+<td>0.00024</td>
+<td>True damage as a fraction of target max health (Maid Overhaul effective value)</td>
+</tr>
+<tr>
+<td><code>soulBookDamageThresholdPercent</code></td>
+<td>0.2</td>
+<td>Cap as a fraction of maid max health</td>
+</tr>
+<tr>
+<td><code>soulBookDamageIntervalThreshold</code></td>
+<td>10</td>
+<td>Ticks after an allowed hit before another is allowed</td>
+</tr>
+<tr>
+<td><code>dreamCrystalExtraTrueDamageEnabled</code></td>
+<td>false</td>
+<td>Adds true damage equal to each original hit when enabled</td>
+</tr>
+<tr>
+<td><code>dreamCrystalUseEffectWhitelist</code></td>
+<td>true</td>
+<td>Uses the whitelist instead of the blacklist for random beneficial effects</td>
+</tr>
+<tr>
+<td><code>dreamCrystalEffectWhitelist</code></td>
+<td>regex list</td>
+<td>Vanilla and installed mods allowed for random effects</td>
+</tr>
+<tr>
+<td><code>dreamCrystalEffectBlacklist</code></td>
+<td>list</td>
+<td>Exclusions, including invisibility and listed modded effects</td>
+</tr>
+<tr>
+<td><code>springBloomReturnMaxStacks</code></td>
+<td>3</td>
+<td>Maximum stacks, unreachable without spell casts</td>
+</tr>
+<tr>
+<td><code>springBloomReturnStackDurationTicks</code></td>
+<td>400</td>
+<td>Stack lifetime</td>
+</tr>
+<tr>
+<td><code>springBloomReturnGainCooldownTicks</code></td>
+<td>20</td>
+<td>Stack gain cooldown</td>
+</tr>
+<tr>
+<td><code>springBloomReturnTriggerCooldownTicks</code></td>
+<td>200</td>
+<td>Trigger cooldown</td>
+</tr>
+<tr>
+<td><code>springBloomReturnDamageThreshold</code></td>
+<td>4.0</td>
+<td>Flat trigger threshold</td>
+</tr>
+<tr>
+<td><code>springBloomReturnDamageThresholdRatio</code></td>
+<td>0.1</td>
+<td>Max-health trigger threshold</td>
+</tr>
+<tr>
+<td><code>springBloomReturnHealRatio</code></td>
+<td>0.05</td>
+<td>Heal fraction of max health</td>
+</tr>
+<tr>
+<td><code>springBloomReturnCooldownRefundRatio</code></td>
+<td>0.2</td>
+<td>Spell cooldown refund at favor 2 and up</td>
+</tr>
+</tbody>
+</table>
+<p>The task values in <code>combat.toml</code> are separate from those bauble values:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Live value</th>
+<th>What it controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>maxSpellRange</code></td>
+<td>24.0</td>
+<td>Spell task target pickup and cast range</td>
+</tr>
+<tr>
+<td><code>meleeRange</code></td>
+<td>2.5</td>
+<td>Spell Combat melee task reach, plus the 1 block check</td>
+</tr>
+<tr>
+<td><code>farRange</code></td>
+<td>8.5</td>
+<td>Ranged Spell firing distance</td>
+</tr>
+<tr>
+<td><code>maidDamageMultiplier</code></td>
+<td>1.0</td>
+<td>Spell task damage multiplier</td>
+</tr>
+<tr>
+<td><code>maidCooldownMultiplier</code></td>
+<td>1.0</td>
+<td>Spell task cooldown multiplier</td>
+</tr>
+<tr>
+<td><code>meleeAttackInterval</code></td>
+<td>8</td>
+<td>Ticks between Spell Combat melee attempts</td>
+</tr>
+<tr>
+<td><code>farAttackInterval</code></td>
+<td>5</td>
+<td>Ticks between Ranged Spell cast attempts</td>
+</tr>
+<tr>
+<td><code>spellBlacklist</code></td>
+<td><code>irons_spellbooks:spectral_hammer</code></td>
+<td>Spells the maid is told not to cast, with no providers loaded</td>
+</tr>
+<tr>
+<td><code>powerfulFriendlyFireProtection</code></td>
+<td>false</td>
+<td>The extra bypass-friendly-fire guard; the normal friendly guard is separate</td>
+</tr>
+</tbody>
+</table>
+<p>The configs are the source for a nerf test. The TLM Spell values are active even when the related
+spell is not: for example, <code>quickChantRingCooldownReduction</code> still parses and the item still equips,
+but no cooldown exists to shorten. That distinction matters when deciding whether to remove a
+recipe, change a number or disable a task.</p>
+<h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
+<p>No player-facing upstream wiki for TLM Spell 1.9.2 on 1.21.1 was found to point to. Its in-game
+tooltips, the altar's JEI recipes and the installed configs are the practical reference for this
+server. The base mod's docs are separate, and the <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> page says where they help
+and where they do not. The server's authoritative numbers are summarized in <a href="../systems/maid-combat.html">Maid Combat</a>.</p>
+<h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
+<ul>
+<li><a href="../systems/maid-combat.html">Maid Combat</a> for exact formulas, damage order, true damage and the worked Warden fight.</li>
+<li><a href="../guides/maid-upgrades.html">Maid Upgrades</a> for recipes, altar power and the Dreamcloud Crystal chain.</li>
+<li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> for the base mod and its four add-ons.</li>
+<li><a href="../mods.html">Mods Reference</a> for where the rest of the pack is documented.</li>
+</ul>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li></ul></div>
+      <div class="page-meta">
+        <span class="chip">mods/touhou-little-maid-spell.md</span>
+        <span class="chip">2617 words</span>
+        <span class="chip">Minecraft 1.21.1</span>
+        <a class="chip" href="../graph.html">neighbourhood</a>
+      </div>
+    </article>
+    <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#what-runs-here">What runs here</a></li>
+<li><a href="#bauble-catalog">Bauble catalog</a><ul>
+<li><a href="#irons-only-bindings-and-items">Iron's-only bindings and items</a></li>
+</ul>
+</li>
+<li><a href="#boss-and-structure-content">Boss and structure content</a></li>
+<li><a href="#tuning-map">Tuning map</a></li>
+<li><a href="#read-more-upstream">Read more upstream</a></li>
+<li><a href="#related">Related</a></li>
+</ul>
+</div>
+</nav>
+  </main>
+</div>
+<button id="menu-btn" onclick="toggleMenu()" aria-label="Navigation">☰</button>
+<script src="../assets/wiki.js"></script>
+
+</body>
+</html>
