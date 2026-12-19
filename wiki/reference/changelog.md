@@ -82,8 +82,8 @@ number on the client pack and on the sidebar, so the three always agree.
 - **Bosses drop no trophies or seals.** Every kill drops only the stock Mowzie's loot. The old items
   stay in existing inventories and worlds; they are inert keepsakes.
 - **The End has more to find.** Better End adds End biomes, plants, materials and structures, and
-  Bigger End Cities makes End Cities larger and more branching. Only End chunks generated after
-  the update change; the End you have already loaded stays as it was.
+  Bigger End Cities makes End Cities larger and more branching. The End was reset for 1.5.0, so
+  the current End generates with these features from the start; the old End is gone.
 - **Carry On lets you move containers and small mobs.** With empty hands, hold Shift and
   right-click a single-block container or a small mob to lift it, then right-click to place it.
   Contents and data come along. A loaded container or a large mob slows you. Hostile mobs,
