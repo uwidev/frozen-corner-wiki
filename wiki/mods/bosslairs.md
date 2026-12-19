@@ -2,6 +2,8 @@
 
 The four Mowzie's bosses are not once-per-world fights. Kill one and it leaves a record of where it
 fell. After three in-game days it comes back at that spot, at full health, ready for another round.
+The `Raid Bosses` companion supplies the phases, add waves, enrage and leashes below; `Boss Lairs`
+supplies the respawn records.
 Every kill drops only the boss's own stock loot table, which is never filtered. Bosses no longer
 drop trophies or seals; the old items remain legacy keepsakes with no mechanic. The Sculptor is a
 parkour trial, not one of the four, and it does not respawn.
@@ -45,6 +47,18 @@ old linear 4 and 6, and ten nearby turn them into 4 and 6. Each configured entry
 at least one and caps at 32. The baseline of three is the player count where configured counts stay
 unchanged, not a minimum or cap.
 
+The base add counts at three nearby players are:
+
+| Boss | Phase 1 | Phase 2 | Enrage opening wave |
+| --- | --- | --- | --- |
+| Ferrous Wroughtnaut | 1 vindicator | 2 vindicators | 2 vindicators |
+| Frostmaw | 2 strays | 2 strays | 3 strays |
+| Umvuthi | 2 Umvuthana | 2 Umvuthana | 3 Umvuthana |
+| Naga | 2 cave spiders | 2 cave spiders | 2 cave spiders |
+
+Every enrage also repeats that wave every 40 seconds while the boss has a live target. Each phase
+and enrage wave is scaled by nearby players using the rules above.
+
 The bands are one-way; healing does not lower the phase. Enrage is separate from health. After 300
 seconds of continuous combat, at any health, a boss enrages once with Strength II, Speed I,
 Resistance I and an opening wave. It stays enraged until it dies. After the opening wave, the
@@ -87,9 +101,7 @@ is now capped at 16, so a shield survives several blocks, while Shield Expansion
 applies. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
 health. Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it
 falls to the ground, then use that grounded window for sword damage. A Naga that respawns from a
-lair is lifted out of snow or another solid block so it does not suffocate. The phase adds are Wroughtnaut
-vindicators, Frostmaw strays, Umvuthi Umvuthana and Naga cave spiders. Their counts scale with
-nearby players as described above.
+lair is lifted out of snow or another solid block so it does not suffocate.
 
 ## No trophies or seals
 

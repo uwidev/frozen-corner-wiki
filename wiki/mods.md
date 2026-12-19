@@ -60,6 +60,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
 | Touhou Little Maid: Spell | Spell tasks and baubles, the Warden-fight outliers, and what is inactive without Iron's Spellbooks | [[Touhou Little Maid: Spell]] |
 | Boss Lairs | The four Mowzie's bosses come back where they died; the legacy trophies and seals are no longer dropped | [[Boss Lairs]] |
+| Raid Bosses | Phases, player-scaled add waves and enrage on the four Mowzie's bosses | [[Boss Lairs]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
