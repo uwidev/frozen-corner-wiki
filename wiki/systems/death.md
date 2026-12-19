@@ -48,9 +48,10 @@ Two things, and both are permanent:
 | Experience | **20 percent** of banked points | Applies to points in completed levels, not partial progress |
 | Gear durability | **10 percent** of remaining durability | On worn armour, mainhand and offhand only |
 
-A note on the experience: because it takes points from completed levels, the visible cost grows as
-you level. At level 10 it is about 2 levels, at level 30 about 3, at level 50 about 4. The death
-message tells you the exact number, for example "You lost 279 experience points (level 30 to 27)."
+A note on the experience: because every level is 100 XP, the cost is always about a fifth of your
+completed levels (see [[Experience]]). At level 10 you drop to about level 8, at level 30 to level
+24, and at level 50 to level 40. The death message tells you the exact number, for example "You lost
+600 experience points (level 30 to 24)."
 
 A note on the durability: it takes a share of what the item **has left**, not of its maximum. A
 fresh diamond chestplate loses 52 of its 528 points. A half-worn one loses half that. A piece nearly

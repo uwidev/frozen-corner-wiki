@@ -118,6 +118,8 @@ next client pass.
   (18 slots plus a portable station), an **Ender Chest** backpack, and a **Tank** backpack holding
   10,000 mB of fluid. Right-click her with the backpack to put it on, and use shears to take it off.
 - **Glass bottle on a maid** takes her stored experience. It is her experience, so ask first.
+  Her experience is stored as raw XP points, not on the player level curve. Each bottle takes 12
+  stored points, and throwing it returns 3 to 11 XP, so bottling is lossy. See [[Experience]].
 
 ## The altar and the shrine
 

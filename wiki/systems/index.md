@@ -13,6 +13,7 @@ and these pages are the authority; the guides sit on top of them.
 | [[Combat]] | How does fighting work? | Better Combat arcs, shields, parry windows and stamina on top |
 | [[Maid Combat]] | What can a maid actually do, and what kills her? | Four favor levels, live equipment, and TLM Spell baubles with exact damage and durability numbers |
 | [[Death]] | What do I lose when I die? | Hotbar and worn gear stay, the rest waits in a grave, 20 percent experience, and a Grave Compass points at it |
+| [[Experience]] | What is XP worth? | Every level is 100 XP; the enchanting table and anvil show and charge XP; the lower enchanting gates keep full offer strength; ordinary work pays XP |
 | [[Hazards]] | What in the world can hurt me? | Snow cover, whole falling trees, powder snow and the rest of the landscape |
 | [[Inventory]] | What do I wear and carry? | A backpack, a quiver, seed and food containers, and a shulker for moving |
 | [[Storage]] | Where does it live at the base? | Sacks, cabinets, baskets and an ender chest, each for a different job |

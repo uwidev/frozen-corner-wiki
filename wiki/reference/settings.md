@@ -1,8 +1,7 @@
 # Server Settings
 
 How this server differs from a stock modded world, in one table. Most of the rows below are
-implemented by our own datapacks, seven server-side mods, a both-sides companion and two client-side
-mods rather than by a mod's config, so
+implemented by our own datapacks, server-side mods and companions rather than by a mod's config, so
 [[The Custom Layer]] is the inventory behind this page.
 
 | Layer | Stock modded world | This server |
@@ -10,6 +9,7 @@ mods rather than by a mod's config, so
 | Climate | the winter mod's own defaults | permanent winter, generated biome temperatures, 12 layer snow depth |
 | Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border |
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
+| Experience | vanilla level curve and level prices | 100 XP per level; enchanting 100, 200 or 300 XP, one, two or three levels; the second row asks for at most level 10 and the top row at most level 20, while the offer keeps full strength; anvil 100 XP per level of cost; table rows and anvil show the XP price |
 | Travel | open teleport commands | waystones only, teleport commands are staff only |
 | Maps | full minimap and cave map | minimap installed but force-disabled; the world map cave view is disabled and the surface map shares every player position, direction from the Locator Bar, whose style and placement the pack lets you set |
 | Cold | the mod's base temperature | the tiers plus thirst, armour coverage, heat sources and hot food |

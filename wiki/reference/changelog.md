@@ -9,6 +9,16 @@ number on the client pack and on the sidebar, so the three always agree.
 
 ## Next batch (unreleased)
 
+- **XP is a flat 100 per level.** The enchanting table's offers cost 100, 200 and 300 XP, exactly
+  one, two and three levels, and an anvil operation costs 100 XP for each level of its vanilla
+  cost. The first row keeps its usual level gate; the second row asks for at most level 10 and the
+  top row for at most level 20, without weakening the enchantment, which is still rolled at its
+  original power. Level 30 takes 3000 XP, more than vanilla's 1395. The 40-level Too Expensive wall
+  is gone. The table rows and the anvil label show the XP price. Mining, digging, cutting wood,
+  harvesting, farming and travelling now pay XP as well as the usual sources.
+- **Death follows the flat curve.** The 20 percent experience penalty still applies only to points
+  in completed levels, so it is now a fifth of your completed levels: level 30 drops to 24 and
+  loses 600 XP. Partial progress toward the next level is untouched.
 - **Boss adds scale with nearby players.** The Wroughtnaut, Frostmaw, Umvuthi and Naga phase and
   enrage add counts use three nearby players as the baseline. Only alive, non-creative,
   non-spectator players within 19.2 blocks (80 percent of the default 24 block leash) count; fewer
