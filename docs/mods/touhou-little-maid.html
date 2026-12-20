@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.2, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.2</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.3, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.3</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -251,16 +251,18 @@ health with 1 attack); a maid's real power here is still utility first, but a hi
 hits as hard as a mid-tier sword.</p>
 <p>Favorability rises from idle play, picnics, sleeping in her bed and board games, and from kills: a
 hostile kill shares four points, forty for a mob in the pack's <code>cfc:bosses</code> tag, among maids within
-sixteen blocks, with the remainder to the closest. It falls on a hit (one point, five if her owner
-lands it, at most once every ten ticks), on death (one level), on neglect past three days (ten a day,
-stopping at the 66 and 33 percent marks) and on eating a disliked food (five points and nausea).
-It gates <strong>bauble slots</strong>, and level 10 opens the family.</p>
+sixteen blocks, with the remainder to the closest. It falls when her own owner hits her (five
+points, at most once every ten ticks), and enough owner hits can cross a level floor and lower her
+favor level. Hits from other players cost no favor. It also falls on death (one level), on neglect
+past three days (ten a day, stopping at the 66 and 33 percent marks) and on eating a disliked food
+(five points and nausea). It gates <strong>bauble slots</strong>, and level 10 opens the family.</p>
 <h2 id="retaliation">Retaliation<a class="hlink" href="#retaliation" title="Permanent link">#</a></h2>
 <p>Hitting another player's maid makes her strike back at once and chase the attacker for a few
 seconds, striking again when she reaches them. Hitting your own maid does not provoke that
 immediately: three hits inside fifteen seconds make her lash out once, and three lash-outs inside
 a minute turn the third into the full chase. If the lash-outs are spread more than a minute apart,
-the count resets. The rest of the time she will not hit you or the household.</p>
+the count resets. The first hit-back awards <strong>She Hit Me Back!</strong>, and the third trigger that starts
+the chase awards <strong>She's Had Enough</strong>. The rest of the time she will not hit you or the household.</p>
 <h2 id="family">Family<a class="hlink" href="#family" title="Permanent link">#</a></h2>
 <p>At favor 10, right-click the maid with a <strong><a href="../reference/items/family-charm.html">Family Charm</a></strong> to start gestation. The checks are one
 start per player per in-game day and one living child per maid; a child cannot start a family of
@@ -398,7 +400,7 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/aquaculture.html">Aquaculture</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../reference/items/family-charm.html">Family Charm</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../reference/items/maid-whistle.html">Maid Whistle</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/touhou-little-maid.md</span>
-        <span class="chip">2393 words</span>
+        <span class="chip">2434 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
