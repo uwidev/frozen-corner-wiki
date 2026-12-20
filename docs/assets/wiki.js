@@ -12,6 +12,35 @@
   // ---- mobile sidebar ----
   window.toggleMenu=function(){document.querySelector('.sidebar').classList.toggle('open');};
 
+  // ---- collapsible nav sections ----
+  var navGroups=[].slice.call(document.querySelectorAll('.nav-group'));
+  var currentGroup=null;
+  navGroups.forEach(function(g){
+    if(g.querySelector('a.current')||g.dataset.current==='true') currentGroup=g;
+  });
+  var storedGroup=null;
+  try{storedGroup=localStorage.getItem('wiki-nav-open');}catch(e){}
+  navGroups.forEach(function(g){
+    var key=g.dataset.group||'';
+    g.open=(g===currentGroup)||(!currentGroup&&storedGroup===key);
+    g.addEventListener('toggle',function(){
+      if(!g.open) return;
+      navGroups.forEach(function(other){if(other!==g&&other.open) other.open=false;});
+      try{localStorage.setItem('wiki-nav-open',key);}catch(e){}
+    });
+  });
+  var nav=document.querySelector('.nav-scroll');
+  var currentLink=document.querySelector('.nav a.current');
+  var navTarget=currentLink||currentGroup;
+  if(nav&&navTarget){
+    var navTop=nav.getBoundingClientRect().top;
+    var top=navTarget.getBoundingClientRect().top-navTop+nav.scrollTop;
+    var bottom=top+navTarget.getBoundingClientRect().height;
+    if(top<nav.scrollTop+8||bottom>nav.scrollTop+nav.clientHeight-8){
+      nav.scrollTop=Math.max(0,top-8);
+    }
+  }
+
   // ---- search ----
   var input=document.getElementById('q');
   var box=document.getElementById('results');
