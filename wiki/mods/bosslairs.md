@@ -5,7 +5,8 @@ fell. After three in-game days it comes back at that spot, at full health, ready
 The `Raid Bosses` companion supplies the phases, add waves, enrage and leashes below; `Boss Lairs`
 supplies the respawn records.
 Every kill drops only the boss's own stock loot table, which is never filtered. Bosses no longer
-drop trophies or seals; the old items remain legacy keepsakes with no mechanic. The Sculptor is a
+drop trophies or seals; the old items remain legacy keepsakes with no mechanic, with descriptions
+and pages on [[Legacy Boss Trophies and Seals]]. The Sculptor is a
 parkour trial, not one of the four, and it does not respawn.
 
 ## When the boss comes back
@@ -125,7 +126,10 @@ lair is lifted out of snow or another solid block so it does not suffocate.
 
 Bosses no longer drop trophies or seals. Those items belonged to the shelved boss altars; their
 registry entries remain so old stacks and existing worlds stay valid, but every kill now drops only
-the stock Mowzie's loot. Nothing has to be crafted or spent: the boss comes back on its own.
+the stock Mowzie's loot. Nothing has to be crafted or spent: the boss comes back on its own. The
+eight items still show in the creative Functional Blocks tab and JEI, and their built-in
+descriptions say they are retired keepsakes. The names, ids and history are on
+[[Legacy Boss Trophies and Seals]].
 
 ## For staff
 

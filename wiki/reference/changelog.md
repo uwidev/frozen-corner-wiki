@@ -13,7 +13,8 @@ number on the client pack and on the sidebar, so the three always agree.
   614, 691 and 768 points, with health rising from 20 to 104 and attack from 2.0 to 7.6. Favor
   comes from idle play, picnics, sleeping in her bed, board games and shared hostile kills; it falls
   on hits, death, neglect past three days and disliked food. Your maids no longer sweep each other
-  or you. At level 10, right-click with a heart of the sea to start a three-day gestation; the child
+  or you. At level 10, right-click with a Family Charm (a heart of the sea, two gold ingots, an
+  amethyst shard and a poppy) to start a three-day gestation; the child
   is born at level 3 with 60 percent of the parent's health, half the damage and 0.65 scale, cannot
   breed, and costs the parent a level if she dies. Stances are
   `/maidoverhaul stance feed|defend|attack`; Defend guards you within six blocks, ignores the four

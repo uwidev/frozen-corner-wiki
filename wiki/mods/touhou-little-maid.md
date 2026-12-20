@@ -7,8 +7,9 @@ The official docs are an intro plus developer pages, mostly in Chinese, so the p
 here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
 
 The ten-level favor table, family, stances, Defend task, 23-task roster and HUD below are part of
-pack 1.5.0. The detailed combat numbers and altar recipes are in [[Maid Combat]] and
-[[Maid Upgrades]].
+pack 1.5.0. The three craftable maid items, their built-in descriptions and their creative and JEI
+entries are in the next build. The detailed combat numbers and altar recipes are in
+[[Maid Combat]] and [[Maid Upgrades]].
 
 ## Getting one
 
@@ -41,6 +42,8 @@ home point. There are 23:
 - **Defend** is the overhaul's new task: she guards you within six blocks, targets hostiles that
   threaten you, ignores mobs in the pack's `cfc:bosses` tag, and returns to you below 30 percent
   health. The stance command below selects it.
+- **Snow** shovels snow layers and full snow blocks, not just the layers. A shovel in her hand
+  collects the drops and wears the tool; without one she still clears the snow.
 - **Games** covers the board games, not one task per game.
 - **Danmaku** needs a Hakurei's Gohei in her hand. The Spell addon adds two more tasks below.
 - The **schedule** is separate: Day Shift, Night Shift or All Day, with Work, Idle and Rest activities.
@@ -80,14 +83,18 @@ It gates **bauble slots**, and level 10 opens the family.
 
 ## Family
 
-At favor 10, right-click the maid with a **heart of the sea** to start gestation. The checks are one
-attempt per player per in-game day and one living child per maid; a child cannot start a family of
-her own. Gestation is three in-game days (an hour), and the maid works normally through it.
+At favor 10, right-click the maid with a **[[Family Charm]]** to start gestation. The checks are one
+start per player per in-game day and one living child per maid; a child cannot start a family of
+her own. A refused attempt neither consumes the charm nor uses the day's start. Gestation is three
+in-game days (an hour), and the maid works normally through it. The charm's recipe, description and
+refusal messages are on its page.
 
 The child is born at level 3 with 60 percent of the parent's health and half the damage, at 0.65
-scale. She follows the parent, can wear armour and carry a weapon, cannot breed, and does not grow.
-If she dies the parent loses a level, and the parent can try again after the next day. The child's
-backpack, stash and gestation display are pending.
+scale. She follows the parent when she is free to move, sits when the parent sits, and stays put in
+home mode when the parent leaves. She can wear armour and carry a weapon, cannot wear a backpack,
+cannot breed, and does not grow. If she dies the parent loses a level, and the parent can try again
+after the next day. The status rows show the parent's gestation and the child's state; a maid
+without either sends no row.
 
 ## Stances and the combat HUD
 
@@ -99,12 +106,27 @@ The three stances are mutually exclusive. Change them with `/maidoverhaul stance
 - **Attack** is native full aggression.
 
 The stance switch is free. `/maidoverhaul attack` orders the nearest maid at the hostile nearest
-you, with a 30 second cooldown on the order itself.
+you. A focused order holds that target for 30 seconds; the shared attack-order cooldown is 0 on this
+server, so orders can be renewed immediately.
+
+Two craftable items cover the hand controls. The **[[Maid Stance Tool]]** labels and binds to one of
+your maids and a left click cycles her task through your checked cycle; Shift+left-click a maid
+opens the cycle editor. The **[[Maid Whistle]]** orders every Attack-stance maid within 24 blocks of
+you onto the hostile you look at within 24 blocks; Defend, Feed and Idle maids stay put. Neither
+item recalls a maid; the stock Servant Bell does that.
 
 The client companion `maidoverlay` draws a compact HUD at left-center when a maid is in danger: HP
 and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
-danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the Servant Bell screen row is the
-next client pass.
+danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the custom item bind and cycle screens
+arrive with the next build.
+
+## Custom maid items
+
+Three craftable items are in JEI and the creative **Tools and Utilities** tab, each with its use in
+its tooltip: the [[Family Charm]] starts gestation, the [[Maid Stance Tool]] changes a maid's task
+and the [[Maid Whistle]] orders a focused attack. Their recipes, checks and targeting are on
+[[Custom Items]] and the individual pages. The two staff grave tools and the eight inert Boss Lairs
+keepsakes are also collected there.
 
 ## Gear and storage
 

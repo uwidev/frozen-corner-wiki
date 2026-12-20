@@ -39,12 +39,12 @@ them, and no other server has them.
 | **Second Wind** | Replaces the Tirelessness effect with a temporary stamina recovery boost, plus a short gate that stops a burst refilling itself | The stock effect broke the stamina budget |
 | **Cold Coverage** | Scales freeze damage by how many armour slots are filled, and stops natural regeneration while you are freezing | The stock freeze immunity is one piece of leather, which is not a gradient |
 | **Heat Coverage** | Scales hyperthermia by how many armour slots are filled, and stops natural regeneration while the heat counter runs | TAN tags hyperthermia as armour-proof, so a full set was worth nothing against the Nether |
-| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops | A finite boss list would otherwise run out forever |
+| **Boss Lairs** | Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops, and the eight old keepsakes remain registered with descriptions as [[Legacy Boss Trophies and Seals]] | A finite boss list would otherwise run out forever |
 | **Heat Cache** | Reuses the heat scan result for 40 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 | **Enchantment Gate** | Lowers the enchanting table's second-row requirement to at most level 10 and top-row requirement to at most level 20, while each offer is still rolled at its original power | Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment |
 | **Rain Bees** | Lets bees leave the hive, pollinate and deliver nectar in rain only under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla | The winter pins the rain state on, so honey could not be made at all, and requiring a roof keeps the greenhouse a build instead of a setting |
-| **Maid Overhaul** | Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, combat scaling and defense tuning, HUD sender and same-owner friendly fire guard | The owner wanted maids to progress past four favor levels and to have a clear combat role on this server |
+| **Maid Overhaul** | Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, Snow task full snow blocks, combat scaling and defense tuning, HUD sender, same-owner friendly fire guard, and the three craftable [[Custom Items|maid items]] with descriptions | The owner wanted maids to progress past four favor levels and to have a clear combat role on this server |
 | **Raid Bosses** | Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change | Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash |
 | **Sign Locks** | Locks vanilla containers and doors with `[Private]` and `[More Users]` signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility | The owner wanted storage protection without a land-claim plugin. See [[Storage]] |
 | **Item Share** | Turns the share word in chat or `/share` into a hover card of the held item, with an optional client keybind | Item cards are useful for trading and showing gear, and the server sends them without a client jar |
@@ -61,7 +61,7 @@ Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]
 
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
-| **Grave Tools** | Registers the Grave Returner and Grave Buster items with their names, lore and models; the behaviour still lives in `frostgrave` | A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one |
+| **Grave Tools** | Registers the [[Grave Returner]] and [[Grave Buster]] items with their names, lore and models; the behaviour still lives in `frostgrave` | A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one |
 | **XP Cost Display** | Shows the enchanting table and anvil prices in XP, and removes the anvil's misleading chat lines | The stock client still draws level prices, including Too Expensive at 40 levels, while the server charges XP |
 
 Grave Tools is required on both sides: the item registry has to match, or a client without it is
@@ -79,15 +79,16 @@ the vanilla level display, while the server charges the same XP. Its source is i
 | Mod | What it does | Why it exists |
 | --- | --- | --- |
 | **Locator Bar Local** | Stops the client accepting Locator Bar's server style packet, so the bar's options menu keeps the player's style and display values, and sets where the bar draws: behind everything by default, in front of everything, or stock | The bar is the player's UI, and the overlap with Jade is the player's to settle |
-| **Boss Lairs Client Stub** | Registers the four legacy trophies and four legacy seals on the client so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
-| **Maid Overlay** | Draws the maid combat HUD, Jade and maid GUI status rows, and the Servant Bell stance row | The server sends the HUD data; the client needs the drawing code |
+| **Boss Lairs Client Stub** | Registers the four legacy trophies and four legacy seals on the client, with the same descriptions, so registry sync accepts a server running Boss Lairs | The server jar cannot hand items to a client that has no registry entry for them |
+| **Maid Overlay** | Draws the maid combat HUD and Jade and maid GUI status rows, registers the three custom maid item stubs, and adds those items to the creative tab | The server sends the HUD data; the client needs the drawing code and the creative tab entry so JEI and remote clients see the items |
 | **Raid Bosses Client** | Lifts the same max-health ceiling on the client so Jade and the health bars show the real boss health | A client clamps max health at 1,024, so the real 1,200, 1,600 and 2,800 values would show as 1,024 |
 | **Item Share Keybind** | Sends the hovered or held stack to the server when you press the share key in a container; a focused text box keeps the key | The chat share works without it, but a key inside a container needs a client keybind |
 
 They ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
 `work/locatorbarlocal/`. See [[The Map]] for what a player can change with it. Grave Tools is in the
-both-sides section above because that jar has to run on the server as well.
+both-sides section above because that jar has to run on the server as well. Every crafted and
+staff-only item is collected in [[Custom Items]].
 
 ## Config changes that are not the mod default
 
