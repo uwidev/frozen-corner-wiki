@@ -76,10 +76,11 @@ hits as hard as a mid-tier sword.
 
 Favorability rises from idle play, picnics, sleeping in her bed and board games, and from kills: a
 hostile kill shares four points, forty for a mob in the pack's `cfc:bosses` tag, among maids within
-sixteen blocks, with the remainder to the closest. It falls on a hit (one point, five if her owner
-lands it, at most once every ten ticks), on death (one level), on neglect past three days (ten a day,
-stopping at the 66 and 33 percent marks) and on eating a disliked food (five points and nausea).
-It gates **bauble slots**, and level 10 opens the family.
+sixteen blocks, with the remainder to the closest. It falls when her own owner hits her (five
+points, at most once every ten ticks), and enough owner hits can cross a level floor and lower her
+favor level. Hits from other players cost no favor. It also falls on death (one level), on neglect
+past three days (ten a day, stopping at the 66 and 33 percent marks) and on eating a disliked food
+(five points and nausea). It gates **bauble slots**, and level 10 opens the family.
 
 ## Retaliation
 
@@ -87,7 +88,8 @@ Hitting another player's maid makes her strike back at once and chase the attack
 seconds, striking again when she reaches them. Hitting your own maid does not provoke that
 immediately: three hits inside fifteen seconds make her lash out once, and three lash-outs inside
 a minute turn the third into the full chase. If the lash-outs are spread more than a minute apart,
-the count resets. The rest of the time she will not hit you or the household.
+the count resets. The first hit-back awards **She Hit Me Back!**, and the third trigger that starts
+the chase awards **She's Had Enough**. The rest of the time she will not hit you or the household.
 
 ## Family
 

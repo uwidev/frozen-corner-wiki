@@ -7,6 +7,16 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.3 (2026-12-19)
+
+- **Maid hit-back achievements.** **She Hit Me Back!** unlocks the first time your maid's lash-out
+  lands on you, and **She's Had Enough** unlocks when nine owner hits inside a minute turn the
+  third lash-out into the full chase. See [[Touhou Little Maid]].
+- **Owner hits can lower favor.** Five points still come off for each hit from her owner, but
+  enough hits now cross a favor-level floor and lower her level, health and attack. Hits from
+  other players still cost no favor; death and disliked food work as before. See
+  [[Touhou Little Maid]].
+
 ## 1.5.2 (2026-12-19)
 
 - **Maids hit back when provoked.** Hitting another player's maid once makes her strike back and
