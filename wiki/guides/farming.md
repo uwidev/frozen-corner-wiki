@@ -13,7 +13,7 @@ page is about the growing half; the cooking half is [[Cooking]].
 - **A village compost heap.** Nine junk items in the right shape make Organic Compost, and villages
   generate heaps of it already made. Place it and wait.
 - **The Gensokyo crops.** Red bean, soybean, tea, cucumber, grape and udumbara. Where each one grows
-  wild and how it wants to be planted is in [[Youkai's Feasts]].
+  wild is in [[Youkai's Feasts#The crops]]; the table below is how to plant them.
 
 ## What to plant, and the one rule for each
 
@@ -35,8 +35,7 @@ page is about the growing half; the cooking half is [[Cooking]].
 replant costs one seed of that crop, taken out of the harvest. No hoe is needed and there is no
 hunger or experience cost. The hoe only sets the radius: iron does the four neighbours, gold and
 diamond the full 3 by 3, wood and stone just the one crop. Farmer's Delight rice and tomatoes are not
-covered by the radius, so those are by hand. Crouch to right-click without harvesting. The full
-behaviour is in [[Survival Recipes]].
+covered by the radius, so those are by hand. Crouch to right-click without harvesting.
 
 **Water freezes.** An exposed water block beside a field wants a light next to it, or it turns to
 ice and the field stops drinking. A torch is enough. The rice paddy is the same story, which is why a
@@ -86,5 +85,5 @@ vehicle. [[The World]] has the exact list.
 - What to cook with it: [[Cooking]]
 - The full food model: [[Food]]
 - Rice, tea and the Gensokyo crops: [[Youkai's Feasts]]
-- Right-click harvest in detail: [[Survival Recipes]]
+- A one-page harvest summary: [[Survival Recipes]]
 - Which animals stay: [[The World]]

@@ -1,6 +1,6 @@
 # Heat and Warmth
 
-Armour stops frost damage. Heat is what stops the frost slow and makes a place livable. Natural
+Armour softens frost damage. Heat is what stops the frost slow and makes a place livable. Natural
 healing also stops while you are freezing, so warmth is what brings it back; food cannot out-heal
 the frost.
 
@@ -117,18 +117,37 @@ Heat does not travel with you. Wool does, and so does a hot dish eaten before yo
 a campfire you can place. That is the whole portable half of the system; the kit list is in
 [[Expeditions]].
 
-## Too much heat
+## Overheating
 
-The same system has a hot end, and it is not a reward. The Nether's four hot biomes run at hot,
-soul sand valley at warm, and hot is a damage tier after 45 seconds with natural regeneration
-suppressed while it runs. Leaf armour, soul fire and soul lanterns, packed ice, blue ice, a powder
-snow cauldron, Fire Resistance and the Thermoregulator are the answers. The numbers and the cooling
-kit are in [[Cold]].
+The hot end is the same shape in reverse. The Nether's four hot biomes run at **hot**, soul sand
+valley is **warm**, and the hot dry overworld biomes stay **mild**: the pack tags desert, badlands,
+savanna and their Terralith cousins as neutral, so they are not heat sources. The Nether is the only
+hot place in the world.
+
+Hot starts the 45 second clock, and while it runs **natural regeneration is suppressed**, so food
+does not out-heal the heat. The damage is Tough As Nails' `toughasnails:hyperthermia`, 1 HP every
+two seconds, and this server scales it with the same armour coverage as the cold: four pieces leave
+a fifth, none leaves all of it. The gradient is on [[Cold#Armour coverage]].
+
+The answers are the mirror of the cold ones:
+
+- **Leaf armour** is the cooling set. Two pieces cool you one step, from hot to warm, which is
+  safe for general travel; four cool you two steps, from hot to mild. It is a heat kit only: the
+  same pieces chill you in a cold biome, so change before you leave.
+- **Soul fire, soul campfires and soul lanterns** (including the Chipped variants and the two soul
+  sconces), **packed ice, blue ice** and a **powder snow cauldron** are cooling blocks. They work
+  within the same sixteen-step reach as heat.
+- **Fire Resistance** stops hyperthermia entirely, so one potion is a three minute answer.
+- **Ice cream** gives Internal Chill, a powder snow bucket in hand is a step of cooling, and the
+  **Thermoregulator** block burns ice and snow for the same.
+
+The screen edges glow while the heat is on you and the hearts switch to the overheat sprite. That
+is the warning that the clock is running, not the damage itself.
 
 ## Read more upstream
 
 **Upstream:** heat and warmth are Tough As Nails' systems, documented in its
-[wiki](https://github.com/Glitchfiend/ToughAsNails/wiki). The 16 block radius, the soul fire exception
+[wiki](https://github.com/Glitchfiend/ToughAsNails/wiki). The 16 step reach, the soul fire exception
 and the wool steps are this server's arrangement.
 
 ## Related

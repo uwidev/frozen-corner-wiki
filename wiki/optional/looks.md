@@ -30,8 +30,9 @@ here. Turn it back on in **Mods, Stamina For Tweakers, Config** if you want the 
 
 ## Fog and snowfall
 
-The pack ships thicker fog and softer snowfall to suit the winter. These are client preferences; if a
-blizzard is unreadable on your screen, turn the fog down.
+The pack ships thicker fog and softer snowfall to suit the winter: terrain fog at 45 to 95 percent
+of view distance and rain fog at 37 to 85, with a softened snowflake sprite. These are client
+preferences; if a blizzard is unreadable on your screen, turn the fog down.
 
 ## Interface
 

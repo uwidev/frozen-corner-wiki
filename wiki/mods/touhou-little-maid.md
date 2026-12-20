@@ -52,22 +52,22 @@ home point. There are 23:
 
 ## Favorability
 
-The maid overhaul gives favorability ten levels, at **0, 77, 154, 230, 307, 384, 461, 538, 614,
-691 and 768** points.
+The maid overhaul gives favorability ten levels. The level sets health, base attack and how many
+bauble slots the maid can use:
 
-| Level | Health | Attack |
-| --- | --- | --- |
-| 0 | 20 | 2.0 |
-| 1 | 30 | 3.0 |
-| 2 | 40 | 4.0 |
-| 3 | 80 | 6.0 |
-| 4 | 86 | 6.4 |
-| 5 | 92 | 6.8 |
-| 6 | 98 | 7.2 |
-| 7 | 104 | 7.6 |
-| 8 | 104 | 7.6 |
-| 9 | 104 | 7.6 |
-| 10 | 104 | 7.6 |
+| Level | Favor points | Health | Attack | Bauble slots |
+| --- | --- | --- | --- | --- |
+| 0 | 0 to 76 | 20 | 2.0 | 10 |
+| 1 | 77 to 153 | 30 | 3.0 | 10 |
+| 2 | 154 to 229 | 40 | 4.0 | 20 |
+| 3 | 230 to 306 | 80 | 6.0 | 30 |
+| 4 | 307 to 383 | 86 | 6.4 | 30 |
+| 5 | 384 to 460 | 92 | 6.8 | 30 |
+| 6 | 461 to 537 | 98 | 7.2 | 30 |
+| 7 | 538 to 613 | 104 | 7.6 | 30 |
+| 8 | 614 to 690 | 104 | 7.6 | 30 |
+| 9 | 691 to 767 | 104 | 7.6 | 30 |
+| 10 | 768 and up | 104 | 7.6 | 30 |
 
 Level 4 is the skill gate, levels 8 and 9 are the buffer, and level 10 is the family gate. The
 overhaul's server companion replaces the Vanilla Companion's four-level table (20, 26, 32 and 40
@@ -80,7 +80,9 @@ sixteen blocks, with the remainder to the closest. It falls when her own owner h
 points, at most once every ten ticks), and enough owner hits can cross a level floor and lower her
 favor level. Hits from other players cost no favor. It also falls on death (one level), on neglect
 past three days (ten a day, stopping at the 66 and 33 percent marks) and on eating a disliked food
-(five points and nausea). It gates **bauble slots**, and level 10 opens the family.
+(five points and nausea). It gates **bauble slots**: the container locks the second row below
+level 2 and the third row below level 3, so the slot count jumps at 154 and 230 points. Level 10
+opens the family.
 
 ## Retaliation
 

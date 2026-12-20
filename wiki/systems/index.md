@@ -11,7 +11,9 @@ and these pages are the authority; the guides sit on top of them.
 | [[Food]] | How does hunger work, and what is food diversity? | Vanilla hunger heals you; eating 32 different foods gives permanent buffs |
 | [[Stamina]] | Why does swinging a sword tire me? | A combat-only budget; running, jumping and mining are free |
 | [[Combat]] | How does fighting work? | Better Combat arcs, shields, parry windows and stamina on top |
-| [[Maid Combat]] | What can a maid actually do, and what kills her? | Four favor levels, live equipment, and TLM Spell baubles with exact damage and durability numbers |
+| [[Maid Combat]] | What can a maid actually do, and what kills her? | Ten favor levels, live equipment, and TLM Spell baubles with exact damage and durability numbers |
+| [[Boss Respawn]] | Why did the boss come back? | A kill records the death spot; after three in-game days it returns if the area is simulated and no same-kind boss stands within 32 blocks |
+| [[Raid Bosses]] | Why is the fight harder than the mod's? | Phases at 66 and 33 percent, player-scaled adds, enrage, leashes and combat-gated bars |
 | [[Death]] | What do I lose when I die? | Hotbar and worn gear stay, the rest waits in a grave, 20 percent experience, and a Grave Compass points at it |
 | [[Experience]] | What is XP worth? | Every level is 100 XP; the enchanting table and anvil show and charge XP; the lower enchanting gates keep full offer strength; ordinary work pays XP |
 | [[Hazards]] | What in the world can hurt me? | Snow cover, whole falling trees, powder snow and the rest of the landscape |

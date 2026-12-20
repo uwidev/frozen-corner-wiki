@@ -53,7 +53,7 @@ The full numbers for each are in the system page that owns the mechanic: [[Thirs
 drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Coverage, [[Heat and Warmth]] for Heat
 Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Gate and XP Cost Display,
 [[A Flower Room]] for Rain Bees,
-[[Boss Lairs]] for Boss Lairs, [[Touhou Little Maid]] and [[Maid Combat]] for Maid Overhaul and Maid
+[[Boss Respawn]] for Boss Lairs, [[Raid Bosses]] for Raid Bosses, [[Touhou Little Maid]] and [[Maid Combat]] for Maid Overhaul and Maid
 Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]] for Item Share. Each also has a config file in
 `server/config/`, so a value can move without a new mod.
 
@@ -97,27 +97,12 @@ staff-only item is collected in [[Custom Items]].
 
 ## Config changes that are not the mod default
 
-| What | Here | Stock |
-| --- | --- | --- |
-| Tough As Nails | 45 seconds before frostbite or heat damage, and snowfall costs no warmth | Much longer damage delay, and snow costs a step |
-| Snow depth | 12 layers | The mod's thinner default |
-| Powder snow | Off | On |
-| Crops and farmland | Kept under snow | The mod's default breaks them |
-| Quark Simple Harvest | Off | On, and it would replant for free next to Right Click Harvest |
-| Experience | 100 XP per level, enchanting 100, 200 and 300 XP, anvil 100 XP per level of cost; Enchantment Gate lowers the second and top gates while keeping the offers at full strength | The vanilla level curve and level-priced enchanting and anvils |
-| Bees in rain | Rain is ignored under a roof, so a covered hive and flowers fill with honey during the day | Vanilla keeps bees in while it rains |
-| Waystones | Costs off, inventory button off, no wild waystones, player-only stones, pets stay home | Paid travel and wild stones are the defaults |
-| More Mob Griefing Options | Four mobs re-allowed under the gamerule | The mod enables nothing until you list mobs |
-| Chunk Loaders | Each player is capped at 49 loaded chunks per world | The mod's default cap is unlimited |
-| Maid favor and combat | Ten favor levels, a scaled combat multiplier and the defensive retune | TLM's four-level curve and Vanilla Companion's stat mixin |
-| Boss combat | Phases, adds, enrage, leash and alt bars on top of Mowzie's static config | Mowzie's config has only static health and attack multipliers |
-| Music | Phonon's Speaker block and boombox are disabled; burned custom discs play in vanilla jukeboxes, with shared seek and volume; links and uploads are on and uploads are capped at 64 MB | Phonon's own Speaker block and boombox are the stock playback route |
-| Sign Locks | Sign locks on containers and doors, with automation guards | The reference is a Fabric mod and is not installed stock |
-| Locator Bar | Reworked style, Y offset 0 | The mod's default style and offset |
-| Simple Fog Control | Terrain fog 45 to 95 percent of view distance, rain 37 to 85 | Thinner stock fog |
-| ImmediatelyFast | HUD batching off | Batching is on, and it drew the coordinate text over Jade's tooltip |
-| Saros Essentials | Every teleport command is staff-only | Players usually get some of them back |
-| sdlink | Access Control on, one account per Discord user | Off until configured |
+Where a setting changes how a system plays, the system page owns the value. The player-facing table
+of everything that differs from a stock modded world is [[Server Settings]]. The pages that carry
+the most settings are [[Cold]] (temperature delay and the armour gradient), [[Heat and Warmth]]
+(the heat reach), [[Experience]] (the XP curve and enchanting gates), [[Travel]] (waystones),
+[[The Map]] (fair play and Locator Bar), [[Storage]] (Sign Locks), [[Maid Combat]] (the maid
+tuning) and [[Raid Bosses]] (the boss fight). Client defaults are on [[Looks and Comfort]].
 
 ## What is still stock
 
@@ -132,7 +117,7 @@ and check the mod's own docs, or hover the thing in game.
 ## Read more
 
 - **Why each change happened:** [[Changelog]]
-- **The bosses that come back:** [[Boss Lairs]]
+- **The bosses that come back, and how their fights escalate:** [[Boss Respawn]] and [[Raid Bosses]]
 - **The player-facing summary of the whole layer:** [[Server Settings]]
 - **The system a change belongs to:** [[Cold]], [[Heat and Warmth]], [[Food]], [[Stamina]], [[Death]], [[Thirst]] and [[Experience]]
 - **The music system:** [[Phonon]] for the Disc Burner, jukebox playback and controls

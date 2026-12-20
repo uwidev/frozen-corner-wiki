@@ -16,13 +16,10 @@ rest is the fun part.
 | [[A Flower Room]] | Flowers under a roof, and the hive that fills: a working greenhouse | Roof a flower bed, put a hive inside and watch for honey |
 | [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
-| [[Maid Upgrades]] | Favor slots, altar recipes, TLM Spell baubles and what is craftable | Give her a gohei and aim for favor 384 |
+| [[Maid Upgrades]] | Favor slots, altar recipes, TLM Spell baubles and what is craftable | Give her a gohei and aim for favor 230 |
 | [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
 | [[Vanilla Automation]] | Hoppers, droppers, the crafter and the plumbing every base starts with | Build a hopper line from a chest to a chest |
 | [[Automation Additions]] | What Quark adds on top: chutes, pipes, the trough and the redstone gadgets | Hang a chute under a hopper and watch the drop land |
-
-The two food guides split the old Farming and Cooking page in half. Farming is about the field and
-the pen; Cooking is about the kitchen and the buffs. They link to each other where the halves meet.
 
 ## Everything else to try
 
@@ -31,7 +28,7 @@ These have the most moving parts. Other directions worth an evening:
 - **Plan a long trip properly.** Kit, route and the bail rule that gets you home: [[Expeditions]].
 - **Make the base run itself.** Start with [[Vanilla Automation]], then the extras in [[Automation Additions]].
 - **Fight a boss.** Four of them, each in its own structure, each with a drop worth carrying. Start
-  with [[Mowzie's Mobs]].
+  with [[Mowzie's Mobs]], then [[Raid Bosses]] for the fight and [[Boss Respawn]] for the return.
 - **Cook the long way.** Tea, sushi, sake and a steamer tower. See [[Youkai's Feasts]].
 - **Build a sled and take it somewhere.** [[Snowy Spirit]].
 - **Tame a maid** and give her a job. See [[Touhou Little Maid]], then [[Maid Upgrades]].

@@ -59,8 +59,6 @@ blocks, how to use it, and what it does with the rest of the pack.
 | --- | --- | --- |
 | Touhou Little Maid | Tameable maids, tasks, favorability, altars, and four addons | [[Touhou Little Maid]] |
 | Touhou Little Maid: Spell | Spell tasks and baubles, the Warden-fight outliers, and what is inactive without Iron's Spellbooks | [[Touhou Little Maid: Spell]] |
-| Boss Lairs | The four Mowzie's bosses come back where they died; the legacy trophies and seals are no longer dropped | [[Boss Lairs]] |
-| Raid Bosses | Phases, player-scaled add waves and enrage on the four Mowzie's bosses | [[Boss Lairs]] |
 | Fumo | Plushies you can place, rotate, feed and collect | [[Fumo]] |
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
@@ -83,6 +81,8 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Nature's Compass | [[Travel]] for finding a biome and resetting the compass |
 | FallingTree | [[Hazards]] for whole trees dropping at the cut |
 | Hand Drinking Chill, Second Wind, Cold Coverage, Heat Cache, Regen Gate, Enchantment Gate | [[The Custom Layer]], plus the system page each one tunes |
+| Boss Lairs | [[Boss Respawn]] for the return clock, lairs and staff commands |
+| Raid Bosses | [[Raid Bosses]] for phases, scaled adds, enrage, leashes and boss bars |
 | Infinite Trading | [[Server Settings]] for traders whose offers never lock |
 | More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
 | Flat EXP Costs, I Feel Bad | [[Experience]] for the 100 XP level curve and the enchanting and anvil prices |
@@ -118,7 +118,7 @@ Two caveats:
 
 - **Configured mods.** Some pages describe the mod in general while this server changed its settings.
   Where they disagree, this wiki is right: [[Travel]] beats the Waystones docs on cost and ownership,
-  and [[Heat and Warmth]] beats Tough As Nails on the radius and the wool steps.
+  and [[Heat and Warmth]] beats Tough As Nails on the reach and the wool steps.
 - **Mowzie's old pages.** Any guide that still describes Barako, Barakoa or the Sun Stone is out of
   date for 1.21.1. See [[Mowzie's Mobs]].
 
@@ -148,22 +148,9 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 ## Written for this server
 
-Small server-only mods are ours, not Modrinth content, and have no upstream page to link. They
-include Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate,
-Enchantment Gate, Rain Bees, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks, Phonon Discs and Item Share. They
-exist to make cold water cost heat, to fix the Tirelessness effect, to scale freeze and heat damage
-by armour pieces, to keep the heat scan from eating the tick budget, to line the healing gate up on
-both bars, to lower the enchanting requirements without weakening the offers, to let bees work
-under a roof, to bring the bosses back, to overhaul maids, to give the four bosses phases and adds,
-to lock containers with signs, to turn Phonon's library into jukebox discs, and to share items as
-hover cards. Some companions run on both sides or only on the client: Grave
-Tools registers the staff grave items, XP Cost Display draws the XP prices, Phonon Discs adds the
-music items, and the client HUD and control jars are in [[The Custom Layer]]. The settings they read are in [[Server Settings]], and
-[[The Custom Layer]] lists them next to the datapacks.
-
-The thirteen datapacks are the other half of that layer, and they are not mods: no client install,
-no upstream page, just server data that changes what a mod would otherwise do. [[The Custom Layer]]
-is the full inventory.
+The server-only mods, the both-sides companions, the client companions and the thirteen datapacks
+are catalogued in [[The Custom Layer]]. They have no upstream page because they exist only here.
+Their player-facing settings are in [[Server Settings]].
 
 ## The in-game books
 

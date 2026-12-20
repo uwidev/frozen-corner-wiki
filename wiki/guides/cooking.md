@@ -22,15 +22,9 @@ from, are in [[Youkai's Feasts]].
 
 ## What a meal gives you
 
-| Buff | Where it comes from | What it does |
-| --- | --- | --- |
-| Nourishment | A Farmer's Delight meal | Hunger stops draining, pausing only while it heals you |
-| Food diversity | Spice of Life Onion | Small permanent buffs at 3, 5, 7, 10, 13, 18, 25 and 31 different foods |
-| Food effects | Youkai's Feasts dishes and drinks | Attack speed, damage reduction, resistances, regeneration and more |
-| Warmth | The hot dishes and every tea on the server's heat tag | One body-temperature step while it lasts |
-
-The Youkai's Feasts effects are the deep end and the full list is on that page. Everything else is
-covered in [[Food]].
+Food does three things here: it heals, it warms, and it builds the diversity buffs. The full
+thresholds and buffs are on [[Food]], the warmth rules are on [[Heat and Warmth]], and the
+Gensokyo dish effects are on [[Youkai's Feasts]].
 
 ## Start with these
 

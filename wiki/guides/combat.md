@@ -6,12 +6,9 @@ are worth chasing.
 
 ## The loop in brief
 
-- A swing costs stamina and a full bar is about **seven swings**, so a fight is a burst and a reset,
-  not a mash.
-- Standing still refills twice as fast, and draining the bar costs you two seconds of slow attacks.
-- Raise a shield **just before** a hit lands to parry it. Holding it up early is much weaker.
-- Axes are real weapons here and take sword enchantments like Sharpness and Looting.
-- Every weapon has its own reach and swing arc, and dual wielding works.
+A fight is a burst and a reset, not a mash: swing until the bar is low, step back and let it refill,
+and raise the shield **just before** a hit lands. That timing is the skill. The stamina numbers are
+on [[Stamina]] and the swing model, reach and dual wielding are on [[Combat]].
 
 ## Items worth chasing
 
@@ -31,7 +28,7 @@ Youkai's Feasts dishes carry combat effects too, and the effect list is in [[You
 
 ## A path that works
 
-1. **Full armour and a wooden shield.** The armour set removes the cold as a variable, and the shield
+1. **Full armour and a wooden shield.** Full armour cuts frost damage to a fifth, and the shield
    is the single biggest survivability upgrade you can craft early.
 2. **Practise the parry on something slow.** Time the raise, take the stagger, and hit the opening.
    The timing is the skill.

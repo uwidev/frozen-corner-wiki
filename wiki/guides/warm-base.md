@@ -9,8 +9,7 @@ The mechanics are in [[Heat and Warmth]]. This is what to do with them.
 
 ## Put the heat where you stand
 
-The heat check walks open air from your feet, so a fire only counts if the space between you and it
-is open. That decides the layout:
+Heat has to reach you through open air ([[Heat and Warmth]]), so the layout is the first decision:
 
 - A fire in the room you use, on the floor or in a hearth open to the room.
 - A stove or furnace does double duty: heat and a workstation in one block.
@@ -18,8 +17,8 @@ is open. That decides the layout:
 - A doorway is open to heat, so a hearth beside a door works, and a fire under a closed trapdoor
   works too.
 
-If a room is cold despite a fire, the diagnosis is in [[Heat and Warmth]]: the usual causes are a
-solid floor over the fire, soul fire, or enough ice nearby to outvote it.
+If a room is cold despite a fire, the usual causes are a solid floor over the fire, soul fire, or
+enough ice nearby to outvote it. [[Heat and Warmth]] has the diagnosis.
 
 ## Build a shell that sheds snow
 
@@ -35,8 +34,8 @@ dig site.
 - **Light the path.** Melting is driven by light, so a lit path does not need a daily dig, though it
   will not keep up with a blizzard. The detail is in [[Everlasting Winter]].
 
-Twelve layers is a block and a half, so a fence post, a step or a low wall disappears. Build doorways
-taller than you think you need, and do not rely on a fence as a marker.
+Snow reaches about a block and a half, so a fence post, a step or a low wall disappears. Build
+doorways taller than you think you need, and do not rely on a fence as a marker.
 
 ## The rooms that matter
 
@@ -54,11 +53,9 @@ the field working through the winter. That detail is in [[Farming]].
 ## Warmth you can carry
 
 Heat does not travel. What travels is wool, hot food eaten before you leave, and a campfire you can
-place. The trip version of this is in [[Expeditions]]; the short form:
-
-- Two wool pieces add a step of warmth, a full set adds two. Wool stacks with a fire.
-- Eat the hot dish before you go, not when you feel cold.
-- A campfire you can place turns any sheltered hole into a warm room.
+place; [[Heat and Warmth#What travels, and what does not]] has the list and [[Expeditions]] has the
+trip kit. For the base, two wool pieces at the door and a hot dish before the walk are usually
+enough.
 
 ## A path that works
 

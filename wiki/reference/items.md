@@ -63,5 +63,5 @@ old saves and creative building still have them.
 - The music system and its controls: [[Phonon]]
 - How a grave works: [[Death]]
 - Maids, stances and the custom tools: [[Touhou Little Maid]] and [[Maid Combat]]
-- What the four bosses that used to drop keepsakes do now: [[Boss Lairs]]
+- What the four bosses that used to drop keepsakes do now: [[Boss Respawn]] and [[Raid Bosses]]
 - Where recipes are looked up in game: [[Finding Things Out]] and [[Survival Recipes]]

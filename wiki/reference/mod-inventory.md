@@ -272,12 +272,12 @@ parts of the world.
 | Item Share | Turns `[item]` in a chat line or `/share` into a hover card for the held stack. |
 | Maid Overhaul | Replaces TLM's favor curve, adds stances, the defend task and three craftable maid items, and sends the maid HUD feed. |
 | Sign Locks | Locks supported containers and doors with signs and guards redstone, hopper and piston paths. |
-| [[Boss Lairs]] | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. See [[Legacy Boss Trophies and Seals]]. |
-| Raid Bosses | Adds phases, adds, enrage, leashes and tuning to the four Mowzie's bosses and lifts the max-health ceiling. |
+| Boss Lairs | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. See [[Boss Respawn]] and [[Legacy Boss Trophies and Seals]]. |
+| Raid Bosses | Adds phases, adds, enrage, leashes and tuning to the four Mowzie's bosses and lifts the max-health ceiling. See [[Raid Bosses]]. |
 
 The companions are described in [[The Custom Layer]], and the mechanic each one tunes is on
-[[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]], [[Boss Lairs]] and [[A Flower Room]]. The
-pack's custom items are collected on [[Custom Items]].
+[[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]], [[Boss Respawn]], [[Raid Bosses]] and
+[[A Flower Room]]. The pack's custom items are collected on [[Custom Items]].
 
 ## Mods that need other mods
 

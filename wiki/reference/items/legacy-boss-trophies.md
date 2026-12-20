@@ -59,6 +59,7 @@ uses it.
 
 ## Related
 
-- Boss respawn, phases, adds and the four lairs: [[Boss Lairs]]
+- Boss respawn: [[Boss Respawn]]
+- Raid phases, adds and leashes: [[Raid Bosses]]
 - The overall custom layer: [[The Custom Layer]] and [[Custom Items]]
-- The bosses that still drop their stock loot: [[Boss Lairs]]
+- The bosses that still drop their stock loot: [[Mowzie's Mobs]]
