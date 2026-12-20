@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.4, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.4</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -70,6 +70,7 @@
 <a class="" href="../mods/immersive-melodies.html">Immersive Melodies</a>
 <a class="" href="../mods/lootr.html">Lootr</a>
 <a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="../mods/phonon.html">Phonon</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
 <a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
@@ -117,6 +118,40 @@
 <p>The version number tells you how big a release is. The third digit is a fix, the second is a batch
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.</p>
+<h2 id="155-2026-12-20">1.5.5 (2026-12-20)<a class="hlink" href="#155-2026-12-20" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Custom music discs replace the speakers.</strong> Phonon's Speaker block and boombox are disabled:
+  their creative entries are gone, their recipes no longer appear, and speakers already placed stay
+  inert. Craft a Disc Burner and Blank Music Discs, add a track by link or local upload at the
+  burner, burn a disc and play it in an empty vanilla jukebox. The server streams the audio to
+  players within 64 blocks, quieter with distance and muffled through walls. Right-click the side
+  face without Shift for seek and volume; top and bottom remove the disc. See <a href="../mods/phonon.html">Phonon</a>.</li>
+<li><strong>Discs remember where they were.</strong> Playback ticks, volume and the player who inserted the disc
+  are stored in the jukebox, so a chunk reload or server restart resumes the same spot. A comparator
+  and redstone signal follow playback, and a broken jukebox drops the disc. Plain side-face clicks
+  keep Carry On's Shift+right-click pickup out of the controls.</li>
+<li><strong>Update required.</strong> The pack now carries Phonon Discs on both sides, so a 1.5.4 client cannot
+  join the server; use the 1.5.5 pack or the packwiz channel.</li>
+</ul>
+<h2 id="154-2026-12-20">1.5.4 (2026-12-20)<a class="hlink" href="#154-2026-12-20" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Phonon brings a speaker (later replaced).</strong> Phonon 0.4.0 added its audio library, streaming
+  player and the Speaker block and boombox for music in the world. That was the first step: 1.5.5
+  disables the speaker and boombox and turns the library into jukebox discs. See <a href="../mods/phonon.html">Phonon</a>.</li>
+<li><strong>Boss lair respawn picks the lair you stand in.</strong> <code>/bosslairs respawn &lt;boss&gt;</code> wakes the nearest
+  recorded lair within 32 blocks of you in your dimension, ignoring its cooldown; <code>all</code> still tries
+  every record of that boss. The same area-simulated and no-boss-standing checks apply. See
+  <a href="../mods/bosslairs.html">Boss Lairs</a>.</li>
+<li><strong>Raid bosses upgrade old saves once.</strong> A boss already saved from an older build is filled to its
+  tuned full health when it next joins, and its stored phase, enrage, combat clock and raid effects
+  are cleared. Later damage is preserved on reload, and a boss killed before the upgrade returns
+  through Boss Lairs as a fresh tuned entity. See <a href="../mods/bosslairs.html">Boss Lairs</a>.</li>
+<li><strong>Shield breaks are capped at 100.</strong> The Wroughtnaut's slam and Frostmaw's smash still apply
+  Mowzie's hardcoded shield break, now at 100 durability instead of one-hit destruction, including
+  when Shield Expansion's stamina stop lowers the shield on the same hit. A fresh vanilla or diamond
+  shield takes about three or four blocked hits; a netherite shield about six. Wooden and golden
+  shields still break on the first blocked hit, iron on the second. See <a href="../mods/bosslairs.html">Boss Lairs</a>.</li>
+</ul>
 <h2 id="153-2026-12-19">1.5.3 (2026-12-19)<a class="hlink" href="#153-2026-12-19" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Maid hit-back achievements.</strong> <strong>She Hit Me Back!</strong> unlocks the first time your maid's lash-out
@@ -208,7 +243,7 @@ number on the client pack and on the sidebar, so the three always agree.</p>
   play, so it is now 300 seconds of continuous combat; losing the target still resets the clock.</li>
 <li><strong>Shields survive the Wroughtnaut and Frostmaw.</strong> Their hardcoded shield break no longer destroys a
   diamond shield in one hit; one block takes at most 16 durability, then Shield Expansion's normal
-  wear applies.</li>
+  wear applies. The cap rose to 100 in 1.5.4.</li>
 <li><strong>The Naga stays in its dive.</strong> The companion's 24 block pull no longer teleports it home during a
   swoop; its stock 50 block home and target range remain.</li>
 <li><strong>Umvuthi stops healing while idle.</strong> Being pushed out of target range no longer restores its
@@ -393,16 +428,18 @@ this page was a local test world.</p>
 <p>Pages describe the current version. When a page and this changelog disagree, the page wins for how
 things work now and this page wins for when it changed. The full difference from a stock modded
 world is on <a href="../reference/settings.html">Server Settings</a>.</p>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/bosslairs.html">Boss Lairs</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/bosslairs.html">Boss Lairs</a></li><li><a href="../mods/phonon.html">Phonon</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/changelog.md</span>
-        <span class="chip">3498 words</span>
+        <span class="chip">3924 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
     </article>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
+<li><a href="#155-2026-12-20">1.5.5 (2026-12-20)</a></li>
+<li><a href="#154-2026-12-20">1.5.4 (2026-12-20)</a></li>
 <li><a href="#153-2026-12-19">1.5.3 (2026-12-19)</a></li>
 <li><a href="#152-2026-12-19">1.5.2 (2026-12-19)</a></li>
 <li><a href="#151-2026-12-19">1.5.1 (2026-12-19)</a></li>

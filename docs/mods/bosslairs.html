@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.4, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.4</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -70,6 +70,7 @@
 <a class="" href="../mods/immersive-melodies.html">Immersive Melodies</a>
 <a class="" href="../mods/lootr.html">Lootr</a>
 <a class="" href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a>
+<a class="" href="../mods/phonon.html">Phonon</a>
 <a class="" href="../mods/snowy-spirit.html">Snowy Spirit</a>
 <a class="" href="../mods/touhou-little-maid.html">Touhou Little Maid</a>
 <a class="" href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>
@@ -166,6 +167,10 @@ fractions, so the exact numbers differ by boss:</p>
 </tr>
 </tbody>
 </table>
+<p>A boss saved from an older build upgrades once when it next joins: its health is filled to the tuned
+maximum, any stored phase, enrage, combat clock and raid effects are cleared, and a persistent
+marker keeps the fill from repeating. Damage taken afterwards is preserved across reloads. A boss
+killed before the upgrade returns through Boss Lairs as a fresh tuned entity.</p>
 <p>The health and attack values stay fixed. Phase and enrage add counts are balanced for three nearby
 players and scale with alive non-creative, non-spectator players within 19.2 blocks (80 percent of
 the default 24 block leash). Fewer than three nearby players reduce the waves proportionally; more
@@ -265,8 +270,9 @@ hit causes hitstun. Its health is 1200, so a group can hit from all sides in the
 behind hit remains the large finisher. Frostmaw is never invulnerable; use the
 recovery after its swipes, slam and ice breath. The Wroughtnaut's slam and Frostmaw's smash used to
 destroy a raised shield in one hit because Mowzie's calls a hardcoded 400 durability break; that path
-is now capped at 16, so a shield survives several blocks, while Shield Expansion's normal wear still
-applies. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
+is now capped at 100, so a shield survives several blocks, while Shield Expansion's normal wear
+still applies. A still-blocking shield takes Mowzie's own break once; if Shield Expansion's stamina
+stop lowers it on the same hit, the companion applies the capped break to that captured shield. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
 health. Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it
 falls to the ground, then use that grounded window for sword damage. A Naga that respawns from a
 lair is lifted out of snow or another solid block so it does not suffocate.</p>
@@ -319,7 +325,7 @@ descriptions say they are retired keepsakes. The names, ids and history are on
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/bosslairs.md</span>
-        <span class="chip">1766 words</span>
+        <span class="chip">1858 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
