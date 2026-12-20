@@ -24,7 +24,8 @@ these hold:
 One death schedules one return. If it dies again, the clock starts again from that death.
 
 A boss killed before this system existed has no record, so it has nothing to come back from. That is
-what the staff command below is for.
+what the staff command below is for. Forcing a respawn skips only the three-day clock: the same
+simulation and no-boss-standing checks still apply.
 
 ## Raid mechanics
 
@@ -138,7 +139,8 @@ descriptions say they are retired keepsakes. The names, ids and history are on
 | Subcommand | What it does |
 | --- | --- |
 | `/bosslairs lairs` | Lists every lair waiting to restock, with its day count |
-| `/bosslairs respawn <boss>` | Returns a recorded boss immediately, if its area is simulated and nothing is standing |
+| `/bosslairs respawn <boss>` | Wakes the nearest recorded lair within 32 blocks of you in your dimension, ignoring the cooldown. It still needs the area simulated and no same-kind boss standing |
+| `/bosslairs respawn <boss> all` | Tries every recorded lair of that boss and reports how many woke; lairs in unloaded chunks stay recorded |
 | `/bosslairs seed <boss>` | Writes a record at your own position and starts the clock, for a boss killed before the system ran |
 | `/bosslairs forget <boss>` | Drops the records for that boss |
 
