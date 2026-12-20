@@ -1,7 +1,7 @@
 # Mod Inventory
 
 The 1.5.0 client pack holds 102 mods and seven jars written for this world. The local server runs
-126 jars in all. This page is the full inventory: what each jar does, what it needs from another
+127 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 
 [[Mods Reference]] says which documentation to trust for a mod. [[The Custom Layer]] is the page for the
@@ -252,6 +252,7 @@ parts of the world.
 | Heat Cache | Caches the heat scan so the wide radius stays affordable. |
 | Regen Gate | Lines the slow healing gate up on hunger and thirst together. |
 | Enchantment Gate | Lowers the second and top enchanting requirements to at most level 10 and 20 while keeping each offer's original power. |
+| Rain Bees | Lets bees leave the hive, pollinate and deliver nectar in rain under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla. |
 | Item Share | Turns `[item]` in a chat line or `/share` into a hover card for the held stack. |
 | Maid Overhaul | Replaces TLM's favor curve, adds stances and the defend task, and sends the maid HUD feed. |
 | Sign Locks | Locks supported containers and doors with signs and guards redstone, hopper and piston paths. |
@@ -259,7 +260,7 @@ parts of the world.
 | Raid Bosses | Adds phases, adds, enrage, leashes and tuning to the four Mowzie's bosses and lifts the max-health ceiling. |
 
 The companions are described in [[The Custom Layer]], and the mechanic each one tunes is on
-[[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]] and [[Boss Lairs]].
+[[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]], [[Boss Lairs]] and [[A Flower Room]].
 
 ## Mods that need other mods
 

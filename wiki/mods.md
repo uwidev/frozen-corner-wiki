@@ -86,6 +86,7 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
 | Flat EXP Costs, I Feel Bad | [[Experience]] for the 100 XP level curve and the enchanting and anvil prices |
 | Enchantment Gate | [[Experience]] for the lower enchanting gates and the preserved offer power |
+| Rain Bees | [[A Flower Room]] for the roofed greenhouse and the honey it unlocks |
 | XP Cost Display | [[Experience]] for the XP-price display and what a client without it sees |
 | Sign Locks | [[Storage]] for locking containers and doors with `[Private]` and `[More Users]` signs |
 | Carry On | [[Inventory]] for lifting a single-block container or a small mob |
@@ -148,12 +149,12 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 Small server-only mods are ours, not Modrinth content, and have no upstream page to link. They
 include Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate,
-Enchantment Gate, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks and Item Share. They exist to
-make cold water cost heat, to fix the Tirelessness effect, to scale freeze and heat damage by
-armour pieces, to keep the heat scan from eating the tick budget, to line the healing gate up on
-both bars, to lower the enchanting requirements without weakening the offers, to bring the bosses
-back, to overhaul maids, to give the four bosses phases and adds, to lock containers with signs,
-and to share items as hover cards. Some companions run on both sides or only on the client: Grave
+Enchantment Gate, Rain Bees, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks and Item Share. They
+exist to make cold water cost heat, to fix the Tirelessness effect, to scale freeze and heat damage
+by armour pieces, to keep the heat scan from eating the tick budget, to line the healing gate up on
+both bars, to lower the enchanting requirements without weakening the offers, to let bees work
+under a roof, to bring the bosses back, to overhaul maids, to give the four bosses phases and adds,
+to lock containers with signs, and to share items as hover cards. Some companions run on both sides or only on the client: Grave
 Tools registers the staff grave items, XP Cost Display draws the XP prices, and the client HUD and
 control jars are in [[The Custom Layer]]. The settings they read are in [[Server Settings]], and
 [[The Custom Layer]] lists them next to the datapacks.

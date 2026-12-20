@@ -43,6 +43,7 @@ them, and no other server has them.
 | **Heat Cache** | Reuses the heat scan result for 40 ticks per player | The scan runs per player per tick, and at the old radius it capped the server at about 9 TPS |
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 | **Enchantment Gate** | Lowers the enchanting table's second-row requirement to at most level 10 and top-row requirement to at most level 20, while each offer is still rolled at its original power | Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment |
+| **Rain Bees** | Lets bees leave the hive, pollinate and deliver nectar in rain only under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla | The winter pins the rain state on, so honey could not be made at all, and requiring a roof keeps the greenhouse a build instead of a setting |
 | **Maid Overhaul** | Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, combat scaling and defense tuning, HUD sender and same-owner friendly fire guard | The owner wanted maids to progress past four favor levels and to have a clear combat role on this server |
 | **Raid Bosses** | Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change | Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash |
 | **Sign Locks** | Locks vanilla containers and doors with `[Private]` and `[More Users]` signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility | The owner wanted storage protection without a land-claim plugin. See [[Storage]] |
@@ -51,6 +52,7 @@ them, and no other server has them.
 The full numbers for each are in the system page that owns the mechanic: [[Thirst]] for hand
 drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Coverage, [[Heat and Warmth]] for Heat
 Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Gate and XP Cost Display,
+[[A Flower Room]] for Rain Bees,
 [[Boss Lairs]] for Boss Lairs, [[Touhou Little Maid]] and [[Maid Combat]] for Maid Overhaul and Maid
 Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]] for Item Share. Each also has a config file in
 `server/config/`, so a value can move without a new mod.
@@ -97,6 +99,7 @@ both-sides section above because that jar has to run on the server as well.
 | Crops and farmland | Kept under snow | The mod's default breaks them |
 | Quark Simple Harvest | Off | On, and it would replant for free next to Right Click Harvest |
 | Experience | 100 XP per level, enchanting 100, 200 and 300 XP, anvil 100 XP per level of cost; Enchantment Gate lowers the second and top gates while keeping the offers at full strength | The vanilla level curve and level-priced enchanting and anvils |
+| Bees in rain | Rain is ignored under a roof, so a covered hive and flowers fill with honey during the day | Vanilla keeps bees in while it rains |
 | Waystones | Costs off, inventory button off, no wild waystones, player-only stones, pets stay home | Paid travel and wild stones are the defaults |
 | More Mob Griefing Options | Four mobs re-allowed under the gamerule | The mod enables nothing until you list mobs |
 | Chunk Loaders | Each player is capped at 49 loaded chunks per world | The mod's default cap is unlimited |
