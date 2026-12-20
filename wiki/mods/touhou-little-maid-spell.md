@@ -1,6 +1,6 @@
 # Touhou Little Maid: Spell
 
-TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.0. Most of its spell
+TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.5. Most of its spell
 system is inactive here because Iron's Spellbooks is not installed and no spell provider is
 registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, were
 what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the 1.5.0 tuning keeps both but

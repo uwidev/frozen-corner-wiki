@@ -1,7 +1,7 @@
 # Custom Items
 
-This pack adds thirteen custom items: three the maid overhaul crafts, two staff tools for graves,
-and eight legacy Boss Lairs keepsakes. They are registered items with names, models and built-in
+This pack adds sixteen custom items: three the maid overhaul crafts, three music items from Phonon
+Discs, two staff tools for graves, and eight legacy Boss Lairs keepsakes. They are registered items with names, models and built-in
 descriptions, so they appear in the creative menu and in JEI. Their tooltips say what each one
 does.
 
@@ -20,6 +20,18 @@ and are searchable in JEI.
 The description of each item is part of the item itself, so it shows in the creative menu, in JEI
 and in a survival inventory. The maid items and their recipes arrive with the maid overhaul
 companions.
+
+## Music items
+
+These three are ordinary survival items from Phonon Discs. They are in the creative **Tools and
+Utilities** tab and in JEI, with their uses in the tooltip. The recipes are in JEI and described on
+[[Phonon]].
+
+| Item | Item id | What it does |
+| --- | --- | --- |
+| Blank Music Disc | `phonondiscs:blank_disc` | Crafted two at a time from four glass around an amethyst shard; consumed to burn a Custom Music Disc |
+| Disc Burner | `phonondiscs:disc_burner` | Carry it and right-click to open the Disc Burner screen; needed to add links and burn discs |
+| Custom Music Disc | `phonondiscs:custom_disc` | Burned at a Disc Burner with a library track, then played in a vanilla jukebox; smelts back into one Blank Music Disc |
 
 ## Staff-only grave tools
 
@@ -48,6 +60,7 @@ old saves and creative building still have them.
 
 ## Related
 
+- The music system and its controls: [[Phonon]]
 - How a grave works: [[Death]]
 - Maids, stances and the custom tools: [[Touhou Little Maid]] and [[Maid Combat]]
 - What the four bosses that used to drop keepsakes do now: [[Boss Lairs]]

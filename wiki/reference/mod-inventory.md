@@ -1,7 +1,7 @@
 # Mod Inventory
 
-The 1.5.0 client pack holds 102 mods and seven jars written for this world. The local server runs
-127 jars in all. This page is the full inventory: what each jar does, what it needs from another
+The 1.5.5 client pack holds 103 mods and eight jars written for this world. The local server runs
+129 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 
 [[Mods Reference]] says which documentation to trust for a mod. [[The Custom Layer]] is the page for the
@@ -29,6 +29,13 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Terralith | Almost 100 new overworld biomes built from vanilla blocks. |
 | [[Winter Overhaul]] | Knitwear, ice skates, robins and snow golems that can be upgraded. |
 
+### The End
+
+| Mod | What it does |
+| --- | --- |
+| BetterEnd: New Dawn | New End biomes, plants, wood, materials, creatures and structures; the current End generation is described in [[The World]]. |
+| Bigger End Cities | Larger, more branching End Cities. |
+
 ### Food and farming
 
 | Mod | What it does |
@@ -53,6 +60,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Mod | What it does |
 | --- | --- |
 | Better Combat | Dungeons-style melee: attack arcs, reach, combos and weapon animations. |
+| Mob AI Tweaks | Ordinary mobs gain new moves and tactics, and the dragon and wither fights change; see [[Combat]]. |
 | [[Mowzie's Mobs]] | Four bosses, their structures, and the gear they drop. |
 | Shield Expansion | Shield tiers, parrying and shield enchantments on top of Better Combat. |
 | [[Wilder Nature]] | Wildlife, taming, hunting, the blunderbuss and the bounty board. |
@@ -84,6 +92,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 
 | Mod | What it does |
 | --- | --- |
+| Carry On | With empty hands, Shift+right-click a single-block container or a small mob to lift it; see [[Inventory]]. |
 | [[Bountiful]] | Village bounty boards, decrees and reputation. |
 | Chunk Loaders | Tiered chunk loaders that keep an area loaded while you are away. |
 | [[Lootr]] | Every structure container is per player, so nobody loses loot to the first opener. |
@@ -113,6 +122,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Exposure | Cameras, film and photographs, with the developing process in the middle. |
 | Exposure: Polaroid | The instant camera add-on for Exposure. |
 | [[Immersive Melodies]] | Eleven instruments and songs you can actually play, with mobs joining in. |
+| [[Phonon]] | The server audio library and streaming player behind burned custom jukebox discs. |
 | Presence Footsteps | Footstep sounds picked by the block you walk on. |
 | Simple Voice Chat | Proximity voice, riding the game port so one forward covers both. |
 | Sound Physics Remastered | Realistic sound: walls muffle, rooms echo, and voice chat gets the same treatment. |
@@ -141,12 +151,14 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 
 | Mod | What it does |
 | --- | --- |
+| BCLib: New Dawn | End and world generation library that BetterEnd: New Dawn builds on. |
 | [Let's Do] Foundation | Shared heart of the Let's Do mods: seats, panels, food and more. |
 | Architectury API | The multiplatform API several mods here are built on. |
 | Athena | Connected block textures for Chipped. |
 | Balm | Blay's abstraction layer, used by Waystones and TrashSlot. |
 | Cloth Config | The config screens behind several mods. |
 | CreativeCore | Core library for AmbientSounds and Spice of Life. |
+| Forgified Fabric API | Fabric API for NeoForge, required by Fabric mods such as Mob AI Tweaks. |
 | GeckoLib | 3D animation engine for Mowzie's Mobs and Winter Overhaul. |
 | GlitchCore | Tough As Nails' loader abstraction. |
 | Kambrik | Kotlin library used by Bountiful. |
@@ -157,10 +169,13 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Moonlight Lib | Library behind Snowy Spirit and Supplementaries. |
 | Patchouli | The in-game book engine; the field guide is a Patchouli book. |
 | Player Animator | Player animation library that Better Combat animates through. |
+| Sinytra Connector | Loads Fabric mods on NeoForge, including Mob AI Tweaks. |
 | Resourceful Lib | Team Resourceful's library, used by Chipped and Handcrafted. |
 | SuperMartijn642's Config Lib | Config library for Chunk Loaders and GriefLogger. |
 | SuperMartijn642's Core Lib | GUI and block library for Chunk Loaders. |
 | Syrup Library | Syrup Studio's shared library. |
+| WorldWeaver: New Dawn | World generation library shared by BetterEnd: New Dawn and BCLib: New Dawn. |
+| WunderLib: New Dawn | Shared library for BetterEnd: New Dawn, BCLib: New Dawn and WorldWeaver: New Dawn. |
 | YACL | YetAnotherConfigLib, the config screens behind Windy. |
 | YUNG's API | The API the YUNG's structure mods need. |
 | Zeta | Quark's load-bearing library. |
@@ -174,6 +189,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Item Share Keybind | Client | Sends the hovered stack from an open container to the server's share card; the world keeps `V` for voice and the maid interactions. |
 | Locator Bar Local | Client | Refuses the server's bar style, so the player's own placement and offsets hold. |
 | Maid Overlay | Client | Draws the maid combat HUD and Jade status rows, registers the three custom maid item stubs, and puts those items in the creative tab and JEI. |
+| Phonon Discs | Both | The Phonon companion: disables the Speaker block and boombox, adds Blank Music Disc, Disc Burner and Custom Music Disc, serves the Disc Burner screen and jukebox playback with seek and volume. See [[Phonon]]. |
 | Boss Lairs Client Stub | Client | Registers the legacy trophies and seals with their descriptions so registry sync still accepts a server running Boss Lairs. |
 | Raid Bosses Client | Client | Lifts the client health-bar clamp so the tuned boss health values show. |
 
@@ -273,6 +289,8 @@ jar's own metadata, so it matches the builds in the pack.
 | AmbientSounds, Spice of Life: Onion | CreativeCore |
 | Axes Are Weapons (server) | Cloth Config |
 | Better Combat | Cloth Config, Player Animator |
+| BetterEnd: New Dawn | BCLib: New Dawn, WorldWeaver: New Dawn, WunderLib: New Dawn |
+| BCLib: New Dawn | WorldWeaver: New Dawn, WunderLib: New Dawn |
 | Boss Lairs (server) | Mowzie's Mobs |
 | Bountiful | Kambrik |
 | Chipped | Athena, Resourceful Lib |
@@ -289,7 +307,9 @@ jar's own metadata, so it matches the builds in the pack.
 | Kambrik | Kotlin for Forge |
 | [Let's Do] Foundation | Architectury API |
 | [Let's Do] WilderNature | Architectury API, [Let's Do] Foundation |
+| Mob AI Tweaks | Fabric API, provided by Forgified Fabric API |
 | Mowzie's Mobs | GeckoLib |
+| Phonon Discs (both sides) | Phonon |
 | Quark | Zeta |
 | Respawning Animals (server) | Puzzles Lib |
 | Right Click Harvest (server) | Architectury API, JamLib |
@@ -305,6 +325,7 @@ jar's own metadata, so it matches the builds in the pack.
 | Waystones | Balm |
 | Windy | YACL |
 | Winter Overhaul | Architectury API, GeckoLib |
+| WorldWeaver: New Dawn | WunderLib: New Dawn |
 | Youkai's Feasts | Farmer's Delight |
 | YUNG's Better Dungeons, Mineshafts, Strongholds, Witch Huts (server) | YUNG's API |
 
@@ -312,7 +333,9 @@ Three declared dependencies are libraries that ride inside their parent jar inst
 it: XaeroLib in the Xaero mods, Apollo Lib in Lithostitched, and Biolith in Quark. They have no row of
 their own because the pack does not install them separately.
 
-Two companions declare their parent as optional, because they still start without it: Hand Drinking
+Mob AI Tweaks is a Fabric mod: it loads through Sinytra Connector, and the `fabric-api` dependency it
+declares is provided by Forgified Fabric API. Two companions declare their parent as optional,
+because they still start without it: Hand Drinking
 Chill exists for Tough As Nails, and Second Wind for Stamina For Tweakers. Locator Bar Local is built
 against Locator Bar 1.3.0 the same way, and falls back to the stock bar if its hook ever misses.
 
@@ -350,6 +373,7 @@ without either one requiring the other.
 | Chipped and Athena | Chipped's variants get connected textures. |
 | Patchouli and the field guide | Cirno's Field Guide is a Patchouli book, so it behaves like every other mod book. |
 | Boss Lairs and Mowzie's Mobs | The four respawning bosses are Mowzie's bosses, listed by id in a tag the companion reads. |
+| Phonon and Phonon Discs | The companion turns Phonon's library into burned discs and disables Phonon's own Speaker block and boombox, so the jukebox is the playback route. |
 | Terralith, Youkai's Feasts, Quark and the winter list | Their biomes are in Everlasting Winter's cold list and in winter_climate. A biome mod that skips the list leaves a hole in the winter. |
 
 ## Mods whose server half needs a client piece
@@ -361,6 +385,7 @@ These are the cases where a missing client piece fails the join instead of quiet
 | --- | --- |
 | More Mob Griefing Options | It registers a command argument type, so a client without it cannot use the gamerule command. |
 | Grave Tools | It registers two items, and the item registry has to match between client and server. See [[Grave Returner]] and [[Grave Buster]]. |
+| Phonon Discs | It registers three items and runs both the server audio and the client jukebox and burner screens, so the same jar must be on both sides. See [[Phonon]]. |
 | Boss Lairs | The server jar registers the legacy trophies and seals; the client stub registers the same items, and a client without them is refused. Nothing drops them. |
 | Chunk Loaders | It registers blocks, so the pack has to carry it on both sides; a client without it is refused. |
 | Waystones | Not a registry mod, but the client's enableCosts has to match the server's, or it greys out destinations it thinks are unaffordable. |

@@ -1,12 +1,12 @@
 # Maid Upgrades
 
-A maid's power in 1.5.0 comes from three layers: favor levels for health and bauble slots, ordinary
+A maid's power in 1.5.5 comes from three layers: favor levels for health and bauble slots, ordinary
 equipment for weapon and armor, and TLM Spell baubles for the multipliers that decide boss fights.
 The spell system itself is mostly inactive because Iron's Spellbooks is not installed, but several
 of the strongest passive baubles still work. The exact effects are in [[Maid Combat]]; this guide is
 about what you can make, what you cannot, and the order that gets the most out of the altar.
 
-> **Scope.** This is pack 1.5.0, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
+> **Scope.** This is pack 1.5.5, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
 > Affection 1.7.5.3, the server's Maid Overhaul companion and no Iron's Spellbooks or Curios.
 
 ## The short version
