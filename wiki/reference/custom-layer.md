@@ -63,6 +63,7 @@ Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]
 | --- | --- | --- |
 | **Grave Tools** | Registers the [[Grave Returner]] and [[Grave Buster]] items with their names, lore and models; the behaviour still lives in `frostgrave` | A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one |
 | **XP Cost Display** | Shows the enchanting table and anvil prices in XP, and removes the anvil's misleading chat lines | The stock client still draws level prices, including Too Expensive at 40 levels, while the server charges XP |
+| **Phonon Discs** | Disables Phonon's Speaker block and boombox, adds Blank Music Disc, Disc Burner and Custom Music Disc, the Disc Burner screen for links and local uploads, and jukebox playback with seek and volume controls; playback position, inserter and shared volume are saved in the jukebox | The stock mod plays from its own blocks, while burned discs put music in a vanilla jukebox and keep the audio server-streamed |
 
 Grave Tools is required on both sides: the item registry has to match, or a client without it is
 refused. The items are inert, and `frostgrave` matches their ids. Tools handed out before the ids
@@ -73,6 +74,10 @@ XP Cost Display is optional on the client. Its server half sends Flat EXP Costs'
 optional channel, and its client half draws the prices. A client without it still joins and sees
 the vanilla level display, while the server charges the same XP. Its source is in
 `work/flatxpdisplay/`, and [[Experience]] describes the rules.
+
+Phonon Discs is required on both sides: it registers three items and runs the server audio and the
+client burner and jukebox screens, so a client without it is refused. Its source is in
+`work/phonondiscs/`, and [[Phonon]] describes what a player can do with it.
 
 ## The client-side mods
 
@@ -86,8 +91,8 @@ the vanilla level display, while the server charges the same XP. Its source is i
 
 They ship inside the client pack, in `overrides/mods/`, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
-`work/locatorbarlocal/`. See [[The Map]] for what a player can change with it. Grave Tools is in the
-both-sides section above because that jar has to run on the server as well. Every crafted and
+`work/locatorbarlocal/`. See [[The Map]] for what a player can change with it. Grave Tools and Phonon Discs are in the
+both-sides section above because those jars have to run on the server as well. Every crafted and
 staff-only item is collected in [[Custom Items]].
 
 ## Config changes that are not the mod default
@@ -106,6 +111,7 @@ staff-only item is collected in [[Custom Items]].
 | Chunk Loaders | Each player is capped at 49 loaded chunks per world | The mod's default cap is unlimited |
 | Maid favor and combat | Ten favor levels, a scaled combat multiplier and the defensive retune | TLM's four-level curve and Vanilla Companion's stat mixin |
 | Boss combat | Phases, adds, enrage, leash and alt bars on top of Mowzie's static config | Mowzie's config has only static health and attack multipliers |
+| Music | Phonon's Speaker block and boombox are disabled; burned custom discs play in vanilla jukeboxes, with shared seek and volume; links and uploads are on and uploads are capped at 64 MB | Phonon's own Speaker block and boombox are the stock playback route |
 | Sign Locks | Sign locks on containers and doors, with automation guards | The reference is a Fabric mod and is not installed stock |
 | Locator Bar | Reworked style, Y offset 0 | The mod's default style and offset |
 | Simple Fog Control | Terrain fog 45 to 95 percent of view distance, rain 37 to 85 | Thinner stock fog |
@@ -129,4 +135,5 @@ and check the mod's own docs, or hover the thing in game.
 - **The bosses that come back:** [[Boss Lairs]]
 - **The player-facing summary of the whole layer:** [[Server Settings]]
 - **The system a change belongs to:** [[Cold]], [[Heat and Warmth]], [[Food]], [[Stamina]], [[Death]], [[Thirst]] and [[Experience]]
+- **The music system:** [[Phonon]] for the Disc Burner, jukebox playback and controls
 - **Which mods the wiki documents itself:** [[Mods Reference]]

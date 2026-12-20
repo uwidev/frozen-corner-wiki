@@ -6,9 +6,9 @@ This is the biggest single mod in the pack after Quark, and the one with the mos
 The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
 
-The ten-level favor table, family, stances, Defend task, 23-task roster and HUD below are part of
-pack 1.5.0. The three craftable maid items, their built-in descriptions and their creative and JEI
-entries are in the next build. The detailed combat numbers and altar recipes are in
+The ten-level favor table, family, stances, Defend task, 23-task roster, HUD and three craftable
+maid items below are part of pack 1.5.5. Their built-in descriptions and creative and JEI entries
+are in the pack too. The detailed combat numbers and altar recipes are in
 [[Maid Combat]] and [[Maid Upgrades]].
 
 ## Getting one
@@ -127,8 +127,7 @@ item recalls a maid; the stock Servant Bell does that.
 
 The client companion `maidoverlay` draws a compact HUD at left-center when a maid is in danger: HP
 and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
-danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the custom item bind and cycle screens
-arrive with the next build.
+danger, and Alt-drag moves it. The HUD, item bind and cycle screens are all in the pack.
 
 ## Custom maid items
 

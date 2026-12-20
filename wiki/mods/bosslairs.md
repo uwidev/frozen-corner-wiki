@@ -40,6 +40,11 @@ fractions, so the exact numbers differ by boss:
 | Phase one | At or below 66 percent | Speed I and the first player-scaled add wave |
 | Phase two | At or below 33 percent | Strength I, Speed I and the second player-scaled add wave |
 
+A boss saved from an older build upgrades once when it next joins: its health is filled to the tuned
+maximum, any stored phase, enrage, combat clock and raid effects are cleared, and a persistent
+marker keeps the fill from repeating. Damage taken afterwards is preserved across reloads. A boss
+killed before the upgrade returns through Boss Lairs as a fresh tuned entity.
+
 The health and attack values stay fixed. Phase and enrage add counts are balanced for three nearby
 players and scale with alive non-creative, non-spectator players within 19.2 blocks (80 percent of
 the default 24 block leash). Fewer than three nearby players reduce the waves proportionally; more
@@ -117,8 +122,9 @@ hit causes hitstun. Its health is 1200, so a group can hit from all sides in the
 behind hit remains the large finisher. Frostmaw is never invulnerable; use the
 recovery after its swipes, slam and ice breath. The Wroughtnaut's slam and Frostmaw's smash used to
 destroy a raised shield in one hit because Mowzie's calls a hardcoded 400 durability break; that path
-is now capped at 16, so a shield survives several blocks, while Shield Expansion's normal wear still
-applies. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
+is now capped at 100, so a shield survives several blocks, while Shield Expansion's normal wear
+still applies. A still-blocking shield takes Mowzie's own break once; if Shield Expansion's stamina
+stop lowers it on the same hit, the companion applies the capped break to that captured shield. Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below 60 percent
 health. Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it
 falls to the ground, then use that grounded window for sword damage. A Naga that respawns from a
 lair is lifted out of snow or another solid block so it does not suffocate.

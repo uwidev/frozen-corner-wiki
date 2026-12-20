@@ -1,6 +1,6 @@
 # Mods Reference
 
-The 1.5.0 pack runs 102 mods. Most are someone else's work with someone else's documentation, and there is no
+The 1.5.5 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
 jar and the relations between them.
@@ -65,6 +65,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
 | Immersive Melodies | Eleven instruments, playable songs, mobs that join in | [[Immersive Melodies]] |
+| Phonon | The audio library and streaming player; its Speaker block and boombox are disabled here, and Phonon Discs turns it into burned jukebox discs | [[Phonon]] |
 
 ## Explained inside a system page
 
@@ -149,14 +150,15 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 Small server-only mods are ours, not Modrinth content, and have no upstream page to link. They
 include Hand Drinking Chill, Second Wind, Cold Coverage, Heat Coverage, Heat Cache, Regen Gate,
-Enchantment Gate, Rain Bees, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks and Item Share. They
+Enchantment Gate, Rain Bees, Boss Lairs, Maid Overhaul, Raid Bosses, Sign Locks, Phonon Discs and Item Share. They
 exist to make cold water cost heat, to fix the Tirelessness effect, to scale freeze and heat damage
 by armour pieces, to keep the heat scan from eating the tick budget, to line the healing gate up on
 both bars, to lower the enchanting requirements without weakening the offers, to let bees work
 under a roof, to bring the bosses back, to overhaul maids, to give the four bosses phases and adds,
-to lock containers with signs, and to share items as hover cards. Some companions run on both sides or only on the client: Grave
-Tools registers the staff grave items, XP Cost Display draws the XP prices, and the client HUD and
-control jars are in [[The Custom Layer]]. The settings they read are in [[Server Settings]], and
+to lock containers with signs, to turn Phonon's library into jukebox discs, and to share items as
+hover cards. Some companions run on both sides or only on the client: Grave
+Tools registers the staff grave items, XP Cost Display draws the XP prices, Phonon Discs adds the
+music items, and the client HUD and control jars are in [[The Custom Layer]]. The settings they read are in [[Server Settings]], and
 [[The Custom Layer]] lists them next to the datapacks.
 
 The thirteen datapacks are the other half of that layer, and they are not mods: no client install,

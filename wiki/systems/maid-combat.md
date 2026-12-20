@@ -1,6 +1,6 @@
 # Maid Combat
 
-This is the 1.5.0 reference for what a maid can do in a fight. The server's Maid Overhaul companion
+This is the 1.5.5 reference for what a maid can do in a fight. The server's Maid Overhaul companion
 gives favor ten levels, raises health and attack with favor, and scales every maid hit down to a
 benchmarked fraction of the rolled damage. The stat sheet still looks modest next to a player, and
 the effective numbers are lower than the tooltip suggests.
@@ -8,10 +8,10 @@ the effective numbers are lower than the tooltip suggests.
 All values below are for the server's Normal difficulty. HP means health points; 2 HP is one heart.
 "Stock" means the unmodified mod default when the server and add-ons have not overridden it. The
 observed Warden log in the last section was measured on 1.4.5, before the overhaul; it is kept as
-history, not as a 1.5.0 projection.
+history, not as a current projection.
 
 > **Scope.** This page covers TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0, Affection
-> 1.7.5.3 and the server's Maid Overhaul 0.1.0 as installed in pack 1.5.0.
+> 1.7.5.3 and the server's Maid Overhaul 0.1.0 as installed in pack 1.5.5.
 
 ## What changes a maid's numbers
 

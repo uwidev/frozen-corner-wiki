@@ -7,6 +7,40 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.5 (2026-12-20)
+
+- **Custom music discs replace the speakers.** Phonon's Speaker block and boombox are disabled:
+  their creative entries are gone, their recipes no longer appear, and speakers already placed stay
+  inert. Craft a Disc Burner and Blank Music Discs, add a track by link or local upload at the
+  burner, burn a disc and play it in an empty vanilla jukebox. The server streams the audio to
+  players within 64 blocks, quieter with distance and muffled through walls. Right-click the side
+  face without Shift for seek and volume; top and bottom remove the disc. See [[Phonon]].
+- **Discs remember where they were.** Playback ticks, volume and the player who inserted the disc
+  are stored in the jukebox, so a chunk reload or server restart resumes the same spot. A comparator
+  and redstone signal follow playback, and a broken jukebox drops the disc. Plain side-face clicks
+  keep Carry On's Shift+right-click pickup out of the controls.
+- **Update required.** The pack now carries Phonon Discs on both sides, so a 1.5.4 client cannot
+  join the server; use the 1.5.5 pack or the packwiz channel.
+
+## 1.5.4 (2026-12-20)
+
+- **Phonon brings a speaker (later replaced).** Phonon 0.4.0 added its audio library, streaming
+  player and the Speaker block and boombox for music in the world. That was the first step: 1.5.5
+  disables the speaker and boombox and turns the library into jukebox discs. See [[Phonon]].
+- **Boss lair respawn picks the lair you stand in.** `/bosslairs respawn <boss>` wakes the nearest
+  recorded lair within 32 blocks of you in your dimension, ignoring its cooldown; `all` still tries
+  every record of that boss. The same area-simulated and no-boss-standing checks apply. See
+  [[Boss Lairs]].
+- **Raid bosses upgrade old saves once.** A boss already saved from an older build is filled to its
+  tuned full health when it next joins, and its stored phase, enrage, combat clock and raid effects
+  are cleared. Later damage is preserved on reload, and a boss killed before the upgrade returns
+  through Boss Lairs as a fresh tuned entity. See [[Boss Lairs]].
+- **Shield breaks are capped at 100.** The Wroughtnaut's slam and Frostmaw's smash still apply
+  Mowzie's hardcoded shield break, now at 100 durability instead of one-hit destruction, including
+  when Shield Expansion's stamina stop lowers the shield on the same hit. A fresh vanilla or diamond
+  shield takes about three or four blocked hits; a netherite shield about six. Wooden and golden
+  shields still break on the first blocked hit, iron on the second. See [[Boss Lairs]].
+
 ## 1.5.3 (2026-12-19)
 
 - **Maid hit-back achievements.** **She Hit Me Back!** unlocks the first time your maid's lash-out
@@ -98,7 +132,7 @@ number on the client pack and on the sidebar, so the three always agree.
   play, so it is now 300 seconds of continuous combat; losing the target still resets the clock.
 - **Shields survive the Wroughtnaut and Frostmaw.** Their hardcoded shield break no longer destroys a
   diamond shield in one hit; one block takes at most 16 durability, then Shield Expansion's normal
-  wear applies.
+  wear applies. The cap rose to 100 in 1.5.4.
 - **The Naga stays in its dive.** The companion's 24 block pull no longer teleports it home during a
   swoop; its stock 50 block home and target range remain.
 - **Umvuthi stops healing while idle.** Being pushed out of target range no longer restores its

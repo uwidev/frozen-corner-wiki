@@ -38,6 +38,8 @@ These have the most moving parts. Other directions worth an evening:
 - **Go and look at things.** The world is the content; see [[The World]].
 - **Make the base beautiful.** Quark, Supplementaries, Handcrafted, Macaw's Holidays and the rest of
   the decor set. See [[Looks and Comfort]].
+- **Burn a disc and play it in a jukebox.** Build a Disc Burner, add a track and give a room shared
+  music. See [[Phonon]].
 
 The [[Mods Reference]] says which of these have good upstream docs and which the wiki covers itself.
 
