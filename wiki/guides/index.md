@@ -13,6 +13,7 @@ rest is the fun part.
 | [[Cooking]] | The stations, a few dishes to start with, a few to work up to | Light a campfire and fry an egg |
 | [[A Water Plan]] | Dirty water, clean sources, canteens and the trip routine | Build a rain collector and fill the starter canteen |
 | [[A Warm Base]] | Heat placement, roofs, paths and the rooms that matter | Put a campfire in the room you use |
+| [[A Flower Room]] | Flowers under a roof, and the honest limit on honey | Roof a flower bed with glass blocks |
 | [[Fishing]] | Aquaculture's rods, hooks, fish, and the neptunium tree | Cut a hole in the ice |
 | [[Combat and Gear]] | Stamina, shields, axes and the boss gear worth hunting | Craft a shield and practise the parry |
 | [[Maid Upgrades]] | Favor slots, altar recipes, TLM Spell baubles and what is craftable | Give her a gohei and aim for favor 384 |

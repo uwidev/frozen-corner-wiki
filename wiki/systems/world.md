@@ -66,7 +66,8 @@ with each visitor. See [[Server Settings]] for the rule in one line.
 ## Weather and snow
 
 It is always snowing. The depth, the kept crops and the buried world are in [[Everlasting Winter]],
-and how to build against it is in [[A Warm Base]].
+and how to build against it is in [[A Warm Base]]. Flowers on open ground are replaced by snow;
+[[A Flower Room]] is the roofed version.
 
 ## Read more upstream
 

@@ -49,6 +49,8 @@ Two useful consequences:
   use. A flat white surface is not a floor you can trust.
 - **Build for the snow.** Roof pitch, doorways and paths are base design, covered in
   [[A Warm Base]].
+- **Keep flower beds under a full-block roof.** Open beds lose their flowers one at a time; the
+  build and the honey caveat are in [[A Flower Room]].
 - **Snow melts near light.** Snow Real Magic melts layers by light, so a lit path clears itself
   somewhat. It will not keep up with a blizzard, but it helps.
 - **Snow does not give snowballs by the shovelful.** The server replaces the vanilla snow layer loot
