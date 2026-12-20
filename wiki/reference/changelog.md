@@ -7,6 +7,38 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.2 (2026-12-19)
+
+- **Maids hit back when provoked.** Hitting another player's maid once makes her strike back and
+  chase you for a few seconds, swinging again when she reaches you. Hitting your own maid is
+  counted from the first hit: three hits inside fifteen seconds make her lash out once. Three
+  lash-outs inside a minute turn the third into the full chase, and another ordinary trigger while
+  she is chasing keeps it going. Outside that your maid still will not hit you or your other maids.
+  Favor only drops when her own owner hits her. See [[Touhou Little Maid]].
+- **A Feed-stance maid gives canteen sips.** When your thirst is low and she has a filled canteen
+  in her inventory, she gives you a sip directly, using the normal thirst and canteen rules and
+  wearing the canteen. No canteen lands in your inventory. See [[Touhou Little Maid]].
+- **The Snow task now finds and clears full snow blocks.** She searches for full snow blocks as
+  well as layers and harvests them with her own shovel rules. A shovel in her hand collects the
+  drops and wears, and without one she still clears the block. The 1.5.1 change needed this search
+  fix to work. See [[Touhou Little Maid]].
+- **Smaller fixes.** Another player can no longer start your maid's gestation. The HUD and status
+  updates stop repeating themselves when nothing changed, and several per-tick scans now look at
+  loaded maids instead of every loaded entity.
+
+## 1.5.1 (2026-12-19)
+
+- **Bees make honey in a roofed flower room.** A hive and flowers under one full-block roof work
+  through the rain during the day, so a covered flower bed with a hive fills with honey. Glass
+  blocks count as a roof; glass panes, trapdoors and single slabs do not. In the open the rain
+  keeps bees home, night still sends them home, and the Nether and End stay shut. See
+  [[A Flower Room]].
+- **Custom maid items now explain themselves and have recipes.** The Family Charm, Maid Stance
+  Tool and Maid Whistle appear in JEI and the creative Tools and Utilities tab, with a tooltip
+  saying what each does. The stance tool and whistle now have crafting recipes and recipe
+  unlocks; the Family Charm keeps its heart of the sea recipe. The two grave tools and the old
+  Boss Lairs keepsakes also got lore. See [[Custom Items]].
+
 ## 1.5.0 (2026-12-19)
 
 - **Maids now have ten favor levels.** Favor thresholds are 0, 77, 154, 230, 307, 384, 461, 538,
