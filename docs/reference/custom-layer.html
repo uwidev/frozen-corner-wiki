@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.1</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -36,6 +36,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/flower-room.html">A Flower Room</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
 <a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
@@ -85,6 +86,13 @@
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
 <a class="" href="../reference/changelog.html">Changelog</a>
+<a class="" href="../reference/items.html">Custom Items</a>
+<a class="" href="../reference/items/family-charm.html">Family Charm</a>
+<a class="" href="../reference/items/grave-buster.html">Grave Buster</a>
+<a class="" href="../reference/items/grave-returner.html">Grave Returner</a>
+<a class="" href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a>
+<a class="" href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a>
+<a class="" href="../reference/items/maid-whistle.html">Maid Whistle</a>
 </div>
 <div class="nav-group"><div class="gtitle">Optional</div>
 <a class="" href="../optional/looks.html">Looks and Comfort</a>
@@ -223,7 +231,7 @@ them, and no other server has them.</p>
 </tr>
 <tr>
 <td><strong>Boss Lairs</strong></td>
-<td>Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops</td>
+<td>Records every boss death and brings the boss back at the spot after a cooldown; no trophy or seal drops, and the eight old keepsakes remain registered with descriptions as <a href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a></td>
 <td>A finite boss list would otherwise run out forever</td>
 </tr>
 <tr>
@@ -242,8 +250,13 @@ them, and no other server has them.</p>
 <td>Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment</td>
 </tr>
 <tr>
+<td><strong>Rain Bees</strong></td>
+<td>Lets bees leave the hive, pollinate and deliver nectar in rain only under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla</td>
+<td>The winter pins the rain state on, so honey could not be made at all, and requiring a roof keeps the greenhouse a build instead of a setting</td>
+</tr>
+<tr>
 <td><strong>Maid Overhaul</strong></td>
-<td>Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, combat scaling and defense tuning, HUD sender and same-owner friendly fire guard</td>
+<td>Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, Snow task full snow blocks, combat scaling and defense tuning, HUD sender, same-owner friendly fire guard, and the three craftable <a href="../reference/items.html">maid items</a> with descriptions</td>
 <td>The owner wanted maids to progress past four favor levels and to have a clear combat role on this server</td>
 </tr>
 <tr>
@@ -266,6 +279,7 @@ them, and no other server has them.</p>
 <p>The full numbers for each are in the system page that owns the mechanic: <a href="../systems/thirst.html">Thirst</a> for hand
 drinking, <a href="../systems/stamina.html">Stamina</a> for Second Wind, <a href="../systems/cold.html">Cold</a> for Cold Coverage and Heat Coverage, <a href="../systems/heat.html">Heat and Warmth</a> for Heat
 Cache, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.html">Food</a> for Regen Gate, <a href="../systems/experience.html">Experience</a> for Enchantment Gate and XP Cost Display,
+<a href="../guides/flower-room.html">A Flower Room</a> for Rain Bees,
 <a href="../mods/bosslairs.html">Boss Lairs</a> for Boss Lairs, <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> and <a href="../systems/maid-combat.html">Maid Combat</a> for Maid Overhaul and Maid
 Overlay, <a href="../systems/storage.html">Storage</a> for Sign Locks, <a href="../systems/inventory.html">Inventory</a> for Carry On, and <a href="../reference/commands.html">Commands</a> for Item Share. Each also has a config file in
 <code>server/config/</code>, so a value can move without a new mod.</p>
@@ -281,7 +295,7 @@ Overlay, <a href="../systems/storage.html">Storage</a> for Sign Locks, <a href="
 <tbody>
 <tr>
 <td><strong>Grave Tools</strong></td>
-<td>Registers the Grave Returner and Grave Buster items with their names, lore and models; the behaviour still lives in <code>frostgrave</code></td>
+<td>Registers the <a href="../reference/items/grave-returner.html">Grave Returner</a> and <a href="../reference/items/grave-buster.html">Grave Buster</a> items with their names, lore and models; the behaviour still lives in <code>frostgrave</code></td>
 <td>A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one</td>
 </tr>
 <tr>
@@ -316,13 +330,13 @@ the vanilla level display, while the server charges the same XP. Its source is i
 </tr>
 <tr>
 <td><strong>Boss Lairs Client Stub</strong></td>
-<td>Registers the four legacy trophies and four legacy seals on the client so registry sync accepts a server running Boss Lairs</td>
+<td>Registers the four legacy trophies and four legacy seals on the client, with the same descriptions, so registry sync accepts a server running Boss Lairs</td>
 <td>The server jar cannot hand items to a client that has no registry entry for them</td>
 </tr>
 <tr>
 <td><strong>Maid Overlay</strong></td>
-<td>Draws the maid combat HUD, Jade and maid GUI status rows, and the Servant Bell stance row</td>
-<td>The server sends the HUD data; the client needs the drawing code</td>
+<td>Draws the maid combat HUD and Jade and maid GUI status rows, registers the three custom maid item stubs, and adds those items to the creative tab</td>
+<td>The server sends the HUD data; the client needs the drawing code and the creative tab entry so JEI and remote clients see the items</td>
 </tr>
 <tr>
 <td><strong>Raid Bosses Client</strong></td>
@@ -339,7 +353,8 @@ the vanilla level display, while the server charges the same XP. Its source is i
 <p>They ship inside the client pack, in <code>overrides/mods/</code>, and run only on the client. Locator Bar Local
 is tied to Locator Bar 1.3.0, so a Locator Bar update needs a rebuild, and its source is in
 <code>work/locatorbarlocal/</code>. See <a href="../systems/map.html">The Map</a> for what a player can change with it. Grave Tools is in the
-both-sides section above because that jar has to run on the server as well.</p>
+both-sides section above because that jar has to run on the server as well. Every crafted and
+staff-only item is collected in <a href="../reference/items.html">Custom Items</a>.</p>
 <h2 id="config-changes-that-are-not-the-mod-default">Config changes that are not the mod default<a class="hlink" href="#config-changes-that-are-not-the-mod-default" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -379,6 +394,11 @@ both-sides section above because that jar has to run on the server as well.</p>
 <td>Experience</td>
 <td>100 XP per level, enchanting 100, 200 and 300 XP, anvil 100 XP per level of cost; Enchantment Gate lowers the second and top gates while keeping the offers at full strength</td>
 <td>The vanilla level curve and level-priced enchanting and anvils</td>
+</tr>
+<tr>
+<td>Bees in rain</td>
+<td>Rain is ignored under a roof, so a covered hive and flowers fill with honey during the day</td>
+<td>Vanilla keeps bees in while it rains</td>
 </tr>
 <tr>
 <td>Waystones</td>
@@ -452,10 +472,10 @@ and check the mod's own docs, or hover the thing in game.</p>
 <li><strong>The system a change belongs to:</strong> <a href="../systems/cold.html">Cold</a>, <a href="../systems/heat.html">Heat and Warmth</a>, <a href="../systems/food.html">Food</a>, <a href="../systems/stamina.html">Stamina</a>, <a href="../systems/death.html">Death</a>, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/experience.html">Experience</a></li>
 <li><strong>Which mods the wiki documents itself:</strong> <a href="../mods.html">Mods Reference</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/custom-layer.md</span>
-        <span class="chip">2275 words</span>
+        <span class="chip">2442 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

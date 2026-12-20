@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.1</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -36,6 +36,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/flower-room.html">A Flower Room</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
 <a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
@@ -85,6 +86,13 @@
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
 <a class="" href="../reference/changelog.html">Changelog</a>
+<a class="" href="../reference/items.html">Custom Items</a>
+<a class="" href="../reference/items/family-charm.html">Family Charm</a>
+<a class="" href="../reference/items/grave-buster.html">Grave Buster</a>
+<a class="" href="../reference/items/grave-returner.html">Grave Returner</a>
+<a class="" href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a>
+<a class="" href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a>
+<a class="" href="../reference/items/maid-whistle.html">Maid Whistle</a>
 </div>
 <div class="nav-group"><div class="gtitle">Optional</div>
 <a class="" href="../optional/looks.html">Looks and Comfort</a>
@@ -109,8 +117,9 @@ This is the biggest single mod in the pack after Quark, and the one with the mos
 <p>The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game <strong>Memorizable Gensokyo</strong> book is the other reference, and it is accurate.</p>
 <p>The ten-level favor table, family, stances, Defend task, 23-task roster and HUD below are part of
-pack 1.5.0. The detailed combat numbers and altar recipes are in <a href="../systems/maid-combat.html">Maid Combat</a> and
-<a href="../guides/maid-upgrades.html">Maid Upgrades</a>.</p>
+pack 1.5.0. The three craftable maid items, their built-in descriptions and their creative and JEI
+entries are in the next build. The detailed combat numbers and altar recipes are in
+<a href="../systems/maid-combat.html">Maid Combat</a> and <a href="../guides/maid-upgrades.html">Maid Upgrades</a>.</p>
 <h2 id="getting-one">Getting one<a class="hlink" href="#getting-one" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Tame a maid with cake.</strong> That is the whole ritual. She follows you after that.</li>
@@ -159,6 +168,8 @@ home point. There are 23:</p>
 <li><strong>Defend</strong> is the overhaul's new task: she guards you within six blocks, targets hostiles that
   threaten you, ignores mobs in the pack's <code>cfc:bosses</code> tag, and returns to you below 30 percent
   health. The stance command below selects it.</li>
+<li><strong>Snow</strong> shovels snow layers and full snow blocks, not just the layers. A shovel in her hand
+  collects the drops and wears the tool; without one she still clears the snow.</li>
 <li><strong>Games</strong> covers the board games, not one task per game.</li>
 <li><strong>Danmaku</strong> needs a Hakurei's Gohei in her hand. The Spell addon adds two more tasks below.</li>
 <li>The <strong>schedule</strong> is separate: Day Shift, Night Shift or All Day, with Work, Idle and Rest activities.</li>
@@ -245,13 +256,17 @@ lands it, at most once every ten ticks), on death (one level), on neglect past t
 stopping at the 66 and 33 percent marks) and on eating a disliked food (five points and nausea).
 It gates <strong>bauble slots</strong>, and level 10 opens the family.</p>
 <h2 id="family">Family<a class="hlink" href="#family" title="Permanent link">#</a></h2>
-<p>At favor 10, right-click the maid with a <strong>heart of the sea</strong> to start gestation. The checks are one
-attempt per player per in-game day and one living child per maid; a child cannot start a family of
-her own. Gestation is three in-game days (an hour), and the maid works normally through it.</p>
+<p>At favor 10, right-click the maid with a <strong><a href="../reference/items/family-charm.html">Family Charm</a></strong> to start gestation. The checks are one
+start per player per in-game day and one living child per maid; a child cannot start a family of
+her own. A refused attempt neither consumes the charm nor uses the day's start. Gestation is three
+in-game days (an hour), and the maid works normally through it. The charm's recipe, description and
+refusal messages are on its page.</p>
 <p>The child is born at level 3 with 60 percent of the parent's health and half the damage, at 0.65
-scale. She follows the parent, can wear armour and carry a weapon, cannot breed, and does not grow.
-If she dies the parent loses a level, and the parent can try again after the next day. The child's
-backpack, stash and gestation display are pending.</p>
+scale. She follows the parent when she is free to move, sits when the parent sits, and stays put in
+home mode when the parent leaves. She can wear armour and carry a weapon, cannot wear a backpack,
+cannot breed, and does not grow. If she dies the parent loses a level, and the parent can try again
+after the next day. The status rows show the parent's gestation and the child's state; a maid
+without either sends no row.</p>
 <h2 id="stances-and-the-combat-hud">Stances and the combat HUD<a class="hlink" href="#stances-and-the-combat-hud" title="Permanent link">#</a></h2>
 <p>The three stances are mutually exclusive. Change them with <code>/maidoverhaul stance feed|defend|attack</code>:</p>
 <ul>
@@ -261,11 +276,23 @@ backpack, stash and gestation display are pending.</p>
 <li><strong>Attack</strong> is native full aggression.</li>
 </ul>
 <p>The stance switch is free. <code>/maidoverhaul attack</code> orders the nearest maid at the hostile nearest
-you, with a 30 second cooldown on the order itself.</p>
+you. A focused order holds that target for 30 seconds; the shared attack-order cooldown is 0 on this
+server, so orders can be renewed immediately.</p>
+<p>Two craftable items cover the hand controls. The <strong><a href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a></strong> labels and binds to one of
+your maids and a left click cycles her task through your checked cycle; Shift+left-click a maid
+opens the cycle editor. The <strong><a href="../reference/items/maid-whistle.html">Maid Whistle</a></strong> orders every Attack-stance maid within 24 blocks of
+you onto the hostile you look at within 24 blocks; Defend, Feed and Idle maids stay put. Neither
+item recalls a maid; the stock Servant Bell does that.</p>
 <p>The client companion <code>maidoverlay</code> draws a compact HUD at left-center when a maid is in danger: HP
 and state for the maid in trouble plus the one you last commanded. It hides when nothing is in
-danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the Servant Bell screen row is the
-next client pass.</p>
+danger, and Alt-drag moves it. The HUD is in the 1.5.0 pack; the custom item bind and cycle screens
+arrive with the next build.</p>
+<h2 id="custom-maid-items">Custom maid items<a class="hlink" href="#custom-maid-items" title="Permanent link">#</a></h2>
+<p>Three craftable items are in JEI and the creative <strong>Tools and Utilities</strong> tab, each with its use in
+its tooltip: the <a href="../reference/items/family-charm.html">Family Charm</a> starts gestation, the <a href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a> changes a maid's task
+and the <a href="../reference/items/maid-whistle.html">Maid Whistle</a> orders a focused attack. Their recipes, checks and targeting are on
+<a href="../reference/items.html">Custom Items</a> and the individual pages. The two staff grave tools and the eight inert Boss Lairs
+keepsakes are also collected there.</p>
 <h2 id="gear-and-storage">Gear and storage<a class="hlink" href="#gear-and-storage" title="Permanent link">#</a></h2>
 <ul>
 <li>She has <strong>four armour slots</strong> and hand slots in her GUI. She renders whatever you give her.</li>
@@ -362,10 +389,10 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li>Backpacks and what else holds things: <a href="../systems/inventory.html">Inventory</a></li>
 <li>The fumo shelf next to her: <a href="../mods/fumo.html">Fumo</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/aquaculture.html">Aquaculture</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/aquaculture.html">Aquaculture</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../reference/items/family-charm.html">Family Charm</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../reference/items/maid-whistle.html">Maid Whistle</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/touhou-little-maid.md</span>
-        <span class="chip">2035 words</span>
+        <span class="chip">2309 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -377,6 +404,7 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li><a href="#favorability">Favorability</a></li>
 <li><a href="#family">Family</a></li>
 <li><a href="#stances-and-the-combat-hud">Stances and the combat HUD</a></li>
+<li><a href="#custom-maid-items">Custom maid items</a></li>
 <li><a href="#gear-and-storage">Gear and storage</a></li>
 <li><a href="#the-altar-and-the-shrine">The altar and the shrine</a></li>
 <li><a href="#the-broom">The broom</a></li>

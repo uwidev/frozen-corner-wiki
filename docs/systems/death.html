@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.0, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.0</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.1, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.1</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -36,6 +36,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/flower-room.html">A Flower Room</a>
 <a class="" href="../guides/water.html">A Water Plan</a>
 <a class="" href="../guides/maid-upgrades.html">Maid Upgrades</a>
 </div>
@@ -85,6 +86,13 @@
 <a class="" href="../reference/commands.html">Commands</a>
 <a class="" href="../reference/fair-play.html">Fair Play</a>
 <a class="" href="../reference/changelog.html">Changelog</a>
+<a class="" href="../reference/items.html">Custom Items</a>
+<a class="" href="../reference/items/family-charm.html">Family Charm</a>
+<a class="" href="../reference/items/grave-buster.html">Grave Buster</a>
+<a class="" href="../reference/items/grave-returner.html">Grave Returner</a>
+<a class="" href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a>
+<a class="" href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a>
+<a class="" href="../reference/items/maid-whistle.html">Maid Whistle</a>
 </div>
 <div class="nav-group"><div class="gtitle">Optional</div>
 <a class="" href="../optional/looks.html">Looks and Comfort</a>
@@ -172,13 +180,14 @@ durability bars are the only sign.</p>
 <p>Items in the grave are never damaged, and items without durability are skipped entirely.</p>
 <h2 id="for-staff">For staff<a class="hlink" href="#for-staff" title="Permanent link">#</a></h2>
 <p>Two grave items run the awkward cases, handed out with <code>/function frostgrave:admin/give_tools</code>. Both
-print the grave's position, id, owner and age before they act.</p>
+print the grave's position, id, owner and age before they act, and both have built-in descriptions
+and entries in the creative Tools and Utilities tab and JEI.</p>
 <ul>
-<li><strong>Grave Returner</strong> (echo shard): moves the stored stacks into the owner's inventory from any
+<li><strong><a href="../reference/items/grave-returner.html">Grave Returner</a></strong> (echo shard): moves the stored stacks into the owner's inventory from any
   distance and any dimension. The owner has to be online, because an offline player has no inventory
   to fill; otherwise the grave is kept and chat says so.</li>
-<li><strong>Grave Buster</strong> (nether star): destroys the grave, its displays and everything stored in it. There
-  is no undo.</li>
+<li><strong><a href="../reference/items/grave-buster.html">Grave Buster</a></strong> (nether star): destroys the grave, its displays and everything stored in it.
+  There is no undo.</li>
 </ul>
 <p>The tools match the item, not a permission grade, so give them only to staff. The console route is
 still <code>/function frostgrave:admin/graves</code>, <code>clean</code>, <code>clean_player</code> and <code>clean_all</code>.</p>
@@ -194,10 +203,10 @@ documentation that exists for it.</p>
 <li>Keeping warm so you die less: <a href="../systems/cold.html">Cold</a> and <a href="../playing/six-habits.html">Six Habits</a></li>
 <li>Where you respawn, and how to get back: <a href="../systems/travel.html">Travel</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../systems/combat.html">Combat</a></li><li><a href="../guides/combat.html">Combat and Gear</a></li><li><a href="../mods/comforts.html">Comforts</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../systems/food.html">Food</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../mods/lootr.html">Lootr</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../playing/first-day.html">Your First Day</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../systems/combat.html">Combat</a></li><li><a href="../guides/combat.html">Combat and Gear</a></li><li><a href="../mods/comforts.html">Comforts</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../guides/expeditions.html">Expeditions</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../systems/food.html">Food</a></li><li><a href="../reference/items/grave-buster.html">Grave Buster</a></li><li><a href="../reference/items/grave-returner.html">Grave Returner</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../mods/lootr.html">Lootr</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../playing/first-day.html">Your First Day</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/death.md</span>
-        <span class="chip">772 words</span>
+        <span class="chip">788 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
