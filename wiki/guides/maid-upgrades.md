@@ -31,20 +31,12 @@ Book, the faster swings do not add landed hits.
 
 ## Favor and the bauble rows
 
-Favor now runs ten levels, from 0 through 768 points. The Maid Overhaul table is in
-[[Touhou Little Maid]]; at max favor the maid has 104 HP and 7.6 base attack, and Dreamcloud
-Crystal raises her max health by 50 percent to 156. The bauble rows still unlock at favor levels
-2 and 3, now at 154 and 230 points:
-
-| Favor | Bauble slots you can use |
-| --- | --- |
-| Below 154 | 10 |
-| 154 to 229 | 20 |
-| 230 and up | 30 |
-
-The handler has 30 internal slots at all times. The extra rows are locked by the container, so a
-maid below 154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20
-slot stages.
+Favor now runs ten levels, from 0 through 768 points; the table is on
+[[Touhou Little Maid#Favorability]]. At max favor the maid has 104 HP and 7.6 base attack, and
+Dreamcloud Crystal raises her max health by 50 percent to 156. The bauble rows unlock at favor
+levels 2 and 3, at 154 and 230 points: 10 slots below 154, 20 up to 230, and 30 from then on. The
+handler has 30 internal slots at all times, but the container locks the extra rows, so a maid below
+154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20 slot stages.
 
 Favor also sets the health that Flow Core and Soul Book scale from. Under the 1.5.0 tuning Flow
 Core heals `max health * 0.001 * favor level` every 30 ticks and reduces incoming damage by 3
@@ -158,18 +150,12 @@ even though the items can be equipped and their tooltips still speak about casti
 
 ## Dreamcloud Crystal and what it consumes
 
-The recipe is deliberately a chain. You need:
-
-1. **Chaos Book**: a wither skeleton skull, a nether star, blaze rod, two redstone and a book.
-2. **Double Heart Chain**: four chain and a Bleeding Heart. Bleeding Heart needs a heart of the sea.
-3. **Anchor Core**: a netherite ingot, beacon, dragon egg, end crystal and two diamond.
-4. **Time Trace Ring**: two gold, two redstone and an ender pearl.
-5. **Ultramarine Orb Elixir**: an emerald, an ender pearl and four cyan dye.
-6. **Magic Protect Bauble**: nether wart, cyan dye and four sugar.
-Production uses the no-Iron's recipe, which uses the Magic Protect Bauble in place of the Nebula
-Core. The alternate recipes that use a Nebula Core are the Iron's-enabled variants and are not
-active here. The Nebula Core itself is a Winefox drop or trade, and Winefox is not accessible on
-this server without Iron's.
+The recipe is deliberately a chain. You need a Chaos Book, a Double Heart Chain (which itself needs
+a Bleeding Heart), an Anchor Core, a Time Trace Ring, an Ultramarine Orb Elixir and a Magic Protect
+Bauble; their ingredient rows are above. Production uses the no-Iron's recipe, which uses the Magic
+Protect Bauble in place of the Nebula Core. The alternate recipes that use a Nebula Core are the
+Iron's-enabled variants and are not active here. The Nebula Core itself is a Winefox drop or
+trade, and Winefox is not accessible on this server without Iron's.
 
 After you make the crystal, its exact 1.5.0 combat effects are in [[Maid Combat]]: +50 percent max
 health (104 to 156 at favor 10), +100 percent melee attack speed, incoming damage multiplied by
@@ -200,21 +186,14 @@ exploit.
 
 ## Other gear and tools
 
-- **Armor and shields** come from the normal game. The sample kit is netherite boots and leggings
-  plus a diamond chestplate and helmet, for 20 armor and 10 toughness, with Mending and Unbreaking.
-  No Protection enchantments were present. A shield in the offhand is auto-raised against projectile
-  hits; it is not a defense against the Warden's sonic boom, which Magic Protect handles.
-- **Weapons** come from the normal game. The gohei is special because it is the Danmaku weapon and
-  is the only main-hand item the Danmaku task accepts. Swords and axes go through TLM's normal melee.
-  The Gohei takes ordinary anvil enchantment books; Multishot, Quick Charge, Speedy, Impeding,
-  Ender's Ender, Mending and Unbreaking are the relevant supported ones. Power and Infinity are not.
-- **The broom** is travel, not a combat upgrade. It is an altar recipe at 0.2 power, requires favor
-  level 2 to control, drains favor while flying and blocks ranged weapons in flight. Its recipe is
-  three hay blocks, two wooden rods and one ender eye.
-- **Backpacks** are storage. Small, middle and big are 12, 24 and 36 slots at 0.1, 0.2 and 0.3
-  power. The small recipe is five red wool and an iron ingot, the middle is five pink wool and a gold
-  ingot, and the big is five gray wool and a diamond. Specialized backpacks start from a middle
-  backpack and a station. Ender Pocket from TLM Spell opens a maid's backpack remotely.
+- **Armor, shields and weapons** come from the normal game. The sample netherite-and-diamond kit,
+  the Gohei's supported enchants and how a maid uses a sword or bow are on
+  [[Maid Combat#Tools and gear a maid can actually use]].
+- **The broom** is travel, not a combat upgrade: its recipe, favor requirement and flight cost are
+  on [[Touhou Little Maid#The broom]].
+- **Backpacks** are storage. The slot counts, variants and station backpacks are on
+  [[Touhou Little Maid#Gear and storage]]; Ender Pocket from TLM Spell opens a maid's backpack
+  remotely.
 - **Affection** is not a maid upgrade. Its Emergency Heal and rescue listener apply to a player, not
   to a maid. It does not cure or revive the maid and does not explain the Warden survival numbers.
 - **TLM Spell's spell providers** are absent. Iron's Spellbooks, Goety, Ars Nouveau, Psi, Useful

@@ -37,22 +37,9 @@ Spell add-on's own article is [[Touhou Little Maid: Spell]]; the recipes are in 
 
 ## Favor and the stat sheet
 
-Favor uses ten levels at **0, 77, 154, 230, 307, 384, 461, 538, 614, 691 and 768** points. The
-Maid Overhaul table replaces the four-level Vanilla Companion table.
-
-| Favor points | Level | Max health | Base attack damage | Bauble slots |
-| --- | --- | --- | --- | --- |
-| 0 to 76 | 0 | 20 | 2.0 | 10 |
-| 77 to 153 | 1 | 30 | 3.0 | 10 |
-| 154 to 229 | 2 | 40 | 4.0 | 20 |
-| 230 to 306 | 3 | 80 | 6.0 | 30 |
-| 307 to 383 | 4 | 86 | 6.4 | 30 |
-| 384 to 460 | 5 | 92 | 6.8 | 30 |
-| 461 to 537 | 6 | 98 | 7.2 | 30 |
-| 538 to 613 | 7 | 104 | 7.6 | 30 |
-| 614 to 690 | 8 | 104 | 7.6 | 30 |
-| 691 to 767 | 9 | 104 | 7.6 | 30 |
-| 768 and up | 10 | 104 | 7.6 | 30 |
+Favor uses ten levels. The thresholds, max health, base attack and bauble-slot values are on
+[[Touhou Little Maid#Favorability]]; the Maid Overhaul table replaces the four-level Vanilla
+Companion table.
 
 The combat additions that are easy to miss:
 
@@ -483,7 +470,9 @@ additional layer, and an unusually strong one, but it is not the sole cause of e
 - **Armor and shields:** any armor and shield in the normal equipment slots. The sample maid has
   netherite boots and leggings, a diamond chestplate and helmet, all with Mending and Unbreaking,
   and a diamond shield in the offhand. Her armor gives 20 armor and 10 toughness; the configured
-  equipment modifiers add that at runtime, while the saved base attribute is 0.
+  equipment modifiers add that at runtime, while the saved base attribute is 0. An offhand shield
+  is auto-raised against projectile hits; it does not stop the Warden's sonic boom, which Magic
+  Protect handles.
 - **Baubles:** only the TLM bauble handler, with 10, 20 or 30 useable slots by favor. There is no
   Curios inventory. The observed 30-slot build uses 29 of its slots: 18 TLM Spell baubles and 11
   base TLM baubles.

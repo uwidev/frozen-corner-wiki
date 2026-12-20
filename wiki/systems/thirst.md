@@ -40,9 +40,20 @@ tooltip, and it is the reason a mouthful from a lake can leave you thirstier tha
 
 ## The canteen
 
-You start with a leather canteen, and it holds five sips. Five sips of normal water is seven and a
-half icons; five of dirty water is two and a half. That is why a lake stop is no longer the same thing as a refill, and why
-the rain collector is worth building before the first long trip.
+You start with a leather canteen, and it holds five sips. The metal canteens hold more:
+
+| Canteen | Sips |
+| --- | --- |
+| Leather (the starter one) | 5 |
+| Copper | 6 |
+| Iron | 7 |
+| Gold | 10 |
+| Diamond | 15 |
+| Netherite | 25 |
+
+Five sips of normal water is seven and a half icons; five of dirty water is two and a half. That is
+why a lake stop is no longer the same thing as a refill, and why the rain collector is worth
+building before the first long trip.
 
 ## The hand drinking trap
 

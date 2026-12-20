@@ -65,20 +65,25 @@ describe the same thing.
 
 | Folder | Covers |
 | --- | --- |
-| `/` | Home. `mods.md` is the mods reference and leads the Mods group |
-| `playing/` | First day, the six habits, survival recipes |
+| `/` | Home (the landing page with section cards). `mods.md` is the mods reference and leads the Mods group |
+| `start/` | Client setup, first day, the six habits, survival recipes |
 | `guides/` | Starting points into combat, fishing, farming and cooking, and expeditions |
-| `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, the world, hazards, the map |
+| `systems/` | Cold, heat, thirst, stamina, food, death, travel, combat, inventory, the world, hazards, the map, boss respawn and raid bosses |
 | `mods/` | One article per user-facing mod that needs explaining: the winter mods, Youkai's Feasts, Mowzie's Mobs, Lootr, Bountiful, the Touhou mods, Wilder Nature, Comforts, Immersive Melodies |
-| `reference/` | Server settings, commands, fair play |
+| `reference/` | Server settings, custom layer, mod inventory, custom items, commands, fair play, changelog |
 | `optional/` | Voice chat, visual tweaks |
 
 `guides/` is the one deliberate addition to the book's shape. The book explains how the world
 works; the guides suggest what to get into next, and stop early so the mods still have surprises.
 
+The sidebar collapses each folder into a section, and only one section is open at a time. The group
+holding the current page opens, and the last opened group is remembered in the browser. Pages nested
+more than one folder deep, such as the `reference/items/` pages, are left out of the sidebar and
+reached from their parent page so the nav stays short.
+
 ## The rule about external wikis
 
-Most of the 87 mods have their own documentation. This wiki does not duplicate it.
+Most of the 103 mods have their own documentation. This wiki does not duplicate it.
 
 - If a mod has **good upstream docs**, the page links to them and only documents what this server
   changes. The Waystones page is the clearest example: free travel and per-player discovery are our
@@ -105,9 +110,13 @@ A wikilink wrapped across two lines is joined before resolution, so reflowing a 
 silently turn a link back into text.
 
 Both the header title and the sidebar come from the markdown itself. `GROUP_ORDER` and `GROUP_LABELS`
-in `build.py` control how the folders appear in the sidebar, and `NAV_ORDER` controls the order
-inside a group. `PINNED_PAGES` fills the pane at the bottom of the sidebar, which stays visible
-while the nav scrolls; today it holds just the Changelog.
+in `build.py` control how the folders appear in the sidebar, `NAV_ORDER` controls the order inside a
+group, and `NAV_LABELS` can shorten a page's sidebar label. `PINNED_PAGES` fills the pane at the
+bottom of the sidebar, which stays visible while the nav scrolls; today it holds just the Changelog.
+
+The landing page inserts its section cards at the `<!-- landing-sections -->` marker in
+`wiki/index.md`, built from `LANDING_SECTIONS` in `build.py`. Each card lists the pages a player is
+most likely to want, so the landing page and the sidebar never drift apart.
 
 ## Versioning
 
@@ -116,7 +125,7 @@ while the nav scrolls; today it holds just the Changelog.
 ```
 minecraft = 1.21.1
 neoforge = 21.1.268
-pack = 1.1.1
+pack = 1.5.5
 ```
 
 The game version is the one a joining player must install, and it is pinned in the sidebar on every
@@ -159,7 +168,7 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/check-links.py` | HTTP-checks every external link |
 | `tools/publish.sh` | Gated merge to `prod`, docs rebuild, push |
 | `tools/templates/mod-article.md` | The article skeleton |
-| `wiki/` | All content, 49 pages |
+| `wiki/` | All content, 69 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |

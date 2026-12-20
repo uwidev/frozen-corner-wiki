@@ -30,16 +30,16 @@ number on the client pack and on the sidebar, so the three always agree.
 - **Boss lair respawn picks the lair you stand in.** `/bosslairs respawn <boss>` wakes the nearest
   recorded lair within 32 blocks of you in your dimension, ignoring its cooldown; `all` still tries
   every record of that boss. The same area-simulated and no-boss-standing checks apply. See
-  [[Boss Lairs]].
+  [[Boss Respawn]].
 - **Raid bosses upgrade old saves once.** A boss already saved from an older build is filled to its
   tuned full health when it next joins, and its stored phase, enrage, combat clock and raid effects
   are cleared. Later damage is preserved on reload, and a boss killed before the upgrade returns
-  through Boss Lairs as a fresh tuned entity. See [[Boss Lairs]].
+  through Boss Lairs as a fresh tuned entity. See [[Raid Bosses]].
 - **Shield breaks are capped at 100.** The Wroughtnaut's slam and Frostmaw's smash still apply
   Mowzie's hardcoded shield break, now at 100 durability instead of one-hit destruction, including
   when Shield Expansion's stamina stop lowers the shield on the same hit. A fresh vanilla or diamond
   shield takes about three or four blocked hits; a netherite shield about six. Wooden and golden
-  shields still break on the first blocked hit, iron on the second. See [[Boss Lairs]].
+  shields still break on the first blocked hit, iron on the second. See [[Raid Bosses]].
 
 ## 1.5.3 (2026-12-19)
 
@@ -198,7 +198,7 @@ number on the client pack and on the sidebar, so the three always agree.
 - **The bosses come back.** A boss death starts a three in-game day clock, and the boss returns at
   the spot where it died once the area is simulated and no living boss of that kind is within 32
   blocks. The first kill by a player drops the trophy, a repeat drops a seal, and the stock loot
-  table is untouched. No key and no cost: the boss comes back on its own. See [[Boss Lairs]].
+  table is untouched. No key and no cost: the boss comes back on its own. See [[Boss Respawn]].
 - **Armour no longer stops the cold.** A full set of four leaves a fifth of the freeze damage instead
   of immunity, three pieces leave a quarter, two a little under a third, one a half and none
   everything. Nothing makes you immune, because the cold is meant to keep asking for heat.

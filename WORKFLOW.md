@@ -173,14 +173,20 @@ than `###`.
 ### 6. Wire it in
 
 - Add a row to the right section of `wiki/mods.md`.
-- Add inbound links where a player would arrive: `wiki/index.md`, `wiki/guides/index.md`, and the
-  system page the mod touches (a "see [[X]]" line is enough; do not copy the catalog).
+- Add inbound links where a player would arrive: `wiki/guides/index.md` and the system page the mod
+  touches (a "see [[X]]" line is enough; do not copy the catalog). If the mod deserves a spot on the
+  landing page, add its key to `LANDING_SECTIONS` in `build.py`; the card labels and links are
+  generated from there, so do not hand-write HTML in `wiki/index.md`.
 - If the page belongs at a particular spot in the sidebar, add its key (the path without `.md`) to
   `NAV_ORDER` in `build.py`. Unlisted pages fall in after the ordered ones, by title, so nothing
-  goes missing.
-- If players should reach it from any page, add its key to `PINNED_PAGES` in `build.py`. The pinned
-  pane sits at the bottom of the sidebar and does not scroll with the nav; it currently holds just
-  the Changelog. Keep it short: every pin takes room from the nav on a short screen.
+  goes missing. Groups are collapsible one at a time, and the current page's group opens on its own.
+- If a page's sidebar label should differ from its H1 (the section overview pages use "Overview"),
+  add it to `NAV_LABELS` in `build.py`.
+- Pages nested more than one folder deep are hidden from the sidebar; link them from their parent
+  page so they are still reachable.
+- If players should reach a page from any page, add its key to `PINNED_PAGES` in `build.py`. The
+  pinned pane sits at the bottom of the sidebar and does not scroll with the nav; it currently
+  holds just the Changelog. Keep it short: every pin takes room from the nav on a short screen.
 - If the mod changes a first move, update the guide that recommends it.
 
 ### 7. Update the counts

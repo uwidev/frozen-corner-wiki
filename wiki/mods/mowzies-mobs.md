@@ -17,9 +17,9 @@ tells you what to do with the drops.
 | **Naga** | Rocky shores and hills at night, under open sky | Flies and spits poison. A hit while it spits or swoops drops it to the ground; that grounded window is where sword damage lands. Its poison ball is about four hearts | Naga Fang, which crafts the dagger and darts and brews Potion of Poison Resistance |
 | **Tongbi, the Sculptor** | The Monastery, mountains and peaks | Not a fight: give him a **Bluff Rod** and pass his parkour test, 60 blocks up with a 400 second clock, no placing, breaking, flying or teleporting | Earthrend Gauntlet, then the Geomancer set |
 
-The four combat bosses are found by exploring. There is no summoning ritual, but [[Boss Lairs]]
-brings each one back where it died after three in-game days. The reliable minimum loadout and
-per-boss gear tips are also in [[Boss Lairs]].
+The four combat bosses are found by exploring. There is no summoning ritual, but [[Boss Respawn]]
+brings each one back where it died after three in-game days. The reliable minimum loadout,
+per-boss gear tips and the phases and add waves are on [[Raid Bosses]].
 
 ## The gear
 
@@ -85,7 +85,7 @@ The **Gong** in the Wrought Chamber is decoration and does nothing. It looks imp
   plan, or come back later.
 - **Bosses come back.** A kill starts a three in-game day clock, and the boss returns where it died
   once the area is simulated and no living one of its kind is within 32 blocks. Bosses drop only
-  their stock loot, with no trophy or seal. See [[Boss Lairs]].
+  their stock loot, with no trophy or seal. See [[Boss Respawn]] and [[Raid Bosses]].
 
 ## Read more upstream
 

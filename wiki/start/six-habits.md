@@ -4,7 +4,7 @@ You do not need a strategy here. These are the six habits that keep you alive. T
 last page of the field guide, deliberately.
 
 1. **Do not stand in freezing cold, or in a cold biome at night, without full armour or heat.**
-   Armour stops the damage, heat stops the slow, and you want both.
+   Armour softens the damage, heat stops the slow, and you want both.
 2. **Do not drink from a lake by hand while travelling.** It costs a step of body heat for a minute,
    and dirty water gives you the Thirst effect on top. Carry a canteen, and fill it somewhere clean.
 3. **Do not let hunger run low.** Natural regeneration is your sustained healing, except while you
@@ -19,7 +19,7 @@ last page of the field guide, deliberately.
 
 **45 seconds of freezing starts frostbite.**
 
-- A fire, stove, lantern, lamp or glowstone within **16 blocks** is warmth.
+- A fire, stove, lantern, lamp or glowstone reachable through **16 steps of open air** is warmth.
 - **Two wool pieces** add a step of warmth, a full wool set adds two.
 - A **full set of armour** leaves a fifth of the frost damage, whatever the material. It softens the
   cold, it does not end it; a fire is still the answer.

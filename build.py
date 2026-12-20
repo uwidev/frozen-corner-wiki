@@ -36,17 +36,89 @@ VERS = {"minecraft": "", "neoforge": "", "pack": ""}
 
 SITE_TITLE = "Cirno's Frozen Corner"
 
-# navigation grouping: folders are ordered and labelled deliberately
-GROUP_ORDER = ["", "playing", "guides", "systems", "mods", "reference", "optional"]
+# navigation grouping: folders are ordered and labelled deliberately. The home
+# page is the brand link and is not repeated as a group.
+GROUP_ORDER = ["start", "guides", "systems", "mods", "reference", "optional"]
 GROUP_LABELS = {
-    "": "Start here",
-    "playing": "Playing",
+    "start": "Start Here",
     "guides": "Guides",
-    "systems": "Systems",
+    "systems": "Survival Mechanics",
     "mods": "Mods",
     "reference": "Reference",
     "optional": "Optional",
 }
+
+# Section cards injected into the landing page at the <!-- landing-sections -->
+# marker. Keys must exist; a missing one is skipped rather than rendered broken.
+LANDING_SECTIONS = [
+    {
+        "label": "Start Here",
+        "blurb": "Install the pack, then get through your first days.",
+        "links": [
+            "start/client-setup",
+            "start/first-day",
+            "start/six-habits",
+            "start/survival-recipes",
+        ],
+    },
+    {
+        "label": "Guides",
+        "blurb": "Practical plans for a base, food, water, fishing, fighting and automation.",
+        "links": [
+            "guides/index",
+            "guides/farming",
+            "guides/cooking",
+            "guides/warm-base",
+            "guides/fishing",
+            "guides/expeditions",
+        ],
+    },
+    {
+        "label": "Survival Mechanics",
+        "blurb": "The rules of this world, one mechanic per page.",
+        "links": [
+            "systems/index",
+            "systems/cold",
+            "systems/heat",
+            "systems/thirst",
+            "systems/food",
+            "systems/combat",
+            "systems/boss-respawn",
+            "systems/raid-bosses",
+            "systems/travel",
+            "systems/map",
+        ],
+    },
+    {
+        "label": "Mods",
+        "blurb": "What each content mod adds and how to use it.",
+        "links": [
+            "mods",
+            "mods/everlasting-winter",
+            "mods/youkais-feasts",
+            "mods/aquaculture",
+            "mods/mowzies-mobs",
+            "mods/touhou-little-maid",
+        ],
+    },
+    {
+        "label": "Reference",
+        "blurb": "Rules, inventories, custom items, commands and the changelog.",
+        "links": [
+            "reference/settings",
+            "reference/custom-layer",
+            "reference/mod-inventory",
+            "reference/items",
+            "reference/commands",
+            "reference/changelog",
+        ],
+    },
+    {
+        "label": "Optional",
+        "blurb": "Client preferences and the one optional mod.",
+        "links": ["optional/looks", "optional/voice"],
+    },
+]
 
 # Pages offered in the sidebar's pinned pane, by key. The label is the page title,
 # so a pin never drifts from the page it points at.
@@ -54,40 +126,74 @@ PINNED_PAGES = [
     "reference/changelog",
 ]
 
+# Sidebar labels that differ from the page H1, by page key.
+NAV_LABELS = {
+    "guides/index": "Overview",
+    "systems/index": "Overview",
+}
+
 # Curated sidebar order inside a group, by page key (path without .md).
 # Unlisted pages follow, sorted by title, so a new page never disappears.
 NAV_ORDER = {
-    "playing/first-day": 1,
-    "playing/six-habits": 2,
-    "playing/recipes": 3,
+    "start/client-setup": 1,
+    "start/first-day": 2,
+    "start/six-habits": 3,
+    "start/survival-recipes": 4,
     "guides/farming": 1,
     "guides/cooking": 2,
-    "guides/warm-base": 3,
-    "guides/fishing": 4,
-    "guides/combat": 5,
-    "guides/expeditions": 6,
-    "guides/vanilla-automation": 7,
-    "guides/automation-additions": 8,
+    "guides/water": 3,
+    "guides/warm-base": 4,
+    "guides/fishing": 5,
+    "guides/flower-room": 6,
+    "guides/combat": 7,
+    "guides/maid-upgrades": 8,
+    "guides/expeditions": 9,
+    "guides/vanilla-automation": 10,
+    "guides/automation-additions": 11,
     "systems/cold": 1,
     "systems/heat": 2,
     "systems/thirst": 3,
     "systems/food": 4,
     "systems/stamina": 5,
     "systems/combat": 6,
-    "systems/death": 7,
-    "systems/hazards": 8,
-    "systems/inventory": 9,
-    "systems/storage": 10,
-    "systems/travel": 11,
-    "systems/map": 12,
-    "systems/world": 13,
+    "systems/maid-combat": 7,
+    "systems/boss-respawn": 8,
+    "systems/raid-bosses": 9,
+    "systems/death": 10,
+    "systems/experience": 11,
+    "systems/hazards": 12,
+    "systems/inventory": 13,
+    "systems/storage": 14,
+    "systems/travel": 15,
+    "systems/map": 16,
+    "systems/world": 17,
+    "mods/everlasting-winter": 1,
+    "mods/snowy-spirit": 2,
+    "mods/winter-overhaul": 3,
+    "mods/festive-delight": 4,
+    "mods/youkais-feasts": 5,
+    "mods/aquaculture": 6,
+    "mods/mowzies-mobs": 7,
+    "mods/lootr": 8,
+    "mods/bountiful": 9,
+    "mods/touhou-little-maid": 10,
+    "mods/touhou-little-maid-spell": 11,
+    "mods/fumo": 12,
+    "mods/wilder-nature": 13,
+    "mods/wildex": 14,
+    "mods/comforts": 15,
+    "mods/immersive-melodies": 16,
+    "mods/phonon": 17,
     "reference/settings": 1,
     "reference/custom-layer": 2,
     "reference/mod-inventory": 3,
-    "reference/finding-things-out": 4,
+    "reference/fair-play": 4,
     "reference/commands": 5,
-    "reference/fair-play": 6,
-    "reference/changelog": 7,
+    "reference/finding-things-out": 6,
+    "reference/items": 7,
+    "reference/changelog": 8,
+    "optional/looks": 1,
+    "optional/voice": 2,
 }
 
 MD_EXTENSIONS = [
@@ -327,10 +433,16 @@ def esc(s: str) -> str:
 
 
 def nav_html(pages: list[Page], current: Page | None) -> str:
+    """Collapsible sidebar groups. Pages nested deeper than one folder are
+    reached from their parent page instead of crowding the sidebar."""
     groups: dict[str, list[Page]] = {}
     for p in pages:
+        if p.key == "index" or p.key.count("/") > 1:
+            continue
         # mods.md is the index for the mods/ folder, so it leads that group
         top = "mods" if p.key == "mods" else (p.key.split("/")[0] if "/" in p.key else "")
+        if not top:
+            continue
         groups.setdefault(top, []).append(p)
 
     def order(top: str) -> tuple[int, str]:
@@ -338,9 +450,15 @@ def nav_html(pages: list[Page], current: Page | None) -> str:
             return (GROUP_ORDER.index(top), "")
         return (len(GROUP_ORDER), top.lower())
 
+    current_top = ""
+    if current is not None:
+        current_top = "mods" if current.key == "mods" else (
+            current.key.split("/")[0] if "/" in current.key else ""
+        )
+
     parts: list[str] = []
     for top in sorted(groups, key=order):
-        # an index page leads its group; nested pages follow flat ones
+        # an index page leads its group; flat pages follow nested ones
         items = sorted(
             groups[top],
             key=lambda p: (
@@ -351,14 +469,43 @@ def nav_html(pages: list[Page], current: Page | None) -> str:
             ),
         )
         label = GROUP_LABELS.get(top, top.replace("-", " ").title())
-        parts.append(f'<div class="nav-group"><div class="gtitle">{esc(label)}</div>')
+        is_current = current is not None and top == current_top
+        open_attr = " open" if is_current else ""
+        current_attr = ' data-current="true"' if is_current else ""
+        parts.append(
+            f'<details class="nav-group" data-group="{esc(top)}"{current_attr}{open_attr}>'
+        )
+        parts.append(f'<summary class="gtitle">{esc(label)}</summary>')
         for p in items:
             cls = "current" if current is not None and p.key == current.key else ""
+            shown = NAV_LABELS.get(p.key, p.title)
             parts.append(
-                f'<a class="{cls}" href="{current_rel(current)}{p.url}">{esc(p.title)}</a>'
+                f'<a class="{cls}" href="{current_rel(current)}{p.url}">{esc(shown)}</a>'
             )
-        parts.append("</div>")
+        parts.append("</details>")
     return "\n".join(parts)
+
+
+def landing_sections_html(pages: list[Page]) -> str:
+    """The landing page's section cards, built from LANDING_SECTIONS."""
+    by_key = {p.key: p for p in pages}
+    cards: list[str] = []
+    for section in LANDING_SECTIONS:
+        links = [
+            f'<a class="s-link" href="{esc(by_key[key].url)}">{esc(NAV_LABELS.get(key, by_key[key].title))}</a>'
+            for key in section["links"]
+            if key in by_key
+        ]
+        if not links:
+            continue
+        cards.append(
+            '<div class="section-card">'
+            f'<div class="s-title">{esc(section["label"])}</div>'
+            f'<p class="s-desc">{esc(section["blurb"])}</p>'
+            f'<div class="s-links">{"".join(links)}</div>'
+            "</div>"
+        )
+    return '<div class="section-grid">' + "".join(cards) + "</div>"
 
 
 def current_rel(page: Page | None) -> str:
@@ -531,8 +678,16 @@ def render_page(page: Page, pages: list[Page]) -> str:
 
     crumbs_parts = []
     segs = page.key.split("/")
+    pages_by_key = {p.key: p for p in pages}
     for i in range(len(segs) - 1):
-        crumbs_parts.append(esc(segs[i].replace("-", " ")))
+        seg = segs[i]
+        if i == 0:
+            label = GROUP_LABELS.get(seg, seg.replace("-", " "))
+        elif "/".join(segs[: i + 1]) in pages_by_key:
+            label = pages_by_key["/".join(segs[: i + 1])].title
+        else:
+            label = seg.replace("-", " ")
+        crumbs_parts.append(esc(label))
     crumb = " / ".join(crumbs_parts) or '<a href="' + base + 'index.html">home</a>'
 
     bl = ""
@@ -680,6 +835,12 @@ def main() -> int:
         body_src = expand_wikilinks(p, body_src, resolver)
         md = markdown.Markdown(extensions=MD_EXTENSIONS, extension_configs=MD_CONFIG)
         p.body = md.convert(body_src)
+        if p.key == "index":
+            cards = landing_sections_html(pages)
+            p.body = re.sub(
+                r"<p>\s*<!--\s*landing-sections\s*-->\s*</p>", lambda _: cards, p.body
+            )
+            p.body = p.body.replace("<!-- landing-sections -->", cards)
         p.toc = getattr(md, "toc", "")
 
     for p in pages:

@@ -11,6 +11,8 @@ you already play on. Both end at the same place.
 - Prism Launcher.
 - **NeoForge 21.1.268** for **1.21.1**. Prism installs the loader when you create the instance.
 - [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest).
+- The server's Discord, for verification. Simple Discord Link pairs one Minecraft account per
+  Discord user, so verify there before you try to join.
 
 ## Put the installer in the instance
 
@@ -52,8 +54,8 @@ else in the instance is touched.
 
 ## What a finished client looks like
 
-87 mods, three resource packs and two config files, whether the instance was new or an old one you
-kept. The Mods screen and **Options > Resource Packs** should both show them.
+The 103 pack mods plus the eight local jars, and the three resource packs, whether the instance was
+new or an old one you kept. The Mods screen and **Options > Resource Packs** should both show them.
 
 ## Turn the resource packs on
 

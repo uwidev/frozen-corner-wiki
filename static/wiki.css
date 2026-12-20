@@ -42,8 +42,16 @@ code,kbd,pre{font-family:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Cons
 .brand .tag{font-size:.65rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.05rem .4rem}
 .nav-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;padding-bottom:.4rem}
 .nav{padding:0 .55rem}
-.nav-group{margin:.15rem 0 .55rem}
-.nav-group>.gtitle{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:.35rem .55rem}
+.nav-group{margin:.1rem 0 .35rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}
+.nav-group:last-child{border-bottom:0}
+.nav-group>.gtitle{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.4rem;
+  font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:.4rem .55rem;border-radius:6px}
+.nav-group>.gtitle::-webkit-details-marker{display:none}
+.nav-group>.gtitle::before{content:"▸";font-size:.62rem;line-height:1;color:var(--muted);transition:transform .15s;flex:0 0 auto}
+.nav-group[open]>.gtitle::before{transform:rotate(90deg)}
+.nav-group>.gtitle:hover{color:var(--accent);background:var(--accent-soft)}
+.nav-group>.gtitle:hover::before{color:var(--accent)}
+.nav-group>.gtitle:focus-visible{outline:2px solid var(--accent-soft)}
 .nav a{display:block;padding:.26rem .55rem;border-radius:6px;color:var(--fg);font-size:.9rem;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nav a:hover{background:var(--accent-soft);text-decoration:none}
@@ -142,6 +150,15 @@ pre code{background:none;border:0;padding:0;font-size:1em}
 .grid-cards a.card:hover{border-color:var(--accent);text-decoration:none;box-shadow:var(--shadow)}
 .grid-cards .c-title{font-weight:640;font-size:.9rem}
 .grid-cards .c-desc{font-size:.78rem;color:var(--muted);margin-top:.25rem;line-height:1.45}
+
+/* landing page section cards */
+.section-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem;margin:1.2rem 0 1.6rem}
+.section-card{border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;background:var(--panel)}
+.section-card .s-title{font-weight:660;font-size:.98rem;letter-spacing:-.01em}
+.section-card .s-desc{font-size:.8rem;color:var(--muted);margin:.35rem 0 .6rem;line-height:1.45}
+.section-card .s-links{display:flex;flex-wrap:wrap;gap:.3rem .85rem}
+.section-card .s-link{font-size:.82rem}
+.section-card .s-link:first-child{font-weight:600}
 
 /* graph */
 #graph-wrap{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);height:calc(100vh - 220px);min-height:420px}

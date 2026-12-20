@@ -58,11 +58,10 @@ the spot count as covered.
 
 ## The greenhouse: getting honey
 
-- **The game always thinks it is raining.** Everlasting Winter does not only draw snow; it pins the
-  server's rain state on. A vanilla bee checks that state and will not leave its nest or hive while
-  it is raining, or at night. Rain Bees, a server-only companion, lets a bee ignore rain only where
-  a roof covers it, so in the open the vanilla check still holds. The weather itself is covered in
-  [[Everlasting Winter]].
+- **The game always thinks it is raining.** Everlasting Winter pins the server's rain state on, so
+  a vanilla bee checks that state and will not leave its nest or hive in rain or at night; the
+  weather is covered in [[Everlasting Winter]]. Rain Bees, a server-only companion, lets a bee
+  ignore rain only where a roof covers it, so in the open the vanilla check still holds.
 - **A covered hive lets the bees out.** The hive's release check reads the hive's own position, so
   a hive under a roof releases its bees in the rain and an open hive stays shut.
 - **A covered bee stays out.** The bee's own checks read its position, so a bee under the roof

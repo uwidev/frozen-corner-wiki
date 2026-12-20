@@ -4,16 +4,17 @@ The cold is the main system of this server. It comes from **Tough As Nails**, bu
 the armour coverage and the grace periods are tuned here, so trust this page over the mod's own
 documentation.
 
-Cold is a gradient, not a switch. Every biome sits on one of five tiers, and the tier decides how
-much you suffer.
+Cold is a gradient, not a switch. Every biome sits on one of five temperature tiers. The cold end is
+on this page; the hot end, warmth and overheating are on [[Heat and Warmth]].
 
 | Tier | Where | What it costs |
 | --- | --- | --- |
 | Freezing | Snowy plains and taiga, ice spikes, frozen peaks, and Terralith's wintry biomes | Frostbite after 45 seconds |
 | Chilly | Most of the overworld | Frost slow, no damage |
 | Mild | Hot, dry overworld biomes: desert, badlands, savanna | Nothing |
-| Warm | Soul sand valley in the Nether | Nothing |
-| Hot | Nether wastes, crimson forest, warped forest, basalt deltas | Overheating after 45 seconds |
+
+The Hot and Warm tiers live on [[Heat and Warmth]]: soul sand valley is warm, and the Nether's four
+hot biomes overheat after 45 seconds.
 
 **Night drops the tier.** A chilly biome becomes freezing after dark, and a freezing one stays
 freezing. Mild biomes stay mild, so a desert is the one safe place to spend a night outdoors.
@@ -37,7 +38,9 @@ slow you need warmth: a heat source nearby or wool clothing. See [[Heat and Warm
 
 ## Frostbite
 
-Freezing and overheating are the only tiers that hurt. You get **45 seconds** at freezing before frostbite starts draining health, which is enough time to run for shelter, light a fire or dig into a cave.
+Freezing and hot are the only two tiers that hurt; the hot end is on [[Heat and Warmth]]. You get
+**45 seconds** at freezing before frostbite starts draining health, which is enough time to run for
+shelter, light a fire or dig into a cave.
 
 While you are freezing, **natural regeneration is suppressed**, so the damage accumulates rather than
 being healed between hits. Food does not outheal frostbite. Getting warm restores regeneration, which
@@ -50,44 +53,18 @@ cure: it buys minutes, not immunity. Golden apples and potions are not affected.
 New players and respawns get **3 minutes of climate clemency**, during which none of this applies.
 Use it to get a base started.
 
-## Overheating
-
-The hot end is the same shape in reverse. The Nether's four hot biomes run at **hot**, soul sand
-valley is **warm**, and the hot dry overworld biomes stay **mild**: the pack tags desert, badlands,
-savanna and their Terralith cousins as neutral, so they are not heat sources. The Nether is the only
-hot place in the world.
-
-Hot starts the 45 second clock, and while it runs **natural regeneration is suppressed**, so food
-does not out-heal the heat. The damage is Tough As Nails' `toughasnails:hyperthermia`, 1 HP every
-two seconds, and this server scales it with the same armour coverage as the cold.
-
-The answers are the mirror of the cold ones:
-
-- **Leaf armour** is the cooling set. Two pieces cool you one step, from hot to warm, which is
-  safe for general travel; four cool you two, which is full protection at the cold end. It is a
-  heat kit only: the same pieces chill you in a cold biome, so change before you leave.
-- **Soul fire, soul campfires and soul lanterns** (including the Chipped variants and the two soul
-  sconces), **packed ice, blue ice** and a **powder snow cauldron** are cooling blocks. They work
-  within the same sixteen blocks as heat.
-- **Fire Resistance** stops hyperthermia entirely, so one potion is a three minute answer.
-- **Ice cream** gives Internal Chill, a powder snow bucket in hand is a step of cooling, and the
-  **Thermoregulator** block burns ice and snow for the same.
-
-The screen edges glow while the heat is on you and the hearts switch to the overheat sprite. That
-is the warning that the clock ran out, not the damage itself.
-
 ## Armour coverage
 
 Armour is a coverage gradient, not a one-piece switch. Leather no longer grants immunity on its own,
-because this server disabled that.
+because this server disabled that. The same gradient scales the hot end on [[Heat and Warmth]].
 
-| Armour pieces worn | Freeze damage taken |
-| --- | --- |
-| 4 | 20 percent |
-| 3 | 25 percent |
-| 2 | 30 percent |
-| 1 | 50 percent |
-| 0 | 100 percent |
+| Armour pieces worn | Freeze damage taken | Heat damage taken |
+| --- | --- | --- |
+| 4 | 20 percent | 20 percent |
+| 3 | 25 percent | 25 percent |
+| 2 | 30 percent | 30 percent |
+| 1 | 50 percent | 50 percent |
+| 0 | 100 percent | 100 percent |
 
 The material does not matter. Leather, wool, leaf, iron, chain, gold, diamond and netherite all count
 the same. Wear four of anything before you go somewhere cold, but plan on a heat source as well: the
@@ -107,3 +84,9 @@ Turn around and get warm. Food will not out-heal the frost while you are freezin
 **Upstream:** the [Tough As Nails wiki](https://github.com/Glitchfiend/ToughAsNails/wiki) explains
 the mod's own body temperature system across 23 pages. It predates the 1.21 port, so where a number
 differs, the one on this page is the server's.
+
+## Related
+
+- The warmth side and the hot end: [[Heat and Warmth]]
+- Building around the mechanic: [[A Warm Base]]
+- What the cold does to the world: [[Everlasting Winter]]
