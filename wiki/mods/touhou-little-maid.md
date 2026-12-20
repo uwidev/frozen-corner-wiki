@@ -81,6 +81,14 @@ lands it, at most once every ten ticks), on death (one level), on neglect past t
 stopping at the 66 and 33 percent marks) and on eating a disliked food (five points and nausea).
 It gates **bauble slots**, and level 10 opens the family.
 
+## Retaliation
+
+Hitting another player's maid makes her strike back at once and chase the attacker for a few
+seconds, striking again when she reaches them. Hitting your own maid does not provoke that
+immediately: three hits inside fifteen seconds make her lash out once, and three lash-outs inside
+a minute turn the third into the full chase. If the lash-outs are spread more than a minute apart,
+the count resets. The rest of the time she will not hit you or the household.
+
 ## Family
 
 At favor 10, right-click the maid with a **[[Family Charm]]** to start gestation. The checks are one
