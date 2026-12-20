@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.3, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.3</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.4, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.4</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -133,7 +133,8 @@ these hold:</p>
 </ul>
 <p>One death schedules one return. If it dies again, the clock starts again from that death.</p>
 <p>A boss killed before this system existed has no record, so it has nothing to come back from. That is
-what the staff command below is for.</p>
+what the staff command below is for. Forcing a respawn skips only the three-day clock: the same
+simulation and no-boss-standing checks still apply.</p>
 <h2 id="raid-mechanics">Raid mechanics<a class="hlink" href="#raid-mechanics" title="Permanent link">#</a></h2>
 <p>All four bosses have fixed health and attack, with no scaling on their stats. Their health and
 attack are 1200/20 (Wroughtnaut), 2800/12 (Frostmaw), 2800/5 (Umvuthi) and 1600/12 (Naga). The
@@ -292,7 +293,11 @@ descriptions say they are retired keepsakes. The names, ids and history are on
 </tr>
 <tr>
 <td><code>/bosslairs respawn &lt;boss&gt;</code></td>
-<td>Returns a recorded boss immediately, if its area is simulated and nothing is standing</td>
+<td>Wakes the nearest recorded lair within 32 blocks of you in your dimension, ignoring the cooldown. It still needs the area simulated and no same-kind boss standing</td>
+</tr>
+<tr>
+<td><code>/bosslairs respawn &lt;boss&gt; all</code></td>
+<td>Tries every recorded lair of that boss and reports how many woke; lairs in unloaded chunks stay recorded</td>
 </tr>
 <tr>
 <td><code>/bosslairs seed &lt;boss&gt;</code></td>
@@ -314,7 +319,7 @@ descriptions say they are retired keepsakes. The names, ids and history are on
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/mowzies-mobs.html">Mowzie&#x27;s Mobs</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/bosslairs.md</span>
-        <span class="chip">1712 words</span>
+        <span class="chip">1766 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
