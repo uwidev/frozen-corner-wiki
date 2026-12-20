@@ -36,7 +36,8 @@ station, the recipe and the starter dishes are in [[Cooking]].
 ## Getting exact recipes
 
 Every recipe is in **JEI**: `U` on an item shows what it makes, `R` shows how to make it, and it
-reads the pack itself. The rest of the lookup path is in [[Finding Things Out]].
+reads the pack itself. Custom items with their own recipes are collected on [[Custom Items]]. The
+rest of the lookup path is in [[Finding Things Out]].
 
 ## Related
 

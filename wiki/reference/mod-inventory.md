@@ -1,7 +1,7 @@
 # Mod Inventory
 
 The 1.5.0 client pack holds 102 mods and seven jars written for this world. The local server runs
-126 jars in all. This page is the full inventory: what each jar does, what it needs from another
+127 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 
 [[Mods Reference]] says which documentation to trust for a mod. [[The Custom Layer]] is the page for the
@@ -169,12 +169,12 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 
 | Mod | Sides | What it does |
 | --- | --- | --- |
-| Grave Tools | Both | Registers the Grave Returner and Grave Buster staff items that the death handling uses. |
+| Grave Tools | Both | Registers the [[Grave Returner]] and [[Grave Buster]] staff items that the death handling uses, with descriptions. |
 | XP Cost Display | Both | Shows the real XP prices on the enchanting table and anvil. The client half is optional; a client without it still joins and sees level prices. |
 | Item Share Keybind | Client | Sends the hovered stack from an open container to the server's share card; the world keeps `V` for voice and the maid interactions. |
 | Locator Bar Local | Client | Refuses the server's bar style, so the player's own placement and offsets hold. |
-| Maid Overlay | Client | Draws the maid combat HUD, the Jade status rows and the Servant Bell stance row. |
-| Boss Lairs Client Stub | Client | Registers the legacy trophies and seals so registry sync still accepts a server running Boss Lairs. |
+| Maid Overlay | Client | Draws the maid combat HUD and Jade status rows, registers the three custom maid item stubs, and puts those items in the creative tab and JEI. |
+| Boss Lairs Client Stub | Client | Registers the legacy trophies and seals with their descriptions so registry sync still accepts a server running Boss Lairs. |
 | Raid Bosses Client | Client | Lifts the client health-bar clamp so the tuned boss health values show. |
 
 ### What else the pack carries
@@ -252,14 +252,16 @@ parts of the world.
 | Heat Cache | Caches the heat scan so the wide radius stays affordable. |
 | Regen Gate | Lines the slow healing gate up on hunger and thirst together. |
 | Enchantment Gate | Lowers the second and top enchanting requirements to at most level 10 and 20 while keeping each offer's original power. |
+| Rain Bees | Lets bees leave the hive, pollinate and deliver nectar in rain under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla. |
 | Item Share | Turns `[item]` in a chat line or `/share` into a hover card for the held stack. |
-| Maid Overhaul | Replaces TLM's favor curve, adds stances and the defend task, and sends the maid HUD feed. |
+| Maid Overhaul | Replaces TLM's favor curve, adds stances, the defend task and three craftable maid items, and sends the maid HUD feed. |
 | Sign Locks | Locks supported containers and doors with signs and guards redstone, hopper and piston paths. |
-| [[Boss Lairs]] | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. |
+| [[Boss Lairs]] | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. See [[Legacy Boss Trophies and Seals]]. |
 | Raid Bosses | Adds phases, adds, enrage, leashes and tuning to the four Mowzie's bosses and lifts the max-health ceiling. |
 
 The companions are described in [[The Custom Layer]], and the mechanic each one tunes is on
-[[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]] and [[Boss Lairs]].
+[[Cold]], [[Heat and Warmth]], [[Thirst]], [[Stamina]], [[Boss Lairs]] and [[A Flower Room]]. The
+pack's custom items are collected on [[Custom Items]].
 
 ## Mods that need other mods
 
@@ -358,7 +360,7 @@ These are the cases where a missing client piece fails the join instead of quiet
 | Mod | Why the client needs it |
 | --- | --- |
 | More Mob Griefing Options | It registers a command argument type, so a client without it cannot use the gamerule command. |
-| Grave Tools | It registers two items, and the item registry has to match between client and server. |
+| Grave Tools | It registers two items, and the item registry has to match between client and server. See [[Grave Returner]] and [[Grave Buster]]. |
 | Boss Lairs | The server jar registers the legacy trophies and seals; the client stub registers the same items, and a client without them is refused. Nothing drops them. |
 | Chunk Loaders | It registers blocks, so the pack has to carry it on both sides; a client without it is refused. |
 | Waystones | Not a registry mod, but the client's enableCosts has to match the server's, or it greys out destinations it thinks are unaffordable. |

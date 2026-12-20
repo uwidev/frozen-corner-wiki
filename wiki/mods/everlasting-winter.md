@@ -9,6 +9,7 @@ The mod that makes the snow permanent. Every other page in this wiki assumes it.
 - It settles **on leaves** and still reaches the ground under the tree.
 - It **buries** grass, flowers, tall plants, paths, roofs, doorways and holes.
 - **Zombies and skeletons do not burn** in daylight while it is snowing.
+- **The rain state is pinned on.** The mod forces `Level.isRaining()` true on both sides, so vanilla checks that read it, the bee gates among them, treat every day as rainy. The built-in workaround for bees needs a roof; see [[A Flower Room]].
 
 ## How much snow, on this server
 
@@ -49,6 +50,8 @@ Two useful consequences:
   use. A flat white surface is not a floor you can trust.
 - **Build for the snow.** Roof pitch, doorways and paths are base design, covered in
   [[A Warm Base]].
+- **Keep flower beds under a full-block roof.** Open beds lose their flowers one at a time; the
+  build and the roofed greenhouse are in [[A Flower Room]].
 - **Snow melts near light.** Snow Real Magic melts layers by light, so a lit path clears itself
   somewhat. It will not keep up with a blizzard, but it helps.
 - **Snow does not give snowballs by the shovelful.** The server replaces the vanilla snow layer loot

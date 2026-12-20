@@ -64,13 +64,14 @@ Items in the grave are never damaged, and items without durability are skipped e
 ## For staff
 
 Two grave items run the awkward cases, handed out with `/function frostgrave:admin/give_tools`. Both
-print the grave's position, id, owner and age before they act.
+print the grave's position, id, owner and age before they act, and both have built-in descriptions
+and entries in the creative Tools and Utilities tab and JEI.
 
-- **Grave Returner** (echo shard): moves the stored stacks into the owner's inventory from any
+- **[[Grave Returner]]** (echo shard): moves the stored stacks into the owner's inventory from any
   distance and any dimension. The owner has to be online, because an offline player has no inventory
   to fill; otherwise the grave is kept and chat says so.
-- **Grave Buster** (nether star): destroys the grave, its displays and everything stored in it. There
-  is no undo.
+- **[[Grave Buster]]** (nether star): destroys the grave, its displays and everything stored in it.
+  There is no undo.
 
 The tools match the item, not a permission grade, so give them only to staff. The console route is
 still `/function frostgrave:admin/graves`, `clean`, `clean_player` and `clean_all`.
