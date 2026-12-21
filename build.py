@@ -150,6 +150,7 @@ NAV_ORDER = {
     "guides/expeditions": 9,
     "guides/vanilla-automation": 10,
     "guides/automation-additions": 11,
+    "guides/exposure-pictures": 12,
     "systems/cold": 1,
     "systems/heat": 2,
     "systems/thirst": 3,

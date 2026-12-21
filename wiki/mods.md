@@ -109,7 +109,7 @@ settings.
 | Supplementaries | Sacks, ropes, decoration, gadgets | [Supplementaries wiki](https://github.com/MehVahdJukaar/Supplementaries/wiki) | Current for 1.21.1 |
 | Farmer's Delight | Cooking, crops, the Cooking Pot | [Farmer's Delight wiki](https://github.com/vectorwing/FarmersDelight/wiki) | Current |
 | Waystones | The only fast travel | [Waystones 1.21.1 docs](https://mods.twelveiterations.com/minecraft/waystones/1.21.1) | Exact version |
-| Exposure | Cameras, film, photography | [Exposure docs](https://moddedmc.wiki/en/project/exposure/latest/docs) | Current, very complete |
+| Exposure | Cameras, film, photography, and importing your own pictures | [Exposure docs](https://moddedmc.wiki/en/project/exposure/latest/docs); [[Pictures for the Camera]] for the projector | Current, very complete |
 | Snow Real Magic | Snow layers, melting by light | [Snow Real Magic](https://github.com/Snownee/SnowRealMagic) | Current |
 | Simple Voice Chat | Proximity voice | [Voice chat wiki](https://modrepo.de/minecraft/voicechat/wiki/installation) | Current |
 | Bountiful | Village jobs | [Bountiful wiki](https://kambrik.ejekta.io/mods/bountiful/) | Current |

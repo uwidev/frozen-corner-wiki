@@ -20,6 +20,7 @@ rest is the fun part.
 | [[Expeditions]] | Planning a trip, the kit, and coming home through the cold | Pack a sleeping bag and a campfire |
 | [[Vanilla Automation]] | Hoppers, droppers, the crafter and the plumbing every base starts with | Build a hopper line from a chest to a chest |
 | [[Automation Additions]] | What Quark adds on top: chutes, pipes, the trough and the redstone gadgets | Hang a chute under a hopper and watch the drop land |
+| [[Pictures for the Camera]] | Exposure's Interplanar Projector: putting your own files and links on film | Rename a projector to a picture path and take the shot |
 
 ## Everything else to try
 
@@ -35,6 +36,8 @@ These have the most moving parts. Other directions worth an evening:
 - **Go and look at things.** The world is the content; see [[The World]].
 - **Make the base beautiful.** Quark, Supplementaries, Handcrafted, Macaw's Holidays and the rest of
   the decor set. See [[Looks and Comfort]].
+- **Hang your own photographs.** Exposure's Interplanar Projector turns a file or image link into
+  film: [[Pictures for the Camera]].
 - **Burn a disc and play it in a jukebox.** Build a Disc Burner, add a track and give a room shared
   music. See [[Phonon]].
 
