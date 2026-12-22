@@ -6,7 +6,7 @@ implemented by our own datapacks, server-side mods and companions rather than by
 
 | Layer | Stock modded world | This server |
 | --- | --- | --- |
-| Climate | the winter mod's own defaults | permanent winter, generated biome temperatures, 12 layer snow depth |
+| Climate | the winter mod's own defaults | permanent winter, generated biome temperatures, 12 layer snow depth, and Snow Thaw: light melts the full block and keeps new snow off inside the light radius |
 | Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border |
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
 | Experience | vanilla level curve and level prices | 100 XP per level; enchanting 100, 200 or 300 XP, one, two or three levels; the second row asks for at most level 10 and the top row at most level 20, while the offer keeps full strength; anvil 100 XP per level of cost; table rows and anvil show the XP price |

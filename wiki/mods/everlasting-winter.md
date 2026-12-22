@@ -52,8 +52,12 @@ Two useful consequences:
   [[A Warm Base]].
 - **Keep flower beds under a full-block roof.** Open beds lose their flowers one at a time; the
   build and the roofed greenhouse are in [[A Flower Room]].
-- **Snow melts near light.** Snow Real Magic melts layers by light, so a lit path clears itself
-  somewhat. It will not keep up with a blizzard, but it helps.
+- **Snow melts near light.** Snow Real Magic melts layers by light, but the full snow block that
+  appears at eight layers has no random tick of its own. The Snow Thaw companion gives that block a
+  random tick, turns it back into an eight-layer stack under block light, and stops new snow from
+  accumulating in the same radius. A glowstone clears snow out to three blocks and a torch out to
+  two; inside that radius a lit patch stays clear, while outside it the blizzard still wins. See
+  [[The Custom Layer]].
 - **Snow does not give snowballs by the shovelful.** The server replaces the vanilla snow layer loot
   so a layer drops nothing unless the tool has Silk Touch, which returns the snow itself. Snowballs
   come from snow blocks, from snow golems and from the usual loot, so they are still a real weapon,
@@ -64,6 +68,9 @@ Two useful consequences:
 - **Snow Real Magic** stacks snow layers and melts them by light, next to this mod's own piling. The two
   agree most of the time. When drifts misbehave, test with Snow Real Magic disabled before blaming the
   winter engine.
+- **Snow Thaw** is the server companion for the full block that eight layers make. It gives that
+  block a random tick, converts it back into layers under light, and blocks chunk-tick accumulation
+  above block light 11, so the 12-layer look survives but a lit patch is not refilled.
 - **Cold Coverage** scales freeze damage by armour pieces, so the snow depth never matters to your body
   temperature. What matters is the biome tag and what you are wearing. See [[Cold]].
 - **Snowy Spirit's sleds** only make sense in a world where the snow does not melt. The sled, the

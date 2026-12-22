@@ -44,6 +44,7 @@ them, and no other server has them.
 | **Regen Gate** | Moves the slow natural-regeneration gate to 6 on hunger and thirst together, so both bars stop healing on the same line | The stock gate leaves a bar that is nearly full unable to heal |
 | **Enchantment Gate** | Lowers the enchanting table's second-row requirement to at most level 10 and top-row requirement to at most level 20, while each offer is still rolled at its original power | Vanilla uses the same number for the gate and the offer power, so clamping it directly would weaken the enchantment |
 | **Rain Bees** | Lets bees leave the hive, pollinate and deliver nectar in rain only under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla | The winter pins the rain state on, so honey could not be made at all, and requiring a roof keeps the greenhouse a build instead of a setting |
+| **Snow Thaw** | Gives the full `minecraft:snow_block` a random tick; block light above 11 turns it into an eight-layer Snow Real Magic stack, and chunk-tick accumulation is refused above the same line | Vanilla snow blocks have no random tick and Snow Real Magic never melts them, so the bottom of a deep drift stayed under a glowstone; the 12-layer depth is kept |
 | **Maid Overhaul** | Ten-level favor curve and stats, favor events, child and gestation, stances, Defend task, Snow task full snow blocks, combat scaling and defense tuning, HUD sender, same-owner friendly fire guard, and the three craftable [[Custom Items|maid items]] with descriptions | The owner wanted maids to progress past four favor levels and to have a clear combat role on this server |
 | **Raid Bosses** | Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change | Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash |
 | **Sign Locks** | Locks vanilla containers and doors with `[Private]` and `[More Users]` signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility | The owner wanted storage protection without a land-claim plugin. See [[Storage]] |
@@ -54,7 +55,8 @@ drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Cover
 Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Gate and XP Cost Display,
 [[A Flower Room]] for Rain Bees,
 [[Boss Respawn]] for Boss Lairs, [[Raid Bosses]] for Raid Bosses, [[Touhou Little Maid]] and [[Maid Combat]] for Maid Overhaul and Maid
-Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, and [[Commands]] for Item Share. Each also has a config file in
+Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, [[Commands]] for Item Share, and
+[[Everlasting Winter]] for Snow Thaw and the snow depth. Each also has a config file in
 `server/config/`, so a value can move without a new mod.
 
 ## The both-sides companions
