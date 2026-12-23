@@ -52,6 +52,7 @@ them, and no other server has them.
 | **Raid Bosses** | Phases, per-boss adds, enrage, leash, combat-gated boss bars, Wroughtnaut window and chip damage, shield cap, max-health ceiling lift and Naga poison change | Mowzie's config exposes only static health and attack multipliers, not phases, adds, enrage or a leash |
 | **Sign Locks** | Locks vanilla containers and doors with `[Private]` and `[More Users]` signs, owner UUID records, hopper and automation guards, piston and explosion protection, redstone doors and Carry On compatibility | The owner wanted storage protection without a land-claim plugin. See [[Storage]] |
 | **Item Share** | Turns the share word in chat or `/share` into a hover card of the held item, with an optional client keybind | Item cards are useful for trading and showing gear, and the server sends them without a client jar |
+| **SQLite JDBC Driver** | The stock Xerial sqlite-jdbc 3.53.2.1 jar with only a NeoForge manifest, so `DriverManager` can open GriefLogger's SQLite database | GriefLogger 9.1.0 no longer registers its driver for other mods, which had disabled the rollback addon |
 
 The full numbers for each are in the system page that owns the mechanic: [[Thirst]] for hand
 drinking, [[Stamina]] for Second Wind, [[Cold]] for Cold Coverage and Heat Coverage, [[Heat and Warmth]] for Heat
@@ -61,6 +62,9 @@ Cache, [[Thirst]] and [[Food]] for Regen Gate, [[Experience]] for Enchantment Ga
 Overlay, [[Storage]] for Sign Locks, [[Inventory]] for Carry On, [[Commands]] for Item Share, and
 [[Everlasting Winter]] for Snow Thaw and the snow depth, [[Combat]] for Boat Guard and [[Server Settings]] for Spawner Guard. Each also has a config file in
 `server/config/`, so a value can move without a new mod.
+
+SQLite JDBC Driver has no config of its own; it only makes the driver visible to the rollback
+addon.
 
 ## The both-sides companions
 

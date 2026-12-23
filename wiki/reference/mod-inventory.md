@@ -224,7 +224,7 @@ parts of the world.
 | CustomPerm | Command grades for staff, so moderators get a short list and nobody else gets more. |
 | Saros Essentials | Homes, warps, kits and teleports; every player command is op-only here. |
 | GriefLogger | Records block, container and explosion changes in a database. |
-| GriefLogger Rollback Addon | Disabled under GriefLogger 9.1.0 until it is updated; staff can inspect blocks, but rollback is unavailable. |
+| GriefLogger Rollback Addon | Works with GriefLogger 9.1.0 through the SQLite JDBC Driver wrapper; staff can roll back logged changes. |
 | InvHistory | Periodic inventory snapshots, so staff can see what changed. |
 | Anti-Xray | Blocks the classic x-ray texture exploit. |
 
@@ -257,6 +257,7 @@ parts of the world.
 | JamLib | The library Right Click Harvest needs, itself built on Architectury. |
 | Knot | The library GriefLogger 9.1.0 needs. |
 | Puzzles Lib | The library Respawning Animals needs. |
+| SQLite JDBC Driver | The server-only wrapper that provides a SQLite JDBC driver for the rollback addon. |
 | YAML Config | The library GriefLogger 9.1.0 needs, server side only. |
 
 ### The server-only companions written here
@@ -303,6 +304,7 @@ jar's own metadata, so it matches the builds in the pack.
 | Cosmetic Armor Reworked | Architectury API |
 | Exposure: Polaroid | Exposure |
 | GriefLogger (server) | Knot, YAML Config |
+| GriefLogger Rollback Addon (server) | SQLite JDBC Driver |
 | Handcrafted | Resourceful Lib |
 | Heat Cache, Heat Coverage, Regen Gate (server) | Tough As Nails |
 | Infinite Trading (server) | Collective |
