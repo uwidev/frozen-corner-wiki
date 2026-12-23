@@ -1,6 +1,6 @@
 # Mods Reference
 
-The 1.5.5 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
+The 1.5.6 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
 jar and the relations between them.
@@ -148,7 +148,7 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 ## Written for this server
 
-The server-only mods, the both-sides companions, the client companions and the thirteen datapacks
+The server-only mods, the both-sides companions, the client companions and the fourteen datapacks
 are catalogued in [[The Custom Layer]]. They have no upstream page because they exist only here.
 Their player-facing settings are in [[Server Settings]].
 

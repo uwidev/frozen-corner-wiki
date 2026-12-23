@@ -29,11 +29,12 @@ group of friends, and it means the shared world runs on etiquette.
 | Layer | What it does |
 | --- | --- |
 | Etiquette | The actual protection. Everyone knows each other |
-| Audit log | Block and container changes are recorded |
-| Rollback | Moderators can inspect a block to see who touched it, and undo changes |
+| Audit log | Block, container and explosion changes are recorded |
+| Rollback | Currently unavailable: the rollback addon disables itself under GriefLogger 9.1.0. Staff can inspect a block to see who touched it and use backups |
 | Backups | The last resort when something goes badly wrong |
 
-Grief is visible and reversible. Being the reason a rollback was needed is worse than any punishment.
+Grief is visible, and staff can inspect it and restore from backups, but the log itself cannot undo a
+change until the addon is updated.
 
 ## Reporting things
 

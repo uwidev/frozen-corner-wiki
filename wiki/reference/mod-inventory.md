@@ -1,7 +1,7 @@
 # Mod Inventory
 
-The 1.5.5 client pack holds 103 mods and eight jars written for this world. The local server runs
-129 jars in all. This page is the full inventory: what each jar does, what it needs from another
+The 1.5.6 client pack holds 103 mods and eight jars written for this world. The local server runs
+134 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 
 [[Mods Reference]] says which documentation to trust for a mod. [[The Custom Layer]] is the page for the
@@ -171,7 +171,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Player Animator | Player animation library that Better Combat animates through. |
 | Sinytra Connector | Loads Fabric mods on NeoForge, including Mob AI Tweaks. |
 | Resourceful Lib | Team Resourceful's library, used by Chipped and Handcrafted. |
-| SuperMartijn642's Config Lib | Config library for Chunk Loaders and GriefLogger. |
+| SuperMartijn642's Config Lib | Config library for Chunk Loaders. |
 | SuperMartijn642's Core Lib | GUI and block library for Chunk Loaders. |
 | Syrup Library | Syrup Studio's shared library. |
 | WorldWeaver: New Dawn | World generation library shared by BetterEnd: New Dawn and BCLib: New Dawn. |
@@ -197,7 +197,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 
 - **Three winter resource packs**, enabled by default: the Christmas pack, its emissive shim, and Soft Snowfall.
 - **Cirno's Field Guide**, a Patchouli book written for this world, plus the legacy boss trophy models.
-- **Thirteen datapacks**, which are server data rather than mods. [[The Custom Layer]] lists them.
+- **Fourteen datapacks**, which are server data rather than mods. [[The Custom Layer]] lists them.
 
 ## The server side
 
@@ -223,8 +223,8 @@ parts of the world.
 | Simple Discord Link | The Discord bridge and the door: one Minecraft account per Discord user, verification before a join. |
 | CustomPerm | Command grades for staff, so moderators get a short list and nobody else gets more. |
 | Saros Essentials | Homes, warps, kits and teleports; every player command is op-only here. |
-| GriefLogger | Records block and container changes in a database. |
-| GriefLogger Rollback Addon | The inspect-and-undo half of the audit log. |
+| GriefLogger | Records block, container and explosion changes in a database. |
+| GriefLogger Rollback Addon | Disabled under GriefLogger 9.1.0 until it is updated; staff can inspect blocks, but rollback is unavailable. |
 | InvHistory | Periodic inventory snapshots, so staff can see what changed. |
 | Anti-Xray | Blocks the classic x-ray texture exploit. |
 
@@ -255,7 +255,9 @@ parts of the world.
 | Collective | Serilum's shared library, needed by Infinite Trading. |
 | Deimos | The config library Flat EXP Costs needs. |
 | JamLib | The library Right Click Harvest needs, itself built on Architectury. |
+| Knot | The library GriefLogger 9.1.0 needs. |
 | Puzzles Lib | The library Respawning Animals needs. |
+| YAML Config | The library GriefLogger 9.1.0 needs, server side only. |
 
 ### The server-only companions written here
 
@@ -269,9 +271,11 @@ parts of the world.
 | Regen Gate | Lines the slow healing gate up on hunger and thirst together. |
 | Enchantment Gate | Lowers the second and top enchanting requirements to at most level 10 and 20 while keeping each offer's original power. |
 | Rain Bees | Lets bees leave the hive, pollinate and deliver nectar in rain under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla. |
+| Boat Guard | Normalizes a one-sided paddle call on a mob boat when Mob AI Tweaks' two flags are set, so pillagers and Plunderers can use boats without the recursion crash. |
+| Spawner Guard | Stops a survival non-operator from changing a monster spawner or trial spawner with a spawn egg; creative players and operators keep vanilla behaviour. |
 | Snow Thaw | Gives the full snow block a random tick; block light above 11 turns it into an eight-layer stack, and stops chunk-tick accumulation above the same line. |
 | Item Share | Turns `[item]` in a chat line or `/share` into a hover card for the held stack. |
-| Maid Overhaul | Replaces TLM's favor curve, adds stances, the defend task and three craftable maid items, and sends the maid HUD feed. |
+| Maid Overhaul | Replaces TLM's favor curve, adds stances, the Defend task, weapon-native cadences, favor-scaled reach, defense tuning, four advancements and three craftable maid items, and sends the maid HUD feed. |
 | Sign Locks | Locks supported containers and doors with signs and guards redstone, hopper and piston paths. |
 | Boss Lairs | Brings the four bosses back where they died; the legacy trophy and seal items are kept for saves, with no drops and no unlock. See [[Boss Respawn]] and [[Legacy Boss Trophies and Seals]]. |
 | Raid Bosses | Adds phases, adds, enrage, leashes and tuning to the four Mowzie's bosses and lifts the max-health ceiling. See [[Raid Bosses]]. |
@@ -298,7 +302,7 @@ jar's own metadata, so it matches the builds in the pack.
 | Chunk Loaders | SuperMartijn642's Config Lib, SuperMartijn642's Core Lib |
 | Cosmetic Armor Reworked | Architectury API |
 | Exposure: Polaroid | Exposure |
-| GriefLogger (server) | Architectury API, SuperMartijn642's Config Lib |
+| GriefLogger (server) | Knot, YAML Config |
 | Handcrafted | Resourceful Lib |
 | Heat Cache, Heat Coverage, Regen Gate (server) | Tough As Nails |
 | Infinite Trading (server) | Collective |
@@ -374,6 +378,8 @@ without either one requiring the other.
 | Chipped and Athena | Chipped's variants get connected textures. |
 | Patchouli and the field guide | Cirno's Field Guide is a Patchouli book, so it behaves like every other mod book. |
 | Boss Lairs and Mowzie's Mobs | The four respawning bosses are Mowzie's bosses, listed by id in a tag the companion reads. |
+| Mob AI Tweaks and Boat Guard | Boat Guard turns Mob AI Tweaks' one-sided paddle call into one paired call, so illagers can use boats; remove it when upstream ships the fix. |
+| Mob AI Tweaks and maid_tamed_regen | The datapack removes tamed-mob regeneration from maids while other tamed mobs keep it. |
 | Phonon and Phonon Discs | The companion turns Phonon's library into burned discs and disables Phonon's own Speaker block and boombox, so the jukebox is the playback route. |
 | Terralith, Youkai's Feasts, Quark and the winter list | Their biomes are in Everlasting Winter's cold list and in winter_climate. A biome mod that skips the list leaves a hole in the winter. |
 
@@ -414,7 +420,7 @@ left to chance.
 The mod list comes from the pack's own entry list, the file the pack build and the manifests both
 read. The server list comes from the server's mods folder, and the server-only section is the part
 that is not in the entry list. Requirements and hooks are read from each jar's own metadata, not
-from memory. Checked against both lists on 2026-12-12.
+from memory. Checked against both lists on 2026-12-22.
 
 When a mod is added or removed, it gets a row here in the same session as the pack change. A mod name
 with no row is the bug.

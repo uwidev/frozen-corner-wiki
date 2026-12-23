@@ -125,7 +125,7 @@ most likely to want, so the landing page and the sidebar never drift apart.
 ```
 minecraft = 1.21.1
 neoforge = 21.1.268
-pack = 1.5.5
+pack = 1.5.6
 ```
 
 The game version is the one a joining player must install, and it is pinned in the sidebar on every
