@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Maid Upgrades · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Maid Upgrades A maid&#x27;s power in 1.5.5 comes from three layers: favor levels for health and bauble slots, ordinary equipment for weapon and armor, and ">
+<meta name="description" content="Maid Upgrades A maid&#x27;s power in 1.5.6 comes from three layers: favor levels for health and bauble slots, ordinary equipment for weapon and armor, and ">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -38,6 +38,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/exposure-pictures.html">Pictures for the Camera</a>
 </details>
 <details class="nav-group" data-group="systems">
 <summary class="gtitle">Survival Mechanics</summary>
@@ -111,13 +112,13 @@
     <article class="content">
       <div class="crumbs">Guides</div>
       <h1>Maid Upgrades</h1>
-      <p>A maid's power in 1.5.5 comes from three layers: favor levels for health and bauble slots, ordinary
+      <p>A maid's power in 1.5.6 comes from three layers: favor levels for health and bauble slots, ordinary
 equipment for weapon and armor, and TLM Spell baubles for the multipliers that decide boss fights.
 The spell system itself is mostly inactive because Iron's Spellbooks is not installed, but several
 of the strongest passive baubles still work. The exact effects are in <a href="../systems/maid-combat.html">Maid Combat</a>; this guide is
 about what you can make, what you cannot, and the order that gets the most out of the altar.</p>
 <blockquote>
-<p><strong>Scope.</strong> This is pack 1.5.5, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
+<p><strong>Scope.</strong> This is pack 1.5.6, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
 Affection 1.7.5.3, the server's Maid Overhaul companion and no Iron's Spellbooks or Curios.</p>
 </blockquote>
 <h2 id="the-short-version">The short version<a class="hlink" href="#the-short-version" title="Permanent link">#</a></h2>
@@ -180,14 +181,17 @@ damage becomes disproportionate. Neither requires Iron's Spellbooks.</p>
 <p>Chaos Book's i-frame reset is easy to miss. After it splits a hit, the target has no invulnerable
 time left, so Dreamcloud Crystal's +100 percent melee attack speed lands every swing instead of
 being absorbed by vanilla's hit cooldown. The pair is the high-damage melee stack. Without Chaos
-Book, the faster swings do not add landed hits.</p>
+Book, a sword's doubled 3.2 swings per second are capped by vanilla's hit cooldown, but an axe's
+doubled 2.0 swings per second land fully.</p>
 <h2 id="favor-and-the-bauble-rows">Favor and the bauble rows<a class="hlink" href="#favor-and-the-bauble-rows" title="Permanent link">#</a></h2>
 <p>Favor now runs ten levels, from 0 through 768 points; the table is on
 <a href="../mods/touhou-little-maid.html#favorability">Touhou Little Maid › Favorability</a>. At max favor the maid has 104 HP and 7.6 base attack, and
 Dreamcloud Crystal raises her max health by 50 percent to 156. The bauble rows unlock at favor
 levels 2 and 3, at 154 and 230 points: 10 slots below 154, 20 up to 230, and 30 from then on. The
 handler has 30 internal slots at all times, but the container locks the extra rows, so a maid below
-154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20 slot stages.</p>
+154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20 slot stages.
+Attack reach follows the same favor ladder: 2.0 blocks at level 0, 3.0 at levels 1 to 4, 4.0 at
+levels 5 to 9 and 5.0 at level 10.</p>
 <p>Favor also sets the health that Flow Core and Soul Book scale from. Under the 1.5.0 tuning Flow
 Core heals <code>max health * 0.001 * favor level</code> every 30 ticks and reduces incoming damage by 3
 percent per favor level (effective values; the stock config file still shows its own lower clamp).
@@ -461,12 +465,14 @@ Bauble; their ingredient rows are above. Production uses the no-Iron's recipe, w
 Protect Bauble in place of the Nebula Core. The alternate recipes that use a Nebula Core are the
 Iron's-enabled variants and are not active here. The Nebula Core itself is a Winefox drop or
 trade, and Winefox is not accessible on this server without Iron's.</p>
-<p>After you make the crystal, its exact 1.5.0 combat effects are in <a href="../systems/maid-combat.html">Maid Combat</a>: +50 percent max
+<p>After you make the crystal, its exact combat effects are in <a href="../systems/maid-combat.html">Maid Combat</a>: +50 percent max
 health (104 to 156 at favor 10), +100 percent melee attack speed, incoming damage multiplied by
 0.85 with the 40-damage cap, a 100-percent revive chance that decays by 10 percent per revive in 120
 seconds, two random beneficial effects every 30 seconds, and other maids within 20 blocks getting
 +50 percent attack damage and one third spell cooldown. The extra true damage on each hit is off
-in the 1.5.0 tuning.</p>
+in the 1.5.0 tuning. The crystal doubles the held weapon's native cadence: an axe goes from 1.0 to
+2.0 swings per second and lands fully on its own, while a sword's 3.2 swings per second needs
+Chaos Book's i-frame reset to land every swing.</p>
 <h2 id="what-cannot-be-built-here">What cannot be built here<a class="hlink" href="#what-cannot-be-built-here" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -567,7 +573,7 @@ the Warden's sonic boom.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">guides/maid-upgrades.md</span>
-        <span class="chip">3000 words</span>
+        <span class="chip">3083 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mod Inventory · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Mod Inventory The 1.5.5 client pack holds 103 mods and eight jars written for this world. The local server runs 129 jars in all. This page is the full">
+<meta name="description" content="Mod Inventory The 1.5.6 client pack holds 103 mods and eight jars written for this world. The local server runs 134 jars in all. This page is the full">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -38,6 +38,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/exposure-pictures.html">Pictures for the Camera</a>
 </details>
 <details class="nav-group" data-group="systems">
 <summary class="gtitle">Survival Mechanics</summary>
@@ -111,8 +112,8 @@
     <article class="content">
       <div class="crumbs">Reference</div>
       <h1>Mod Inventory</h1>
-      <p>The 1.5.5 client pack holds 103 mods and eight jars written for this world. The local server runs
-129 jars in all. This page is the full inventory: what each jar does, what it needs from another
+      <p>The 1.5.6 client pack holds 103 mods and eight jars written for this world. The local server runs
+134 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.</p>
 <p><a href="../mods.html">Mods Reference</a> says which documentation to trust for a mod. <a href="../reference/custom-layer.html">The Custom Layer</a> is the page for the
 datapacks and for the jars we wrote ourselves. This page is the list.</p>
@@ -636,7 +637,7 @@ datapacks and for the jars we wrote ourselves. This page is the list.</p>
 </tr>
 <tr>
 <td>SuperMartijn642's Config Lib</td>
-<td>Config library for Chunk Loaders and GriefLogger.</td>
+<td>Config library for Chunk Loaders.</td>
 </tr>
 <tr>
 <td>SuperMartijn642's Core Lib</td>
@@ -724,7 +725,7 @@ datapacks and for the jars we wrote ourselves. This page is the list.</p>
 <ul>
 <li><strong>Three winter resource packs</strong>, enabled by default: the Christmas pack, its emissive shim, and Soft Snowfall.</li>
 <li><strong>Cirno's Field Guide</strong>, a Patchouli book written for this world, plus the legacy boss trophy models.</li>
-<li><strong>Thirteen datapacks</strong>, which are server data rather than mods. <a href="../reference/custom-layer.html">The Custom Layer</a> lists them.</li>
+<li><strong>Fourteen datapacks</strong>, which are server data rather than mods. <a href="../reference/custom-layer.html">The Custom Layer</a> lists them.</li>
 </ul>
 <h2 id="the-server-side">The server side<a class="hlink" href="#the-server-side" title="Permanent link">#</a></h2>
 <p>The server runs the pack mods that have a server half, plus its own server-only jars. A player
@@ -788,11 +789,11 @@ parts of the world.</p>
 </tr>
 <tr>
 <td>GriefLogger</td>
-<td>Records block and container changes in a database.</td>
+<td>Records block, container and explosion changes in a database.</td>
 </tr>
 <tr>
 <td>GriefLogger Rollback Addon</td>
-<td>The inspect-and-undo half of the audit log.</td>
+<td>Disabled under GriefLogger 9.1.0 until it is updated; staff can inspect blocks, but rollback is unavailable.</td>
 </tr>
 <tr>
 <td>InvHistory</td>
@@ -888,8 +889,16 @@ parts of the world.</p>
 <td>The library Right Click Harvest needs, itself built on Architectury.</td>
 </tr>
 <tr>
+<td>Knot</td>
+<td>The library GriefLogger 9.1.0 needs.</td>
+</tr>
+<tr>
 <td>Puzzles Lib</td>
 <td>The library Respawning Animals needs.</td>
+</tr>
+<tr>
+<td>YAML Config</td>
+<td>The library GriefLogger 9.1.0 needs, server side only.</td>
 </tr>
 </tbody>
 </table>
@@ -935,12 +944,24 @@ parts of the world.</p>
 <td>Lets bees leave the hive, pollinate and deliver nectar in rain under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla.</td>
 </tr>
 <tr>
+<td>Boat Guard</td>
+<td>Normalizes a one-sided paddle call on a mob boat when Mob AI Tweaks' two flags are set, so pillagers and Plunderers can use boats without the recursion crash.</td>
+</tr>
+<tr>
+<td>Spawner Guard</td>
+<td>Stops a survival non-operator from changing a monster spawner or trial spawner with a spawn egg; creative players and operators keep vanilla behaviour.</td>
+</tr>
+<tr>
+<td>Snow Thaw</td>
+<td>Gives the full snow block a random tick; block light above 11 turns it into an eight-layer stack, and stops chunk-tick accumulation above the same line.</td>
+</tr>
+<tr>
 <td>Item Share</td>
 <td>Turns <code>[item]</code> in a chat line or <code>/share</code> into a hover card for the held stack.</td>
 </tr>
 <tr>
 <td>Maid Overhaul</td>
-<td>Replaces TLM's favor curve, adds stances, the defend task and three craftable maid items, and sends the maid HUD feed.</td>
+<td>Replaces TLM's favor curve, adds stances, the Defend task, weapon-native cadences, favor-scaled reach, defense tuning, four advancements and three craftable maid items, and sends the maid HUD feed.</td>
 </tr>
 <tr>
 <td>Sign Locks</td>
@@ -1016,7 +1037,7 @@ jar's own metadata, so it matches the builds in the pack.</p>
 </tr>
 <tr>
 <td>GriefLogger (server)</td>
-<td>Architectury API, SuperMartijn642's Config Lib</td>
+<td>Knot, YAML Config</td>
 </tr>
 <tr>
 <td>Handcrafted</td>
@@ -1242,6 +1263,14 @@ without either one requiring the other.</p>
 <td>The four respawning bosses are Mowzie's bosses, listed by id in a tag the companion reads.</td>
 </tr>
 <tr>
+<td>Mob AI Tweaks and Boat Guard</td>
+<td>Boat Guard turns Mob AI Tweaks' one-sided paddle call into one paired call, so illagers can use boats; remove it when upstream ships the fix.</td>
+</tr>
+<tr>
+<td>Mob AI Tweaks and maid_tamed_regen</td>
+<td>The datapack removes tamed-mob regeneration from maids while other tamed mobs keep it.</td>
+</tr>
+<tr>
 <td>Phonon and Phonon Discs</td>
 <td>The companion turns Phonon's library into burned discs and disables Phonon's own Speaker block and boombox, so the jukebox is the playback route.</td>
 </tr>
@@ -1327,7 +1356,7 @@ left to chance.</p>
 <p>The mod list comes from the pack's own entry list, the file the pack build and the manifests both
 read. The server list comes from the server's mods folder, and the server-only section is the part
 that is not in the entry list. Requirements and hooks are read from each jar's own metadata, not
-from memory. Checked against both lists on 2026-12-12.</p>
+from memory. Checked against both lists on 2026-12-22.</p>
 <p>When a mod is added or removed, it gets a row here in the same session as the pack change. A mod name
 with no row is the bug.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
@@ -1340,7 +1369,7 @@ with no row is the bug.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods.html">Mods Reference</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/mod-inventory.md</span>
-        <span class="chip">4626 words</span>
+        <span class="chip">4809 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

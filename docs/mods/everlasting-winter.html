@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -38,6 +38,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/exposure-pictures.html">Pictures for the Camera</a>
 </details>
 <details class="nav-group" data-group="systems">
 <summary class="gtitle">Survival Mechanics</summary>
@@ -196,8 +197,12 @@ temperature. The flakes are everywhere; the cold is where the tags say it is.</p
   <a href="../guides/warm-base.html">A Warm Base</a>.</li>
 <li><strong>Keep flower beds under a full-block roof.</strong> Open beds lose their flowers one at a time; the
   build and the roofed greenhouse are in <a href="../guides/flower-room.html">A Flower Room</a>.</li>
-<li><strong>Snow melts near light.</strong> Snow Real Magic melts layers by light, so a lit path clears itself
-  somewhat. It will not keep up with a blizzard, but it helps.</li>
+<li><strong>Snow melts near light.</strong> Snow Real Magic melts layers by light, but the full snow block that
+  appears at eight layers has no random tick of its own. The Snow Thaw companion gives that block a
+  random tick, turns it back into an eight-layer stack under block light, and stops new snow from
+  accumulating in the same radius. A glowstone clears snow out to three blocks and a torch out to
+  two; inside that radius a lit patch stays clear, while outside it the blizzard still wins. See
+  <a href="../reference/custom-layer.html">The Custom Layer</a>.</li>
 <li><strong>Snow does not give snowballs by the shovelful.</strong> The server replaces the vanilla snow layer loot
   so a layer drops nothing unless the tool has Silk Touch, which returns the snow itself. Snowballs
   come from snow blocks, from snow golems and from the usual loot, so they are still a real weapon,
@@ -208,6 +213,9 @@ temperature. The flakes are everywhere; the cold is where the tags say it is.</p
 <li><strong>Snow Real Magic</strong> stacks snow layers and melts them by light, next to this mod's own piling. The two
   agree most of the time. When drifts misbehave, test with Snow Real Magic disabled before blaming the
   winter engine.</li>
+<li><strong>Snow Thaw</strong> is the server companion for the full block that eight layers make. It gives that
+  block a random tick, converts it back into layers under light, and blocks chunk-tick accumulation
+  above block light 11, so the 12-layer look survives but a lit patch is not refilled.</li>
 <li><strong>Cold Coverage</strong> scales freeze damage by armour pieces, so the snow depth never matters to your body
   temperature. What matters is the biome tag and what you are wearing. See <a href="../systems/cold.html">Cold</a>.</li>
 <li><strong>Snowy Spirit's sleds</strong> only make sense in a world where the snow does not melt. The sled, the
@@ -233,10 +241,10 @@ defaults: the depth, the kept crops, the kept paths and the off powder snow are 
 <li>Sleds, gingerbread and village decorations: <a href="../mods/snowy-spirit.html">Snowy Spirit</a></li>
 <li>Scarves, skates and snow golems: <a href="../mods/winter-overhaul.html">Winter Overhaul</a></li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/flower-room.html">A Flower Room</a></li><li><a href="../guides/warm-base.html">A Warm Base</a></li><li><a href="../systems/cold.html">Cold</a></li><li><a href="../mods/festive-delight.html">Festive Delight</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/snowy-spirit.html">Snowy Spirit</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/winter-overhaul.html">Winter Overhaul</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/flower-room.html">A Flower Room</a></li><li><a href="../guides/warm-base.html">A Warm Base</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../systems/cold.html">Cold</a></li><li><a href="../mods/festive-delight.html">Festive Delight</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/snowy-spirit.html">Snowy Spirit</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../systems/world.html">The World</a></li><li><a href="../mods/winter-overhaul.html">Winter Overhaul</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/everlasting-winter.md</span>
-        <span class="chip">898 words</span>
+        <span class="chip">1009 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

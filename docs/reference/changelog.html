@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -38,6 +38,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/exposure-pictures.html">Pictures for the Camera</a>
 </details>
 <details class="nav-group" data-group="systems">
 <summary class="gtitle">Survival Mechanics</summary>
@@ -116,6 +117,40 @@
 <p>The version number tells you how big a release is. The third digit is a fix, the second is a batch
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.</p>
+<h2 id="156-2026-12-22">1.5.6 (2026-12-22)<a class="hlink" href="#156-2026-12-22" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Maids swing at their weapon's own pace.</strong> Empty hands and an axe swing once a second, a sword
+  1.6 times a second and a Gohei twice a second; Dreamcloud Crystal doubles the held cadence, and
+  an axe lands every doubled swing while a sword needs Chaos Book. Each hit uses a 0.4972 scale,
+  four times the 1.5.5 value. Attack reach is 2.0 blocks at level 0, 3.0 at levels 1 to 4, 4.0 at
+  levels 5 to 9 and 5.0 at level 10. Mob AI Tweaks no longer gives maids its tamed-mob regeneration.
+  See <a href="../systems/maid-combat.html">Maid Combat</a>.</li>
+<li><strong>Safer maids and two more accidents.</strong> Defend targets only hostile mobs, never players, neutral
+  animals, other maids or <code>cfc:bosses</code>. Hitting another player's maid now grants a two-hit
+  retaliation budget with no chase timer, added to on repeat hits. <strong>I Didn't Mean To!</strong> unlocks for
+  killing your own maid and <strong>She Meant It!</strong> for dying to her lash-out. See <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a>.</li>
+<li><strong>Spawner Guard.</strong> A survival non-operator cannot change a monster spawner or trial spawner with
+  a spawn egg; the egg stays in hand. Creative players and operators keep vanilla behaviour, and
+  egg gifting is untouched. See <a href="../systems/hazards.html">Hazards</a> and <a href="../reference/settings.html">Server Settings</a>.</li>
+<li><strong>Boat Guard.</strong> Mob AI Tweaks' pillagers and Plunderers can use boats without the paddle
+  recursion crash. The stock mod jar is untouched; Boat Guard is a temporary server-only fix.
+  See <a href="../systems/combat.html">Combat</a>.</li>
+<li><strong>Snow Thaw.</strong> Block light above 11 melts a full snow block back into an eight-layer stack, and
+  new chunk-tick snow is refused under the same light. Deep drifts still reach 12 layers, but a
+  glowstone clears the bottom block. See <a href="../mods/everlasting-winter.html">Everlasting Winter</a>.</li>
+<li><strong>GriefLogger 9.1.0.</strong> Explosion block breaks are logged and the audit database now lives under
+  <code>config/grieflogger/</code>. The rollback addon disables itself under this release, so staff can
+  inspect blocks and restore backups, but cannot undo from the log. See <a href="../reference/fair-play.html">Fair Play</a>.</li>
+<li><strong>Disc Burner improvements.</strong> The file picker opens as a system dialog; the library has a name
+  filter and sort; uploads keep their original file name and can be up to 512 MB; and an upload can
+  be deleted by its uploader or an operator after a second click. A deleted track stops a jukebox
+  playing it and leaves discs pointing at it inert. See <a href="../mods/phonon.html">Phonon</a>.</li>
+<li><strong>Boss Lairs uses the rebuilt jar.</strong> <code>/bosslairs respawn &lt;boss&gt;</code> now picks the nearest recorded
+  lair within 32 blocks of you in your dimension. See <a href="../systems/boss-respawn.html">Boss Respawn</a>.</li>
+<li><strong>Discord relay quieter.</strong> Server and operator command notices no longer echo in Discord; player
+  chat, joins, leaves, <code>/say</code> and <code>/tellraw @a</code> still relay.</li>
+<li><strong>Update to the 1.5.6 pack</strong> for the new Disc Burner screen and the maid combat changes.</li>
+</ul>
 <h2 id="155-2026-12-20">1.5.5 (2026-12-20)<a class="hlink" href="#155-2026-12-20" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Custom music discs replace the speakers.</strong> Phonon's Speaker block and boombox are disabled:
@@ -429,13 +464,14 @@ world is on <a href="../reference/settings.html">Server Settings</a>.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/boss-respawn.html">Boss Respawn</a></li><li><a href="../mods/phonon.html">Phonon</a></li><li><a href="../systems/raid-bosses.html">Raid Bosses</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/changelog.md</span>
-        <span class="chip">3924 words</span>
+        <span class="chip">4376 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
     </article>
     <nav class="toc-rail"><div class="toc-title">On this page</div><div class="toc">
 <ul>
+<li><a href="#156-2026-12-22">1.5.6 (2026-12-22)</a></li>
 <li><a href="#155-2026-12-20">1.5.5 (2026-12-20)</a></li>
 <li><a href="#154-2026-12-20">1.5.4 (2026-12-20)</a></li>
 <li><a href="#153-2026-12-19">1.5.3 (2026-12-19)</a></li>

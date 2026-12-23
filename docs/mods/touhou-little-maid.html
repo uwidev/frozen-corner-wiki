@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.5, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.5</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -38,6 +38,7 @@
 <a class="" href="../guides/expeditions.html">Expeditions</a>
 <a class="" href="../guides/vanilla-automation.html">Vanilla Automation</a>
 <a class="" href="../guides/automation-additions.html">Automation Additions</a>
+<a class="" href="../guides/exposure-pictures.html">Pictures for the Camera</a>
 </details>
 <details class="nav-group" data-group="systems">
 <summary class="gtitle">Survival Mechanics</summary>
@@ -116,7 +117,7 @@ This is the biggest single mod in the pack after Quark, and the one with the mos
 <p>The official docs are an intro plus developer pages, mostly in Chinese, so the player-facing version is
 here. The in-game <strong>Memorizable Gensokyo</strong> book is the other reference, and it is accurate.</p>
 <p>The ten-level favor table, family, stances, Defend task, 23-task roster, HUD and three craftable
-maid items below are part of pack 1.5.5. Their built-in descriptions and creative and JEI entries
+maid items below are part of pack 1.5.6. Their built-in descriptions and creative and JEI entries
 are in the pack too. The detailed combat numbers and altar recipes are in
 <a href="../systems/maid-combat.html">Maid Combat</a> and <a href="../guides/maid-upgrades.html">Maid Upgrades</a>.</p>
 <h2 id="getting-one">Getting one<a class="hlink" href="#getting-one" title="Permanent link">#</a></h2>
@@ -164,9 +165,9 @@ home point. There are 23:</p>
   needs. Bow, for example, wants a bow in her hand and arrows in your inventory.</li>
 <li><strong>Feed</strong> is not a farm task: she feeds <strong>you</strong> when you are hungry, which is quietly one of the
   best things about her. The overhaul's Feed stance selects this task.</li>
-<li><strong>Defend</strong> is the overhaul's new task: she guards you within six blocks, targets hostiles that
-  threaten you, ignores mobs in the pack's <code>cfc:bosses</code> tag, and returns to you below 30 percent
-  health. The stance command below selects it.</li>
+<li><strong>Defend</strong> is the overhaul's new task: she guards you within six blocks, targets only hostile
+  mobs (never players, neutral animals, other maids or <code>cfc:bosses</code>), and returns to you below 30
+  percent health. The stance command below selects it.</li>
 <li><strong>Snow</strong> shovels snow layers and full snow blocks, not just the layers. A shovel in her hand
   collects the drops and wears the tool; without one she still clears the snow.</li>
 <li><strong>Games</strong> covers the board games, not one task per game.</li>
@@ -281,13 +282,25 @@ past three days (ten a day, stopping at the 66 and 33 percent marks) and on eati
 (five points and nausea). It gates <strong>bauble slots</strong>: the container locks the second row below
 level 2 and the third row below level 3, so the slot count jumps at 154 and 230 points. Level 10
 opens the family.</p>
+<h2 id="fighting">Fighting<a class="hlink" href="#fighting" title="Permanent link">#</a></h2>
+<p>Melee follows the held weapon's native cadence: empty hands and a netherite axe swing once a
+second, a netherite sword 1.6 times a second and a Gohei 2.0 times a second. Dreamcloud Crystal
+doubles that cadence, and an axe lands every doubled swing on its own while a sword needs Chaos
+Book's i-frame reset. The per-hit scale is 0.4972. Attack reach is 2.0 blocks at level 0, 3.0 at
+levels 1 to 4, 4.0 at levels 5 to 9 and 5.0 at level 10. Mob AI Tweaks' tamed-mob regeneration no
+longer applies to maids; TLM's own slow heal, food, canteens and baubles remain. <a href="../systems/maid-combat.html">Maid Combat</a> has
+the weapon table, formulas and defense values.</p>
 <h2 id="retaliation">Retaliation<a class="hlink" href="#retaliation" title="Permanent link">#</a></h2>
-<p>Hitting another player's maid makes her strike back at once and chase the attacker for a few
-seconds, striking again when she reaches them. Hitting your own maid does not provoke that
-immediately: three hits inside fifteen seconds make her lash out once, and three lash-outs inside
-a minute turn the third into the full chase. If the lash-outs are spread more than a minute apart,
-the count resets. The first hit-back awards <strong>She Hit Me Back!</strong>, and the third trigger that starts
-the chase awards <strong>She's Had Enough</strong>. The rest of the time she will not hit you or the household.</p>
+<p>Hitting another player's maid gives that attacker a two-hit retaliation budget: she strikes at once
+and pursues until the budget is spent, the target is gone, or the gap opens past 32 blocks. A repeat
+hit adds two more hits to the budget, and there is no chase timer; a different attacker replaces the
+pursuit. Hitting your own maid does not provoke that immediately: three hits inside fifteen seconds
+make her lash out once, and three lash-outs inside a minute turn the third into the full chase. If
+the lash-outs are spread more than a minute apart, the count resets. The first hit-back awards
+<strong>She Hit Me Back!</strong>, the third trigger that starts the chase awards <strong>She's Had Enough</strong>, and two
+challenge advancements mark the accidents: <strong>I Didn't Mean To!</strong> for killing your own maid and
+<strong>She Meant It!</strong> for dying to her lash-out. The rest of the time she will not hit you or the
+household.</p>
 <h2 id="family">Family<a class="hlink" href="#family" title="Permanent link">#</a></h2>
 <p>At favor 10, right-click the maid with a <strong><a href="../reference/items/family-charm.html">Family Charm</a></strong> to start gestation. The checks are one
 start per player per in-game day and one living child per maid; a child cannot start a family of
@@ -304,8 +317,8 @@ without either sends no row.</p>
 <p>The three stances are mutually exclusive. Change them with <code>/maidoverhaul stance feed|defend|attack</code>:</p>
 <ul>
 <li><strong>Feed</strong> runs the native feed task.</li>
-<li><strong>Defend</strong> guards you within six blocks, ignores <code>cfc:bosses</code>, and returns to you below 30
-  percent health.</li>
+<li><strong>Defend</strong> guards you within six blocks, targets only hostile mobs (never players, neutral
+  animals, other maids or <code>cfc:bosses</code>), and returns to you below 30 percent health.</li>
 <li><strong>Attack</strong> is native full aggression.</li>
 </ul>
 <p>The stance switch is free. <code>/maidoverhaul attack</code> orders the nearest maid at the hostile nearest
@@ -424,7 +437,7 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods/aquaculture.html">Aquaculture</a></li><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../systems/experience.html">Experience</a></li><li><a href="../reference/items/family-charm.html">Family Charm</a></li><li><a href="../mods/fumo.html">Fumo</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/hazards.html">Hazards</a></li><li><a href="../systems/inventory.html">Inventory</a></li><li><a href="../optional/looks.html">Looks and Comfort</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../reference/items/maid-whistle.html">Maid Whistle</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li><li><a href="../optional/voice.html">Voice Chat</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/touhou-little-maid.md</span>
-        <span class="chip">2527 words</span>
+        <span class="chip">2707 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
@@ -434,6 +447,7 @@ in-game Memorizable Gensokyo is better than the website. The addon pages linked 
 <li><a href="#getting-one">Getting one</a></li>
 <li><a href="#tasks">Tasks</a></li>
 <li><a href="#favorability">Favorability</a></li>
+<li><a href="#fighting">Fighting</a></li>
 <li><a href="#retaliation">Retaliation</a></li>
 <li><a href="#family">Family</a></li>
 <li><a href="#stances-and-the-combat-hud">Stances and the combat HUD</a></li>
