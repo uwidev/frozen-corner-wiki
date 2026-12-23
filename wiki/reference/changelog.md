@@ -39,7 +39,9 @@ number on the client pack and on the sidebar, so the three always agree.
   lair within 32 blocks of you in your dimension. See [[Boss Respawn]].
 - **Discord relay quieter.** Server and operator command notices no longer echo in Discord; player
   chat, joins, leaves, `/say` and `/tellraw @a` still relay.
-- **Update to the 1.5.6 pack** for the new Disc Burner screen and the maid combat changes.
+- **Update required.** The new Phonon Discs build adds a server-required channel, so a 1.5.5
+  client cannot join; use the 1.5.6 pack or the packwiz channel for the Disc Burner screen and the
+  maid combat changes.
 
 ## 1.5.5 (2026-12-20)
 
