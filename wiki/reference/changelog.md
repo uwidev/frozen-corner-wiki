@@ -7,6 +7,40 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.6 (2026-12-22)
+
+- **Maids swing at their weapon's own pace.** Empty hands and an axe swing once a second, a sword
+  1.6 times a second and a Gohei twice a second; Dreamcloud Crystal doubles the held cadence, and
+  an axe lands every doubled swing while a sword needs Chaos Book. Each hit uses a 0.4972 scale,
+  four times the 1.5.5 value. Attack reach is 2.0 blocks at level 0, 3.0 at levels 1 to 4, 4.0 at
+  levels 5 to 9 and 5.0 at level 10. Mob AI Tweaks no longer gives maids its tamed-mob regeneration.
+  See [[Maid Combat]].
+- **Safer maids and two more accidents.** Defend targets only hostile mobs, never players, neutral
+  animals, other maids or `cfc:bosses`. Hitting another player's maid now grants a two-hit
+  retaliation budget with no chase timer, added to on repeat hits. **I Didn't Mean To!** unlocks for
+  killing your own maid and **She Meant It!** for dying to her lash-out. See [[Touhou Little Maid]].
+- **Spawner Guard.** A survival non-operator cannot change a monster spawner or trial spawner with
+  a spawn egg; the egg stays in hand. Creative players and operators keep vanilla behaviour, and
+  egg gifting is untouched. See [[Hazards]] and [[Server Settings]].
+- **Boat Guard.** Mob AI Tweaks' pillagers and Plunderers can use boats without the paddle
+  recursion crash. The stock mod jar is untouched; Boat Guard is a temporary server-only fix.
+  See [[Combat]].
+- **Snow Thaw.** Block light above 11 melts a full snow block back into an eight-layer stack, and
+  new chunk-tick snow is refused under the same light. Deep drifts still reach 12 layers, but a
+  glowstone clears the bottom block. See [[Everlasting Winter]].
+- **GriefLogger 9.1.0.** Explosion block breaks are logged and the audit database now lives under
+  `config/grieflogger/`. The rollback addon disables itself under this release, so staff can
+  inspect blocks and restore backups, but cannot undo from the log. See [[Fair Play]].
+- **Disc Burner improvements.** The file picker opens as a system dialog; the library has a name
+  filter and sort; uploads keep their original file name and can be up to 512 MB; and an upload can
+  be deleted by its uploader or an operator after a second click. A deleted track stops a jukebox
+  playing it and leaves discs pointing at it inert. See [[Phonon]].
+- **Boss Lairs uses the rebuilt jar.** `/bosslairs respawn <boss>` now picks the nearest recorded
+  lair within 32 blocks of you in your dimension. See [[Boss Respawn]].
+- **Discord relay quieter.** Server and operator command notices no longer echo in Discord; player
+  chat, joins, leaves, `/say` and `/tellraw @a` still relay.
+- **Update to the 1.5.6 pack** for the new Disc Burner screen and the maid combat changes.
+
 ## 1.5.5 (2026-12-20)
 
 - **Custom music discs replace the speakers.** Phonon's Speaker block and boombox are disabled:

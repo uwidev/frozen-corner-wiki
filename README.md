@@ -125,7 +125,7 @@ most likely to want, so the landing page and the sidebar never drift apart.
 ```
 minecraft = 1.21.1
 neoforge = 21.1.268
-pack = 1.5.5
+pack = 1.5.6
 ```
 
 The game version is the one a joining player must install, and it is pinned in the sidebar on every
@@ -168,7 +168,7 @@ If the server changes, those files change first. Then rebuild this wiki.
 | `tools/check-links.py` | HTTP-checks every external link |
 | `tools/publish.sh` | Gated merge to `prod`, docs rebuild, push |
 | `tools/templates/mod-article.md` | The article skeleton |
-| `wiki/` | All content, 69 pages |
+| `wiki/` | All content, 70 pages |
 | `static/` | CSS and JS, as real files rather than embedded strings |
 | `tools/smoke-graph.mjs` | Graph layout regression test |
 | `site/` | Local preview build, gitignored |

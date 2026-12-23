@@ -1,12 +1,12 @@
 # Maid Upgrades
 
-A maid's power in 1.5.5 comes from three layers: favor levels for health and bauble slots, ordinary
+A maid's power in 1.5.6 comes from three layers: favor levels for health and bauble slots, ordinary
 equipment for weapon and armor, and TLM Spell baubles for the multipliers that decide boss fights.
 The spell system itself is mostly inactive because Iron's Spellbooks is not installed, but several
 of the strongest passive baubles still work. The exact effects are in [[Maid Combat]]; this guide is
 about what you can make, what you cannot, and the order that gets the most out of the altar.
 
-> **Scope.** This is pack 1.5.5, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
+> **Scope.** This is pack 1.5.6, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
 > Affection 1.7.5.3, the server's Maid Overhaul companion and no Iron's Spellbooks or Curios.
 
 ## The short version
@@ -27,7 +27,8 @@ damage becomes disproportionate. Neither requires Iron's Spellbooks.
 Chaos Book's i-frame reset is easy to miss. After it splits a hit, the target has no invulnerable
 time left, so Dreamcloud Crystal's +100 percent melee attack speed lands every swing instead of
 being absorbed by vanilla's hit cooldown. The pair is the high-damage melee stack. Without Chaos
-Book, the faster swings do not add landed hits.
+Book, a sword's doubled 3.2 swings per second are capped by vanilla's hit cooldown, but an axe's
+doubled 2.0 swings per second land fully.
 
 ## Favor and the bauble rows
 
@@ -37,6 +38,8 @@ Dreamcloud Crystal raises her max health by 50 percent to 156. The bauble rows u
 levels 2 and 3, at 154 and 230 points: 10 slots below 154, 20 up to 230, and 30 from then on. The
 handler has 30 internal slots at all times, but the container locks the extra rows, so a maid below
 154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20 slot stages.
+Attack reach follows the same favor ladder: 2.0 blocks at level 0, 3.0 at levels 1 to 4, 4.0 at
+levels 5 to 9 and 5.0 at level 10.
 
 Favor also sets the health that Flow Core and Soul Book scale from. Under the 1.5.0 tuning Flow
 Core heals `max health * 0.001 * favor level` every 30 ticks and reduces incoming damage by 3
@@ -157,12 +160,14 @@ Protect Bauble in place of the Nebula Core. The alternate recipes that use a Neb
 Iron's-enabled variants and are not active here. The Nebula Core itself is a Winefox drop or
 trade, and Winefox is not accessible on this server without Iron's.
 
-After you make the crystal, its exact 1.5.0 combat effects are in [[Maid Combat]]: +50 percent max
+After you make the crystal, its exact combat effects are in [[Maid Combat]]: +50 percent max
 health (104 to 156 at favor 10), +100 percent melee attack speed, incoming damage multiplied by
 0.85 with the 40-damage cap, a 100-percent revive chance that decays by 10 percent per revive in 120
 seconds, two random beneficial effects every 30 seconds, and other maids within 20 blocks getting
 +50 percent attack damage and one third spell cooldown. The extra true damage on each hit is off
-in the 1.5.0 tuning.
+in the 1.5.0 tuning. The crystal doubles the held weapon's native cadence: an axe goes from 1.0 to
+2.0 swings per second and lands fully on its own, while a sword's 3.2 swings per second needs
+Chaos Book's i-frame reset to land every swing.
 
 ## What cannot be built here
 

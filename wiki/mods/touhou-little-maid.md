@@ -7,7 +7,7 @@ The official docs are an intro plus developer pages, mostly in Chinese, so the p
 here. The in-game **Memorizable Gensokyo** book is the other reference, and it is accurate.
 
 The ten-level favor table, family, stances, Defend task, 23-task roster, HUD and three craftable
-maid items below are part of pack 1.5.5. Their built-in descriptions and creative and JEI entries
+maid items below are part of pack 1.5.6. Their built-in descriptions and creative and JEI entries
 are in the pack too. The detailed combat numbers and altar recipes are in
 [[Maid Combat]] and [[Maid Upgrades]].
 
@@ -39,9 +39,9 @@ home point. There are 23:
   needs. Bow, for example, wants a bow in her hand and arrows in your inventory.
 - **Feed** is not a farm task: she feeds **you** when you are hungry, which is quietly one of the
   best things about her. The overhaul's Feed stance selects this task.
-- **Defend** is the overhaul's new task: she guards you within six blocks, targets hostiles that
-  threaten you, ignores mobs in the pack's `cfc:bosses` tag, and returns to you below 30 percent
-  health. The stance command below selects it.
+- **Defend** is the overhaul's new task: she guards you within six blocks, targets only hostile
+  mobs (never players, neutral animals, other maids or `cfc:bosses`), and returns to you below 30
+  percent health. The stance command below selects it.
 - **Snow** shovels snow layers and full snow blocks, not just the layers. A shovel in her hand
   collects the drops and wears the tool; without one she still clears the snow.
 - **Games** covers the board games, not one task per game.
@@ -84,14 +84,28 @@ past three days (ten a day, stopping at the 66 and 33 percent marks) and on eati
 level 2 and the third row below level 3, so the slot count jumps at 154 and 230 points. Level 10
 opens the family.
 
+## Fighting
+
+Melee follows the held weapon's native cadence: empty hands and a netherite axe swing once a
+second, a netherite sword 1.6 times a second and a Gohei 2.0 times a second. Dreamcloud Crystal
+doubles that cadence, and an axe lands every doubled swing on its own while a sword needs Chaos
+Book's i-frame reset. The per-hit scale is 0.4972. Attack reach is 2.0 blocks at level 0, 3.0 at
+levels 1 to 4, 4.0 at levels 5 to 9 and 5.0 at level 10. Mob AI Tweaks' tamed-mob regeneration no
+longer applies to maids; TLM's own slow heal, food, canteens and baubles remain. [[Maid Combat]] has
+the weapon table, formulas and defense values.
+
 ## Retaliation
 
-Hitting another player's maid makes her strike back at once and chase the attacker for a few
-seconds, striking again when she reaches them. Hitting your own maid does not provoke that
-immediately: three hits inside fifteen seconds make her lash out once, and three lash-outs inside
-a minute turn the third into the full chase. If the lash-outs are spread more than a minute apart,
-the count resets. The first hit-back awards **She Hit Me Back!**, and the third trigger that starts
-the chase awards **She's Had Enough**. The rest of the time she will not hit you or the household.
+Hitting another player's maid gives that attacker a two-hit retaliation budget: she strikes at once
+and pursues until the budget is spent, the target is gone, or the gap opens past 32 blocks. A repeat
+hit adds two more hits to the budget, and there is no chase timer; a different attacker replaces the
+pursuit. Hitting your own maid does not provoke that immediately: three hits inside fifteen seconds
+make her lash out once, and three lash-outs inside a minute turn the third into the full chase. If
+the lash-outs are spread more than a minute apart, the count resets. The first hit-back awards
+**She Hit Me Back!**, the third trigger that starts the chase awards **She's Had Enough**, and two
+challenge advancements mark the accidents: **I Didn't Mean To!** for killing your own maid and
+**She Meant It!** for dying to her lash-out. The rest of the time she will not hit you or the
+household.
 
 ## Family
 
@@ -113,8 +127,8 @@ without either sends no row.
 The three stances are mutually exclusive. Change them with `/maidoverhaul stance feed|defend|attack`:
 
 - **Feed** runs the native feed task.
-- **Defend** guards you within six blocks, ignores `cfc:bosses`, and returns to you below 30
-  percent health.
+- **Defend** guards you within six blocks, targets only hostile mobs (never players, neutral
+  animals, other maids or `cfc:bosses`), and returns to you below 30 percent health.
 - **Attack** is native full aggression.
 
 The stance switch is free. `/maidoverhaul attack` orders the nearest maid at the hostile nearest

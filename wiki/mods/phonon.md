@@ -12,9 +12,15 @@ playback route is a jukebox with a disc in it.
 ## What it adds
 
 - **A server library.** Tracks are stored on the server as local audio. Adding a link or uploading a
-  file puts the audio there once; players stream it from the server, not from the internet.
+  file puts the audio there once; players stream it from the server, not from the internet. Uploaded
+  files are listed under their own name and can be up to 512 MB each. The library has a name filter
+  and sort controls.
 - **A Disc Burner.** Carry the burner and right-click to open the Disc Burner screen. Paste a link,
-  upload a local audio file, page through the server library, and burn a selected track into a disc.
+  upload a local audio file, page through the filtered server library, and burn a selected track
+  into a disc. **Upload Audio File...** opens your operating system's file picker instead of
+  blocking the game.
+- **Delete an upload.** The uploader or an operator can remove a track, with a second click to
+  confirm. A deleted track stops any jukebox playing it and leaves existing discs inert.
 - **Playable custom discs.** Insert a Custom Music Disc in an empty vanilla jukebox. The disc stays
   inside when the song ends, and the jukebox remembers playback position, volume and who inserted
   it across chunk reloads and server restarts.
@@ -38,9 +44,13 @@ All three appear in the creative **Tools and Utilities** tab and in JEI.
    amethyst shard for two.
 2. **Fill the library.** Right-click while carrying the burner and paste a streaming or direct audio
    URL, or press **Upload Audio File...** and choose a local file. Add a song name before the URL if
-   you like. YouTube, SoundCloud and Bilibili links and direct OGG files work; Spotify does not.
+   you like. YouTube, SoundCloud and Bilibili links and direct OGG files work; Spotify does not. The
+   library lists uploaded files by their own name without the extension, and has a name filter and
+   sort controls.
 3. **Burn a disc.** Pick the track from the library and press **Burn Disc**. A burned disc keeps the
-   track, title, artist and duration.
+   track, title, artist and duration. The delete button removes one of your own uploads after a
+   second click; operators can delete any track. A deleted track stops a jukebox that is playing it,
+   and a disc that points at it is inert: seeking and burning it are refused.
 4. **Play it.** Right-click an empty vanilla jukebox with the disc. The server sends the audio state
    to players within 64 blocks; it gets quieter with distance and muffled through walls. The disc
    stays in the jukebox at the end. Right-click the top or bottom face to remove it.
@@ -60,7 +70,7 @@ at the end. A broken jukebox drops the disc.
   `false` in `server/config/phonondiscs-common.toml` to limit changes to the player who inserted
   the disc and operators; other players still see the screen read-only.
 - Links and uploads are on by default. The same config has `allowLinks`, `allowUploads` and
-  `maxUploadMB` (64 by default, capped by Phonon's own `maxAudioSizeMB`). The first non-OGG link
+  `maxUploadMB` (512 by default, capped by Phonon's own `maxAudioSizeMB`). The first non-OGG link
   needs an operator to approve the yt-dlp, FFmpeg and Deno tools on the server.
 
 ## How it fits here
@@ -72,8 +82,8 @@ at the end. A broken jukebox drops the disc.
   block interactions. Plain right-click on a side face opens the controls, so the two gestures do
   not fight. Shift+right-click with empty hands still picks the jukebox up.
 - **The server library is the source.** Tracks are stored in Phonon's local audio folder on the
-  server. Removing or replacing a track from that library breaks discs that point at it; burn a new
-  disc instead of deleting a song other players may be using.
+  server. Deleting a track stops any jukebox playing it and leaves discs that point at it inert, so
+  burn a new disc instead of deleting a song other players may be using.
 
 ## Read more upstream
 

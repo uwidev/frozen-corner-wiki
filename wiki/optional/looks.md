@@ -60,7 +60,8 @@ preferences; if a blizzard is unreadable on your screen, turn the fog down.
 
 - **Exposure** is the camera mod: a camera, film, a tripod and a lightroom, with photos you can develop
   and hang. It is the reason a server like this has a photo wall. The [Exposure docs](https://moddedmc.wiki/en/project/exposure/latest/docs)
-  are genuinely good and worth reading properly.
+  are genuinely good and worth reading properly. To put one of your own pictures on film, see
+  [[Pictures for the Camera]].
 - **Immersive Melodies** puts playable instruments in the world, and a piano in the corner of a lodge
   is a better use of a spare block than another chest. See [[Immersive Melodies]].
 

@@ -1,6 +1,6 @@
 # Mods Reference
 
-The 1.5.5 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
+The 1.5.6 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
 jar and the relations between them.
@@ -109,7 +109,7 @@ settings.
 | Supplementaries | Sacks, ropes, decoration, gadgets | [Supplementaries wiki](https://github.com/MehVahdJukaar/Supplementaries/wiki) | Current for 1.21.1 |
 | Farmer's Delight | Cooking, crops, the Cooking Pot | [Farmer's Delight wiki](https://github.com/vectorwing/FarmersDelight/wiki) | Current |
 | Waystones | The only fast travel | [Waystones 1.21.1 docs](https://mods.twelveiterations.com/minecraft/waystones/1.21.1) | Exact version |
-| Exposure | Cameras, film, photography | [Exposure docs](https://moddedmc.wiki/en/project/exposure/latest/docs) | Current, very complete |
+| Exposure | Cameras, film, photography, and importing your own pictures | [Exposure docs](https://moddedmc.wiki/en/project/exposure/latest/docs); [[Pictures for the Camera]] for the projector | Current, very complete |
 | Snow Real Magic | Snow layers, melting by light | [Snow Real Magic](https://github.com/Snownee/SnowRealMagic) | Current |
 | Simple Voice Chat | Proximity voice | [Voice chat wiki](https://modrepo.de/minecraft/voicechat/wiki/installation) | Current |
 | Bountiful | Village jobs | [Bountiful wiki](https://kambrik.ejekta.io/mods/bountiful/) | Current |
@@ -148,7 +148,7 @@ Self-evident in game, or answered by JEI. Do not go looking for a wiki.
 
 ## Written for this server
 
-The server-only mods, the both-sides companions, the client companions and the thirteen datapacks
+The server-only mods, the both-sides companions, the client companions and the fourteen datapacks
 are catalogued in [[The Custom Layer]]. They have no upstream page because they exist only here.
 Their player-facing settings are in [[Server Settings]].
 

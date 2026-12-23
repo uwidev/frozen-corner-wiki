@@ -1,9 +1,9 @@
 # Touhou Little Maid: Spell
 
-TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.5. Most of its spell
+TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.6. Most of its spell
 system is inactive here because Iron's Spellbooks is not installed and no spell provider is
 registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, were
-what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the 1.5.0 tuning keeps both but
+what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the current tuning keeps both but
 scales the damage down. This page is the add-on catalog; the exact formulas and the worked fight
 are in [[Maid Combat]], and the recipes are in [[Maid Upgrades]].
 
@@ -42,7 +42,8 @@ Magic Protect, are a separate group and are not part of this add-on.
 Chaos Book does more than split hits. It zeroes the target's invulnerable time before each split
 piece and again when the split finishes, so the target has no i-frames left for the maid's next
 swing. That reset is what lets Dreamcloud Crystal's +100 percent melee attack speed turn into
-extra landed hits: without Chaos Book, vanilla's hit cooldown absorbs the faster swings. The reset
+extra landed hits for a sword: without Chaos Book, vanilla's hit cooldown absorbs the faster sword
+swings, while an axe's doubled swing lands in full. The reset
 belongs to Chaos Book, is per original hit rather than per split piece, and does not change
 Danmaku timing. [[Maid Combat]] has the full interaction.
 
@@ -50,7 +51,7 @@ Danmaku timing. [[Maid Combat]] has the full interaction.
 
 Every item in this table is bound to a TLM bauble slot in 1.9.2. "Altar" means the recipe is
 available here; the exact ingredients and power are in [[Maid Upgrades]]. The effect column is the
-1.5.0 behavior, including the tooltip differences explained in [[Maid Combat]].
+current behavior, including the tooltip differences explained in [[Maid Combat]].
 
 | Item | Registry id | Availability | What it does |
 | --- | --- | --- | --- |
@@ -126,7 +127,7 @@ is Iron's-gated, and its other sources are AstroMancer and Winefox trades. It do
 
 ## Tuning map
 
-The live values are the 1.5.0 values in the server configs under
+The live values are the current values in the server configs under
 `config/touhou_little_maid_spell/`, with Maid Overhaul's runtime overrides applied where noted.
 The table lists the keys that decide the numbers above, so a later balance change can be traced to
 one setting rather than to a tooltip.

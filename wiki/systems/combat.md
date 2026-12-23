@@ -36,6 +36,12 @@ vanilla shield is a real downgrade here.
 swing in desperation. Modded weapons carry their own reach, speed and damage. Legendary weapons from
 Mowzie's Mobs are genuinely stronger, and genuinely break: they have durability and are not unbreakable.
 
+## Mobs that fight back
+
+Mob AI Tweaks gives ordinary mobs new moves. Its pillagers and Plunderers can use boats here:
+Boat Guard is a temporary server-only fix for the mod's paddle recursion, so the mob-boat setting
+is on without editing the stock jar.
+
 ## The stamina interaction
 
 This is the part that ties combat together. Every swing costs stamina, and recovery is paused for
