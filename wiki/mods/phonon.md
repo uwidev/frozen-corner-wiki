@@ -24,6 +24,9 @@ playback route is a jukebox with a disc in it.
 - **Playable custom discs.** Insert a Custom Music Disc in an empty vanilla jukebox. The disc stays
   inside when the song ends, and the jukebox remembers playback position, volume and who inserted
   it across chunk reloads and server restarts.
+- **A staff-provided jukebox.** The vanilla jukebox recipe is disabled here, so survival players
+  cannot craft one. Staff can place or give one, creative mode keeps the block, and existing
+  jukeboxes keep working; a maid's random gift will not hand over a jukebox either.
 - **Physical controls.** Plain right-click (no Shift) on the side of the jukebox opens a screen with
   a seek slider and a volume slider. Right-click its top or bottom face to take the disc out.
 
@@ -51,7 +54,8 @@ All three appear in the creative **Tools and Utilities** tab and in JEI.
    track, title, artist and duration. The delete button removes one of your own uploads after a
    second click; operators can delete any track. A deleted track stops a jukebox that is playing it,
    and a disc that points at it is inert: seeking and burning it are refused.
-4. **Play it.** Right-click an empty vanilla jukebox with the disc. The server sends the audio state
+4. **Play it.** Right-click an empty vanilla jukebox with the disc. If you need a jukebox, ask
+   staff to place one; the recipe is disabled. The server sends the audio state
    to players within 64 blocks; it gets quieter with distance and muffled through walls. The disc
    stays in the jukebox at the end. Right-click the top or bottom face to remove it.
 5. **Change the moment.** Right-click a side face without Shift for seek and volume. Click or drag

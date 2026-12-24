@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.7, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.7</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.8, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.8</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -145,16 +145,16 @@ Affection 1.7.5.3, the server's Maid Overhaul companion and no Iron's Spellbooks
 <td>Danmaku needs only the Gohei; Multishot multiplies the whole stack</td>
 </tr>
 <tr>
-<td>Stop a boss burst</td>
-<td>Soul Book and Flow Core</td>
+<td>Survive a boss hit</td>
+<td>Soul Book and Ultramarine Orb Elixir</td>
 <td>Altar recipes</td>
-<td>Soul caps a hit at 20 percent max health; Flow reduces each hit and heals</td>
+<td>Soul caps a hit at 20 percent max health; the Orb restores full health on death and breaks</td>
 </tr>
 <tr>
 <td>The big multiplier</td>
 <td>Dreamcloud Crystal</td>
 <td>Altar recipe, no Iron's required</td>
-<td>+50 percent health, incoming damage x0.85 (still capped at 40), revive, and extra true damage when enabled</td>
+<td>+50 percent health, +100 percent attack speed and a 40-damage cap; its Resistance, Regeneration, revive and sustain are off in the 1.5.8 tuning</td>
 </tr>
 <tr>
 <td>Boss damage</td>
@@ -192,12 +192,10 @@ handler has 30 internal slots at all times, but the container locks the extra ro
 154 favor cannot use a second-row bauble by moving the item. Plan around the 10 and 20 slot stages.
 Attack reach follows the same favor ladder: 2.0 blocks at level 0, 3.0 at levels 1 to 4, 4.0 at
 levels 5 to 9 and 5.0 at level 10.</p>
-<p>Favor also sets the health that Flow Core and Soul Book scale from. Under the 1.5.0 tuning Flow
-Core heals <code>max health * 0.001 * favor level</code> every 30 ticks and reduces incoming damage by 3
-percent per favor level (effective values; the stock config file still shows its own lower clamp).
-At 104 HP and level 10 that is about 1.04 HP every 1.5 seconds and a 30 percent reduction; with
-Dreamcloud Crystal at 156 HP the heal is about 1.56 HP. The Soul Book cap stays at 20 percent of max
-health, so it scales with the larger health pool.</p>
+<p>Favor also sets the health that Soul Book scales from. The 1.5.8 tuning turns Flow Core's heal
+and damage reduction off, along with Dreamcloud Crystal's Regeneration, and disables Bleeding
+Heart's heal. The Soul Book cap stays at 20 percent of max health, so it scales with the larger
+health pool.</p>
 <h2 id="using-the-altar">Using the altar<a class="hlink" href="#using-the-altar" title="Permanent link">#</a></h2>
 <p>The altar is how TLM and TLM Spell hand out their baubles. The structure, the six pillars and the
 power-point item are the base mod's; the existing <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> page covers the shape and
@@ -466,13 +464,14 @@ Protect Bauble in place of the Nebula Core. The alternate recipes that use a Neb
 Iron's-enabled variants and are not active here. The Nebula Core itself is a Winefox drop or
 trade, and Winefox is not accessible on this server without Iron's.</p>
 <p>After you make the crystal, its exact combat effects are in <a href="../systems/maid-combat.html">Maid Combat</a>: +50 percent max
-health (104 to 156 at favor 10), +100 percent melee attack speed, incoming damage multiplied by
-0.85 with the 40-damage cap, a 100-percent revive chance that decays by 10 percent per revive in 120
-seconds, two random beneficial effects every 30 seconds, and other maids within 20 blocks getting
-+50 percent attack damage and one third spell cooldown. The extra true damage on each hit is off
-in the 1.5.0 tuning. The crystal doubles the held weapon's native cadence: an axe goes from 1.0 to
-2.0 swings per second and lands fully on its own, while a sword's 3.2 swings per second needs
-Chaos Book's i-frame reset to land every swing.</p>
+health (104 to 156 at favor 10), +100 percent melee attack speed, a 40-damage cap, two random
+beneficial effects (level II to IV, defensive effects excluded) every 30 seconds, and other maids
+within 20 blocks getting +50 percent attack damage and one third spell cooldown. The 1.5.8 tuning
+removes the crystal's final-damage multiplier, its Overworld and End Resistance, Regeneration,
+death revive and extra true damage; an Ultramarine Orb Elixir is still the death save. The crystal
+doubles the held weapon's native cadence: an axe goes from 1.0 to 2.0 swings per second and lands
+fully on its own, while a sword's 3.2 swings per second needs Chaos Book's i-frame reset to land
+every swing.</p>
 <h2 id="what-cannot-be-built-here">What cannot be built here<a class="hlink" href="#what-cannot-be-built-here" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -486,7 +485,7 @@ Chaos Book's i-frame reset to land every swing.</p>
 <tr>
 <td>Hairpin (<code>hairpin</code>)</td>
 <td>No recipe, loot table, trade or advancement references it in the 1.9.2 data. It is in the creative tab and a book illustration</td>
-<td>No normal survival path. The observed maid has one, so its origin is outside the installed progression. It is the item that routes damage through the owner's defenses</td>
+<td>No normal survival path. The observed maid has one, so its origin is outside the installed progression. Its owner-defense route removes no damage in the 1.5.8 tuning (cap 0); its effect removal, blocking at favor 3 and beneficial-effect extension still work</td>
 </tr>
 <tr>
 <td>Spell Overlimit Core (<code>spell_overlimit_core</code>)</td>
@@ -520,13 +519,13 @@ Chaos Book's i-frame reset to land every swing.</p>
 </tr>
 </tbody>
 </table>
-<p>The Hairpin is the standout exception. Its mechanics are real if it is already present: it samples
-the owner's defenses for every ordinary hit, the owner does not lose the health, and the maid takes
-the sampled health drop. In the Warden kill it is an extra layer on top of Soul Book, Flow Core,
-Dreamcloud Crystal and Magic Protect. Those four are craftable and already make the Normal Warden
-unable to outdamage the maid's fixed sustain. Do not treat the Hairpin as a required part of the
-baseline; treat it as an unexplained legacy or admin item and keep an eye on its owner-defense
-exploit.</p>
+<p>The Hairpin is the standout exception. It is still obtainable only as a legacy or admin item.
+Its owner sample runs if it is already present, but the 1.5.8 tuning caps the mitigation it can
+remove at 0, so the maid still takes the raw hit before her own armor; the effect-removal and
+beneficial-effect timing parts still work. The 1.5.8 survival retune also removed the fixed
+sustain that used to make the defensive kit self-sufficient, so the other old layers (Flow Core,
+Bleeding Heart, Dreamcloud Crystal's Resistance, Regeneration and revive, and Double Heart Chain's
+Dream share) no longer carry a boss fight.</p>
 <h2 id="other-gear-and-tools">Other gear and tools<a class="hlink" href="#other-gear-and-tools" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Armor, shields and weapons</strong> come from the normal game. The sample netherite-and-diamond kit,
@@ -545,7 +544,8 @@ exploit.</p>
   Spell Combat's melee fallback does work, and is its own damage path worth testing separately.</li>
 </ul>
 <h2 id="what-the-observed-level-3-build-actually-had">What the observed level-3 build actually had<a class="hlink" href="#what-the-observed-level-3-build-actually-had" title="Permanent link">#</a></h2>
-<p>For reference when tuning, the Warden-killing maid had 29 of 30 baubles. Her 18 TLM Spell baubles
+<p>For reference when tuning, this is the 1.4.5 snapshot before the 1.5.8 retune: the
+Warden-killing maid had 29 of 30 baubles. Her 18 TLM Spell baubles
 were <code>ender_pocket</code>, <code>spell_range_table</code>, <code>fragrant_ingenuity</code>, <code>rock_crystal</code>, <code>chaos_book</code>,
 <code>floating_fox_leaf</code>, <code>wound_rime_blade</code>, <code>quick_chant_ring</code>, <code>spring_ring</code>, <code>spring_bloom_return</code>,
 <code>bleeding_heart</code>, <code>molten_fox_leaf</code>, <code>soul_book</code>, <code>sliver_cercis</code>, <code>transmog_necklace</code>, <code>flow_core</code>,
@@ -556,13 +556,14 @@ were <code>ender_pocket</code>, <code>spell_range_table</code>, <code>fragrant_i
 <p>She did <strong>not</strong> have <code>double_heart_chain</code>, <code>spell_enhancement_core</code>, <code>arc_cross</code>,
 <code>spell_overlimit_core</code>, <code>staranchor_pearl</code> or the spell whitelist. Those absences matter when reading
 the math: her damage is the Multishot Gohei plus Chaos Book plus Dreamcloud Crystal, and her
-mitigation is armor, Resistance II, Soul Book, Flow Core, Dreamcloud Crystal, Magic Protect and the
-Hairpin owner sample. No spell cooldown, no spell cast and no Double Heart Chain is part of the kill.</p>
+1.4.5 mitigation was armor, Resistance II, Soul Book, Flow Core, Dreamcloud Crystal, Magic Protect
+and the Hairpin owner sample. No spell cooldown, no spell cast and no Double Heart Chain is part
+of the kill.</p>
 <p>The exact first-principles numbers are in <a href="../systems/maid-combat.html">Maid Combat</a>. The add-on's provider and item catalog is
-in <a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>. If you are deciding what to nerf, the three levers that produce
-the observed result are the Chaos Book split floor and true damage, Dreamcloud Crystal's stacking of
-health, damage reduction, revive and true damage, and the unconditional effect of Magic Protect on
-the Warden's sonic boom.</p>
+in <a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a>. The 1.4.5 result came from the Chaos Book split floor and true
+damage, Dreamcloud Crystal's stacking of health, damage reduction, revive and true damage, and the
+unconditional effect of Magic Protect on the Warden's sonic boom; the 1.5.8 retune has removed the
+Dream defensive layers, the revive and the shared sustain.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
 <ul>
 <li><a href="../systems/maid-combat.html">Maid Combat</a> for every exact stat, formula and the worked Warden fight.</li>
@@ -570,10 +571,10 @@ the Warden's sonic boom.</p>
 <li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a> for the add-on and its provider gating.</li>
 <li><a href="../guides/combat.html">Combat and Gear</a> for the player's own equipment path.</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">guides/maid-upgrades.md</span>
-        <span class="chip">3083 words</span>
+        <span class="chip">3067 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
