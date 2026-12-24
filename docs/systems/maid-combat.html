@@ -170,11 +170,11 @@ Spell add-on's own article is <a href="../mods/touhou-little-maid-spell.html">To
 then scaled to 49.72 percent of the rolled melee damage (or the Danmaku scale, 73.94 percent
 times the favor factor). Passive baubles still carry the boss damage: Chaos Book splits and
 converts a hit, Dreamcloud Crystal raises health and doubles the held weapon's cadence, and the
-pair still produces far more than the tooltip. The 1.5.8 survival retune removed the defensive
-sustain that used to let a fully geared maid clear bosses on her own: Flow Core and Bleeding
-Heart no longer heal, Dreamcloud Crystal no longer grants Resistance, Regeneration or a death
-revive, and the Hairpin and Double Heart Chain no longer cut the hit. Nothing here needs a spell
-provider.</p>
+pair still produces far more than the tooltip. The 1.5.8 survival retune cuts the defensive
+sustain down rather than removing it: at favor 10 Flow Core cuts damage by 2 percent and heals a
+sliver, Dreamcloud Crystal keeps 1 percent Resistance and a slow Regeneration but its death
+revive is off, the Hairpin owner sample can remove at most 5 percent of a hit, and Double Heart
+Chain leaves the Dream wearer 99 percent. Nothing here needs a spell provider.</p>
 </blockquote>
 <h2 id="favor-and-the-stat-sheet">Favor and the stat sheet<a class="hlink" href="#favor-and-the-stat-sheet" title="Permanent link">#</a></h2>
 <p>Favor uses ten levels. The thresholds, max health, base attack and bauble-slot values are on
@@ -447,11 +447,11 @@ above 10, so a 6-tick sword schedule lands at the ordinary 12-tick pace unless s
 the timer. Chaos Book does that on every hit, which is why the two baubles are paired for a sword;
 an axe's doubled 2.0 swings per second land in full without it. The reset is described under Chaos
 Book above.</p>
-<p>On ordinary damage the current tuning applies no final multiplier (the value is 1.0) and keeps
-the absolute cap of 40. It is the last health handler before Double Heart Chain, if that is
-present. It blocks all non-beneficial effects and immunizes the wearer to fire, drowning,
-explosion, direct vanilla magic and lava. The sonic boom is neither direct magic nor one of those
-types, so it is not in this immune list.</p>
+<p>On ordinary damage the current tuning applies a 0.99 final multiplier (the stock value is 0.7)
+after its fractional Resistance, and keeps the absolute cap of 40. It is the last health handler
+before Double Heart Chain, if that is present. It blocks all non-beneficial effects and
+immunizes the wearer to fire, drowning, explosion, direct vanilla magic and lava. The sonic boom
+is neither direct magic nor one of those types, so it is not in this immune list.</p>
 <p>It also has these combat-relevant effects:</p>
 <ul>
 <li><strong>Extra true damage</strong>: the current tuning sets this off. When enabled it would queue true damage
@@ -470,9 +470,11 @@ types, so it is not in this immune list.</p>
   listed modded effects, and the defensive effects Resistance, Regeneration, Absorption, Health
   Boost and Instant Health.</li>
 <li><strong>Dimension buffs</strong>: every 20 ticks, in the Overworld the wearer gets Saturation II for 300
-  ticks. In the Nether it gets Strength III, Speed III and Haste III. In the End it gets Night
-  Vision IV and Strength IV. The current tuning removes the Overworld Resistance II and
-  Regeneration I and the End Resistance IV.</li>
+  ticks, plus level 1 Resistance and Regeneration at fractional potency: Resistance I at 0.05
+  potency is 1 percent damage reduction, and Regeneration I at 0.25 potency heals 0.25 HP every
+  50 ticks. In the Nether it gets Strength III, Speed III and Haste III. In the End it gets Night
+  Vision IV, Strength IV and Resistance I at the same 1 percent. There is no Resistance II,
+  full-strength Regeneration I or End Resistance IV any more.</li>
 <li><strong>Revival</strong>: disabled in this tuning (<code>dreamReviveEnabled false</code>), so the crystal no longer
   restores health or grants invulnerability on death.</li>
 <li><strong>Aggro guard</strong>: a mob is prevented from acquiring the maid as a target unless it is a boss in the
@@ -494,10 +496,10 @@ that cancels the hit outright prevents this health-write path. Soul Book cancels
 health write after Silver has already seen the requested drop, so Silver still fires on a
 Soul Book-blocked hit.</p>
 <h3 id="bleeding-heart">Bleeding Heart<a class="hlink" href="#bleeding-heart" title="Permanent link">#</a></h3>
-<p>The current tuning sets its heal ratio to 0, so Bleeding Heart no longer heals the owner or the
-maid. The stock behavior was 10 percent of the post-mitigation damage on each damage event where
-the maid is the source, firing on each Chaos Book split piece, not on true damage, and with no
-distance limit to the owner.</p>
+<p>The current tuning sets its heal ratio to 0.01, so Bleeding Heart heals the owner or the maid for
+1 percent of the post-mitigation damage on each damage event where the maid is the source (the
+stock value is 10 percent). It fires on each Chaos Book split piece, not on true damage, and has
+no distance limit to the owner.</p>
 <h3 id="ember-blood-ring">Ember Blood Ring<a class="hlink" href="#ember-blood-ring" title="Permanent link">#</a></h3>
 <p>On outgoing damage, before the hit is resolved, it computes
 <code>percent = clamp(1 - current health / max health, 0, 0.26316)</code> and multiplies the hit by
@@ -599,8 +601,9 @@ order matters because some effects see the requested health drop and some see th
    owner's resulting health loss replaces the incoming amount before the maid's own armor and other
    reductions. The owner does not lose that health and their armor takes no durability damage. The
    owner must be in the same dimension; there is no distance check. The current tuning caps the
-   mitigation this can remove at 0 (<code>hairpinOwnerMitigationCap 0</code>), so the step leaves the incoming
-   amount at its raw value; only the item's effect-removal and effect-duration parts remain active.</li>
+   mitigation this can remove at 0.05 (<code>hairpinOwnerMitigationCap 0.05</code>), so the step can reduce the
+   incoming amount by at most 5 percent; its effect-removal and effect-duration parts still work as
+   before.</li>
 <li><strong>Maid armor, Resistance and enchantment protection.</strong> These are the vanilla formulas. The sample
    maid has armor 20 and toughness 10, with no Protection enchantments.</li>
 <li><strong>Silver Cercis Crown</strong> looks at the requested drop and queues its retaliation, with the Dream
@@ -610,30 +613,35 @@ order matters because some effects see the requested health drop and some see th
    through. At 156 HP with Dreamcloud Crystal the cap is 31.2; at 104 HP without it the cap is 20.8.
    The 10-tick window is 0.5 seconds; a Normal Warden's melee interval is longer, so that window
    rarely binds in this fight.</li>
-<li><strong>Flow Core</strong> no longer reduces damage or heals (<code>flowCoreDamageReduction 0</code>,
-   <code>flowCoreHealthRegenRate 0</code> in this tuning), so it passes the hit through unchanged.</li>
-<li><strong>Dreamcloud Crystal</strong> applies no multiplier (1.0) and caps the final hit at 40. The cap is not
-   the live constraint at 156 HP with Soul Book present.</li>
+<li><strong>Flow Core</strong> reduces the hit by 0.2 percent per favor level (<code>flowCoreDamageReduction 0.002</code>,
+   2 percent at favor 10) and heals 0.00001 of max health per favor level every 30 ticks
+   (<code>flowCoreHealthRegenRate 0.00001</code>; about 0.016 HP per trigger at 156 HP and favor 10).</li>
+<li><strong>Dreamcloud Crystal</strong> applies its fractional Resistance in the Overworld and End (level 1 at
+   0.05 potency, or 1 percent), then a 0.99 multiplier, and caps the final hit at 40. The cap is
+   not the live constraint at 156 HP with Soul Book present.</li>
 <li><strong>Double Heart Chain</strong>, if present, is the final handler. With Dreamcloud Crystal and an owner
-   present, the current tuning leaves the full hit on the maid
-   (<code>dreamDoubleHeartChainShareRatio 1.0</code>), so the old half-damage benefit is gone. Without
-   Dreamcloud Crystal, if the owner is within 32 blocks, the maid and owner each take 50 percent,
-   with the owner actually damaged. It is not in the observed kit.</li>
+   present, the current tuning leaves 99 percent on the maid
+   (<code>dreamDoubleHeartChainShareRatio 0.99</code>) and the owner takes none. Without Dreamcloud Crystal,
+   if the owner is within 32 blocks, the maid and owner each take 80 percent
+   (<code>doubleHeartChainShareRatio 0.8</code>), with the owner actually damaged. It is not in the observed
+   kit.</li>
 </ol>
-<p>For a Normal Warden melee hit on a max-favor maid, assuming no Hairpin and no Double Heart Chain:
-30 raw, armor 20 and toughness 10 gives 14.0. Dreamcloud Crystal no longer grants Resistance II in
-the Overworld, Flow Core no longer reduces the hit and Dreamcloud Crystal no longer applies its
-0.85 multiplier, so the hit lands at <strong>14.0 HP</strong>. Soul Book's 31.2 HP cap does not apply because
-14.0 is below it. At 156 HP the maid can absorb about 11 such hits before the Warden's own damage
-ends her, with no fixed healing from Flow Core or Dream.</p>
-<p>Had the hit been on Hard, 45 raw becomes 27.0 after armor. It is still below the 31.2 Soul Book
-cap and lands at 27.0; the cap only becomes meaningful above 31.2 post-armor damage.</p>
-<p>The fixed sustain is gone: Flow Core no longer heals or reduces, Dreamcloud Crystal no longer
-grants Regeneration, and Bleeding Heart no longer heals. What remains is TLM's own 0.05 HP per
-second, food, canteens, potions and the Ultramarine Orb Elixir's death save. A Normal Warden's
-sonic boom is 10 damage and bypasses armor, but Magic Protect cancels it for one durability.
-Slowness from Impeding, full knockback immunity from Rock Crystal and Darkness immunity from
-Dreamcloud Crystal add control and defense without changing those numbers.</p>
+<p>For a Normal Warden melee hit on a max-favor maid wearing Dreamcloud Crystal, assuming no Hairpin
+and no Double Heart Chain: 30 raw, armor 20 and toughness 10 gives 14.0. Flow Core cuts 2 percent
+to 13.72, Dreamcloud Crystal's fractional Resistance cuts 1 percent to 13.58, and its 0.99
+multiplier takes the hit to about <strong>13.45 HP</strong>. Soul Book's 31.2 HP cap does not apply because
+13.45 is below it, and the 40-damage cap does not either. At 156 HP the maid can absorb about 11
+such hits before the Warden's own damage ends her.</p>
+<p>Had the hit been on Hard, 45 raw becomes 27.0 after armor, then about 25.9 after Flow and Dream.
+It is still below the 31.2 Soul Book cap; the cap only becomes meaningful above 31.2 post-armor
+damage.</p>
+<p>The fixed sustain is now small: Flow Core heals about 0.016 HP every 30 ticks, Dreamcloud Crystal
+heals 0.25 HP every 50 ticks in the Overworld (0.1 HP/s), and Bleeding Heart returns 1 percent of
+damage dealt. TLM's own 0.05 HP per second, food, canteens, potions and the Ultramarine Orb
+Elixir's death save remain. A Normal Warden's sonic boom is 10 damage and bypasses armor, but
+Magic Protect cancels it for one durability. Slowness from Impeding, full knockback immunity from
+Rock Crystal and Darkness immunity from Dreamcloud Crystal add control and defense without
+changing those numbers.</p>
 <h3 id="what-the-layered-defense-does-not-cover">What the layered defense does not cover<a class="hlink" href="#what-the-layered-defense-does-not-cover" title="Permanent link">#</a></h3>
 <ul>
 <li>Dreamcloud Crystal does not include <code>sonic_boom</code> or indirect magic in its own immunity list.
@@ -646,9 +654,10 @@ Dreamcloud Crystal add control and defense without changing those numbers.</p>
   targets, and the Warden has no true-damage attack to use against her. Another mod's true damage or
   a non-maid bypass path would not be covered by this analysis.</li>
 <li>A hard protection bauble only cancels its matching tag. It does not reduce the other damage types.</li>
-<li>Hairpin's owner sample no longer reduces ordinary damage in this tuning: the mitigation cap is
-  0, so the maid takes the raw amount before her own armor. Its negative-effect removal, blocking
-  at favor 3 and beneficial-effect extension still work.</li>
+<li>Hairpin's owner sample can remove at most 5 percent of ordinary damage in this tuning: the
+  mitigation cap is 0.05, so the maid takes at least 95 percent of the raw amount before her own
+  armor. Its negative-effect removal, blocking at favor 3 and beneficial-effect extension still
+  work.</li>
 </ul>
 <h2 id="the-observed-warden-kill">The observed Warden kill<a class="hlink" href="#the-observed-warden-kill" title="Permanent link">#</a></h2>
 <p>This section is the 15 December 2026 log from 1.4.5, before Maid Overhaul's combat scaling and
@@ -716,9 +725,9 @@ by Dream. Dreamcloud Crystal adds a true hit equal to the projectile and doubles
 portion. The pair is synergistic with Multishot because each of the three projectiles gets the full
 floor and the full true payload. That synergy, not the favor table, is the damage outlier in the
 Warden kill.</p>
-<p>The 1.4.5 observation predates the 1.5.8 retune: the old sustain that made the defense survive
-without the Hairpin (Flow Core, Dream regeneration and Bleeding Heart) is now off, and the Hairpin
-owner sample itself no longer cuts damage.</p>
+<p>The 1.4.5 observation predates the 1.5.8 retune: the sustain that let the defense survive without
+the Hairpin (Flow Core, Dream regeneration and Bleeding Heart) is now reduced to small nonzero
+values, and the Hairpin owner sample can remove at most 5 percent of a hit.</p>
 <h2 id="tools-and-gear-a-maid-can-actually-use">Tools and gear a maid can actually use<a class="hlink" href="#tools-and-gear-a-maid-can-actually-use" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>Weapons:</strong> any vanilla or modded item accepted by TLM's melee task. The gohei is the special
@@ -764,7 +773,7 @@ rules, including shields, parry windows and stamina, are in <a href="../systems/
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../reference/items/maid-stance-tool.html">Maid Stance Tool</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../reference/items/maid-whistle.html">Maid Whistle</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li><li><a href="../mods/touhou-little-maid-spell.html">Touhou Little Maid: Spell</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">systems/maid-combat.md</span>
-        <span class="chip">5820 words</span>
+        <span class="chip">5942 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

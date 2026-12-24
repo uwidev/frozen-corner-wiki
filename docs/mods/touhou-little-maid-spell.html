@@ -116,7 +116,8 @@
 system is inactive here because Iron's Spellbooks is not installed and no spell provider is
 registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, were
 what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the current tuning keeps both but
-scales the damage down and, since 1.5.8, has removed Dreamcloud Crystal's defensive sustain. This page is the add-on catalog; the exact formulas and the worked fight
+scales the damage down and, since 1.5.8, has cut Dreamcloud Crystal's defensive sustain and capped
+its random buffs. This page is the add-on catalog; the exact formulas and the worked fight
 are in <a href="../systems/maid-combat.html">Maid Combat</a>, and the recipes are in <a href="../guides/maid-upgrades.html">Maid Upgrades</a>.</p>
 <h2 id="what-runs-here">What runs here<a class="hlink" href="#what-runs-here" title="Permanent link">#</a></h2>
 <p>The add-on's spell providers are conditional on their source mods. The server does not have
@@ -172,7 +173,7 @@ current behavior, including the tooltip differences explained in <a href="../sys
 <td>Bleeding Heart</td>
 <td><code>bleeding_heart</code></td>
 <td>Altar</td>
-<td>Healing is disabled in the 1.5.8 tuning (heal ratio 0); stock heals the maid and owner for 10 percent of normal damage she deals</td>
+<td>Heals 1 percent of normal damage dealt in the 1.5.8 tuning (heal ratio 0.01); stock heals the maid and owner for 10 percent</td>
 </tr>
 <tr>
 <td>Chaos Book</td>
@@ -184,19 +185,19 @@ current behavior, including the tooltip differences explained in <a href="../sys
 <td>Double Heart Chain</td>
 <td><code>double_heart_chain</code></td>
 <td>Altar</td>
-<td>Final damage split; with Dreamcloud Crystal the Dream half-damage share is off in this tuning (1.0), otherwise shares 50 percent with an owner within 32 blocks</td>
+<td>Final damage split; with Dreamcloud Crystal the maid takes 99 percent of the hit in the 1.5.8 tuning (0.99), while without it the maid and the owner within 32 blocks each take 80 percent (0.8)</td>
 </tr>
 <tr>
 <td>Dreamcloud Crystal</td>
 <td><code>dream_cat_crystal</code></td>
 <td>Altar, no Iron's required</td>
-<td>+50 percent health, +100 percent attack speed, final damage capped at 40, repair and other-maid aura; the 1.5.8 tuning removes its final-damage multiplier, Overworld/End Resistance, Regeneration, death revive, defensive random buffs (capped at level IV) and extra true damage</td>
+<td>+50 percent health, +100 percent attack speed, a 40-damage cap, repair and other-maid aura; the 1.5.8 tuning gives it a 0.99 incoming multiplier, level 1 Resistance at 1 percent in the Overworld and End and Regeneration at 0.25 HP per 50 ticks in the Overworld, caps random buffs at level IV without defensive effects, and keeps the death revive and extra true damage off</td>
 </tr>
 <tr>
 <td>Flow Core</td>
 <td><code>flow_core</code></td>
 <td>Altar</td>
-<td>Healing and damage reduction are disabled in the 1.5.8 tuning (both 0); stock heals 0.1 percent of max health per favor level every 30 ticks and reduces damage 3 percent per favor level</td>
+<td>In the 1.5.8 tuning it heals 0.00001 of max health per favor level every 30 ticks and reduces incoming damage by 0.002 per favor level (about 0.016 HP per trigger and 2 percent at favor 10)</td>
 </tr>
 <tr>
 <td>Fragrant Ingenuity</td>
@@ -208,7 +209,7 @@ current behavior, including the tooltip differences explained in <a href="../sys
 <td>Hairpin</td>
 <td><code>hairpin</code></td>
 <td>No recipe or loot source found</td>
-<td>Routes ordinary damage through the owner's defenses while the owner takes no health loss, but the 1.5.8 tuning caps the mitigation it can remove at 0; removes negative effects every 10 ticks; blocks negative effects at favor 3; extends new beneficial effects at favor 2</td>
+<td>Routes ordinary damage through the owner's defenses while the owner takes no health loss, but the 1.5.8 tuning caps the mitigation it can remove at 5 percent (0.05); removes negative effects every 10 ticks; blocks negative effects at favor 3; extends new beneficial effects at favor 2</td>
 </tr>
 <tr>
 <td>Molten Fox Leaf</td>
@@ -339,9 +340,9 @@ Curios. The crystal is still strong for the non-spell reasons listed above.</p>
 <ul>
 <li><strong>Hairpin</strong> appears in the creative tab, the English language file and a book illustration, but no
   recipe, loot table, trade or advancement references it. The observed maid has one, so its origin
-  is unexplained by the current pack. Its owner-defense route is capped at zero mitigation in the 1.5.8 tuning, leaving its
-  effect-removal and beneficial-effect timing; it should not be mistaken for a standard TLM or TLM
-  Spell mechanic.</li>
+  is unexplained by the current pack. Its owner-defense route can remove at most 5 percent of a hit
+  in the 1.5.8 tuning (cap 0.05), alongside its effect-removal and beneficial-effect timing; it
+  should not be mistaken for a standard TLM or TLM Spell mechanic.</li>
 <li><strong>Spell Overlimit Core</strong> has no recipe, loot, trade or code reward. Its class has no tick or event
   handler of its own; the only reference is a spell-book compatibility check, and that check has no
   effect without spells.</li>
@@ -384,13 +385,13 @@ one setting rather than to a tooltip.</p>
 </tr>
 <tr>
 <td><code>flowCoreHealthRegenRate</code></td>
-<td>0 (file 0.001, Maid Overhaul override)</td>
-<td>Heal percent of max health per favor level per tick interval</td>
+<td>0.00001 (runtime override; file 0.001)</td>
+<td>Heal fraction of max health per favor level per tick interval</td>
 </tr>
 <tr>
 <td><code>flowCoreDamageReduction</code></td>
-<td>0 (file 0.05 minimum, Maid Overhaul override)</td>
-<td>Damage reduction per favor level</td>
+<td>0.002 (runtime override; file 0.05)</td>
+<td>Damage reduction fraction per favor level</td>
 </tr>
 <tr>
 <td><code>flowCoreTickInterval</code></td>
@@ -399,38 +400,48 @@ one setting rather than to a tooltip.</p>
 </tr>
 <tr>
 <td><code>bleedingHeartHealRatio</code></td>
-<td>0 (file 0.1, Maid Overhaul override)</td>
+<td>0.01 (server config)</td>
 <td>Bleed healing fraction of normal damage dealt</td>
 </tr>
 <tr>
 <td><code>doubleHeartChainShareRatio</code></td>
-<td>0.5</td>
-<td>Share when Dreamcloud Crystal is absent</td>
+<td>0.8 (server config)</td>
+<td>Share for maid and owner when Dreamcloud Crystal is absent</td>
 </tr>
 <tr>
 <td><code>dreamDoubleHeartChainShareRatio</code></td>
-<td>1.0 (Maid Overhaul)</td>
+<td>0.99 (Maid Overhaul)</td>
 <td>Maid's share when Dreamcloud Crystal is worn with an owner present</td>
 </tr>
 <tr>
 <td><code>dreamIncomingDamageMultiplier</code></td>
-<td>1.0 (Maid Overhaul)</td>
+<td>0.99 (Maid Overhaul)</td>
 <td>Final Dream damage multiplier before the 40 cap</td>
 </tr>
 <tr>
 <td><code>dreamRegenerationLevel</code></td>
-<td>0 (Maid Overhaul)</td>
-<td>Overworld/Dream Regeneration level; 0 removes it</td>
+<td>1 (Maid Overhaul)</td>
+<td>Overworld Regeneration level</td>
+</tr>
+<tr>
+<td><code>dreamRegenerationPotency</code></td>
+<td>0.25 (Maid Overhaul)</td>
+<td>Fraction of Regeneration applied; 0.25 HP per 50 ticks at level 1</td>
 </tr>
 <tr>
 <td><code>dreamOverworldResistanceLevel</code></td>
-<td>0 (Maid Overhaul)</td>
-<td>Overworld Resistance level; 0 removes it</td>
+<td>1 (Maid Overhaul)</td>
+<td>Overworld Resistance level</td>
+</tr>
+<tr>
+<td><code>dreamResistancePotency</code></td>
+<td>0.05 (Maid Overhaul)</td>
+<td>Fraction of Resistance applied; 1 percent at level 1</td>
 </tr>
 <tr>
 <td><code>dreamEndResistanceLevel</code></td>
-<td>0 (Maid Overhaul)</td>
-<td>End Resistance level; 0 removes it</td>
+<td>1 (Maid Overhaul)</td>
+<td>End Resistance level</td>
 </tr>
 <tr>
 <td><code>dreamRandomEffectMaxLevel</code></td>
@@ -439,7 +450,7 @@ one setting rather than to a tooltip.</p>
 </tr>
 <tr>
 <td><code>hairpinOwnerMitigationCap</code></td>
-<td>0.0 (Maid Overhaul)</td>
+<td>0.05 (Maid Overhaul)</td>
 <td>Largest fraction of a hit the Hairpin sample may remove</td>
 </tr>
 <tr>
@@ -672,7 +683,7 @@ and where they do not. The server's authoritative numbers are summarized in <a h
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../systems/maid-combat.html">Maid Combat</a></li><li><a href="../guides/maid-upgrades.html">Maid Upgrades</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/touhou-little-maid.html">Touhou Little Maid</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/touhou-little-maid-spell.md</span>
-        <span class="chip">2836 words</span>
+        <span class="chip">2914 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
