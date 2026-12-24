@@ -4,7 +4,8 @@ TLM Spell 1.9.2 is the add-on behind the largest combat outliers in pack 1.5.8. 
 system is inactive here because Iron's Spellbooks is not installed and no spell provider is
 registered. The passive baubles still run, and two of them, Chaos Book and Dreamcloud Crystal, were
 what turned a normal Multishot Gohei into the 1.4.5 Warden kill; the current tuning keeps both but
-scales the damage down and, since 1.5.8, has removed Dreamcloud Crystal's defensive sustain. This page is the add-on catalog; the exact formulas and the worked fight
+scales the damage down and, since 1.5.8, has cut Dreamcloud Crystal's defensive sustain and capped
+its random buffs. This page is the add-on catalog; the exact formulas and the worked fight
 are in [[Maid Combat]], and the recipes are in [[Maid Upgrades]].
 
 ## What runs here
@@ -55,13 +56,13 @@ current behavior, including the tooltip differences explained in [[Maid Combat]]
 
 | Item | Registry id | Availability | What it does |
 | --- | --- | --- | --- |
-| Bleeding Heart | `bleeding_heart` | Altar | Healing is disabled in the 1.5.8 tuning (heal ratio 0); stock heals the maid and owner for 10 percent of normal damage she deals |
+| Bleeding Heart | `bleeding_heart` | Altar | Heals 1 percent of normal damage dealt in the 1.5.8 tuning (heal ratio 0.01); stock heals the maid and owner for 10 percent |
 | Chaos Book | `chaos_book` | Altar | Splits an original hit into 5 pieces of at least 0.10, adds true damage of 0.12 or 0.024 percent of target max health, and clears the target's i-frames after the split so later swings land; Dreamcloud Crystal's extra true damage is off in this tuning |
-| Double Heart Chain | `double_heart_chain` | Altar | Final damage split; with Dreamcloud Crystal the Dream half-damage share is off in this tuning (1.0), otherwise shares 50 percent with an owner within 32 blocks |
-| Dreamcloud Crystal | `dream_cat_crystal` | Altar, no Iron's required | +50 percent health, +100 percent attack speed, final damage capped at 40, repair and other-maid aura; the 1.5.8 tuning removes its final-damage multiplier, Overworld/End Resistance, Regeneration, death revive, defensive random buffs (capped at level IV) and extra true damage |
-| Flow Core | `flow_core` | Altar | Healing and damage reduction are disabled in the 1.5.8 tuning (both 0); stock heals 0.1 percent of max health per favor level every 30 ticks and reduces damage 3 percent per favor level |
+| Double Heart Chain | `double_heart_chain` | Altar | Final damage split; with Dreamcloud Crystal the maid takes 99 percent of the hit in the 1.5.8 tuning (0.99), while without it the maid and the owner within 32 blocks each take 80 percent (0.8) |
+| Dreamcloud Crystal | `dream_cat_crystal` | Altar, no Iron's required | +50 percent health, +100 percent attack speed, a 40-damage cap, repair and other-maid aura; the 1.5.8 tuning gives it a 0.99 incoming multiplier, level 1 Resistance at 1 percent in the Overworld and End and Regeneration at 0.25 HP per 50 ticks in the Overworld, caps random buffs at level IV without defensive effects, and keeps the death revive and extra true damage off |
+| Flow Core | `flow_core` | Altar | In the 1.5.8 tuning it heals 0.00001 of max health per favor level every 30 ticks and reduces incoming damage by 0.002 per favor level (about 0.016 HP per trigger and 2 percent at favor 10) |
 | Fragrant Ingenuity | `fragrant_ingenuity` | Altar | Gives the maid +2 favor when she eats; when she feeds the owner, gives the owner 1 or 2 random beneficial effects |
-| Hairpin | `hairpin` | No recipe or loot source found | Routes ordinary damage through the owner's defenses while the owner takes no health loss, but the 1.5.8 tuning caps the mitigation it can remove at 0; removes negative effects every 10 ticks; blocks negative effects at favor 3; extends new beneficial effects at favor 2 |
+| Hairpin | `hairpin` | No recipe or loot source found | Routes ordinary damage through the owner's defenses while the owner takes no health loss, but the 1.5.8 tuning caps the mitigation it can remove at 5 percent (0.05); removes negative effects every 10 ticks; blocks negative effects at favor 3; extends new beneficial effects at favor 2 |
 | Molten Fox Leaf | `molten_fox_leaf` | Altar | Lava walking, fire and hot-floor immunity; shared with the owner within 16 blocks |
 | Floating Fox Leaf | `floating_fox_leaf` | Altar | Water walking and reduced sinking; shared with the owner within 16 blocks |
 | Wound Rime Blade | `wound_rime_blade` | Altar | Adds 15 suppress-heal charges per hit and prevents target healing while charges remain; not in the observed kit |
@@ -116,9 +117,9 @@ The installed 1.9.2 data also has no normal acquisition path for two of the stro
 
 - **Hairpin** appears in the creative tab, the English language file and a book illustration, but no
   recipe, loot table, trade or advancement references it. The observed maid has one, so its origin
-  is unexplained by the current pack. Its owner-defense route is capped at zero mitigation in the 1.5.8 tuning, leaving its
-  effect-removal and beneficial-effect timing; it should not be mistaken for a standard TLM or TLM
-  Spell mechanic.
+  is unexplained by the current pack. Its owner-defense route can remove at most 5 percent of a hit
+  in the 1.5.8 tuning (cap 0.05), alongside its effect-removal and beneficial-effect timing; it
+  should not be mistaken for a standard TLM or TLM Spell mechanic.
 - **Spell Overlimit Core** has no recipe, loot, trade or code reward. Its class has no tick or event
   handler of its own; the only reference is a spell-book compatibility check, and that check has no
   effect without spells.
@@ -139,18 +140,20 @@ one setting rather than to a tooltip.
 | `silverCercisTriggerCount` | 3 | Hits needed without Dreamcloud Crystal |
 | `silverCercisCooldownTicks` | 5 | Trigger interval without Dreamcloud Crystal |
 | `springRingMaxDamageBonus` | 0.26316 | Ember Blood Ring cap |
-| `flowCoreHealthRegenRate` | 0 (file 0.001, Maid Overhaul override) | Heal percent of max health per favor level per tick interval |
-| `flowCoreDamageReduction` | 0 (file 0.05 minimum, Maid Overhaul override) | Damage reduction per favor level |
+| `flowCoreHealthRegenRate` | 0.00001 (runtime override; file 0.001) | Heal fraction of max health per favor level per tick interval |
+| `flowCoreDamageReduction` | 0.002 (runtime override; file 0.05) | Damage reduction fraction per favor level |
 | `flowCoreTickInterval` | 30 | Ticks between Flow Core heals |
-| `bleedingHeartHealRatio` | 0 (file 0.1, Maid Overhaul override) | Bleed healing fraction of normal damage dealt |
-| `doubleHeartChainShareRatio` | 0.5 | Share when Dreamcloud Crystal is absent |
-| `dreamDoubleHeartChainShareRatio` | 1.0 (Maid Overhaul) | Maid's share when Dreamcloud Crystal is worn with an owner present |
-| `dreamIncomingDamageMultiplier` | 1.0 (Maid Overhaul) | Final Dream damage multiplier before the 40 cap |
-| `dreamRegenerationLevel` | 0 (Maid Overhaul) | Overworld/Dream Regeneration level; 0 removes it |
-| `dreamOverworldResistanceLevel` | 0 (Maid Overhaul) | Overworld Resistance level; 0 removes it |
-| `dreamEndResistanceLevel` | 0 (Maid Overhaul) | End Resistance level; 0 removes it |
+| `bleedingHeartHealRatio` | 0.01 (server config) | Bleed healing fraction of normal damage dealt |
+| `doubleHeartChainShareRatio` | 0.8 (server config) | Share for maid and owner when Dreamcloud Crystal is absent |
+| `dreamDoubleHeartChainShareRatio` | 0.99 (Maid Overhaul) | Maid's share when Dreamcloud Crystal is worn with an owner present |
+| `dreamIncomingDamageMultiplier` | 0.99 (Maid Overhaul) | Final Dream damage multiplier before the 40 cap |
+| `dreamRegenerationLevel` | 1 (Maid Overhaul) | Overworld Regeneration level |
+| `dreamRegenerationPotency` | 0.25 (Maid Overhaul) | Fraction of Regeneration applied; 0.25 HP per 50 ticks at level 1 |
+| `dreamOverworldResistanceLevel` | 1 (Maid Overhaul) | Overworld Resistance level |
+| `dreamResistancePotency` | 0.05 (Maid Overhaul) | Fraction of Resistance applied; 1 percent at level 1 |
+| `dreamEndResistanceLevel` | 1 (Maid Overhaul) | End Resistance level |
 | `dreamRandomEffectMaxLevel` | 4 (Maid Overhaul) | Highest level of a random Dream buff |
-| `hairpinOwnerMitigationCap` | 0.0 (Maid Overhaul) | Largest fraction of a hit the Hairpin sample may remove |
+| `hairpinOwnerMitigationCap` | 0.05 (Maid Overhaul) | Largest fraction of a hit the Hairpin sample may remove |
 | `dreamReviveEnabled` | false (Maid Overhaul) | Dream on-death revive and invulnerability |
 | `doubleHeartChainMaxDistance` | 32.0 | Owner sharing range |
 | `quickChantRingCooldownReduction` | 0.25 | Spell cooldown per favor level, inert here |

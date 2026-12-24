@@ -1,12 +1,12 @@
 # Maid Upgrades
 
-A maid's power in 1.5.6 comes from three layers: favor levels for health and bauble slots, ordinary
+A maid's power in 1.5.8 comes from three layers: favor levels for health and bauble slots, ordinary
 equipment for weapon and armor, and TLM Spell baubles for the multipliers that decide boss fights.
 The spell system itself is mostly inactive because Iron's Spellbooks is not installed, but several
 of the strongest passive baubles still work. The exact effects are in [[Maid Combat]]; this guide is
 about what you can make, what you cannot, and the order that gets the most out of the altar.
 
-> **Scope.** This is pack 1.5.6, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
+> **Scope.** This is pack 1.5.8, with TLM 1.5.4, TLM Spell 1.9.2, Vanilla Companion 1.1.0,
 > Affection 1.7.5.3, the server's Maid Overhaul companion and no Iron's Spellbooks or Curios.
 
 ## The short version
@@ -16,7 +16,7 @@ about what you can make, what you cannot, and the order that gets the most out o
 | More gear slots | Favor level 3 | Raise favor to 230 | 30 bauble slots instead of 10, and 80 base health |
 | Reliable damage | A Multishot Gohei | 1 diamond, 2 paper, 2 sticks, then anvil books | Danmaku needs only the Gohei; Multishot multiplies the whole stack |
 | Survive a boss hit | Soul Book and Ultramarine Orb Elixir | Altar recipes | Soul caps a hit at 20 percent max health; the Orb restores full health on death and breaks |
-| The big multiplier | Dreamcloud Crystal | Altar recipe, no Iron's required | +50 percent health, +100 percent attack speed and a 40-damage cap; its Resistance, Regeneration, revive and sustain are off in the 1.5.8 tuning |
+| The big multiplier | Dreamcloud Crystal | Altar recipe, no Iron's required | +50 percent health, +100 percent attack speed and a 40-damage cap; in 1.5.8 its Resistance is 1 percent, Regeneration is 0.25 HP per 50 ticks and its death revive is off |
 | Boss damage | Chaos Book | Altar recipe | Raises a weak hit to a split floor and queues true damage, and clears the target's i-frames after each hit so fast melee lands |
 | Warden sonic boom | Magic Protect Bauble | Altar recipe | Cancels sonic boom outright; the Warden's other attacks still need defense |
 | Armor and weapon | Normal equipment | Craft, enchant and equip | Any armor and weapon work; there is no maid-only equipment tier |
@@ -41,10 +41,10 @@ handler has 30 internal slots at all times, but the container locks the extra ro
 Attack reach follows the same favor ladder: 2.0 blocks at level 0, 3.0 at levels 1 to 4, 4.0 at
 levels 5 to 9 and 5.0 at level 10.
 
-Favor also sets the health that Soul Book scales from. The 1.5.8 tuning turns Flow Core's heal
-and damage reduction off, along with Dreamcloud Crystal's Regeneration, and disables Bleeding
-Heart's heal. The Soul Book cap stays at 20 percent of max health, so it scales with the larger
-health pool.
+Favor also sets the health that Soul Book scales from. The 1.5.8 tuning keeps Flow Core's heal
+and damage reduction and Bleeding Heart's heal at small nonzero values, and leaves Dreamcloud
+Crystal's Resistance and Regeneration at level 1 with fractional potency. The Soul Book cap stays
+at 20 percent of max health, so it scales with the larger health pool.
 
 ## Using the altar
 
@@ -162,17 +162,17 @@ After you make the crystal, its exact combat effects are in [[Maid Combat]]: +50
 health (104 to 156 at favor 10), +100 percent melee attack speed, a 40-damage cap, two random
 beneficial effects (level II to IV, defensive effects excluded) every 30 seconds, and other maids
 within 20 blocks getting +50 percent attack damage and one third spell cooldown. The 1.5.8 tuning
-removes the crystal's final-damage multiplier, its Overworld and End Resistance, Regeneration,
-death revive and extra true damage; an Ultramarine Orb Elixir is still the death save. The crystal
-doubles the held weapon's native cadence: an axe goes from 1.0 to 2.0 swings per second and lands
-fully on its own, while a sword's 3.2 swings per second needs Chaos Book's i-frame reset to land
-every swing.
+uses a 0.99 incoming multiplier, keeps Resistance level 1 at 1 percent in the Overworld and End
+and Regeneration level 1 at 0.25 HP per 50 ticks in the Overworld, and turns the death revive and
+extra true damage off; an Ultramarine Orb Elixir is still the death save. The crystal doubles the
+held weapon's native cadence: an axe goes from 1.0 to 2.0 swings per second and lands fully on its
+own, while a sword's 3.2 swings per second needs Chaos Book's i-frame reset to land every swing.
 
 ## What cannot be built here
 
 | Item | What the installed data shows | What it means |
 | --- | --- | --- |
-| Hairpin (`hairpin`) | No recipe, loot table, trade or advancement references it in the 1.9.2 data. It is in the creative tab and a book illustration | No normal survival path. The observed maid has one, so its origin is outside the installed progression. Its owner-defense route removes no damage in the 1.5.8 tuning (cap 0); its effect removal, blocking at favor 3 and beneficial-effect extension still work |
+| Hairpin (`hairpin`) | No recipe, loot table, trade or advancement references it in the 1.9.2 data. It is in the creative tab and a book illustration | No normal survival path. The observed maid has one, so its origin is outside the installed progression. Its owner-defense route removes at most 5 percent of a hit in the 1.5.8 tuning (cap 0.05); its effect removal, blocking at favor 3 and beneficial-effect extension still work |
 | Spell Overlimit Core (`spell_overlimit_core`) | No recipe, loot or trade. Its bauble class has no effect; it is only a check when adding spell books | Unobtainable and inert without Iron's. Do not plan around it |
 | Staranchor Pearl (`staranchor_pearl`) | No recipe. The only loot table is the Iron's-gated Starwatch Tower chest, and its other sources are AstroMancer and Winefox trades | Not available here |
 | Nebula Core (`nebula_core`) | No recipe. Dropped and traded by Winefox, which requires Iron's | Not available here; the active Dream recipe does not use it |
@@ -181,12 +181,12 @@ every swing.
 | Return/Star items (`returning_star`, `starglint_dagger`) | Non-altar recipes gated by Iron's | Not part of the maid tree here |
 
 The Hairpin is the standout exception. It is still obtainable only as a legacy or admin item.
-Its owner sample runs if it is already present, but the 1.5.8 tuning caps the mitigation it can
-remove at 0, so the maid still takes the raw hit before her own armor; the effect-removal and
-beneficial-effect timing parts still work. The 1.5.8 survival retune also removed the fixed
-sustain that used to make the defensive kit self-sufficient, so the other old layers (Flow Core,
-Bleeding Heart, Dreamcloud Crystal's Resistance, Regeneration and revive, and Double Heart Chain's
-Dream share) no longer carry a boss fight.
+Its owner sample runs if it is already present and can remove at most 5 percent of the hit
+(`hairpinOwnerMitigationCap 0.05`), leaving the maid to take the rest of the raw hit before her
+own armor; the effect-removal and beneficial-effect timing parts still work. The 1.5.8 survival
+retune also keeps the old defensive layers (Flow Core, Bleeding Heart, Dreamcloud Crystal's
+Resistance and Regeneration, and Double Heart Chain's Dream share) active at small nonzero values,
+so they buffer a hit without carrying a boss fight on their own.
 
 ## Other gear and tools
 
