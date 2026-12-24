@@ -11,7 +11,7 @@
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.7, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.7</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -271,8 +271,13 @@ them, and no other server has them.</p>
 </tr>
 <tr>
 <td><strong>Spawner Guard</strong></td>
-<td>Stops a survival non-operator from changing a monster spawner or trial spawner with any spawn egg; creative players and operators keep vanilla behaviour, and egg gifting is untouched</td>
-<td>A gifted wither egg could turn a farm spawner into an infinite wither spawner with no permission check</td>
+<td>Refuses blacklisted spawn eggs (wither, Ender Dragon, warden, elder guardian, the five Mowzie's bosses and TLM Spell's Stellar Witch when installed) on monster and trial spawners for a survival non-operator; ordinary eggs work, creative players and operators keep vanilla behaviour, and egg gifting is untouched</td>
+<td>A gifted wither egg could turn a farm spawner into an infinite wither spawner with no permission check; the blacklist keeps the destructive results out without banning ordinary eggs</td>
+</tr>
+<tr>
+<td><strong>Recipe Guard</strong></td>
+<td>Drops a recipe-book placement hint whose recipe type differs from the type being looked up, so altar recipes at a crafting table place their ingredients but produce no result</td>
+<td>Vanilla trusted a mismatched hint and let TLM altar recipes craft for free without the altar or its power cost</td>
 </tr>
 <tr>
 <td><strong>Maid Overhaul</strong></td>
@@ -294,6 +299,11 @@ them, and no other server has them.</p>
 <td>Turns the share word in chat or <code>/share</code> into a hover card of the held item, with an optional client keybind</td>
 <td>Item cards are useful for trading and showing gear, and the server sends them without a client jar</td>
 </tr>
+<tr>
+<td><strong>SQLite JDBC Driver</strong></td>
+<td>The stock Xerial sqlite-jdbc 3.53.2.1 jar with only a NeoForge manifest, so <code>DriverManager</code> can open GriefLogger's SQLite database</td>
+<td>GriefLogger 9.1.0 no longer registers its driver for other mods, which had disabled the rollback addon</td>
+</tr>
 </tbody>
 </table>
 <p>The full numbers for each are in the system page that owns the mechanic: <a href="../systems/thirst.html">Thirst</a> for hand
@@ -302,8 +312,10 @@ Cache, <a href="../systems/thirst.html">Thirst</a> and <a href="../systems/food.
 <a href="../guides/flower-room.html">A Flower Room</a> for Rain Bees,
 <a href="../systems/boss-respawn.html">Boss Respawn</a> for Boss Lairs, <a href="../systems/raid-bosses.html">Raid Bosses</a> for Raid Bosses, <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> and <a href="../systems/maid-combat.html">Maid Combat</a> for Maid Overhaul and Maid
 Overlay, <a href="../systems/storage.html">Storage</a> for Sign Locks, <a href="../systems/inventory.html">Inventory</a> for Carry On, <a href="../reference/commands.html">Commands</a> for Item Share, and
-<a href="../mods/everlasting-winter.html">Everlasting Winter</a> for Snow Thaw and the snow depth, <a href="../systems/combat.html">Combat</a> for Boat Guard and <a href="../reference/settings.html">Server Settings</a> for Spawner Guard. Each also has a config file in
+<a href="../mods/everlasting-winter.html">Everlasting Winter</a> for Snow Thaw and the snow depth, <a href="../systems/combat.html">Combat</a> for Boat Guard, <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a> for Recipe Guard and <a href="../reference/settings.html">Server Settings</a> for Spawner Guard. Each also has a config file in
 <code>server/config/</code>, so a value can move without a new mod.</p>
+<p>SQLite JDBC Driver has no config of its own; it only makes the driver visible to the rollback
+addon.</p>
 <h2 id="the-both-sides-companions">The both-sides companions<a class="hlink" href="#the-both-sides-companions" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -410,7 +422,7 @@ and check the mod's own docs, or hover the thing in game.</p>
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../mods/everlasting-winter.html">Everlasting Winter</a></li><li><a href="../reference/items/legacy-boss-trophies.html">Legacy Boss Trophies and Seals</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../mods/phonon.html">Phonon</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../systems/storage.html">Storage</a></li><li><a href="../systems/index.html">Survival Mechanics</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/custom-layer.md</span>
-        <span class="chip">2493 words</span>
+        <span class="chip">2642 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>

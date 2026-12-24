@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mod Inventory · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Mod Inventory The 1.5.6 client pack holds 103 mods and eight jars written for this world. The local server runs 134 jars in all. This page is the full">
+<meta name="description" content="Mod Inventory The 1.5.7 client pack holds 103 mods and eight jars written for this world. The local server runs 137 jars in all. This page is the full">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.6, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.6</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.7, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.7</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -112,8 +112,8 @@
     <article class="content">
       <div class="crumbs">Reference</div>
       <h1>Mod Inventory</h1>
-      <p>The 1.5.6 client pack holds 103 mods and eight jars written for this world. The local server runs
-134 jars in all. This page is the full inventory: what each jar does, what it needs from another
+      <p>The 1.5.7 client pack holds 103 mods and eight jars written for this world. The local server runs
+137 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.</p>
 <p><a href="../mods.html">Mods Reference</a> says which documentation to trust for a mod. <a href="../reference/custom-layer.html">The Custom Layer</a> is the page for the
 datapacks and for the jars we wrote ourselves. This page is the list.</p>
@@ -793,7 +793,7 @@ parts of the world.</p>
 </tr>
 <tr>
 <td>GriefLogger Rollback Addon</td>
-<td>Disabled under GriefLogger 9.1.0 until it is updated; staff can inspect blocks, but rollback is unavailable.</td>
+<td>Works with GriefLogger 9.1.0 through the SQLite JDBC Driver wrapper; staff can roll back logged changes.</td>
 </tr>
 <tr>
 <td>InvHistory</td>
@@ -861,6 +861,10 @@ parts of the world.</p>
 <td>I Feel Bad</td>
 <td>Flattens the level curve to 100 XP per level and leaves the other survival rules alone.</td>
 </tr>
+<tr>
+<td>Bosslike Ender Dragon</td>
+<td>Turns the Ender Dragon into a four-stage raid whose health and damage scale with the players fighting it; see <a href="../systems/raid-bosses.html">Raid Bosses</a>.</td>
+</tr>
 </tbody>
 </table>
 <h3 id="libraries-only-the-server-needs">Libraries only the server needs<a class="hlink" href="#libraries-only-the-server-needs" title="Permanent link">#</a></h3>
@@ -895,6 +899,10 @@ parts of the world.</p>
 <tr>
 <td>Puzzles Lib</td>
 <td>The library Respawning Animals needs.</td>
+</tr>
+<tr>
+<td>SQLite JDBC Driver</td>
+<td>The server-only wrapper that provides a SQLite JDBC driver for the rollback addon.</td>
 </tr>
 <tr>
 <td>YAML Config</td>
@@ -949,7 +957,11 @@ parts of the world.</p>
 </tr>
 <tr>
 <td>Spawner Guard</td>
-<td>Stops a survival non-operator from changing a monster spawner or trial spawner with a spawn egg; creative players and operators keep vanilla behaviour.</td>
+<td>Lets a survival non-operator change a monster spawner or trial spawner with an ordinary spawn egg, but refuses blacklisted eggs (wither, Ender Dragon, warden, elder guardian, the Mowzie's bosses and Stellar Witch); creative players and operators keep vanilla behaviour for every egg.</td>
+</tr>
+<tr>
+<td>Recipe Guard</td>
+<td>Drops a recipe-book hint whose recipe type differs from the request, so altar recipes chosen at a crafting table place their ingredients but yield nothing; see <a href="../mods/touhou-little-maid.html">Touhou Little Maid</a>.</td>
 </tr>
 <tr>
 <td>Snow Thaw</td>
@@ -1038,6 +1050,10 @@ jar's own metadata, so it matches the builds in the pack.</p>
 <tr>
 <td>GriefLogger (server)</td>
 <td>Knot, YAML Config</td>
+</tr>
+<tr>
+<td>GriefLogger Rollback Addon (server)</td>
+<td>SQLite JDBC Driver</td>
 </tr>
 <tr>
 <td>Handcrafted</td>
@@ -1271,6 +1287,14 @@ without either one requiring the other.</p>
 <td>The datapack removes tamed-mob regeneration from maids while other tamed mobs keep it.</td>
 </tr>
 <tr>
+<td>Bosslike Ender Dragon and Raid Bosses</td>
+<td>Raid Bosses lifts the max-health ceiling to 4096, which the dragon's 3200 three-player and 4000 four-player health values need.</td>
+</tr>
+<tr>
+<td>Mob AI Tweaks and Bosslike Ender Dragon</td>
+<td>Mob AI Tweaks' own dragon and healing reworks are off so Bosslike drives the fight alone.</td>
+</tr>
+<tr>
 <td>Phonon and Phonon Discs</td>
 <td>The companion turns Phonon's library into burned discs and disables Phonon's own Speaker block and boombox, so the jukebox is the playback route.</td>
 </tr>
@@ -1366,10 +1390,10 @@ with no row is the bug.</p>
 <li><a href="../reference/settings.html">Server Settings</a>: the rules the mods run under.</li>
 <li><a href="../start/client-setup.html">Client Setup</a>: installing the pack.</li>
 </ul>
-      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods.html">Mods Reference</a></li></ul></div>
+      <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../mods.html">Mods Reference</a></li><li><a href="../systems/raid-bosses.html">Raid Bosses</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">reference/mod-inventory.md</span>
-        <span class="chip">4809 words</span>
+        <span class="chip">4972 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
