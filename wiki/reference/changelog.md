@@ -7,6 +7,30 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.7 (2026-12-23)
+
+- **The Ender Dragon is a raid boss.** The fight now has four stages, dive bombs, strafing runs,
+  rift ambushes, warded crystals and a Final Stand, with its own bar and messages. Health and
+  damage scale with the players fighting it: 1600 solo, 1600 plus 800 per extra player up to four
+  players, so 3200 for three, and Ascension makes each later dragon stronger. See [[Raid Bosses]].
+- **Spawner Guard blocks only the dangerous eggs.** Survival non-operators can change a monster
+  or trial spawner with an ordinary spawn egg again. Wither, Ender Dragon, warden, elder guardian,
+  the five Mowzie's bosses and TLM Spell's Stellar Witch eggs are refused and stay in hand; creative
+  players and operators keep vanilla behaviour for every egg, and egg gifting is untouched. See
+  [[Hazards]] and [[Server Settings]].
+- **Altar recipes no longer craft free at a crafting table.** Choosing an altar recipe from a
+  crafting table's recipe book still places its ingredients, but the result slot stays empty; use
+  the altar. The entries stay visible until staff remove them. See [[Touhou Little Maid]].
+- **Maids stop gifting dangerous items.** Random Gifts no longer include spawn eggs, the two staff
+  grave tools, creative-only or unbreakable blocks, or infested blocks. See [[Touhou Little Maid]].
+- **XP rewards keep their rhythm.** Skelun's XP reward thresholds no longer drift after another
+  player's first login; mining, digging, cutting and farming pay at their fixed intervals again.
+  No retroactive XP is granted. See [[Experience]].
+- **GriefLogger rollback is back.** Staff can undo logged block changes again through the
+  GriefLogger rollback addon, with backups remaining the safety net. See [[Fair Play]].
+- **No client update is required.** A 1.5.6 client still connects; the 1.5.7 pack carries the same
+  mods under the new version.
+
 ## 1.5.6 (2026-12-22)
 
 - **Maids swing at their weapon's own pace.** Empty hands and an axe swing once a second, a sword

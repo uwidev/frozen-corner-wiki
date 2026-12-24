@@ -7,14 +7,14 @@ implemented by our own datapacks, server-side mods and companions rather than by
 | Layer | Stock modded world | This server |
 | --- | --- | --- |
 | Climate | the winter mod's own defaults | permanent winter, generated biome temperatures, 12 layer snow depth, and Snow Thaw: light melts the full block and keeps new snow off inside the light radius |
-| Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border, and a survival non-operator cannot change a monster or trial spawner with a spawn egg |
+| Rules | vanilla defaults | keep inventory, mob griefing off with four per-mob exceptions, no fire spread, no insomnia, 12000 wide border, and a survival non-operator cannot change a monster or trial spawner with a blacklisted spawn egg; ordinary eggs work |
 | Death | inventory drops | hotbar and worn gear kept, the rest in a grave, 20 percent experience and 10 percent gear wear |
 | Experience | vanilla level curve and level prices | 100 XP per level; enchanting 100, 200 or 300 XP, one, two or three levels; the second row asks for at most level 10 and the top row at most level 20, while the offer keeps full strength; anvil 100 XP per level of cost; table rows and anvil show the XP price |
 | Travel | open teleport commands | waystones only, teleport commands are staff only |
 | Maps | full minimap and cave map | minimap installed but force-disabled; the world map cave view is disabled and the surface map shares every player position, direction from the Locator Bar, whose style and placement the pack lets you set |
 | Cold | the mod's base temperature | the tiers plus thirst, armour coverage, heat sources and hot food |
 | Combat | vanilla cooldowns | Better Combat, weapon attributes, a stamina budget, a reworked potion, new ordinary mob moves from Mob AI Tweaks, maids at weapon-native cadence with reach up to five blocks, and illagers that can use boats |
-| Bosses | one-off fights | the four Mowzie's bosses return at the spot where they died after three in-game days, with raid phases, player-scaled adds and enrage, only their stock loot and no trophy or seal |
+| Bosses | one-off fights | the four Mowzie's bosses return at the spot where they died after three in-game days, with raid phases, player-scaled adds and enrage, only their stock loot and no trophy or seal; the Ender Dragon is a four-stage raid that scales with the players fighting it |
 | First join | empty inventory | a starter kit and an in-game field guide |
 | Trading | vanilla merchant stock limits | villager and wandering trader offers never lock, and prices do not climb with repeat buying. One wandering trader arrives at the start of each in-game day for two days, then one in-game day passes with none; a new one each day, on natural ground near you, and no replacement if it is lost |
 | Storage | chests open to anyone | Sign Locks lets you lock containers and doors with `[Private]` signs and share them with `[More Users]`; see [[Storage]] |

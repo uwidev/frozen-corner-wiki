@@ -12,7 +12,9 @@ number still exists and some offers still ask for one, but XP is the currency.
 - **The usual sources still pay.** Mobs, smelting, breeding, fishing, Bottles o' Enchanting and
   advancements give what they always did. Mining, digging, cutting wood, harvesting, farming and
   travelling also pay XP now, with nothing to switch on. These are fixed raw amounts, so a reward
-  worth 12 XP is 12 percent of a level.
+  worth 12 XP is 12 percent of a level. The reward thresholds are rebuilt once after the pack
+  loads, so another player's first login no longer pushes them out of reach; no retroactive XP is
+  granted.
 
 ## Enchanting
 

@@ -1,6 +1,6 @@
 # Mods Reference
 
-The 1.5.6 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
+The 1.5.7 pack runs 103 mods. Most are someone else's work with someone else's documentation, and there is no
 reason to rewrite good documentation. This page says where each mod's explanation lives, and which
 pages here are the authoritative version. [[Mod Inventory]] is the full list, with a role for every
 jar and the relations between them.
@@ -83,6 +83,8 @@ system this wiki already owns. The system page is the reference; the mod is the 
 | Hand Drinking Chill, Second Wind, Cold Coverage, Heat Cache, Regen Gate, Enchantment Gate | [[The Custom Layer]], plus the system page each one tunes |
 | Boss Lairs | [[Boss Respawn]] for the return clock, lairs and staff commands |
 | Raid Bosses | [[Raid Bosses]] for phases, scaled adds, enrage, leashes and boss bars |
+| Bosslike Ender Dragon | [[Raid Bosses]] for the four-stage Ender Dragon fight and its player scaling |
+| Recipe Guard | [[The Custom Layer]] and [[Touhou Little Maid]] for the blocked recipe-book craft |
 | Infinite Trading | [[Server Settings]] for traders whose offers never lock |
 | More Mob Griefing Options | [[Server Settings]] for the four mobs that may work the world |
 | Flat EXP Costs, I Feel Bad | [[Experience]] for the 100 XP level curve and the enchanting and anvil prices |

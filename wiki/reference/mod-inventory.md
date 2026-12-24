@@ -1,7 +1,7 @@
 # Mod Inventory
 
-The 1.5.6 client pack holds 103 mods and eight jars written for this world. The local server runs
-134 jars in all. This page is the full inventory: what each jar does, what it needs from another
+The 1.5.7 client pack holds 103 mods and eight jars written for this world. The local server runs
+137 jars in all. This page is the full inventory: what each jar does, what it needs from another
 mod, and which mods quietly change each other.
 
 [[Mods Reference]] says which documentation to trust for a mod. [[The Custom Layer]] is the page for the
@@ -224,7 +224,7 @@ parts of the world.
 | CustomPerm | Command grades for staff, so moderators get a short list and nobody else gets more. |
 | Saros Essentials | Homes, warps, kits and teleports; every player command is op-only here. |
 | GriefLogger | Records block, container and explosion changes in a database. |
-| GriefLogger Rollback Addon | Disabled under GriefLogger 9.1.0 until it is updated; staff can inspect blocks, but rollback is unavailable. |
+| GriefLogger Rollback Addon | Works with GriefLogger 9.1.0 through the SQLite JDBC Driver wrapper; staff can roll back logged changes. |
 | InvHistory | Periodic inventory snapshots, so staff can see what changed. |
 | Anti-Xray | Blocks the classic x-ray texture exploit. |
 
@@ -246,6 +246,7 @@ parts of the world.
 | Infinite Trading | Villager and wandering trader offers never lock up. |
 | Flat EXP Costs | Charges enchanting and anvil operations in XP instead of levels. |
 | I Feel Bad | Flattens the level curve to 100 XP per level and leaves the other survival rules alone. |
+| Bosslike Ender Dragon | Turns the Ender Dragon into a four-stage raid whose health and damage scale with the players fighting it; see [[Raid Bosses]]. |
 
 ### Libraries only the server needs
 
@@ -257,6 +258,7 @@ parts of the world.
 | JamLib | The library Right Click Harvest needs, itself built on Architectury. |
 | Knot | The library GriefLogger 9.1.0 needs. |
 | Puzzles Lib | The library Respawning Animals needs. |
+| SQLite JDBC Driver | The server-only wrapper that provides a SQLite JDBC driver for the rollback addon. |
 | YAML Config | The library GriefLogger 9.1.0 needs, server side only. |
 
 ### The server-only companions written here
@@ -272,7 +274,8 @@ parts of the world.
 | Enchantment Gate | Lowers the second and top enchanting requirements to at most level 10 and 20 while keeping each offer's original power. |
 | Rain Bees | Lets bees leave the hive, pollinate and deliver nectar in rain under a roof, so a covered hive and flowers fill with honey; open sky and night stay vanilla. |
 | Boat Guard | Normalizes a one-sided paddle call on a mob boat when Mob AI Tweaks' two flags are set, so pillagers and Plunderers can use boats without the recursion crash. |
-| Spawner Guard | Stops a survival non-operator from changing a monster spawner or trial spawner with a spawn egg; creative players and operators keep vanilla behaviour. |
+| Spawner Guard | Lets a survival non-operator change a monster spawner or trial spawner with an ordinary spawn egg, but refuses blacklisted eggs (wither, Ender Dragon, warden, elder guardian, the Mowzie's bosses and Stellar Witch); creative players and operators keep vanilla behaviour for every egg. |
+| Recipe Guard | Drops a recipe-book hint whose recipe type differs from the request, so altar recipes chosen at a crafting table place their ingredients but yield nothing; see [[Touhou Little Maid]]. |
 | Snow Thaw | Gives the full snow block a random tick; block light above 11 turns it into an eight-layer stack, and stops chunk-tick accumulation above the same line. |
 | Item Share | Turns `[item]` in a chat line or `/share` into a hover card for the held stack. |
 | Maid Overhaul | Replaces TLM's favor curve, adds stances, the Defend task, weapon-native cadences, favor-scaled reach, defense tuning, four advancements and three craftable maid items, and sends the maid HUD feed. |
@@ -303,6 +306,7 @@ jar's own metadata, so it matches the builds in the pack.
 | Cosmetic Armor Reworked | Architectury API |
 | Exposure: Polaroid | Exposure |
 | GriefLogger (server) | Knot, YAML Config |
+| GriefLogger Rollback Addon (server) | SQLite JDBC Driver |
 | Handcrafted | Resourceful Lib |
 | Heat Cache, Heat Coverage, Regen Gate (server) | Tough As Nails |
 | Infinite Trading (server) | Collective |
@@ -380,6 +384,8 @@ without either one requiring the other.
 | Boss Lairs and Mowzie's Mobs | The four respawning bosses are Mowzie's bosses, listed by id in a tag the companion reads. |
 | Mob AI Tweaks and Boat Guard | Boat Guard turns Mob AI Tweaks' one-sided paddle call into one paired call, so illagers can use boats; remove it when upstream ships the fix. |
 | Mob AI Tweaks and maid_tamed_regen | The datapack removes tamed-mob regeneration from maids while other tamed mobs keep it. |
+| Bosslike Ender Dragon and Raid Bosses | Raid Bosses lifts the max-health ceiling to 4096, which the dragon's 3200 three-player and 4000 four-player health values need. |
+| Mob AI Tweaks and Bosslike Ender Dragon | Mob AI Tweaks' own dragon and healing reworks are off so Bosslike drives the fight alone. |
 | Phonon and Phonon Discs | The companion turns Phonon's library into burned discs and disables Phonon's own Speaker block and boombox, so the jukebox is the playback route. |
 | Terralith, Youkai's Feasts, Quark and the winter list | Their biomes are in Everlasting Winter's cold list and in winter_climate. A biome mod that skips the list leaves a hole in the winter. |
 
