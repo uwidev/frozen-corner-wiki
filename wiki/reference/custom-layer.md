@@ -74,7 +74,7 @@ addon.
 | --- | --- | --- |
 | **Grave Tools** | Registers the [[Grave Returner]] and [[Grave Buster]] items with their names, lore and models; the behaviour still lives in `frostgrave` | A datapack cannot add an item to the registry, so JEI and the creative menu cannot list one |
 | **XP Cost Display** | Shows the enchanting table and anvil prices in XP, and removes the anvil's misleading chat lines | The stock client still draws level prices, including Too Expensive at 40 levels, while the server charges XP |
-| **Phonon Discs** | Disables Phonon's Speaker block and boombox, adds Blank Music Disc, Disc Burner and Custom Music Disc, the Disc Burner screen for links and local uploads (name filter, sort and uploader-or-operator delete), and jukebox playback with seek and volume controls; playback position, inserter and shared volume are saved in the jukebox | The stock mod plays from its own blocks, while burned discs put music in a vanilla jukebox and keep the audio server-streamed |
+| **Phonon Discs** | Disables Phonon's Speaker block, leaves the boombox usable without a crafting recipe, adds Blank Music Disc, Disc Burner and Custom Music Disc, the Disc Burner screen for links and local uploads (name filter, sort and uploader-or-operator delete), and jukebox playback with seek and volume controls; playback position, inserter and shared volume are saved in the jukebox | The Speaker is disabled and the boombox is creative/staff-only, while burned discs play from vanilla jukeboxes with server-streamed audio |
 
 Grave Tools is required on both sides: the item registry has to match, or a client without it is
 refused. The items are inert, and `frostgrave` matches their ids. Tools handed out before the ids

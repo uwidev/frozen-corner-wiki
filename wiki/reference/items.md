@@ -33,8 +33,9 @@ Utilities** tab and in JEI, with their uses in the tooltip. The recipes are in J
 | Disc Burner | `phonondiscs:disc_burner` | Carry it and right-click to open the Disc Burner screen; needed to add links and burn discs |
 | Custom Music Disc | `phonondiscs:custom_disc` | Burned at a Disc Burner with a library track, then played in a vanilla jukebox; smelts back into one Blank Music Disc |
 
-The vanilla jukebox itself is not craftable here; staff can place or give one. Existing jukeboxes
-and creative-mode placement keep working.
+The vanilla jukebox uses its normal recipe: eight planks around a diamond. Phonon's boombox is
+enabled for creative players and operators, but it has no crafting recipe here and a maid cannot
+randomly gift one. The Speaker block remains disabled. See [[Phonon]].
 
 ## Staff-only grave tools
 

@@ -1,13 +1,14 @@
 # Phonon
 
 Phonon is the audio library and streaming player behind custom music in this world. Its stock
-Speaker block and boombox are disabled here. The pack's **Phonon Discs** companion keeps the library
-and turns it into burned music discs that play in vanilla jukeboxes, so music has a block, a
-distance and a volume everyone shares.
+Speaker block is disabled here, while its boombox works for creative players and operators. The
+pack's **Phonon Discs** companion keeps the library and turns it into burned music discs that play
+in vanilla jukeboxes, so music has a block, a distance and a volume everyone shares.
 
-The stock mod adds a Speaker block and a boombox for in-world music. This server turns both off:
-their creative entries are gone, their recipes no longer appear, and old speakers stay inert. The
-playback route is a jukebox with a disc in it.
+The stock mod adds a Speaker block and a boombox for in-world music. This server turns the Speaker
+off: its creative entry is gone, its recipe no longer appears, and old speakers stay inert. The
+boombox is enabled, but its recipe is filtered, so only creative players and operators can supply
+one. The survival music route is a craftable jukebox with a disc in it.
 
 ## What it adds
 
@@ -24,9 +25,12 @@ playback route is a jukebox with a disc in it.
 - **Playable custom discs.** Insert a Custom Music Disc in an empty vanilla jukebox. The disc stays
   inside when the song ends, and the jukebox remembers playback position, volume and who inserted
   it across chunk reloads and server restarts.
-- **A staff-provided jukebox.** The vanilla jukebox recipe is disabled here, so survival players
-  cannot craft one. Staff can place or give one, creative mode keeps the block, and existing
-  jukeboxes keep working; a maid's random gift will not hand over a jukebox either.
+- **A boombox for creative players and operators.** Phonon's portable player is enabled and in
+  the creative **Tools and Utilities** tab, but it has no crafting recipe here, so survival players
+  cannot make one. Sneak-use switches its playback on or off, and a maid's random gift will not
+  hand one over.
+- **A craftable jukebox.** The vanilla recipe is back: eight planks around a diamond. A maid's
+  random gift can give one too.
 - **Physical controls.** Plain right-click (no Shift) on the side of the jukebox opens a screen with
   a seek slider and a volume slider. Right-click its top or bottom face to take the disc out.
 
@@ -54,8 +58,8 @@ All three appear in the creative **Tools and Utilities** tab and in JEI.
    track, title, artist and duration. The delete button removes one of your own uploads after a
    second click; operators can delete any track. A deleted track stops a jukebox that is playing it,
    and a disc that points at it is inert: seeking and burning it are refused.
-4. **Play it.** Right-click an empty vanilla jukebox with the disc. If you need a jukebox, ask
-   staff to place one; the recipe is disabled. The server sends the audio state
+4. **Play it.** Right-click an empty vanilla jukebox with the disc. If you need a jukebox, craft one
+   with eight planks around a diamond. The server sends the audio state
    to players within 64 blocks; it gets quieter with distance and muffled through walls. The disc
    stays in the jukebox at the end. Right-click the top or bottom face to remove it.
 5. **Change the moment.** Right-click a side face without Shift for seek and volume. Click or drag
@@ -92,8 +96,8 @@ at the end. A broken jukebox drops the disc.
 ## Read more upstream
 
 **Upstream:** [Phonon on Modrinth](https://modrinth.com/mod/phonon) covers the stock library,
-Speaker and boombox. This server's disc layer and the disabled speakers are described above and in
-[[The Custom Layer]].
+Speaker and boombox. This server's disc layer, its disabled Speaker block and the recipe-less
+boombox are described above and in [[The Custom Layer]].
 
 ## Related
 
