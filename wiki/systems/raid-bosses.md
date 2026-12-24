@@ -122,7 +122,9 @@ to the ground, then use that grounded window for sword damage.
 The Ender Dragon is a separate raid tier above the four Mowzie's bosses, tuned for three players.
 The fight has four stages, dive bombs, strafing runs, rift ambushes, warded crystals and a Final
 Stand, with its own boss bar and messages. Its special attacks bypass armour, while Protection II
-still reduces them, so diamond gear with Protection II is the target kit.
+still reduces them, so diamond gear with Protection II is the target kit. The timers that pace the
+dive, bombs and perched attacks are three times their 1.5.7 values, so the special attacks arrive
+further apart; health and per-hit damage are unchanged.
 
 The dragon's health and damage scale with the players in the fight: 1600 health solo, 1600 plus 800
 per extra player up to four players, so the three-player fight has 3200 and four or more stay at

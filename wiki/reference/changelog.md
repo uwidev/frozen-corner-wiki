@@ -7,6 +7,27 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.8 (2026-12-24)
+
+- **The Ender Dragon attacks less often.** The timers that pace its dive, bombs and perched attacks
+  are three times longer, leaving room to see an attack coming and react between them. Health and
+  damage per hit are unchanged. See [[Raid Bosses]].
+- **Maids can no longer shrug off bosses.** Flow Core and Bleeding Heart no longer heal or reduce
+  damage, Dreamcloud Crystal no longer grants Resistance or Regeneration and its death revive is
+  off, random Dream buffs cap at level IV and drop the defensive effects, the Hairpin's owner
+  sampling no longer removes damage and Double Heart Chain no longer halves the hit when Dream is
+  worn. In the server's survival model a fully geared maid now needs
+  two or three Ultramarine Orbs for the Mowzie's bosses and all six for the Dragon; a fresh
+  six-Orb maid can still beat the Warden, using about three Orbs. See [[Maid Combat]] and
+  [[Maid Upgrades]].
+- **Trial vaults restock.** Each vault can be opened again by the same player after 18 hours, or
+  72 hours for an ominous vault, of server-running time. See [[The World]].
+- **Jukeboxes are no longer craftable.** The recipe is disabled for survival, so ask staff to place
+  one; existing jukeboxes keep working, creative mode keeps the block, and a maid can no longer
+  randomly gift one. See [[Phonon]].
+- **No client update is required.** A 1.5.7 client still connects; the 1.5.8 pack carries the same
+  mods under the new version.
+
 ## 1.5.7 (2026-12-23)
 
 - **The Ender Dragon is a raid boss.** The fight now has four stages, dive bombs, strafing runs,

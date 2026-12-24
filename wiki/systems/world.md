@@ -25,11 +25,13 @@ and savannas are still mild, snowy biomes are freezing, and everything else is c
 | Small ruins, camps and towers | Structory | Atmospheric ruins, no boss, good for a look |
 | Wrought Chamber, Frostmaw Spawn, Umvuthana Grove, Monastery | Mowzie's Mobs | Boss lairs, each with its own fight |
 | Bounty boards | Bountiful | Village jobs, paid in items |
+| Trial chambers | Vanilla | Normal and ominous vaults; each player can reopen one after 18 hours (normal) or 72 hours (ominous), so a chamber is worth a second visit |
 
 These are the content. They are also the dangerous part: monster and dungeon difficulty here is above
 vanilla. Two rules make dungeons worth doing together: **loot is per player** ([[Lootr]]), so there is
 nothing to race for, and **death leaves a grave**, so a bad fight costs a walk rather than your kit
-([[Death]]).
+([[Death]]). Trial chamber vaults are per player as well and reopen on a timer, so a cleared
+chamber still has a reason for a second run.
 
 ## Villages
 
