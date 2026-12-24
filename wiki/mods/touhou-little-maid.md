@@ -174,6 +174,10 @@ The altar is her crafting table, and it is a structure, not an item:
    to collect the points.
 4. Recipes are visible in JEI. If the power runs out mid-craft it pauses, and a right-click resumes it.
 
+Altar recipes cannot be crafted at an ordinary crafting table, including from that table's recipe
+book: selecting an altar recipe there still places its ingredients, but the result slot stays
+empty. The entries stay visible in recipe books until staff remove them.
+
 The altar is also how you **summon a maid** in the first place, and how you **resurrect** one.
 
 When a maid dies she drops a **Film**, which survives fire and lava, and leaves a **Tombstone** holding
@@ -218,7 +222,9 @@ Four addons are installed, and together they are what makes a maid feel alive.
   (3), **Morning Kiss** (12), **Random Gift** (6). A fifth needs the YSM mod and does nothing here.
 - **Morning Kiss needs level 3.** The other three do not check level, only the points.
 - **Emergency Heal** catches a lethal hit when you are low, with daily charges per maid.
-- **Random Gift** prepares a gift on a timer and throws it to you when you are near.
+- **Random Gift** prepares a gift on a timer and throws it to you when you are near. It no longer
+  includes spawn eggs, the staff grave tools, creative-only or unbreakable blocks, or infested
+  blocks.
 - `/tma` has the admin side: `rescue`, `bond prune`, `morning_kiss`. You will not need it.
 
 **Self-Talk** makes her mutter, greet you when you log in, and chat with other maids. It reuses the AI

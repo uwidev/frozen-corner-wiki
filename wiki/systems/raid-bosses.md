@@ -117,9 +117,25 @@ Umvuthi's Sunstrike is a ground telegraph; Solar Beam and Supernova unlock below
 Its Solar Flare knockback is still stock. Naga flies; hit it while it spits or swoops and it falls
 to the ground, then use that grounded window for sword damage.
 
+## The Ender Dragon
+
+The Ender Dragon is a separate raid tier above the four Mowzie's bosses, tuned for three players.
+The fight has four stages, dive bombs, strafing runs, rift ambushes, warded crystals and a Final
+Stand, with its own boss bar and messages. Its special attacks bypass armour, while Protection II
+still reduces them, so diamond gear with Protection II is the target kit.
+
+The dragon's health and damage scale with the players in the fight: 1600 health solo, 1600 plus 800
+per extra player up to four players, so the three-player fight has 3200 and four or more stay at
+4000. Its base damage multiplier is 0.8, with a bonus per extra player and a low-health damage
+bonus. Ascension makes each later dragon stronger, adding 10 percent of base health and 0.02
+multiplier per level. Mob AI Tweaks' own dragon and healing reworks are off so the two do not both
+drive the fight. The fight was tuned from config and checked at server start, not playtested with
+players.
+
 ## Related
 
 - The respawn clock, lairs and staff commands: [[Boss Respawn]]
 - What the bosses do, their drops and the four lairs: [[Mowzie's Mobs]]
+- The Ender Dragon's scaling and config: [[Mod Inventory]] and [[Server Settings]]
 - Fighting them: [[Combat]] and [[Combat and Gear]]
 - What changed and when: [[Changelog]]

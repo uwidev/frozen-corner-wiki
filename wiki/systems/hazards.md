@@ -45,7 +45,7 @@ Things that look like bugs and are not:
 | Waystones do not appear in the wild | Not a generation failure. See [[Travel]] |
 | Animals in a pen vanish | Wild animals despawn when left far from players. See [[The World]] |
 | A boss drop is already damaged | Mowzie's gear has durability on this server. See [[Mowzie's Mobs]] |
-| A spawn egg does nothing on a spawner in survival | Spawner Guard blocks a survival non-operator from changing a monster or trial spawner; creative players and operators keep vanilla behaviour. See [[Server Settings]] |
+| A wither or boss spawn egg does nothing on a spawner in survival | Spawner Guard refuses blacklisted eggs only; ordinary spawn eggs work on spawners again. Creative players and operators keep vanilla behaviour. See [[Server Settings]] |
 | A bounty expired | Bounties have timers. See [[Bountiful]] |
 | Sleeping in a bag did not move your spawn | That is the point. See [[Comforts]] |
 | A chest is blue for you and gold for a friend | Per-player loot. See [[Lootr]] |
