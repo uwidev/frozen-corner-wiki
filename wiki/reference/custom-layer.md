@@ -28,6 +28,7 @@ and [[Server Settings]].
 | `maid_tamed_regen` | Adds `touhou_little_maid:maid` to Mob AI Tweaks' `tameable_with_no_regeneration` tag | Mob AI Tweaks' tamed-mob regeneration was healing maids on top of their own slow heal |
 | `better_combat_compat` | Weapon attributes for modded weapons, chiefly the Naga Fang Dagger | Third-party, not authored here, but repacked to the 1.21.1 format |
 | `skelun_xp_reward_system` | Pays XP for cutting, digging, farming, harvesting, mining and travelling | Third-party, not authored here; the official 1.21.1 datapack for the flat XP change |
+| `revault` | Reopens each trial vault for a player after 18 hours (normal) or 72 hours (ominous); the wait counts server-running time and the vault smokes while that player waits | Third-party, not authored here. Stock vaults open once per player ever, so a chamber would otherwise stop rewarding the same player |
 
 ## The server-side mods
 
