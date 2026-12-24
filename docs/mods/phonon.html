@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Phonon · Cirno&#x27;s Frozen Corner</title>
-<meta name="description" content="Phonon Phonon is the audio library and streaming player behind custom music in this world. Its stock Speaker block and boombox are disabled here. The ">
+<meta name="description" content="Phonon Phonon is the audio library and streaming player behind custom music in this world. Its stock Speaker block is disabled here, while its boombox">
 <link rel="stylesheet" href="../assets/wiki.css">
 <link rel="stylesheet" href="../assets/pygments.css">
 </head>
 <body data-base="../">
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.8, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.8</span></div>
+    <div class="brand"><a href="../index.html">Cirno&#x27;s Frozen Corner</a><span class="tag" title="Server version 1.5.9, Minecraft 1.21.1 / NeoForge 21.1.268">1.5.9</span></div>
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search page titles and text   /" autocomplete="off" spellcheck="false">
       <div class="results" id="results"></div>
@@ -113,12 +113,13 @@
       <div class="crumbs">Mods</div>
       <h1>Phonon</h1>
       <p>Phonon is the audio library and streaming player behind custom music in this world. Its stock
-Speaker block and boombox are disabled here. The pack's <strong>Phonon Discs</strong> companion keeps the library
-and turns it into burned music discs that play in vanilla jukeboxes, so music has a block, a
-distance and a volume everyone shares.</p>
-<p>The stock mod adds a Speaker block and a boombox for in-world music. This server turns both off:
-their creative entries are gone, their recipes no longer appear, and old speakers stay inert. The
-playback route is a jukebox with a disc in it.</p>
+Speaker block is disabled here, while its boombox works for creative players and operators. The
+pack's <strong>Phonon Discs</strong> companion keeps the library and turns it into burned music discs that play
+in vanilla jukeboxes, so music has a block, a distance and a volume everyone shares.</p>
+<p>The stock mod adds a Speaker block and a boombox for in-world music. This server turns the Speaker
+off: its creative entry is gone, its recipe no longer appears, and old speakers stay inert. The
+boombox is enabled, but its recipe is filtered, so only creative players and operators can supply
+one. The survival music route is a craftable jukebox with a disc in it.</p>
 <h2 id="what-it-adds">What it adds<a class="hlink" href="#what-it-adds" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>A server library.</strong> Tracks are stored on the server as local audio. Adding a link or uploading a
@@ -134,9 +135,12 @@ playback route is a jukebox with a disc in it.</p>
 <li><strong>Playable custom discs.</strong> Insert a Custom Music Disc in an empty vanilla jukebox. The disc stays
   inside when the song ends, and the jukebox remembers playback position, volume and who inserted
   it across chunk reloads and server restarts.</li>
-<li><strong>A staff-provided jukebox.</strong> The vanilla jukebox recipe is disabled here, so survival players
-  cannot craft one. Staff can place or give one, creative mode keeps the block, and existing
-  jukeboxes keep working; a maid's random gift will not hand over a jukebox either.</li>
+<li><strong>A boombox for creative players and operators.</strong> Phonon's portable player is enabled and in
+  the creative <strong>Tools and Utilities</strong> tab, but it has no crafting recipe here, so survival players
+  cannot make one. Sneak-use switches its playback on or off, and a maid's random gift will not
+  hand one over.</li>
+<li><strong>A craftable jukebox.</strong> The vanilla recipe is back: eight planks around a diamond. A maid's
+  random gift can give one too.</li>
 <li><strong>Physical controls.</strong> Plain right-click (no Shift) on the side of the jukebox opens a screen with
   a seek slider and a volume slider. Right-click its top or bottom face to take the disc out.</li>
 </ul>
@@ -178,8 +182,8 @@ playback route is a jukebox with a disc in it.</p>
    track, title, artist and duration. The delete button removes one of your own uploads after a
    second click; operators can delete any track. A deleted track stops a jukebox that is playing it,
    and a disc that points at it is inert: seeking and burning it are refused.</li>
-<li><strong>Play it.</strong> Right-click an empty vanilla jukebox with the disc. If you need a jukebox, ask
-   staff to place one; the recipe is disabled. The server sends the audio state
+<li><strong>Play it.</strong> Right-click an empty vanilla jukebox with the disc. If you need a jukebox, craft one
+   with eight planks around a diamond. The server sends the audio state
    to players within 64 blocks; it gets quieter with distance and muffled through walls. The disc
    stays in the jukebox at the end. Right-click the top or bottom face to remove it.</li>
 <li><strong>Change the moment.</strong> Right-click a side face without Shift for seek and volume. Click or drag
@@ -214,8 +218,8 @@ at the end. A broken jukebox drops the disc.</p>
 </ul>
 <h2 id="read-more-upstream">Read more upstream<a class="hlink" href="#read-more-upstream" title="Permanent link">#</a></h2>
 <p><strong>Upstream:</strong> <a href="https://modrinth.com/mod/phonon">Phonon on Modrinth</a> covers the stock library,
-Speaker and boombox. This server's disc layer and the disabled speakers are described above and in
-<a href="../reference/custom-layer.html">The Custom Layer</a>.</p>
+Speaker and boombox. This server's disc layer, its disabled Speaker block and the recipe-less
+boombox are described above and in <a href="../reference/custom-layer.html">The Custom Layer</a>.</p>
 <h2 id="related">Related<a class="hlink" href="#related" title="Permanent link">#</a></h2>
 <ul>
 <li>What else the server changes: <a href="../reference/settings.html">Server Settings</a></li>
@@ -226,7 +230,7 @@ Speaker and boombox. This server's disc layer and the disabled speakers are desc
       <div class="backlinks"><h2>Linked from</h2><ul><li><a href="../reference/changelog.html">Changelog</a></li><li><a href="../index.html">Cirno&#x27;s Frozen Corner</a></li><li><a href="../reference/commands.html">Commands</a></li><li><a href="../reference/items.html">Custom Items</a></li><li><a href="../guides/index.html">Guides</a></li><li><a href="../reference/mod-inventory.html">Mod Inventory</a></li><li><a href="../mods.html">Mods Reference</a></li><li><a href="../reference/settings.html">Server Settings</a></li><li><a href="../reference/custom-layer.html">The Custom Layer</a></li></ul></div>
       <div class="page-meta">
         <span class="chip">mods/phonon.md</span>
-        <span class="chip">1146 words</span>
+        <span class="chip">1206 words</span>
         <span class="chip">Minecraft 1.21.1</span>
         <a class="chip" href="../graph.html">neighbourhood</a>
       </div>
