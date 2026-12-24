@@ -189,7 +189,7 @@ Grouped by what a player uses the mod for, not by size. Libraries are last on pu
 | Item Share Keybind | Client | Sends the hovered stack from an open container to the server's share card; the world keeps `V` for voice and the maid interactions. |
 | Locator Bar Local | Client | Refuses the server's bar style, so the player's own placement and offsets hold. |
 | Maid Overlay | Client | Draws the maid combat HUD and Jade status rows, registers the three custom maid item stubs, and puts those items in the creative tab and JEI. |
-| Phonon Discs | Both | The Phonon companion: disables the Speaker block and boombox, adds Blank Music Disc, Disc Burner and Custom Music Disc, serves the Disc Burner screen and jukebox playback with seek and volume. See [[Phonon]]. |
+| Phonon Discs | Both | The Phonon companion: disables the Speaker block, leaves the boombox usable without a recipe, adds Blank Music Disc, Disc Burner and Custom Music Disc, serves the Disc Burner screen and jukebox playback with seek and volume. See [[Phonon]]. |
 | Boss Lairs Client Stub | Client | Registers the legacy trophies and seals with their descriptions so registry sync still accepts a server running Boss Lairs. |
 | Raid Bosses Client | Client | Lifts the client health-bar clamp so the tuned boss health values show. |
 
@@ -386,7 +386,7 @@ without either one requiring the other.
 | Mob AI Tweaks and maid_tamed_regen | The datapack removes tamed-mob regeneration from maids while other tamed mobs keep it. |
 | Bosslike Ender Dragon and Raid Bosses | Raid Bosses lifts the max-health ceiling to 4096, which the dragon's 3200 three-player and 4000 four-player health values need. |
 | Mob AI Tweaks and Bosslike Ender Dragon | Mob AI Tweaks' own dragon and healing reworks are off so Bosslike drives the fight alone. |
-| Phonon and Phonon Discs | The companion turns Phonon's library into burned discs and disables Phonon's own Speaker block and boombox, so the jukebox is the playback route. |
+| Phonon and Phonon Discs | The companion turns Phonon's library into burned discs, disables Phonon's Speaker block and filters the boombox recipe while leaving the boombox usable for creative players and operators; the jukebox is the survival playback route. |
 | Terralith, Youkai's Feasts, Quark and the winter list | Their biomes are in Everlasting Winter's cold list and in winter_climate. A biome mod that skips the list leaves a hole in the winter. |
 
 ## Mods whose server half needs a client piece

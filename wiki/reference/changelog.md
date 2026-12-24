@@ -7,6 +7,18 @@ The version number tells you how big a release is. The third digit is a fix, the
 of content, the first is a change big enough to reset habits. A version a player runs is also the
 number on the client pack and on the sidebar, so the three always agree.
 
+## 1.5.9 (2026-12-24)
+
+- **The jukebox recipe is back.** The jukebox is craftable again with eight planks around a diamond,
+  and a maid's random gift can give one; the 1.5.8 change hit the wrong item. See [[Phonon]].
+- **Phonon's boombox is enabled for creative players and operators.** It is in the creative
+  **Tools and Utilities** tab and works as a portable player, but survival players have no recipe
+  for it and a maid's random gift will not hand one over. The Speaker block stays disabled. See
+  [[Phonon]].
+- **Update the pack for the boombox.** The 1.5.9 pack and packwiz channel carry a new Phonon Discs
+  build. A 1.5.8 client can still connect, but its old build blocks the boombox and silences its
+  audio; the world, builds and inventories are unchanged.
+
 ## 1.5.8 (2026-12-24)
 
 - **The Ender Dragon attacks less often.** The timers that pace its dive, bombs and perched attacks
@@ -27,9 +39,9 @@ number on the client pack and on the sidebar, so the three always agree.
   three Orbs. See [[Maid Combat]] and [[Maid Upgrades]].
 - **Trial vaults restock.** Each vault can be opened again by the same player after 18 hours, or
   72 hours for an ominous vault, of server-running time. See [[The World]].
-- **Jukeboxes are no longer craftable.** The recipe is disabled for survival, so ask staff to place
-  one; existing jukeboxes keep working, creative mode keeps the block, and a maid can no longer
-  randomly gift one. See [[Phonon]].
+- **Jukeboxes are no longer craftable (reverted in 1.5.9).** The recipe is disabled for survival,
+  so ask staff to place one; existing jukeboxes keep working, creative mode keeps the block, and a
+  maid can no longer randomly gift one. See [[Phonon]].
 - **No client update is required.** A 1.5.7 client still connects; the 1.5.8 pack carries the same
   mods under the new version.
 

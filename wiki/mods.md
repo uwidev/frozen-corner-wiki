@@ -63,7 +63,7 @@ blocks, how to use it, and what it does with the rest of the pack.
 | Wilder Nature | Wildlife, taming, hunting, the blunderbuss and contracts | [[Wilder Nature]] |
 | Comforts | Sleeping bags and hammocks that do not move your spawn | [[Comforts]] |
 | Immersive Melodies | Eleven instruments, playable songs, mobs that join in | [[Immersive Melodies]] |
-| Phonon | The audio library and streaming player; its Speaker block and boombox are disabled here, and Phonon Discs turns it into burned jukebox discs | [[Phonon]] |
+| Phonon | The audio library and streaming player; its Speaker block is disabled, its boombox works for creative players and operators without a recipe, and Phonon Discs turns the library into burned jukebox discs | [[Phonon]] |
 
 ## Explained inside a system page
 
